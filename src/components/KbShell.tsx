@@ -11,6 +11,8 @@ import {
   ChevronDown,
 } from "lucide-react";
 import {
+  LOCALE_COOKIE_MAX_AGE,
+  LOCALE_COOKIE_NAME,
   LOCALE_LABELS,
   SUPPORTED_LOCALES,
   SupportedLocale,
@@ -38,6 +40,20 @@ export function KbShell({
   const [initialModalQuery, setInitialModalQuery] = useState("");
   const [localeMenuOpen, setLocaleMenuOpen] = useState(false);
   const localeMenuRef = useRef<HTMLDivElement>(null);
+
+  // Sync <html lang> with active route locale
+  useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
+
+  const persistLocalePreference = (targetLocale: SupportedLocale) => {
+    if (typeof document === "undefined") return;
+    const secureAttr =
+      typeof window !== "undefined" && window.location.protocol === "https:"
+        ? "; Secure"
+        : "";
+    document.cookie = `${LOCALE_COOKIE_NAME}=${targetLocale}; Path=/; Max-Age=${LOCALE_COOKIE_MAX_AGE}; SameSite=Lax${secureAttr}`;
+  };
 
   // Close locale dropdown on outside click
   useEffect(() => {
@@ -228,7 +244,11 @@ export function KbShell({
                       <Link
                         key={loc}
                         href={buildLocaleHref(loc)}
-                        onClick={() => setLocaleMenuOpen(false)}
+                        prefetch={false}
+                        onClick={() => {
+                          persistLocalePreference(loc);
+                          setLocaleMenuOpen(false);
+                        }}
                         className={`flex items-center justify-between px-3 py-2 text-xs font-mono font-bold transition-colors rounded-none ${
                           active
                             ? "bg-[#E5FE00] text-black"

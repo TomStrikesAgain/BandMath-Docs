@@ -1,16 +1,31 @@
 import kbIndexData from "@/data/kb_search_index.json";
+import {
+  DEFAULT_LOCALE,
+  LOCALE_COOKIE_MAX_AGE,
+  LOCALE_COOKIE_NAME,
+  LOCALE_LABELS,
+  SUPPORTED_LOCALES,
+  SupportedLocale,
+  buildLocalizedPath,
+  detectLocaleFromAcceptLanguage,
+  isSupportedLocale,
+  normalizeLocale,
+  stripLocalePrefix,
+} from "@/lib/locale";
 
-export type SupportedLocale = "en" | "fr" | "de" | "es" | "pl";
-
-export const SUPPORTED_LOCALES: SupportedLocale[] = ["en", "fr", "de", "es", "pl"];
-
-export const LOCALE_LABELS: Record<SupportedLocale, string> = {
-  en: "EN",
-  fr: "FR",
-  de: "DE",
-  es: "ES",
-  pl: "PL",
+export {
+  DEFAULT_LOCALE,
+  LOCALE_COOKIE_MAX_AGE,
+  LOCALE_COOKIE_NAME,
+  LOCALE_LABELS,
+  SUPPORTED_LOCALES,
+  buildLocalizedPath,
+  detectLocaleFromAcceptLanguage,
+  isSupportedLocale,
+  normalizeLocale,
+  stripLocalePrefix,
 };
+export type { SupportedLocale };
 
 export interface DocScreenshot {
   id: string;
@@ -90,11 +105,6 @@ const rawIndex = kbIndexData as unknown as {
   generatedAt: string;
   locales: Record<SupportedLocale, LocaleBundle>;
 };
-
-export function normalizeLocale(input?: string): SupportedLocale {
-  const lower = (input || "en").toLowerCase() as SupportedLocale;
-  return SUPPORTED_LOCALES.includes(lower) ? lower : "en";
-}
 
 export function getLocaleBundle(locale: SupportedLocale): LocaleBundle {
   return rawIndex.locales[locale] || rawIndex.locales.en;
