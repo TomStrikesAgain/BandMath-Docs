@@ -155,11 +155,11 @@ Before you can log a sale, you first need to define your items and input your st
 </details>
 
 <details name="faq_accordion">
-<summary>What is the difference between Band, Venue, and Tour Manager personas?</summary>
+<summary>What is the difference between Band, Venue, and Tour Manager account types?</summary>
 
-BandMath supports three account personas tailored to your role at the show:
+BandMath supports three account types tailored to your role at the show:
 * **Band:** Gives you the full 5-tab workspace (`Home`, `Shop`, `Events`, `Standings`, `Cart`), multi-member ledger accounting, the Merch Warehouse, Setlist Organizer, and Band Calendar.
-* **Venue & Tour Manager:** Gives you a focused 3-tab box office and settlement hub (`Events`, `Bouncer`, `Cart`) with your own dedicated Merchant Account & Cashbox. You can switch between Band, Venue, and Tour Manager personas at any time inside **User Settings**. Read the full [Venues & Tour Managers Quickstart](./Getting_Started/03_Venues_and_Tour_Managers.md).
+* **Venue & Tour Manager:** Gives you a focused 3-tab box office and settlement hub (`Events`, `Bouncer`, `Cart`) with your own dedicated Merchant Account & Cashbox. You can switch between Band, Venue, and Tour Manager account types at any time inside **User Settings**. Read the full [Venues & Tour Managers Quickstart](./Getting_Started/03_Venues_and_Tour_Managers.md).
 
 </details>
 

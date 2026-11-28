@@ -1,8 +1,8 @@
 ---
 sidebar_position: 2
-sidebar_label: Rollen & Band Erstellen
+sidebar_label: Kontotypen & Band Erstellen
 ---
-# Rolle Wählen & Band Erstellen
+# Kontotyp Wählen & Band Erstellen
 
 Willkommen bei BandMath! Egal ob du in einer tourenden Indie-Band spielst, einen Musikclub betreibst oder als Tour Manager arbeitest – BandMath passt deinen Arbeitsbereich exakt an deine Rolle beim Konzert an.
 
@@ -12,20 +12,20 @@ In der BandMath-App oder im Webportal unter **[account.itsbandmath.com](https://
 * **6-Stelliger E-Mail-Einmalcode (OTP):** Gib deine E-Mail-Adresse ein und tippe den 6-stelligen Code aus deinem Posteingang ein.
 * **Google oder Apple Sign-In:** Ein-Klick-Anmeldung über dein bestehendes Konto.
 
-## 2. Deine Konto-Rolle Wählen (`Band`, `Venue` oder `Tour Manager`)
+## 2. Deinen Kontotyp Wählen (`Band`, `Venue` oder `Tour Manager`)
 
-Beim Onboarding fragt BandMath nach deiner Rolle:
+Beim Onboarding fragt BandMath nach deinem Kontotyp:
 * **Band (Standard):** Schaltet den kompletten 5-Tab-Arbeitsbereich frei (**Home**, **Shop**, **Events**, **Standings**, **Cart**), inklusive Mehrpersonen-Ledger, **Merch Warehouse**, **Setlist Organizer** und **Band Calendar**.
 * **Venue (Veranstaltungsort):** Schaltet die fokussierte 3-Tab-Konsole frei (**Events**, **Bouncer**, **Cart**) für Abendkasse, QR-Ticket-Scanner und Multi-Band-Abrechnungen im **Closing Room**.
 * **Tour Manager:** Schaltet die 3-Tab-Abrechnungs- und Abendkassen-Konsole (**Events**, **Bouncer**, **Cart**) frei.
 
-:::tip Jederzeit Zwischen Rollen Wechseln
-Du übernimmst mehrere Rollen in deiner Musikszene? Öffne jederzeit **User Settings** (oben rechts), um nahtlos zwischen **Band**, **Venue** und **Tour Manager** zu wechseln. Siehe auch unseren [Schnellstart für Venues & Tour Manager](./03_Venues_and_Tour_Managers.md).
+:::tip Jederzeit Den Kontotyp Wechseln
+Du übernimmst mehrere Rollen in deiner Musikszene? Öffne jederzeit **User Settings** (oben rechts), um deinen aktiven Kontotyp nahtlos zwischen **Band**, **Venue** und **Tour Manager** zu wechseln. Siehe auch unseren [Schnellstart für Venues & Tour Manager](./03_Venues_and_Tour_Managers.md).
 :::
 
 ## 3. Dein Band-Profil Einrichten
 
-Im **Band**-Modus erstellst du dein **Band-Profil** (oder trittst einer bestehenden Band per Einladungscode bei).
+Mit dem Kontotyp **Band** erstellst du dein **Band-Profil** (oder trittst einer bestehenden Band per Einladungscode bei).
 
 ### Basiswährung Festlegen
 

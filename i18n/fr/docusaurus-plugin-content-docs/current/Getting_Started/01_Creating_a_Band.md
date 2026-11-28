@@ -1,8 +1,8 @@
 ---
 sidebar_position: 2
-sidebar_label: Profils & Créer un Groupe
+sidebar_label: Types de Compte & Créer un Groupe
 ---
-# Choisir votre Profil & Créer un Groupe
+# Choisir votre Type de Compte & Créer un Groupe
 
 Bienvenue sur BandMath ! Que vous jouiez dans un groupe indépendant en tournée, que vous gériez une salle de concert ou que vous soyez Tour Manager, BandMath adapte votre espace de travail à votre rôle exact lors du concert.
 
@@ -12,20 +12,20 @@ Lorsque vous ouvrez l'application BandMath ou le portail web sur **[account.itsb
 * **Code à Usage Unique par E-mail (OTP à 6 chiffres) :** Entrez votre adresse e-mail et saisissez le code de vérification à 6 chiffres reçu dans votre boîte de réception.
 * **Connexion Google ou Apple :** Authentification en un clic liée à votre adresse e-mail.
 
-## 2. Choisir votre Profil (`Groupe`, `Salle`, ou `Tour Manager`)
+## 2. Choisir votre Type de Compte (`Band`, `Venue`, ou `Tour Manager`)
 
 Lors de votre inscription, BandMath vous demande comment vous opérez :
-* **Groupe (Band — Par défaut) :** Débloque l'espace complet à 5 onglets (**Home**, **Shop**, **Events**, **Standings**, **Cart**), la comptabilité multi-membres, le **Merch Warehouse**, le **Setlist Organizer** et le **Band Calendar**.
-* **Salle (Venue) :** Débloque une console billetterie et clôture à 3 onglets (**Events**, **Bouncer**, **Cart**) conçue pour créer des concerts, scanner les billets QR, encaisser sur place et gérer la clôture multi-groupes.
+* **Band (Par défaut) :** Débloque l'espace complet à 5 onglets (**Home**, **Shop**, **Events**, **Standings**, **Cart**), la comptabilité multi-membres, le **Merch Warehouse**, le **Setlist Organizer** et le **Band Calendar**.
+* **Venue (Salle) :** Débloque une console billetterie et clôture à 3 onglets (**Events**, **Bouncer**, **Cart**) conçue pour créer des concerts, scanner les billets QR, encaisser sur place et gérer la clôture multi-groupes.
 * **Tour Manager :** Débloque l'espace de clôture et billetterie à 3 onglets (**Events**, **Bouncer**, **Cart**) pour gérer le pot commun et envoyer les reçus de clôture.
 
-:::tip Changer de Profil à Tout Moment
-Vous cumulez plusieurs casquettes sur la scène locale ? Ouvrez **User Settings** (en haut à droite) à tout moment pour basculer entre **Band**, **Venue** et **Tour Manager**. Consultez notre [Guide Salles & Tour Managers](./03_Venues_and_Tour_Managers.md).
+:::tip Changer de Type de Compte à Tout Moment
+Vous cumulez plusieurs casquettes sur la scène locale ? Ouvrez **User Settings** (en haut à droite) à tout moment pour basculer votre type de compte actif entre **Band**, **Venue** et **Tour Manager**. Consultez notre [Guide Salles & Tour Managers](./03_Venues_and_Tour_Managers.md).
 :::
 
 ## 3. Configurer le Profil de votre Groupe
 
-En mode **Band**, vous êtes invité à créer votre premier **Profil de Groupe** (ou à rejoindre un groupe existant avec un code d'invitation).
+Avec le type de compte **Band**, vous êtes invité à créer votre premier **Profil de Groupe** (ou à rejoindre un groupe existant avec un code d'invitation).
 
 ### Définir votre Devise de Base
 

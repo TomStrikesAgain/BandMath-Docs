@@ -6,7 +6,7 @@ sidebar_label: Venues & Tour Manager
 
 BandMath wurde ebenso für **unabhängige Musikclubs (Venues)**, **Veranstalter** und **Tour Manager** entwickelt, die Abendkasse, Einlass und die nächtliche Show-Abrechnung leiten.
 
-Wenn du beim Onboarding (oder in den **User Settings**) die Rolle **Venue** oder **Tour Manager** wählst, verwandelt sich BandMath in eine fokussierte Abendkassen- und Abrechnungskonsole.
+Wenn du beim Onboarding (oder in den **User Settings**) den Kontotyp **Venue** oder **Tour Manager** wählst, verwandelt sich BandMath in eine fokussierte Abendkassen- und Abrechnungskonsole.
 
 ---
 

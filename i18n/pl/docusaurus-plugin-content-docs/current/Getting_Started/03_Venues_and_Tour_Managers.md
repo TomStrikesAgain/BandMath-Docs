@@ -6,7 +6,7 @@ sidebar_label: Kluby i Tour Managerowie
 
 BandMath został stworzony również dla **Niezależnych Klubów Muzycznych (Venues)**, **Promotorów** oraz **Tour Managerów**, którzy odpowiadają za kasę biletową, bramkę i wieczorne rozliczenie koncertu.
 
-Po wybraniu profilu **Venue** lub **Tour Manager** podczas rejestracji (lub w **User Settings**), BandMath zmienia się w przejrzystą konsolę biletowo-rozliczeniową.
+Po wybraniu typu konta **Venue** lub **Tour Manager** podczas rejestracji (lub w **User Settings**), BandMath zmienia się w przejrzystą konsolę biletowo-rozliczeniową.
 
 ---
 

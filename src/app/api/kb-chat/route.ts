@@ -360,6 +360,11 @@ const TOURING_SYNONYM_GROUPS: Array<{ pattern: RegExp; expansion: string[] }> = 
   },
   {
     pattern:
+      /\b(account type|account types|persona|personas|switch account|band venue tour manager|type de compte|kontotyp|tipo de cuenta|typ konta)\b/i,
+    expansion: ["account", "type", "types", "band", "venue", "tour", "manager", "settings"],
+  },
+  {
+    pattern:
       /\b(foreign currency|abroad|international tour|uk|switzerland|poland|pounds|francs|zloty|pln|gbp|chf|exchange rate|multi-currency|home currency|base currency|change currency|currency locked)\b/i,
     expansion: ["currency", "foreign", "float", "stripe", "qr", "reconcile", "till", "unlinked", "locked"],
   },
@@ -792,7 +797,7 @@ function synthesizeOfflineKbAnswer(
       `* **Pro Merchant Plan (\`€20 / month\`):** Unlocks commercial **Merch Stand** Point-of-Sale (POS), **Tap to Pay** on iPhone & Android, **Stripe QR Codes**, **Online Event Ticketing**, the **Sales Analyzer**, and the **Inventory Analyzer**. *(Only one subscription is required per band workspace—covering every member in the band).*`,
       `* **The Bootstrapper's Club (\`€100\` One-Time Lifetime Pass):** Strictly capped at **100 public founding spots**, unlocking lifetime Pro access for a single one-time payment with zero recurring monthly fees at **[account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers)**.`,
       "",
-      `For step-by-step instructions on upgrading, switching personas, or pausing between tours, see **[Upgrading and Downgrading](${upgradeUrl})** and **[Cancellations and Data Export](${cancelUrl})**.`,
+      `For step-by-step instructions on upgrading, switching account types, or pausing between tours, see **[Upgrading and Downgrading](${upgradeUrl})** and **[Cancellations and Data Export](${cancelUrl})**.`,
     ].join("\n");
 
     return {

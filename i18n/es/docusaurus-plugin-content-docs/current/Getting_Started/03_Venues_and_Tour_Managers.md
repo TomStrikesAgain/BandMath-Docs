@@ -6,7 +6,7 @@ sidebar_label: Salas y Tour Managers
 
 BandMath también está diseñado para **Salas de Conciertos Independientes (Venues)**, **Promotores** y **Tour Managers** que gestionan la taquilla, el acceso en puerta y la liquidación nocturna del show.
 
-Al seleccionar el perfil **Venue** o **Tour Manager** durante el registro (o en **User Settings**), BandMath se convierte en una consola enfocada en taquilla y liquidación.
+Al seleccionar el tipo de cuenta **Venue** o **Tour Manager** durante el registro (o en **User Settings**), BandMath se convierte en una consola enfocada en taquilla y liquidación.
 
 ---
 

@@ -6,7 +6,7 @@ sidebar_label: Salles & Tour Managers
 
 BandMath est également conçu pour les **Salles de Concert Indépendantes (Venues)**, les **Promoteurs** et les **Tour Managers** qui gèrent la billetterie, l'accueil à la porte et la clôture financière en fin de soirée.
 
-Lorsque vous sélectionnez le profil **Venue** ou **Tour Manager** lors de l'inscription (ou via **User Settings**), BandMath affiche une console dédiée à la billetterie et au règlement des concerts.
+Lorsque vous sélectionnez le type de compte **Venue** ou **Tour Manager** lors de l'inscription (ou via **User Settings**), BandMath affiche une console dédiée à la billetterie et au règlement des concerts.
 
 ---
 

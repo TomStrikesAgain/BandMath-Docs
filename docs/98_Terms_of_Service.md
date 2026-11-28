@@ -44,11 +44,11 @@ Tap to Pay on iPhone requires a supported payment app and the latest version of 
   
 Apple Pay is a service provided by Apple Payments Services LLC, a subsidiary of Apple Inc. Neither Apple Inc. nor Apple Payments Services LLC is a bank. Any card used in Apple Pay is offered by the card issuer.
 
-### Merchant Services Subscription, Persona-Tiered Digital Payment Processing & Billing
+### Merchant Services Subscription, Account-Type-Tiered Digital Payment Processing & Billing
 
 **100% Free Software, Cash Tools & Door Staff Accounts:** All BandMath software features—including financial ledgers, member standings, setlists, unlimited event calendars, cash POS tracking, Bouncer Mode QR ticket scanning, unlimited Organization Door Staff and Device accounts, and multi-band Show Closing Rooms—are provided 100% free of charge.  
   
-**Persona-Tiered Digital Payment Processing Subscriptions:** Access to our live digital card payment processing infrastructure (Stripe Connect Tap to Pay, QR Checkout, and 0%-commission Web Pre-Sale Ticketing) requires an active Merchant Services Subscription managed via our web billing portal (account.itsbandmath.com) and matched to your organization's commercial classification and per-event digital ticket volume:
+**Account-Type-Tiered Digital Payment Processing Subscriptions:** Access to our live digital card payment processing infrastructure (Stripe Connect Tap to Pay, QR Checkout, and 0%-commission Web Pre-Sale Ticketing) requires an active Merchant Services Subscription managed via our web billing portal (account.itsbandmath.com) and matched to your organization's commercial classification and per-event digital ticket volume:
 
 *   **Bootstrapper's Club (€100 one-time, limited to 100 public spots):** Unlocks lifetime digital payment processing (unlimited Merch POS and unlimited digital tickets per event) for any eligible account type.
 *   **Artist / Band Merchant (€15/mo) & Artist Pro (€99/mo):** Exclusively for performing musical artists and bands. The €15/mo plan includes unlimited Merch Table POS processing and up to 200 digital tickets per self-promoted event (with unlimited cash door tickets); the €99/mo Artist Pro plan unlocks unlimited (200+) digital tickets per event for headlining or self-promoting artists.

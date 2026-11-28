@@ -23,7 +23,7 @@ All Core Ledger and Event Planning features in BandMath are 100% free. Upgrading
 
 ## Band Workspaces vs. Venue & Tour Manager Portals
 
-The Web Accounts Portal automatically adapts to your active account persona:
+The Web Accounts Portal automatically adapts to your active account type:
 * **For Bands:** Select which of your administrated bands you want to upgrade from the band selector, then open the **Billing** tab. Remember: **only one subscription is required per band workspace**, unlocking Pro features for every member of that band!
 * **For Venues & Tour Managers (Billing-Only Merchant Portal):** When logged in as a **Venue** or **Tour Manager**, `account.itsbandmath.com` presents a focused **Billing-Only View** tied directly to your external Merchant Account. You can also jump straight to this portal from the **`MERCHANT & STRIPE PAYOUTS`** card inside **User Settings** in the mobile app.
 

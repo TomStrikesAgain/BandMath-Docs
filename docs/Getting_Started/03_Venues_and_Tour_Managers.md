@@ -6,7 +6,7 @@ sidebar_label: Venues & Tour Managers
 
 BandMath isn't just for bands on stage—it is built for the **Independent Venues**, **Promoters**, and **Tour Managers** who run the box office, manage the door, and settle the night's numbers in the back office.
 
-When you select the **Venue** or **Tour Manager** persona during onboarding (or switch personas inside **User Settings**), BandMath transforms into a focused, high-speed box office and settlement console.
+When you select the **Venue** or **Tour Manager** account type during onboarding (or switch account types inside **User Settings**), BandMath transforms into a focused, high-speed box office and settlement console.
 
 ---
 

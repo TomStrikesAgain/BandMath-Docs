@@ -1,8 +1,8 @@
 ---
 sidebar_position: 2
-sidebar_label: Perfiles y Crear una Banda
+sidebar_label: Tipos de Cuenta y Crear una Banda
 ---
-# Elegir tu Perfil y Crear una Banda
+# Elegir tu Tipo de Cuenta y Crear una Banda
 
 ¡Bienvenido a BandMath! Ya sea que toques en una banda en gira, dirijas una sala de conciertos independiente o trabajes como Tour Manager, BandMath adapta tu espacio de trabajo a tu rol exacto en el show.
 
@@ -12,20 +12,20 @@ Al abrir la app de BandMath o el portal web en **[account.itsbandmath.com](https
 * **Código Único por Correo (OTP de 6 dígitos):** Introduce tu correo electrónico y escribe el código de verificación de 6 dígitos enviado a tu bandeja de entrada.
 * **Inicio de Sesión con Google o Apple:** Autenticación en un solo toque.
 
-## 2. Elegir tu Perfil de Cuenta (`Band`, `Venue` o `Tour Manager`)
+## 2. Elegir tu Tipo de Cuenta (`Band`, `Venue` o `Tour Manager`)
 
-Durante la configuración inicial, puedes elegir cómo trabajas:
+Durante la configuración inicial, puedes elegir tu tipo de cuenta:
 * **Band (Banda — Por defecto):** Desbloquea el espacio completo de 5 pestañas (**Home**, **Shop**, **Events**, **Standings**, **Cart**), contabilidad compartida, **Merch Warehouse**, **Setlist Organizer** y **Band Calendar**.
 * **Venue (Sala):** Desbloquea una consola ágil de 3 pestañas (**Events**, **Bouncer**, **Cart**) diseñada para crear eventos, escanear entradas QR, vender entradas en puerta y liquidar conciertos multi-banda.
 * **Tour Manager:** Desbloquea la consola de 3 pestañas (**Events**, **Bouncer**, **Cart**) para coordinar el bote común del show y enviar recibos finales de liquidación.
 
-:::tip Cambia de Perfil en Cualquier Momento
-¿Cumples varios roles en tu escena musical? Abre **User Settings** (arriba a la derecha) en cualquier momento para cambiar entre **Band**, **Venue** y **Tour Manager**. Consulta nuestra [Guía Rápida para Salas y Tour Managers](./03_Venues_and_Tour_Managers.md).
+:::tip Cambia de Tipo de Cuenta en Cualquier Momento
+¿Cumples varios roles en tu escena musical? Abre **User Settings** (arriba a la derecha) en cualquier momento para cambiar tu tipo de cuenta activo entre **Band**, **Venue** y **Tour Manager**. Consulta nuestra [Guía Rápida para Salas y Tour Managers](./03_Venues_and_Tour_Managers.md).
 :::
 
 ## 3. Configurar el Perfil de tu Banda
 
-En el modo **Band**, podrás crear tu primer **Perfil de Banda** (o unirte a una banda existente con un código de invitación).
+Con el tipo de cuenta **Band**, podrás crear tu primer **Perfil de Banda** (o unirte a una banda existente con un código de invitación).
 
 ### Configurar tu Moneda Base
 

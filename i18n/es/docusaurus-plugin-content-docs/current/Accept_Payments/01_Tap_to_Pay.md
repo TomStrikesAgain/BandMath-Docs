@@ -17,7 +17,7 @@ You can use Tap to Pay across both in-person checkout flows in BandMath:
 * **At the Box Office / Door (Venues, Tour Managers & Bands):** Tap **`[ QUICK SELL DOOR TICKETS ]`** on any event to ring up walk-up admissions via Tap to Pay directly into your own connected Stripe Merchant Account. See [Multi-Custodian Door Ticket POS](../Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md) for details on how door card sales reconcile in the Closing Room.
 
 :::tip Connecting Stripe for Venues & Tour Managers
-Operating in the **Venue** or **Tour Manager** persona? Open **User Settings** and use the **`MERCHANT & STRIPE PAYOUTS`** card to connect your Stripe account in minutes.
+Using the **Venue** or **Tour Manager** account type? Open **User Settings** and use the **`MERCHANT & STRIPE PAYOUTS`** card to connect your Stripe account in minutes.
 :::
 
 ## How to Accept a Payment (iPhone)

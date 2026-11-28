@@ -1,8 +1,8 @@
 ---
 sidebar_position: 2
-sidebar_label: Personas & Creating a Band
+sidebar_label: Account Types & Creating a Band
 ---
-# Choosing Your Persona & Creating a Band
+# Choosing Your Account Type & Creating a Band
 
 Welcome to BandMath! Whether you play in a touring DIY band, run an independent music venue, or manage multi-band tours, BandMath tailors your workspace to your exact role at the show.
 
@@ -12,20 +12,20 @@ When you open the BandMath app or visit the web portal at **[account.itsbandmath
 * **6-Digit Email One-Time Code (OTP):** Enter your email address and type in the 6-digit verification code sent straight to your inbox—no passwords to remember at a dark load-in door.
 * **Google or Apple Sign-In:** One-tap OAuth login linked to your email address.
 
-## 2. Choosing Your Account Persona (`Band`, `Venue`, or `Tour Manager`)
+## 2. Choosing Your Account Type (`Band`, `Venue`, or `Tour Manager`)
 
 During onboarding, BandMath asks how you operate in the live music ecosystem:
 * **Band (Default):** Unlocks the full 5-tab band workspace (**Home**, **Shop**, **Events**, **Standings**, **Cart**), multi-member ledger accounting, the **Merch Warehouse**, **Setlist Organizer**, and **Band Calendar**.
 * **Venue:** Unlocks a streamlined 3-tab box office and settlement workspace (**Events**, **Bouncer**, **Cart**) built for creating shows, scanning tickets, ringing up door sales, and running nightly multi-band settlements.
 * **Tour Manager:** Unlocks the 3-tab settlement & box office workspace (**Events**, **Bouncer**, **Cart**) designed for advancing shows, managing the Shared Show Pot across multi-band bills, and issuing final closing receipts.
 
-:::tip Switch Personas Anytime
-Wear multiple hats in your local music scene? You are never locked into a single persona. Open **User Settings** (top-right gear/profile menu) at any time to switch your active persona between **Band**, **Venue**, and **Tour Manager**. See our [Venues & Tour Managers Guide](./03_Venues_and_Tour_Managers.md) for full details on external merchant accounts.
+:::tip Switch Account Types Anytime
+Wear multiple hats in your local music scene? You are never locked into a single account type. Open **User Settings** (top-right gear/profile menu) at any time to switch your active account type between **Band**, **Venue**, and **Tour Manager**. See our [Venues & Tour Managers Guide](./03_Venues_and_Tour_Managers.md) for full details on external merchant accounts.
 :::
 
 ## 3. Setting Up Your Band Profile
 
-When operating in the **Band** persona, you will be prompted to create your first **Band Profile** (or join an existing band via invite code). This profile acts as the central hub for your band's financial ledger, merchandise inventory, events, and team members.
+When using the **Band** account type, you will be prompted to create your first **Band Profile** (or join an existing band via invite code). This profile acts as the central hub for your band's financial ledger, merchandise inventory, events, and team members.
 
 ### Setting Your Base Currency
 
