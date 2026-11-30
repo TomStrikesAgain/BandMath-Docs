@@ -1,57 +1,57 @@
-# The Ledger
+# Le Grand Livre (`The Ledger`)
 
-The Ledger is the core of BandMath. It is a double-entry accounting system tailored specifically for the complexities of touring bands.
+**Le Grand Livre (`The Ledger`)** est le cœur de BandMath. C'est un système de comptabilité en partie double conçu spécialement pour les réalités des groupes en tournée.
 
-## Transactions
+## Opérations (`Transactions`)
 
-Adding, modifying, and deleting transactions is simple. BandMath supports recording:
+Depuis l'onglet **Accueil (`Home`)**, appuyez sur **Ajouter une écriture (`[ + ADD ENTRY ]`)** pour enregistrer, modifier ou supprimer une opération :
 
-### Income
-Anything from nightly venue payouts, to tips, to merch sales.
+### Revenus (`Income`)
+Tout type de rentrée d'argent : cachets de concert, pourboires ou ventes de merch.
 
 ![Add Income](./assets/add-modify-and-delete-transactions_02.png)
 
-### Expenses
-Gas for the van, hotels, gear repairs, or just a round of beers at the bar.
+### Dépenses (`Expenses`)
+Carburant du van, hôtels, réparations de matériel ou frais partagés sur la route. Sélectionnez **Dépense (`Expense`)**, choisissez *qui a payé* (un membre, le **Compte du Groupe (`Band Bank`)** ou la **Caisse (`Cashbox`)**) et qui participe au partage.
 
 ![Add Expense](./assets/add-modify-and-delete-transactions_01.png)
 
-### Transfers
-Moving money between the Band Bank, VAT Bank, or individual members.
+### Virements (`Transfers`)
+Déplacement de fonds entre le **Compte du Groupe (`Band Bank`)**, la **Caisse (`Cashbox`)**, la **Réserve TVA (`VAT Bank`)** ou des membres individuels (par exemple pour alimenter le fond de caisse via **Virement (`Transfer`) → `Cashbox`**).
 
 ![Add Transfer](./assets/add-modify-and-delete-transactions_03.png)
 
-### Modifying & Deleting
-You have full editing capabilities to ensure the ledger is always perfectly accurate.
+### Modifier & Supprimer (`Modify & Delete`)
+Vous pouvez éditer ou supprimer n'importe quelle écriture à tout moment pour garder un grand livre irréprochable.
 
 ![Modify Transaction](./assets/shared-expenses-credits_01.png)
 
-## Shared Expenses & Credits
+## Dépenses & Crédits Partagés (`Shared Expenses & Credits`)
 
-Touring is a team effort. Anyone in the band can pay for an expense and automatically debit any combination of the other members. 
+La tournée est un travail d'équipe. N'importe quel membre peut régler une dépense et débiter automatiquement n'importe quelle combinaison d'autres membres.
 
-Similarly, anyone can take a payout (like the cash from the venue) and automatically credit the other members for their cut.
+De la même façon, si un membre encaisse un cachet en espèces auprès d'une salle, BandMath crédite automatiquement la part de chaque musicien tout en enregistrant qui détient l'argent physique.
 
 ![Shared Expenses](./assets/shared-expenses-credits_02.png)
 
-## Automated Debt Settlement
+## Règlement Automatisé des Dettes (`Automated Debt Settlement`)
 
-This is the magic of BandMath. Instead of creating a complex web of "who owes who" (e.g., the drummer owes the singer for gas, but the singer owes the guitarist for dinner), the algorithm analyzes the net balances of everyone in the band.
+Plutôt que de jongler avec un écheveau de dettes (« le batteur doit l'essence au chanteur, mais le chanteur doit le dîner au guitariste »), BandMath analyse les soldes nets de tout le groupe dans **Soldes (`Standings`)**.
 
-It outputs the absolute simplest way to settle all debts with the fewest number of cash transfers.
+Il calcule le plan de remboursement contenant le nombre minimal absolu de virements pour solder les comptes.
 
 ![Automated Debt Settlement](./assets/automated-debt-settlement_01.png)
 
-## Advanced Profit Splitting (The Penny Catcher)
+## Répartition Exacte au Centime (`The Penny Catcher Algorithm`)
 
-When an expense or income is split among multiple members, the division rarely works out to clean integers ($10.00 split 3 ways is $3.33333...). 
+Lorsqu'une dépense ou une recette est divisée entre plusieurs membres, la division tombe rarement juste (par ex. 10,00 € divisés par 3 = 3,33333…).
 
-Our proprietary Penny Catcher algorithm ensures that fractions of a cent are never lost or infinitely rounded, guaranteeing that the ledger balances perfectly to the penny.
+Notre algorithme **Penny Catcher (`The Penny Catcher Algorithm`)** veille à ce qu'aucun centime ne disparaisse ni ne soit arrondi de façon biaisée : le grand livre s'équilibre toujours au centime exact.
 
-## Event Settlement & VAT Integration
+## Clôture de Concert & Réserve TVA (`Closing Room` & `VAT Bank`)
 
-Need to settle a multi-band show, calculate a venue merch cut, or split door tickets and shared show expenses? BandMath's [Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) handles the entire nightly settlement and commits your band's exact payout or expense share directly into the Ledger—letting you specify whether it was paid via **Cash** or **Bank Transfer** and whether it landed in the **Cash Box**, **Band Bank**, or a specific band member's pocket.
+Besoin de clôturer un concert multi-groupes, de calculer un pourcentage salle sur le merch ou de partager les frais de soirée ? La **[Salle de Clôture (`Closing Room`)](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)** envoie directement la part nette de votre groupe dans **Le Grand Livre (`The Ledger`)** en précisant le moyen de règlement (**Espèces (`Cash`)** ou **Virement bancaire (`Bank Transfer`)**) et le destinataire (**Caisse (`Cashbox`)**, **Compte du Groupe (`Band Bank`)** ou un membre).
 
-When you sell merch or log taxable income, the tax portion of the sale is automatically transferred to the **[VAT Bank](../Team_Management/06_The_VAT_Bank.md)**. This ensures you don't accidentally spend money that you owe to the government.
+Lorsque vous vendez du merch ou enregistrez une recette taxable, la part de taxe est automatiquement transférée vers la **[Réserve TVA (`VAT Bank`)](../Team_Management/06_The_VAT_Bank.md)** afin de ne jamais dépenser par erreur la TVA due à l'administration.
 
 ![Event Settlement & Ledger Sync](./assets/shared-expenses-credits_03.png)
