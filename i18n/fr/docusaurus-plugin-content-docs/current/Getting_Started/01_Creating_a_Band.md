@@ -4,52 +4,60 @@ sidebar_label: Types de Compte & Créer un Groupe
 ---
 # Choisir votre Type de Compte & Créer un Groupe
 
-Bienvenue sur BandMath ! Que vous jouiez dans un groupe indépendant en tournée, que vous gériez une salle de concert ou que vous soyez Tour Manager, BandMath adapte votre espace de travail à votre rôle exact lors du concert.
+Bienvenue sur BandMath ! Que vous jouiez dans un groupe indépendant en tournée, organisiez des dates en club, gériez une salle de concert indépendante ou encadriez des tournées multi-groupes, BandMath adapte votre espace de travail à votre rôle exact le soir du concert.
 
-## 1. Connexion Rapide sans Mot de Passe (Code OTP à 6 Chiffres)
+## 1. Se Connecter (Email OTP sans Mot de Passe, Google, Mot de Passe & Appairage Terminal)
 
-Lorsque vous ouvrez l'application BandMath ou le portail web sur **[account.itsbandmath.com](https://account.itsbandmath.com)**, vous pouvez vous inscrire ou vous connecter via :
-* **Code à Usage Unique par E-mail (OTP à 6 chiffres) :** Entrez votre adresse e-mail et saisissez le code de vérification à 6 chiffres reçu dans votre boîte de réception.
-* **Connexion Google ou Apple :** Authentification en un clic liée à votre adresse e-mail.
+Lorsque vous ouvrez l'application BandMath (ou visitez **[account.itsbandmath.com](https://account.itsbandmath.com)** pour la facturation web), vous pouvez vous connecter via :
+* **Vérification Email sans Mot de Passe :** Saisissez votre adresse e-mail et appuyez sur **`Continue`** pour vous authentifier via un code de vérification / OTP par e-mail — idéal pendant un chargement bruyant.
+* **Connexion avec Google :** Authentification OAuth en un clic liée à votre adresse e-mail.
+* **Email + Mot de Passe :** Connexion classique déployable via **`Login with Password`**.
+* **`PAIR AS DOOR / BOUNCER TERMINAL` :** Appairage instantané d'un terminal par QR code pour les téléphones de billetterie et tablettes d'entrée, sans saisir d'identifiants personnels.
 
-## 2. Choisir votre Type de Compte (`Band`, `Venue`, ou `Tour Manager`)
+![Login / Sign Up](./assets/login-screen.png)
 
-Lors de votre inscription, BandMath vous demande comment vous opérez :
-* **Band (Par défaut) :** Débloque l'espace complet à 5 onglets (**Home**, **Shop**, **Events**, **Standings**, **Cart**), la comptabilité multi-membres, le **Merch Warehouse**, le **Setlist Organizer** et le **Band Calendar**.
-* **Venue (Salle) :** Débloque une console billetterie et clôture à 3 onglets (**Events**, **Bouncer**, **Cart**) conçue pour créer des concerts, scanner les billets QR, encaisser sur place et gérer la clôture multi-groupes.
-* **Tour Manager :** Débloque l'espace de clôture et billetterie à 3 onglets (**Events**, **Bouncer**, **Cart**) pour gérer le pot commun et envoyer les reçus de clôture.
+## 2. Espaces de Travail & Types de Compte (`Artist`, `Promoter`, `Venue`, `Tour Manager`)
 
-:::tip Changer de Type de Compte à Tout Moment
-Vous cumulez plusieurs casquettes sur la scène locale ? Ouvrez **User Settings** (en haut à droite) à tout moment pour basculer votre type de compte actif entre **Band**, **Venue** et **Tour Manager**. Consultez notre [Guide Salles & Tour Managers](./03_Venues_and_Tour_Managers.md).
+BandMath prend en charge quatre rôles d'espace de travail organisationnels — plus un accès ciblé **Door / Box Office Staff** :
+* **Band / Artist (Par défaut) :** Débloque l'espace complet à 5 onglets (**`Standings`**, **`Transaction Feed`**, **`Add Transaction`**, **`Merch Store`**, **`Events`**), ainsi que le menu hamburger (`≡`) avec **`Merch Warehouse`**, **`Setlist Organizer`**, **`Settings`** et **`Switch Workspace`**.
+* **`Promoter` :** Débloque un espace dédié à 3 onglets pour la billetterie et les règlements (**`Ledger`**, **`Shows Calendar`**, **`Staff & Box Office Tills`**) afin de programmer des affiches, définir des cachets fixes, encaisser les recettes au guichet, gérer les terminaux d'entrée appairés et émettre les relevés de clôture.
+* **`Venue` :** Débloque le même hub rationalisé à 3 onglets dédié aux opérations de porte et règlements, pensé pour le calendrier maison de la salle, les frais de salle / pourcentages merch et la clôture de la soirée.
+* **`Tour Manager` :** Débloque l'espace à 3 onglets conçu pour l'avancée des dates, la gestion du pot commun sur les affiches multi-groupes et la vérification des paiements.
+
+:::tip Changez d'Espace de Travail à Tout Moment (`Switch Workspace`)
+Vous portez plusieurs casquettes sur votre scène locale — par exemple bassiste dans deux groupes tout en programmant des soirées le week-end ? Ouvrez le **Menu Latéral (`≡`)** en haut à droite et appuyez sur **`Switch Workspace`** pour basculer librement entre vos profils **`Artist`**, **`Promoter`**, **`Venue`** et **`Tour Manager`** sous un seul identifiant. Consultez le [Guide Rapide : Promoteurs, Salles & Tour Managers](./03_Venues_and_Tour_Managers.md) pour les workflows d'organisation externe.
 :::
 
 ## 3. Configurer le Profil de votre Groupe
 
-Avec le type de compte **Band**, vous êtes invité à créer votre premier **Profil de Groupe** (ou à rejoindre un groupe existant avec un code d'invitation).
-
-### Définir votre Devise de Base
-
-Lors de la configuration, sélectionnez la devise principale de votre groupe (ex. `EUR`, `USD`, `GBP`, `PLN`).
+Lors de la création d'un nouvel espace **Band** (à l'inscription ou via **`Create new band`**), saisissez le nom de votre groupe, votre nom d'affichage en tant que membre et sélectionnez votre **Devise de Base** (**`Base Currency`** : `EUR €`, `USD $`, `GBP £`, etc.).
 
 ![Band Creation Dashboard](./assets/band-creation-dashboard.png)
 
-:::note
-BandMath effectue tous les calculs en centimes entiers : la devise choisie est uniquement un **symbole d'affichage**. Pour les tournées internationales, consultez notre guide [Tournées Multi-Devises](../Advanced_Workflows/02_Multi_Currency_Touring.md).
+:::note La Devise de Base est Verrouillée Définitivement après Activité (`BASE CURRENCY 🔒 LOCKED`)
+BandMath gère tous les grands livres en `1:1` en centimes entiers exacts dans la **Devise de Base** choisie. Si un groupe nouvellement créé et vide permet encore de vérifier le réglage de devise avant de commencer, **dès qu'une transaction, commande merch ou événement est enregistré, votre Devise de Base se verrouille définitivement (`LOCKED`)** afin de préserver l'historique comptable, le coût unitaire du stock et les virements Stripe. Pour les tournées à l'étranger, consultez **[Tournées Multi-Devises](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
 :::
 
 ## 4. Les Comptes Système par Défaut
 
-À la création de votre groupe, BandMath provisionne automatiquement des comptes système pour la comptabilité en partie double :
-1. **[The Band Bank](../Team_Management/04_The_Band_Bank.md) :** Représente le compte bancaire commun du groupe.
-2. **[The Cash Box](../Team_Management/05_The_Cash_Box.md) :** Suit les espèces présentes dans votre caisse merch ou enveloppe de concert.
-3. **[The VAT Bank](../Team_Management/06_The_VAT_Bank.md) :** Met automatiquement de côté la TVA ou taxe sur les ventes collectée afin de ne jamais dépenser l'argent dû à l'État.
+Chaque nouvel espace **Band** crée automatiquement trois comptes système intégrés dans votre équipe pour assurer la comptabilité en partie double :
+1. **[The Band Bank](../Team_Management/04_The_Band_Bank.md) :** Représente l'argent commun détenu sur le compte bancaire partagé du groupe.
+2. **[The Cash Box (`Cashbox`)](../Team_Management/05_The_Cash_Box.md) :** Suit les billets physiques présents dans votre caisse merch ou pochette de règlement avant leur dépôt ou rapprochement.
+3. **[The VAT Bank (`VAT RES.`)](../Team_Management/06_The_VAT_Bank.md) :** Met automatiquement de côté la TVA ou taxe sur les ventes collectée auprès des fans afin de ne jamais dépenser l'argent dû à l'État.
 
-## 5. Gérer Plusieurs Groupes
+Ces comptes système ne peuvent pas être supprimés et sont automatiquement exclus des répartitions de dépenses entre membres.
 
-Vous pouvez être membre d'un nombre illimité de groupes et Administrateur de jusqu'à 5 groupes simultanément. Utilisez le menu déroulant dans **User Settings** pour passer d'un groupe à l'autre.
+## 5. Basculer entre Groupes & Organisations (`Switch Workspace`)
 
-![Band Dropdown](./assets/band-dropdown.png)
+BandMath prend en charge plusieurs espaces de travail sous un même compte ! Vous pouvez appartenir à n'importe quelle combinaison de groupes (en tant que membre actif ou Admin jusqu'à 5 groupes créés) aux côtés de vos espaces **Promoter**, **Venue** et **Tour Manager**.
+
+Pour changer d'espace actif à tout moment :
+1. Ouvrez le **Menu Latéral (`≡`)** en haut à droite.
+2. Appuyez sur **`Switch Workspace`**.
+3. Sélectionnez n'importe quel espace listé (clairement identifié par un badge **`ARTIST`**, **`PROMOTER`**, **`VENUE`** ou **`TOUR MANAGER`**).
+
+![Switch Workspace Sheet](./assets/band-dropdown.png)
 
 ## Prochaines Étapes
 
-Une fois votre groupe créé, vous en devenez automatiquement l'**Admin**. La prochaine étape consiste à [inviter les membres de votre groupe](./02_Inviting_the_Band.md).
+Une fois votre espace groupe créé, vous êtes automatiquement désigné comme **Admin**. L'étape suivante consiste à constituer votre équipe en [invitant les membres de votre groupe](./02_Inviting_the_Band.md).

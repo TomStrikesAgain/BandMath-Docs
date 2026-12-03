@@ -1,39 +1,35 @@
-# Cancellations and Data Export
+# Anulowanie subskrypcji i eksport danych
 
-If the band breaks up (we hope not!) or you simply no longer need to use BandMath, you can cancel your subscription and export your data at any time.
+Niezależnie od tego, czy kończycie cykl koncertowy, zawieszacie funkcje Pro poza sezonem, czy zamykacie projekt muzyczny na stałe, BandMath sprawia, że rezygnacja, eksport i usunięcie danych są proste i przejrzyste.
 
-## Canceling Your Subscription
+## Anulowanie subskrypcji
 
-To stop future billing:
-1. Navigate to the web portal at **[account.itsbandmath.com](https://account.itsbandmath.com)**.
-2. Select **Manage Subscription** to open the Stripe portal.
-3. Select **Cancel Plan**.
+Aby zatrzymać kolejne cykliczne płatności:
+1. Wejdź na **[account.itsbandmath.com](https://account.itsbandmath.com)** i zaloguj się.
+2. Wybierz **Customer Portal** / **Manage Billing**, aby otworzyć portal rozliczeniowy Stripe Customer Portal.
+3. Anuluj lub wstrzymaj swój plan.
 
-Your premium features will remain active until the end of your current billing cycle. After that, your workspace will be downgraded to the free tier. Your data is not deleted when you cancel a premium subscription.
+Funkcje Pro dla sprzedawców pozostaną aktywne do końca bieżącego okresu rozliczeniowego, a po powrocie do planu Free nie stracicie **ani jednego** wpisu z historii księgi, magazynu czy rozliczeń koncertowych.
 
-## Exporting Your Data
+## Eksport danych (`Ledger CSV` i `Fan Emails`)
 
-We believe your financial data belongs to you. You can export your entire ledger to a CSV file for your accountant or for your own records.
+Wasze dane finansowe i zgody mailingowe fanów należą wyłącznie do Was:
+1. Otwórz **`Menu (≡)` → `Settings`** (`BAND SETTINGS`).
+2. Przewiń do sekcji **`Data Export`**.
+3. Stuknij **`Ledger CSV`**, aby pobrać pełny arkusz transakcji, sald i sprzedaży merchu — albo **`Fan Emails`**, aby wyeksportować adresy fanów zapisanych na listę mailingową *(zbierane wyłącznie poprzez wyraźną zgodę GDPR/CAN-SPAM opt-in)*.
 
-1. Go to the **Settings** page.
-2. Select **Data Export**.
-3. Choose the date range you wish to export, and tap **Download CSV**.
-4. The generated CSV will contain every transaction, including the date, amount, payer, receivers, and itemized merch sales.
+![Band Settings Data Export & Governance](./assets/data-exports-screen.png)
 
-![Data Export and Deletion](./assets/data-exports-screen.png)
+## Trwałe usunięcie przestrzeni zespołu (`Delete Band Forever`)
 
-## Deleting Your Workspace
-
-If you want to permanently erase your band's data from our servers:
+Jeśli chcesz bezpowrotnie skasować przestrzeń zespołu z BandMath:
 
 :::danger
-
-Deleting your band workspace is **irreversible**. All ledger history, merch inventory, and member profiles will be permanently erased.
-
+Usunięcie przestrzeni zespołu (`Delete Band Forever`) jest **nieodwracalne**. Cała historia księgi, stany magazynu merchu oraz profile członków w tym zespole zostaną trwale usunięte. Twoje osobiste konto logowania BandMath oraz inne zespoły pozostaną nienaruszone.
 :::
 
-1. Go to **Band Settings**.
-2. Scroll to the very bottom and tap **Delete Band Workspace**.
-3. You will be prompted to type the name of your band to confirm the deletion.
+1. Otwórz **`Menu (≡)` → `Settings`** (`BAND SETTINGS`) jako **Admin**.
+2. Przewiń na sam dół i stuknij **`Delete Band Forever`**.
+3. Potwierdź **`Goodbye forever`** w oknie ostrzegawczym **`DELETE BAND FOREVER`**.
 
-Only an Admin can delete a band workspace.
+Tylko **Admin** zespołu może usunąć przestrzeń roboczą zespołu.

@@ -1,43 +1,45 @@
 # La Caisse (`The Cash Box` / `Cashbox`)
 
-Lorsque vous créez un groupe dans BandMath, un compte système permanent appelé **Caisse (`Cashbox`)** est créé automatiquement.
+Lorsque vous configurez un groupe dans BandMath, un compte système permanent appelé **La Caisse (`Cashbox`)** est automatiquement créé.
 
-Alors que le **[Compte du Groupe (`Band Bank`)](./04_The_Band_Bank.md)** représente l'argent sur votre compte bancaire commun, la **Caisse (`Cashbox (Physical Till)`)** représente **les billets et pièces physiques** réellement présents dans votre boîte à monnaie au stand merch ou dans votre enveloppe de tournée.
+Alors que **[The Band Bank](./04_The_Band_Bank.md)** représente les fonds numériques sur votre compte bancaire commun, **`Cashbox`** représente **les billets et pièces physiques réels** présents dans votre caisse merch ou pochette de tournée — mis en avant sous **`BAND TREASURY` → `CASHBOX`** dans **`Standings`**.
 
-:::danger Ne créez jamais de Profil Fantôme (`Shadow Profile`) pour votre Caisse
-Votre compte **`Cashbox`** intégré est un compte système (`is_system_account = true`) automatiquement exclu du partage des dépenses et des bénéfices entre membres. **Ne créez jamais** un [Profil Fantôme (`Shadow Profile`)](./03_Shadow_Profiles.md) nommé *"Merch Cashbox"* : BandMath le traiterait comme un musicien à part entière et lui facturerait `1/N` de chaque plein d'essence !
+:::danger Ne Créez Jamais un Profil Fantôme pour votre Caisse
+Votre **`Cashbox`** intégrée est un compte système automatiquement exclu des partages de dépenses et de profits entre membres. Ne créez **jamais** un [Profil Fantôme (`Shadow Profile`)](./02_Shadow_Profiles.md) nommé *« Caisse Merch »* — BandMath traite les Profils Fantômes comme des musiciens humains, ce qui facturerait à votre caisse métallique une part `1/N` de chaque plein d'essence et lui attribuerait une part des bénéfices merch !
 :::
 
 ---
 
-## Pourquoi utiliser la Caisse (`Cashbox`) ?
+## Pourquoi Avoir une `Cashbox` ?
 
-Quand vous vendez du merchandising ou des billets en espèces, cet argent existe physiquement dans votre caisse sur place. Tant que personne ne le dépose à la banque ou ne le rapporte chez soi, il appartient au groupe tout en restant dans la boîte métallique.
-
-En choisissant **Caisse (`Cashbox`)** plutôt que la poche d'un musicien, votre grand livre reflète exactement le montant d'espèces disponibles sur la table.
+Lorsque vous vendez du merch ou des billets à la porte en espèces, cet argent reste physiquement dans votre caisse jusqu'à son dépôt ou partage :
+* Attribuer une vente espèces directement à un membre signifie que BandMath considère qu'il a mis l'argent dans sa poche personnelle.
+* Sélectionner **`Cashbox`** sous **`SELECT PAYEE` / `Received by`** maintient le solde de votre caisse isolé des poches personnelles des membres jusqu'au dépôt ou à la remise des billets physiques.
 
 ---
 
-## Comment utiliser la Caisse (`Cashbox`)
+## Comment Utiliser la `Cashbox`
 
-### 1. Alimenter le Fond de Caisse (`The Merch Float`)
-Avant l'ouverture des portes, si une membre (**Alice**) place `100,00 €` de monnaie dans la boîte depuis son portefeuille personnel, enregistrez un **Virement (`Transfer`)** de **`Alice` → `Cashbox`** pour `100,00 €` via **Ajouter une écriture (`[ + ADD ENTRY ]`)**. Alice est immédiatement créditée `+100,00 €` dans **Soldes (`Standings`)** et la `Cashbox` dispose de `100,00 €`.
+### 1. Constituer le Fond de Caisse (`The Merch Float`)
+Avant l'ouverture des portes, si un membre (**Alice**) place `€100.00` de monnaie dans la pochette, ouvrez **`Add Transaction` (`+`) → `TRANSFER`** et enregistrez **`Alice` → `Cashbox`** pour `€100.00`. Alice est immédiatement créditée de `+€100.00` sur **`Standings`**, et `Cashbox` affiche `€100.00`.
 
-### 2. Encaisser des Ventes & Payer des Dépenses en Espèces
-* **Ventes en espèces (`Cash`) :** Au **Stand Merch (`Merch Stand`)** ou à la billetterie sur place, sélectionnez **`Espèces (Cash)` → Reçu par (`Received by`) : `Cashbox`**.
-* **Payer une dépense depuis la Caisse :** Si vous sortez du liquide directement de la caisse pour payer un ingénieur du son, un péage ou un parking, ouvrez **Ajouter une écriture (`[ + ADD ENTRY ]`) → Dépense (`Expense`)** et sélectionnez **`Payé par (Paid by) : Cashbox`**. BandMath affiche votre solde disponible (`Available in Cashbox`) directement sur l'écran de dépense.
+### 2. Encaisser les Ventes Espèces & Payer les Petites Dépenses sur Place
+* **Ventes en Espèces :** Dans **`Merch Store`** ou le POS Porte, sélectionnez **`Cash`** → **`Cashbox`**.
+* **Dépenses en Espèces :** Lorsque vous puisez directement dans la caisse pour payer les techniciens plateau, le son ou les péages, ouvrez **`Add Transaction` (`+`) → `EXPENSE`** et choisissez **`Paid by: Cashbox`**.
 
-:::note Règle physique : la Caisse (`Cashbox`) ne peut pas passer sous `0` (Plancher `>= 0`)
-Une boîte à monnaie physique ne peut pas contenir un nombre négatif de billets. BandMath bloque toute **Dépense (`Expense`)** ou tout **Virement (`Transfer`)** (`Paid by: Cashbox`) qui dépasse le solde actuel de la `Cashbox`. Si votre `Cashbox` affiche `0,00 €` dans l'application alors que vous avez des espèces en main, enregistrez d'abord votre fond de caisse (**Virement (`Transfer`) → `Cashbox`**) ou vos ventes en espèces — ou sélectionnez le membre qui a payé de sa poche.
+:::note Loi Physique : La `Cashbox` ne Peut Pas Devenir Négative (`>= 0` Floor)
+Parce qu'une boîte à espèces physique ne peut pas contenir un nombre négatif de billets, BandMath empêche toute écriture **`EXPENSE`** ou **`TRANSFER`** (`Paid by: Cashbox`) de dépasser le solde réel de `Cashbox`. Enregistrez toujours d'abord votre **Fond de Caisse** (`Transfer → Cashbox`) ou vos ventes espèces — ou sélectionnez le membre du groupe qui a payé de sa poche !
 :::
 
-### 3. Clôture de Caisse en 1 Clic (`[ COUNT / RECONCILE TILL ]`)
-En fin de soirée (ou au retour d'une tournée à l'étranger), ouvrez l'onglet **Soldes (`Standings`)** et appuyez sur **Compter / Rapprocher la caisse (`[ COUNT / RECONCILE TILL ]`)** sur la carte **`Cashbox (Physical Till)`** :
+### 3. Comptage & Rapprochement de Caisse en 1 Tap (`Standings` → `RECONCILE`)
+En fin de soirée (ou après avoir converti des espèces étrangères lors d'une tournée internationale), appuyez sur **`RECONCILE`** directement sur la carte **`Cashbox`** dans **`Standings`** pour ouvrir **`COUNT & RECONCILE PHYSICAL TILL`** :
 
-1. **Saisir le montant compté :** Indiquez le total exact d'espèces réellement comptées dans la boîte (ou le montant reçu dans votre devise principale après change de devises étrangères).
-2. **Dépôt / Remise optionnel (`Déposer tout` / `[ DEPOSIT ALL ]`) :** Transférez les espèces comptées vers le **Compte du Groupe (`Band Bank`)**, vers un **Membre spécifique**, ou laissez `Deposit: 0 €` pour conserver le fond de caisse.
-3. **Ajustement automatique (`FX & Till Reconciliation`) :** Si le total physique diffère du solde théorique, BandMath enregistre automatiquement une écriture **`"FX & Till Reconciliation"`** répartie entre les bénéficiaires des ventes merch et remet votre `Cashbox` à jour en un seul geste.
+![Count & Reconcile Physical Till Sheet](./assets/reconcile-cashbox.png)
 
-:::tip En tournée avec des devises étrangères ?
-Votre **`Cashbox`** sert aussi d'enveloppe de caisse pour vos tournées à l'étranger. Consultez le guide complet **[Tournées Multi-Devises (`Multi-Currency Touring`)](../Advanced_Workflows/02_Multi_Currency_Touring.md)** pour toute la procédure.
+1. **Saisir `COUNTED CASH VALUE` :** Tapez le montant exact d'espèces comptées dans la caisse (ou votre recette convertie en Devise de Base). BandMath calcule la **Variance** en direct (`Balanced`, excédent ou déficit).
+2. **Déposer / Vider la Caisse (`DEPOSIT ALL`) :** Appuyez sur **`DEPOSIT ALL`** (ou saisissez un dépôt partiel laissant votre fond de caisse de départ dans **`Ending Cashbox Balance (Retained Float)`**) et choisissez qui récupère les fonds (`Band Bank` ou un membre précis).
+3. **Ajouter une Note Facultative & Enregistrer :** BandMath enregistre atomiquement le virement sortant ET toute écriture d'écart `"FX & Till Reconciliation"` répartie entre les membres `Merch cut` en un seul clic !
+
+:::tip Vous Tournez à l'Étranger avec des Espèces Étrangères ?
+Votre **`Cashbox`** intégrée sert aussi d'enveloppe pour devises étrangères — vous permettant d'encaisser des articles libellés en Devise de Base tout en recevant des billets en `£ GBP`, `CHF` ou `PLN` au stand. Lisez **[Tournées Multi-Devises](../Advanced_Workflows/02_Multi_Currency_Touring.md)** pour découvrir les 3 méthodes de clôture de fin de tournée !
 :::

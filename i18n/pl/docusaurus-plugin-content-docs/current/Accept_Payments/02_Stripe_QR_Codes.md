@@ -1,31 +1,26 @@
-# Stripe QR Codes
+# Kody QR Stripe (`Pay by QR Code`)
 
-Stripe QR Code Checkout provides a secure, reliable way to accept card payments from fans without relying on physical Tap to Pay hardware. It is the required workflow for [Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md) when your band travels abroad, as Tap to Pay requires you to be in your home country.
+**Stripe QR Code Checkout** w BandMath to szybki i niezawodny sposób przyjmowania płatności kartą, Apple Pay i Google Pay na własnym telefonie fana — bez konieczności posiadania sprzętu z NFC. Jest to również obowiązkowy sposób przyjmowania kart podczas [Tras wielowalutowych](../Advanced_Workflows/02_Multi_Currency_Touring.md), gdy Twój zespół gra poza krajem rejestracji konta, ponieważ Tap to Pay działa wyłącznie w kraju Twojego banku Stripe.
 
-## How It Works
+## Jak to działa
 
-When a fan makes a purchase at the merch table:
-1. In the BandMath Merch Stand, complete the checkout flow as usual.
-2. Select **Card** as the payment method, and then tap **Show QR Code**.
-3. A unique, 30-minute expiring QR code is generated on your screen.
-4. The fan scans the QR code with their own smartphone camera.
-5. They are seamlessly redirected to a Stripe Hosted Checkout page on their device.
-6. The fan pays securely using **Apple Pay**, **Google Pay**, or by manually entering their physical card details.
+Podczas nabijania zamówienia merchowego lub biletu na bramce w **`SHOPPING CART`**:
+1. Zbuduj zamówienie w **Merch Store** (lub **Door Ticket POS**) i otwórz **`SHOPPING CART`**.
+2. Stuknij przycisk **`Pay by QR Code`** tuż poniżej metod płatności **`Card`** i **`Cash`**.
+3. BandMath wygeneruje bezpośrednio na Twoim ekranie unikalny kod QR płatności ważny przez 30 minut.
+4. Fan skanuje kod QR aparatem swojego smartfona i opłaca zamówienie na stronie Stripe Hosted Checkout za pomocą **Apple Pay**, **Google Pay** lub wpisania danych karty.
 
-## Real-Time Sync & Fulfillment
+![Pay by QR Code in Shopping Cart](./assets/pos-checkout-cart.png)
 
-The BandMath app automatically listens to your backend database via real-time websockets. 
+## Synchronizacja w czasie rzeczywistym i realizacja zamówienia
 
-As soon as the fan completes their payment on their device, Stripe alerts our servers. The BandMath app instantly detects this, automatically dismisses the QR code screen, and displays your success receipt. 
+Aplikacja BandMath nasłuchuje potwierdzeń z webhooków Stripe na żywo:
+* Gdy tylko fan sfinalizuje płatność na swoim telefonie, BandMath automatycznie zamyka okno z kodem QR, zdejmuje pozycje ze stanu magazynu (lub wystawia/odbija bilety), uznaje **`Band Bank`** oraz **`VAT RES.`** i otwiera ekran paragonu.
 
-Behind the scenes, BandMath automatically deducts the inventory, creates the transaction ledger entry, and handles complex band member splits—all atomically and securely.
+### Ręczne sprawdzenie statusu płatności (zapasowe)
 
-### Check Payment Status (Fallback)
+W podziemnych klubach lub piwnicach ze słabym zasięgiem Wi-Fi zdarzenie socketowe na żywo może czasem dotrzeć z opóźnieniem względem ekranu potwierdzenia u fana. Jeśli fan pokazuje Ci ekran opłaconej transakcji, wystarczy stuknąć **Check Payment Status** w oknie QR, aby pobrać status zamówienia bezpośrednio z API.
 
-If you are playing in a basement club or a venue with spotty Wi-Fi, the real-time websocket connection to your app might drop. If the fan has completed the payment but your app hasn't updated yet, simply tap the **Check Payment Status** button on the QR code screen. This forces the app to manually poll the database and fetch the updated order status immediately.
+## Anulowanie zamówienia
 
-## Canceling an Order
-
-If the merch line is moving fast and a fan changes their mind (or takes too long), you can simply dismiss the QR code modal in the app. 
-
-When you dismiss the modal, BandMath automatically reaches out to the Stripe API and **explicitly invalidates the checkout session**. This ensures the fan cannot accidentally (or maliciously) complete the payment on their phone five minutes later after you've already moved on to the next customer. The order is safely marked as failed in your ledger.
+Jeśli fan zmieni zdanie lub odejdzie od stoiska przed zapłatą, zamknij okno z kodem QR. BandMath natychmiast wywoła API Stripe, aby **wyraźnie unieważnić tę sesję płatności**, dzięki czemu nikt nie opłaci porzuconego lub przeterminowanego linku QR po odejściu od stolika.

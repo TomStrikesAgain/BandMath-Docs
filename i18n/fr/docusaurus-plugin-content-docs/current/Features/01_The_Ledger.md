@@ -1,57 +1,62 @@
-# Le Grand Livre (`The Ledger`)
+# Le Grand Livre (The Ledger)
 
-**Le Grand Livre (`The Ledger`)** est le cœur de BandMath. C'est un système de comptabilité en partie double conçu spécialement pour les réalités des groupes en tournée.
+**The Ledger** est le cœur de BandMath. C'est un système de comptabilité en partie double conçu spécifiquement pour la réalité complexe des groupes en tournée.
 
-## Opérations (`Transactions`)
+## Le Fil d'Opérations (`Transaction Feed`) & Saisie de Transactions
 
-Depuis l'onglet **Accueil (`Home`)**, appuyez sur **Ajouter une écriture (`[ + ADD ENTRY ]`)** pour enregistrer, modifier ou supprimer une opération :
+Toute votre activité financière se trouve dans votre **`Transaction Feed`** (deuxième onglet de la barre inférieure du groupe). Vous pouvez rechercher des transactions par titre ou filtrer par **`ALL`**, **`INFLOW`**, **`EXPENSE`**, **`MERCH`** ou **`TRANSFER`**, et activer **`Group Daily Sales`** pour regrouper les commandes individuelles du stand merch en totaux journaliers propres.
 
-### Revenus (`Income`)
-Tout type de rentrée d'argent : cachets de concert, pourboires ou ventes de merch.
+![Transaction Feed](./assets/transaction-feed.png)
+
+Appuyez sur l'onglet central **`+` (`Add Transaction`)** de la barre de navigation inférieure pour basculer entre **`EXPENSE`**, **`INCOME`** et **`TRANSFER`** :
+
+### Revenus (`INCOME`)
+Des cachets de salle en fin de soirée aux pourboires bar ou garanties de concert — affectés proprement à **`Band Bank`**, **`Cashbox`** ou un membre du groupe.
 
 ![Add Income](./assets/add-modify-and-delete-transactions_02.png)
 
-### Dépenses (`Expenses`)
-Carburant du van, hôtels, réparations de matériel ou frais partagés sur la route. Sélectionnez **Dépense (`Expense`)**, choisissez *qui a payé* (un membre, le **Compte du Groupe (`Band Bank`)** ou la **Caisse (`Cashbox`)**) et qui participe au partage.
+### Dépenses (`EXPENSE`)
+Essence pour le van, hôtels, techniciens son, réparations de matériel ou repas sur la route — avec ajout photo facultatif **`+ Add Receipt`** et aperçu instantané de répartition par personne (`WHO OWES?`).
 
 ![Add Expense](./assets/add-modify-and-delete-transactions_01.png)
 
-### Virements (`Transfers`)
-Déplacement de fonds entre le **Compte du Groupe (`Band Bank`)**, la **Caisse (`Cashbox`)**, la **Réserve TVA (`VAT Bank`)** ou des membres individuels (par exemple pour alimenter le fond de caisse via **Virement (`Transfer`) → `Cashbox`**).
+### Virements (`TRANSFER`)
+Déplacez de l'argent entre **`Band Bank`**, **`Cashbox`**, **`VAT Bank` (`VAT RES.`)** ou des membres individuels du groupe (par exemple pour constituer votre fond de caisse merch de départ ou remettre des espèces après un concert).
 
 ![Add Transfer](./assets/add-modify-and-delete-transactions_03.png)
 
-### Modifier & Supprimer (`Modify & Delete`)
-Vous pouvez éditer ou supprimer n'importe quelle écriture à tout moment pour garder un grand livre irréprochable.
+### Modifier & Supprimer (`Modify / Delete`)
+Chaque écriture standard du grand livre dispose de contrôles complets d'inspection et d'édition via **`Modify / Delete`** (`SAVE CHANGES` ou `DELETE`), afin que vos comptes reflètent toujours la réalité.
 
 ![Modify Transaction](./assets/shared-expenses-credits_01.png)
 
-## Dépenses & Crédits Partagés (`Shared Expenses & Credits`)
+## Dépenses & Crédits Partagés
 
-La tournée est un travail d'équipe. N'importe quel membre peut régler une dépense et débiter automatiquement n'importe quelle combinaison d'autres membres.
+Une tournée est un effort d'équipe. N'importe quel membre du groupe peut avancer une dépense et la diviser entre n'importe quelle combinaison de membres actifs (`Split by`). De même, n'importe qui peut recevoir un paiement en espèces d'une salle et créditer tout le groupe de sa part pendant que BandMath suit proprement la garde des fonds dans **Transaction Detail**.
 
-De la même façon, si un membre encaisse un cachet en espèces auprès d'une salle, BandMath crédite automatiquement la part de chaque musicien tout en enregistrant qui détient l'argent physique.
+![Transaction Detail](./assets/shared-expenses-credits_02.png)
 
-![Shared Expenses](./assets/shared-expenses-credits_02.png)
+## Règlement Automatisé des Dettes (`Standings` → `Settle Up`)
 
-## Règlement Automatisé des Dettes (`Automated Debt Settlement`)
+C'est la magie de BandMath. Au lieu de créer un écheveau inextricable de « qui doit à qui » (par exemple, le batteur doit au chanteur pour l'essence, tandis que le chanteur doit au guitariste pour les cautions d'hôtel), BandMath analyse les soldes nets de chacun à travers chaque compte sur **`Standings`**.
 
-Plutôt que de jongler avec un écheveau de dettes (« le batteur doit l'essence au chanteur, mais le chanteur doit le dîner au guitariste »), BandMath analyse les soldes nets de tout le groupe dans **Soldes (`Standings`)**.
+Appuyez sur la ligne de n'importe quel membre ou sur votre bannière personnelle pour ouvrir **`Settle Up`** :
+* **Règlement Optimisé (`Optimized Settlement Payout`) :** Affiche le paiement unique exact avec le minimum de virements nécessaire (ex. `Kika OWES Band Bank €25`) aux côtés de tous les **Soldes Directs (`Direct Balances` : `Band Bank`, `Cashbox`, `VAT Bank` et membres individuels)** ainsi que les soldes de groupe dépliables.
 
-Il calcule le plan de remboursement contenant le nombre minimal absolu de virements pour solder les comptes.
+![Settle Up Overview](./assets/automated-debt-settlement_01.png)
 
-![Automated Debt Settlement](./assets/automated-debt-settlement_01.png)
+* **Enregistrer un Paiement (`Make a payment`) :** Appuyez sur **`RECORD PAYMENT`** pour enregistrer en un clic la date, **`Payment From`**, **`Pay to`**, **`Amount`** et **`Payment Method`** (**`Cash`**, **`Card`** ou **`Bank Transfer`**).
 
-## Répartition Exacte au Centime (`The Penny Catcher Algorithm`)
+![Make a Payment](./assets/make-payment.png)
 
-Lorsqu'une dépense ou une recette est divisée entre plusieurs membres, la division tombe rarement juste (par ex. 10,00 € divisés par 3 = 3,33333…).
+## Répartition Avancée des Profits (`The Penny Catcher`)
 
-Notre algorithme **Penny Catcher (`The Penny Catcher Algorithm`)** veille à ce qu'aucun centime ne disparaisse ni ne soit arrondi de façon biaisée : le grand livre s'équilibre toujours au centime exact.
+Lorsqu'une dépense ou un revenu est divisé entre plusieurs membres, la division tombe rarement sur des nombres entiers (`€10.00` divisé par 3 donne `€3.33333...`). Notre **[Algorithme Penny Catcher](./06_The_Penny_Catcher.md)** propriétaire garantit qu'aucune fraction de centime n'est perdue ni arrondie de façon injuste, assurant un équilibre du grand livre au centime près.
 
-## Clôture de Concert & Réserve TVA (`Closing Room` & `VAT Bank`)
+## Clôture de Concert & Intégration TVA
 
-Besoin de clôturer un concert multi-groupes, de calculer un pourcentage salle sur le merch ou de partager les frais de soirée ? La **[Salle de Clôture (`Closing Room`)](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)** envoie directement la part nette de votre groupe dans **Le Grand Livre (`The Ledger`)** en précisant le moyen de règlement (**Espèces (`Cash`)** ou **Virement bancaire (`Bank Transfer`)**) et le destinataire (**Caisse (`Cashbox`)**, **Compte du Groupe (`Band Bank`)** ou un membre).
+Besoin de clôturer un concert multi-groupes, calculer un pourcentage merch de salle ou partager les entrées à la porte et frais de production communs ? La **[Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)** de BandMath gère toute la clôture nocturne dans **`DEAL SHEET`** et inscrit directement le paiement ou la quote-part de votre groupe dans le grand livre — en vous permettant de préciser **`Cash`**, **`Bank Transfer`** ou une garde mixte entre **`Cashbox`**, **`Band Bank`** ou un membre spécifique.
 
-Lorsque vous vendez du merch ou enregistrez une recette taxable, la part de taxe est automatiquement transférée vers la **[Réserve TVA (`VAT Bank`)](../Team_Management/06_The_VAT_Bank.md)** afin de ne jamais dépenser par erreur la TVA due à l'administration.
+Lorsque vous vendez du merch ou des billets, la part de taxe configurée est automatiquement mise de côté dans **[The VAT Bank](../Team_Management/06_The_VAT_Bank.md)** (`VAT RES.`) pour ne jamais dépenser par erreur la TVA due à l'État.
 
 ![Event Settlement & Ledger Sync](./assets/shared-expenses-credits_03.png)

@@ -1,37 +1,27 @@
-# Localization and Currency
+# Lokalisierung und Währung
 
-Because BandMath is used by touring bands around the world, you can easily customize the app to fit your region.
+Da BandMath für tourende Bands und Veranstalter auf der ganzen Welt entwickelt wurde, formatiert jeder Arbeitsbereich Beträge sauber passend zu deiner Währung und bietet Nutzern mit mehreren Rollen einen blitzschnellen Workspace-Wechsel.
 
-## Setting Your Base Currency
+## Deine Heimatwährung festlegen
 
-When you first [create your band workspace](../Getting_Started/01_Creating_a_Band.md), you will be prompted to select a **Base Currency**. 
+Wenn du zum ersten Mal [deinen Band-Arbeitsbereich erstellst](../Getting_Started/01_Creating_a_Band.md) (oder einen Promoter- / Venue- / Tour-Manager-Workspace), wählst du deine **Home Currency** aus den 12 unterstützten Dezimalwährungen von BandMath (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `AUD A$`, `NZD NZ$`, `CHF`, `PLN zł`, `CZK Kč`, `SEK`, `NOK`, `DKK`).
 
-:::note
+:::note Dauerhafte Sperre der Heimatwährung (`BASE CURRENCY 🔒 LOCKED`)
+Unmittelbar nach dem Erstellen eines leeren Arbeitsbereichs kannst du deine Währung in den Settings prüfen. **Sobald dein Arbeitsbereich jedoch Transaktionen, Bestellungen oder Events erfasst hat, wird deine Home Currency dauerhaft gesperrt (`LOCKED`)**, damit historische Abrechnungen, Lager-COGS-Bewertungen und Stripe-Auszahlungen niemals durch einen Währungswechsel mitten auf Tour verfälscht werden können.
 
-BandMath handles all math natively using integers, which means the currency setting is purely a **display symbol**. You can change your workspace's currency symbol at any time in the settings without breaking your ledger!
-
-However, because it is purely a display symbol, **BandMath does not perform automated currency conversion or exchange rates**. All transactions in a workspace are assumed to be 1:1 with whatever base currency you have selected.
-
+**BandMath führt keine Multi-Währungs-Unterkonten:** Alle Ledger-Zahlen arbeiten `1:1` in deiner gesperrten Home Currency. Wenn du über Grenzen hinweg tourst, lies **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)**!
 :::
 
-The base currency symbol is used to format all:
-* Ledger calculations
-* Debt settlements and payouts
-* Merch inventory valuations
-* Profit and loss reporting
+## Währungsformatierung bei Eingaben
 
-## Currency Formatting
+BandMath formatiert deine Finanzeingaben und Kennzahlen automatisch mit deinem gesperrten Währungssymbol (und füllt z. B. `€` in **Add Transaction** sowie in den Einkaufs-/Verkaufspreisfeldern unter **Merch Warehouse → `ADD STOCK`** vorab aus), um Tippfehler in dunklen Backstage-Räumen zu vermeiden.
 
-BandMath automatically formats your financial inputs and displays based on your selected base currency. This means that if you choose Euro (€) as your base currency, the app will automatically inject the `€` symbol into input fields like the merch inventory pricing, preventing typos and ensuring a clean user experience.
+![Currency Formatting in Merch Warehouse](./assets/currency-formatting.png)
 
-![Currency Formatting](./assets/currency-formatting.png)
+## Einheitliche Einstellungen (`BAND` / `VENUE SETTINGS` vs. `USER SETTINGS`) & `Switch Workspace`
 
-If you notice a currency symbol is missing or incorrect, please reach out to support.
-
-## The Unified User Settings Hub
-
-In addition to Band Settings, tapping the settings icon in the top navigation bar opens your personal **User Settings** hub, where you can:
-* **Switch Your Active Account Type:** Toggle seamlessly between **Band**, **Venue**, and **Tour Manager** account types at any time.
-* **Switch Active Bands (Band Account Type):** Jump between any of the bands you belong to via the Band Switcher dropdown.
-* **Configure Merchant & Stripe Payouts (Venue & Tour Manager Account Types):** Connect your Stripe account, set your base currency symbol, and launch the Web Billing Portal (`account.itsbandmath.com`).
-* **Send Support & Feedback:** Open the built-in Support modal to message the BandMath team directly from the app.
+Öffne oben rechts das **Menu Drawer (`≡`)**:
+* **Jederzeit Arbeitsbereich wechseln (`Switch Workspace`):** Springe blitzschnell zwischen mehreren **Artist (Band)**-, **Promoter**-, **Venue**- und **Tour Manager**-Profilen unter einem einzigen Login.
+* **Settings → `BAND SETTINGS` / `VENUE SETTINGS`:** Verwalte Organisationsdaten, **`Current Roster`**, **`DEFAULT TAX RATE (%)`**, **Stripe Payouts** sowie **`Ledger CSV`**- / **`Fan Emails`**-Exporte.
+* **Settings → `USER SETTINGS`:** Sieh **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`)**, verwalte deine E-Mail-Adresse, lies **Terms of Service** & **Privacy Policy**, starte den **App Orientation Guide** erneut oder löse **Delete Account** aus.
+* **Support:** Sende Nachrichten inklusive Screenshots direkt aus der App an unser Team.

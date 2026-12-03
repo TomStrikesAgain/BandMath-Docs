@@ -364,17 +364,19 @@ export function DocArticleClient({
                     <div className="h-5 bg-black flex items-center justify-center shrink-0">
                       <div className="w-16 h-1.5 bg-zinc-800 rounded-full" />
                     </div>
-                    {/* Active Screenshot Viewport */}
+                    {/* Active Screenshot Viewport (scrolls vertically for full-page captures) */}
                     <div
                       onClick={() => setLightboxScreen(activeScreenshot)}
-                      className="flex-1 bg-[#0A0A0A] flex items-center justify-center overflow-hidden cursor-zoom-in relative"
+                      className="flex-1 bg-[#0A0A0A] overflow-y-auto overflow-x-hidden cursor-zoom-in relative"
                     >
-                      <img
-                        key={activeScreenshot.src}
-                        src={activeScreenshot.src}
-                        alt={activeScreenshot.alt || activeScreenshot.sectionTitle}
-                        className="w-full h-full object-contain transition-opacity duration-300"
-                      />
+                      <div className="min-h-full w-full flex items-center justify-center">
+                        <img
+                          key={activeScreenshot.src}
+                          src={activeScreenshot.src}
+                          alt={activeScreenshot.alt || activeScreenshot.sectionTitle}
+                          className="w-full h-auto block transition-opacity duration-300"
+                        />
+                      </div>
                     </div>
                     {/* Bottom Home Bar */}
                     <div className="h-4 bg-black flex items-center justify-center shrink-0">

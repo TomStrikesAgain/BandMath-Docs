@@ -1,29 +1,25 @@
 # Accepting Cash
 
-BandMath's cash management system is built around the concept of **Cash Custody**. Because BandMath tracks every penny your band, venue, or tour package earns, it needs to know exactly who is holding the physical cash at the end of the night so the ledger stays perfectly balanced.
+BandMath's cash management system is built around **Cash Custody**. Because BandMath tracks every penny your band, promoter company, venue, or tour earns, it records exactly who is holding the physical bills at the end of the night so standings always balance.
 
 ## How to Accept a Cash Payment
 
-When a fan wants to pay with physical cash at the merch table or box office:
+When a fan pays with physical cash at the merch table or box office:
+1. Build the order in **Merch Store** (or tap **Add Ticket** in Door Ticket POS) and open **`SHOPPING CART`**.
+2. Select **`Cash`** under **`Payment Method`**.
+3. **Assign Custody (`SELECT PAYEE` / `Who received it?`):** Pick **`Cashbox`** (the shared merch/door lockbox) or the specific band member physically taking the bills.
+4. Put the cash in the box or pocket and tap to complete the order.
 
-1. **Build the Cart:** Add merchandise items in the **Merch Stand** (or tap **`[ QUICK SELL DOOR TICKETS ]`** to add door admission tickets to your cart).
-2. **Select Cash:** Choose **Cash** as the payment method.
-3. **Assign Custody:** You will see a dropdown asking **"Who received it?"** Select your own name, the **Cashbox**, or the name of the band member physically taking the money.
-4. **Pocket the Cash:** Take the physical cash from the fan and place it in your cash box, lockbox, or pocket.
-5. **Complete the Sale:** Tap to finalize the order.
+![Payee & Cash Custody Selector](./assets/cash-custody-selector.png)
 
-## How the Ledger Handles Cash
+## How the Ledger Handles Cash Custody
 
-When you select your own name as the person who received the cash, you are taking "custody" of that money. 
+When you assign cash to a band member (e.g., `James`), BandMath records that James is holding band cash—or if assigned to **`Cashbox`**, adds it to the physical till balance shown on **Standings**:
+* Logs the sale revenue and routes any configured tax set-aside to **`VAT RES.` (VAT Bank)**.
+* Deducts sold merch sizes from **Merch Warehouse** inventory (or logs Door Ticket counts).
+* Computes profit splits automatically across active merch-cut members.
+* Debits custody (`Cashbox` or the member holding bills), which settles seamlessly later via **`RECONCILE`** (`COUNT & RECONCILE PHYSICAL TILL`) or **Settle Up**.
 
-Behind the scenes, BandMath automatically does the heavy lifting:
-* It logs the total revenue for the band (and routes any applicable tax set-aside into the [VAT Bank](../Team_Management/06_The_VAT_Bank.md)).
-* It deducts the items from your inventory (or increments the Door Ticket count on the event).
-* It instantly calculates the profit splits for the rest of the group.
-* It debits your personal account in the ledger, because you are now holding the band's money. 
-
-At the end of the tour, you don't have to worry about counting up huge stacks of cash and dividing it manually. The **Standings** page will simply show that you owe the band money, which is perfectly offset by the cash already sitting in your pocket!
-
-:::tip Multi-Custodian Door Cash & The Cashbox
-When a **Venue**, **Tour Manager**, or **Band** rings up cash Door Tickets via `[ QUICK SELL DOOR TICKETS ]`, BandMath tracks those cash receipts under `Door Tickets by Custodian` in [The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) and automatically nets that already-collected cash against your final settlement envelope. For foreign cash tours, see our [Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md#the-merch-float--foreign-cash-walkthrough) guide.
+:::tip Multi-Custodian Door Cash & Box Office Tills
+When a **Promoter**, **Venue**, **Tour Manager**, **Paired Hardware Terminal**, or **Band** sells Cash Door Tickets, BandMath tracks those cash totals by custodian inside **[Shift Reports & Cash Drops](../Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md)** and nets any already-collected cash automatically against final show payouts in **[The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)**. For foreign cash tours, see **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
 :::

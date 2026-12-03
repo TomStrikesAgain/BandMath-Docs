@@ -1,28 +1,28 @@
-# Merch Stand & The Merch Warehouse
+# Merch Stand & Das Merch Warehouse
 
-BandMath provides a complete, touring-grade merchandise management and Point-of-Sale ecosystem built around two connected hubs: the **Merch Warehouse** (where you manage your catalog, categories, and stock) and the **Merch Stand** (where you ring up fans at the show).
+BandMath bietet ein komplettes, tourtaugliches Merchandise- und Kassensystem (POS), das auf zwei eng verzahnten Bereichen aufbaut: dem **Merch Warehouse** (oben rechts im Hamburger-Menü **`≡`**, wo du Lagerwert, Zugänge und deinen Katalog verwaltest) und dem **Merch Store / Merch Stand** (vierter Tab in deiner unteren Navigationsleiste, wo du Fans am Stand abkassierst).
 
-## 1. The Merch Warehouse (Inventory & Catalog Hub)
+## 1. Das Merch Warehouse (`STOCK`, `ADD STOCK` & `CATALOG`)
 
-Accessible directly from the **Shop** tab, the **Merch Warehouse** is your centralized backroom for organizing products before and during a tour:
+Öffne **`Menu (≡)` → `Merch Warehouse`**, um dein gesamtes Tourlager über drei dedizierte Tabs zu steuern:
 
-* **Custom Categories & Merch Types:** Organize your catalog into clean categories—T-Shirts, Hoodies, Vinyl, Cassettes, Hats, Posters, Stickers, or any custom merch type your band dreams up.
-* **Size & Variant Matrix:** Track independent stock counts across every apparel size (`XS`, `S`, `M`, `L`, `XL`, `XXL`, `3XL`) as well as non-sized items (`N/A`).
-* **Historical Batch Cost Tracking:** Because the cost of pressing vinyl or screen-printing shirts changes from run to run, BandMath records the exact unit production cost of every inventory batch you add. That way, your profit splits and [Sales Analyzer](./03_Sales_Analyzer.md) ROI metrics stay 100% historically accurate.
-* **Low-Stock Visibility:** Spot depleted sizes before you load the van so you know exactly when to reorder with your printer.
+* **`STOCK` (Lagerbewertung & Nachbestellwarnungen):** Sieh deinen gesamten **Stock Value** (Lagerwert), **Potential Profit** (potenzieller Gewinn), **Total Units** (Gesamtstückzahl), den erwarteten **ROI**, **Merch Type & Size Distributions** sowie automatische **Recommendations**, die schnell abverkaufte Artikel melden (`Shows until stock alert`). Siehe auch den vollständigen [Leitfaden für Merch Warehouse & Inventory Analyzer](./04_Inventory_Analyzer.md).
+* **`ADD STOCK` (Historische Chargen-Kalkulation):** Da sich Produktionspreise beim Pressen von Vinyl oder Nachdrucken von Shirts zwischen Auflagen ändern, speichert BandMath den exakten **Unit price** und **Retail price** jeder Charge über **`XS`, `S`, `M`, `L`, `XL`, `XXL`** und **`N/A`** (für Caps, Poster, Sticker oder Vinyl), sodass deine ROI-Werte dauerhaft exakt bleiben.
+* **`CATALOG` (Eigene Kategorien & Designs):** Erstelle unbegrenzt viele Merch-Typen (**`+ Type`** → **Merch Types** / **Modify Merch Types**), lade quadratische Artworks pro Design hoch, benenne Artikel um oder springe direkt zu **`+ STOCK`**.
 
-## 2. The Merch Stand (Point-of-Sale System)
+## 2. Der Merch Store (Point-of-Sale-Kassensystem)
 
-When the house lights come up and fifty fans rush the merch table at once, speed is everything:
+Wenn das Saallicht angeht und fünfzig Fans gleichzeitig zum Merch-Stand strömen, zählt jede Sekunde:
 
-* **Single-Tap Dynamic Cart:** Tap any item and size in the **Merch Stand** to drop it into your active **Cart**.
-* **Atomic Inventory Reservation:** The instant an item is placed into an active cart, BandMath reserves that stock so two bandmates ringing up fans on separate phones can never accidentally double-sell the last Medium shirt.
-* **Cash, Tap to Pay & Stripe QR Checkout:** Accept [Tap to Pay on iPhone & Android](../Accept_Payments/01_Tap_to_Pay.md), [Stripe QR Codes](../Accept_Payments/02_Stripe_QR_Codes.md) (ideal for international tours), or [Physical Cash](../Accept_Payments/03_Accepting_Cash.md) with explicit cash custody tracking.
-* **At-Cost Member Purchases, Discounts & Tips:** Toggle between **Retail** and **At Cost** for band member purchases, apply custom cart discounts, or log fan tips on the fly.
-* **Customer Email Receipts:** Send digital receipts straight from the checkout screen.
+* **Dynamischer 1-Tap-Warenkorb:** Filtere nach Kategorie (`T-SHIRT`, `HAT`, `LIGHTER` usw.) oder suche nach dem Design-Namen. **Tippe auf einen beliebigen Preis-Button**, um diese Größe direkt in deinen aktiven Warenkorb zu legen – oder **halte eine Zeile gedrückt**, um den Bestand sofort am Stand anzupassen.
+* **Schwebendes Cart-Badge:** Tippe unten rechts auf den schwebenden blauen **Cart**-Button, sobald du den Fan abkassieren möchtest.
+* **Atomare Bestandsreservierung:** Sobald ein Artikel in einem aktiven Warenkorb liegt, reserviert BandMath diesen Bestand sofort, damit zwei Bandmitglieder an getrennten Smartphones niemals das letzte Medium-Shirt doppelt verkaufen.
+* **Checkout per Karte (`Tap to Pay`), Bargeld (`Cash`) & `Pay by QR Code`:** Akzeptiere [Tap to Pay auf iPhone & Android](../Accept_Payments/01_Tap_to_Pay.md), [Stripe QR Codes](../Accept_Payments/02_Stripe_QR_Codes.md) (ideal für internationale Touren) oder [physisches Bargeld](../Accept_Payments/03_Accepting_Cash.md) mit klarer Kassenverwahrung (`Cashbox` oder Bandmitglied).
+* **Einkäufe zum Selbstkostenpreis, Trinkgeld & Rabatte:** Schalte für Käufe von Bandmitgliedern zwischen **Retail** und **At Cost** um, gib individuelle **Discount**-Beträge ein oder erfasse Fan-**Tips** sauber direkt im Checkout.
+* **Kundenbelege per E-Mail (`Resend Customer Receipt`):** Erfasse E-Mail-Adressen beim Checkout (inklusive optionalem **Join Mailing List**-Opt-in) oder sende einen Beleg später direkt über die **Transaction Detail**-Seite der Merch-Bestellung erneut zu.
 
 ![POS Checkout Cart](./assets/pos-checkout-cart.png)
 
-## 3. Event Merch Window & Closing Room Integration
+## 3. Anpassbare Event-Merch-Zeitfenster & Closing-Room-Abgleich
 
-Every sale rung up in the **Merch Stand** during a show's **Event Merch Window** (`3:00 PM – 4:00 AM`) is automatically linked to that night's show in the [Multi-Band Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)—ready for net-of-tax, net-of-Stripe venue merch cut calculations without any manual spreadsheet tallying.
+Jeder im **Merch Store** während des **Merch Sales Time Window** einer Show verbuchte Verkauf (standardmäßig `Evening (3 PM – 4 AM)` oder anpassbar über Vorlagen wie `Show Day (12 AM – 4 AM)`, `Full Day (24h)` und `Weekend Festival (48h)`) wird automatisch dieser Show im [Multi-Band Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) zugeordnet – bereit für die Berechnung von Venue-Merch-Cuts nach Steuern und Stripe-Gebühren ohne manuelles Tabellen-Zählen.

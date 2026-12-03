@@ -1,22 +1,28 @@
 # Deleted Users
 
-Under privacy laws like GDPR and CCPA, users have the right to completely delete their accounts and all associated personal data. However, in a double-entry accounting system like BandMath, simply deleting a member from the database would mathematically destroy every historical transaction they were ever a part of, throwing the entire band's ledger out of balance.
+Under privacy laws like GDPR and CCPA, users have the right to delete their personal accounts and personal data. However, in a double-entry ledger like BandMath, hard-deleting a member record would break every historical receipt and split they participated in, throwing the band's accounting out of balance.
 
-BandMath handles this elegantly through a secure anonymization process:
+BandMath solves this cleanly through **Profile Anonymization** combined with the **Sole Admin Ownership Guard**.
 
-## 1. Profile Anonymization
+## 1. Resolving Band Ownership Before Deleting (`RESOLVE BAND OWNERSHIP`)
 
-Instead of removing the member's profile from the band entirely, BandMath securely wipes all Personally Identifiable Information (PII):
-* The member's name is permanently changed to **"Deleted User"**.
-* Their underlying authentication `user_id` connection is completely severed.
-* Their profile is marked as inactive, meaning they are automatically excluded from any future splits (like the Penny Catcher or venue settlements) and will no longer receive a cut of merch sales.
+From **`Menu (≡)` → `Settings` → `USER SETTINGS` → `Delete Account`**, BandMath checks whether you are currently the **sole Admin** of any active band workspace that still has other members:
 
-## 2. Preserving Mathematical Integrity
+![Resolve Band Ownership Guard](./assets/delete-account-guard.png)
 
-By preserving this anonymized "ghost" profile, all historical ledger math remains perfectly intact. If that user paid for gas or owed the band $50 before they left, the ledger will accurately reflect those past balances attributed to "Deleted User". 
+* If you are the only Admin on a shared band, BandMath pauses deletion with **`RESOLVE BAND OWNERSHIP`** and prompts you to either **promote another member to Admin** inside `BAND SETTINGS` → `Current Roster` or **delete the band workspace** (`Delete Band Forever`) first.
 
-This ensures that the rest of the band's finances and historical records are never compromised when someone decides to delete their account.
+## 2. Profile Anonymization (`"Deleted User"`)
+
+Once band ownership is resolved and you confirm deletion, BandMath wipes all Personally Identifiable Information (PII):
+* Your display name on past band ledgers becomes **`"Deleted User"`**.
+* Your authentication `user_id`, email address, and personal login connection are permanently removed.
+* Your member slot is marked inactive (`Active = false`, `Merch cut = false`) so you are excluded from all future splits and sales.
+
+## 3. Preserving Mathematical Integrity
+
+Because past ledger rows keep the anonymized placeholder reference, every historical gas receipt, show settlement, and settlement payout from previous tours remains 100% balanced for your remaining bandmates.
 
 :::note Leaving One Band vs. Deleting Your Entire Account
-If a bandmate is simply leaving your band (or wrapping up a tour as a hired session player) and does **not** want to erase their entire BandMath account, they should use **Leave Band** in Settings (or an Admin can deactivate them in **Band Settings**). Deactivating a member excludes them from future splits and merch cuts while keeping their name and historical ledger records intact. See [Admins vs. Members](./01_Admins_vs_Members.md#leaving-a-band-vs-removing-a-member) for details.
+If you are simply stepping away from one band (or wrapping up a tour as a hired session player) and want to keep your BandMath login and other bands intact, tap **`Leave This Band`** at the bottom of `BAND SETTINGS` instead of deleting your account. See [Admins vs. Members](./01_Admins_vs_Members.md).
 :::

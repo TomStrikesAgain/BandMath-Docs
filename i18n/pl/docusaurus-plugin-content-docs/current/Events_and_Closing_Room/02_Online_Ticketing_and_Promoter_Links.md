@@ -1,53 +1,53 @@
 ---
 sidebar_position: 2
-sidebar_label: Online Ticketing & Promo Links
+sidebar_label: Bilety online i linki promocyjne
 ---
-# Online Ticketing, First-Sale Lock & Promoter Attribution Links
+# Bilety online, blokada po 1. sprzedaży i linki atrybucyjne
 
-On DIY and independent tours, the person who creates the event on the calendar isn't always the merchant who holds the Stripe account for online ticket pre-sales. Sometimes the **Venue** sells the pre-sale tickets, sometimes the **Promoter / Tour Manager** runs the box office, and sometimes the **Headliner** handles ticketing for a local bill.
+Na trasach DIY i niezależnych osoba zakładająca wydarzenie w kalendarzu nie zawsze jest podmiotem przetwarzającym przedsprzedaż biletów online. Czasem przedsprzedaż prowadzi **Promoter**, czasem kasę obsługuje **Venue (Klub)**, a przy lokalnym koncercie sprzedaż biletów bierze na siebie **Headliner**.
 
-BandMath handles all three scenarios seamlessly with our **3-State Online Ticketing Claim** and automatic **Promoter Attribution Links**.
+BandMath obsługuje każdy z tych scenariuszy czysto i bez tarcia dzięki **3-stanowemu przejęciu biletów online (3-State Online Ticketing Claim)**, panelowi **Tickets Dashboard** na żywo oraz **ulotkom QR z atrybucją**.
 
 ![Fan Ticketing WebCheckout](./assets/fan-ticketing-checkout.png)
 
 ---
 
-## 1. The 3-State Online Ticketing Claim & First-Sale Lock (`🔒`)
+## 1. 3-stanowe przejęcie biletów online i blokada pierwszej sprzedaży (`🔒`)
 
-Every event with ticket tiers moves through three clear states:
+Każde wydarzenie z pulami biletowymi przechodzi w zakładce **`TICKETS`** przez trzy stany:
 
-### State 1: Unclaimed (Free Setup)
-Any free `Band`, `Venue`, `Promoter`, or `Tour Manager` account can create an event and configure ticket tiers, pricing, capacities, VIP promo codes, and the [Event Ticket Tax Rate](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) before a merchant is assigned.
+### Stan 1: Nieprzejęte (darmowa konfiguracja)
+Dowolna darmowa przestrzeń **Band**, **Promoter**, **Venue** lub **Tour Manager** może utworzyć wydarzenie oraz ustawić pule biletów, ceny, limity pojemności i [Stawkę podatku od biletów koncertowych](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) zanim zostanie przypisany sprzedawca biletów.
 
-### State 2: Claimed & Switchable (`0` Tickets Sold)
-Any participant on the show with an active Merchant subscription and connected Stripe account—whether the **Venue**, the **Promoter**, the **Tour Manager**, or **any Band on the bill**—can tap **`[ CLAIM ONLINE TICKETING ]`**.
-* As long as **`0` tickets have been sold**, the designated ticketing merchant can still be switched if the promoter and bands decide a different party should run the online box office.
+### Stan 2: Przejęte i zmienne (`0` sprzedanych biletów)
+Każdy podpięty uczestnik posiadający aktywną subskrypcję Merchant i połączone konto Stripe — **Promoter**, **Venue**, **Tour Manager** lub **Band** — może przejąć sprzedaż biletów online, dopóki sprzedano **`0` biletów**. Dopóki nie sprzedano ani jednego biletu, własność sprzedaży nadal można przekazać innemu uczestnikowi.
 
-### State 3: Permanently Locked on Ticket #1 (`🔒`)
-The exact instant the **first online ticket is sold** (`total_sold >= 1`), BandMath triggers a permanent database lock (`🔒`):
-* The online ticketing merchant can **no longer be changed** for that event.
-* This guarantees that all online pre-sale funds, Stripe processing fees, and ticket tax set-asides remain 100% unified inside a single Merchant of Record account for clean nightly settlement.
+### Stan 3: Trwale zablokowane po Bilecie #1 (`🔒`)
+W chwili sprzedaży **pierwszego biletu online** BandMath blokuje obsługę biletów online (znaczek `ONLINE TICKETING LOCKED` na górze zakładki **`TICKETS`**):
+* Sprzedawcy biletów online **nie można już zmienić** w trakcie kampanii, dzięki czemu wszystkie prowizje Stripe, odpisy VAT i wpływy z przedsprzedaży uzgadniają się w ramach jednego podmiotu rozliczeniowego (Merchant of Record).
 
-:::danger Why Locking on Ticket #1 Matters
-Splitting online pre-sales across multiple Stripe merchants mid-campaign creates a nightmare of fractured payouts, duplicate tax liabilities, and confused fan refund paths. Locking on Ticket #1 guarantees a single authoritative pre-sale pool at the Closing Table.
-:::
+![Event Tickets Dashboard](./assets/event-tickets-tab.png)
 
----
+### Pule biletów, podział Web vs. Door i raporty zmianowe
+W **`Event Details` → `TICKETS`** możesz na żywo śledzić liczby dla **`WEB SALES`**, **`DOOR SALES`** oraz **`CHECK-IN`** (`Scanned / Total`), sprawdzać **`TICKET TIERS & NET REVENUE`** (`DETAILS` → **`TICKET BREAKDOWN`** pokazujący porównanie gotówki/karty na bramce z wpływem Web netto po podatku i Stripe), a także stuknąć **`SHIFT REPORTS`**, aby skontrolować zrzuty gotówki z kasy biletowej.
 
-## 2. Automatic Per-Band Promoter Attribution Links (`?ref=`)
-
-When four bands share a bill, the promoter and bands almost always want to know: **"How many pre-sale tickets did each band actually bring in?"**
-
-BandMath tracks this automatically without requiring separate ticket tiers for every band:
-1. Open the event inside the BandMath app and tap **`[ Share Link ]`**.
-2. BandMath automatically appends your active band's attribution tag (`?ref=<yourBandId>`) to both your shareable checkout URL and your downloadable **Promoter QR Flyer**.
-3. Whenever a fan buys tickets through your link or scans your poster QR code, the sale is credited to your band's **Promoter Attribution Counter** right on the **Closing Table**—making it effortless to settle promoter bonuses or draw-based splits.
+![Event Ticket Breakdown Sheet](./assets/event-ticket-breakdown.png)
 
 ---
 
-## 3. Fan / Street-Team Share Pass & Referral Leaderboard
+## 2. Linki atrybucyjne per zespół (`Share Ticket Link`)
 
-Word of mouth is what fills independent rooms. Alongside band-level attribution, BandMath empowers your fans and street-team promoters to share the show and climb the **Event Referral Leaderboard**:
+Gdy na jednym koncercie grają cztery zespoły z promoterem, wszyscy chcą przejrzystych liczb z przedsprzedaży: **„Ile biletów w przedsprzedaży przyciągnął faktycznie każdy zespół?”**
 
-* **The Fan Share Pass:** After purchasing a ticket on the BandMath WebCheckout portal (or grabbing a promoter share pass), fans receive a personalized referral link and QR pass they can post to their stories or send to friends in group chats.
-* **Live Referral Leaderboard:** Every ticket purchased through a fan or street-team promoter's referral link automatically increments their tally on the event's **Referral Leaderboard**—letting bands and venues reward their top street-team advocates with guest list upgrades, free merch at the stand, or VIP perks at the door.
+![Share Ticket Link Sheet](./assets/share-ticket-link.png)
+
+1. Stuknij **`Share`** na wydarzeniu, aby otworzyć arkusz **`Share Ticket Link`**.
+2. Wybierz **`ATTRIBUTION LINK TARGET`** (`My Link`, albo wygeneruj link w imieniu podpiętego **Promotera**, **Tour Managera** lub **Klubu (Venue)**).
+3. Stuknij **`Copy Link`**, **`Share Black QR Code`** *(ciemny kod na jasne plakaty)* lub **`Share White QR Code`** *(biały kod z przezroczystym tłem na ciemne grafiki koncertowe)*!
+4. Każda sprzedaż zrealizowana przez ten link zalicza się bezpośrednio na konto właściwej strony w sekcji **`WEB TICKET LINK ATTRIBUTION`** w zakładce **`TICKETS`** — bez potrzeby dublowania pul biletowych.
+
+---
+
+## 3. Ranking poleceń `TOP SHARES` i polecenia fanów
+
+Obok atrybucji zespołów i promoterów, kupujący i aktywni fani z promocji ulicznej, którzy udostępniają swój własny link polecający z WebCheckout, pną się w tabeli **`TOP SHARES`** na żywo w zakładce **`TICKETS`** — dzięki czemu organizatorzy mogą nagradzać najlepszych promotorów darmowym merchem lub awansem na listę gości.

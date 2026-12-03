@@ -1,78 +1,69 @@
-# Merchant Education for Tap to Pay on iPhone and Android
+# Händler-Leitfaden für Tap to Pay auf iPhone und Android
 
 ![Apple Tap to Pay on iPhone Lifestyle](./assets/apple_tap_to_pay_goods.jpg)
 
-Accepting in-person contactless payments is easier than ever with **Tap to Pay on iPhone** and **Tap to Pay on Android**. 
+Kontaktlose Zahlungen vor Ort anzunehmen ist mit **Tap to Pay auf dem iPhone** und **Tap to Pay auf Android** einfacher denn je.
 
-These technologies turn your standard smartphone into a secure contactless card reader. This allows **Bands**, **Venues**, and **Tour Managers** to accept physical contactless credit and debit cards, as well as digital wallets like **Apple Pay** and **Google Pay**, directly on your device—no extra terminals or dongles needed.
+Diese Technologien verwandeln dein normales Smartphone in ein sicheres kontaktloses Kartenlesegerät. Damit können **Bands**, **Promoter**, **Venues** und **Tour Manager** physische kontaktlose Kredit- und Debitkarten sowie digitale Wallets wie **Apple Pay** und **Google Pay** direkt auf ihrem Gerät annehmen – ganz ohne zusätzliches Kartenlesegerät oder Dongle.
 
-:::warning International Touring Limitation
-Due to strict banking regulations, Tap to Pay on iPhone and Tap to Pay on Android will **only function in your home country** (the country where your bank account is registered). If you are embarking on an international tour, you must use the [Stripe QR Codes](./02_Stripe_QR_Codes.md) workflow to accept card payments.
+:::warning Einschränkung bei Auslandstourneen
+Aufgrund von Bankvorschriften funktionieren Tap to Pay auf dem iPhone und Tap to Pay auf Android **nur in deinem Heimatland** (dem Land, in dem dein Stripe-Bankkonto registriert ist). Wenn ihr im Ausland tourt, nutzt [Stripe QR Codes](./02_Stripe_QR_Codes.md) (**`Pay by QR Code`** im Checkout), um Kartenzahlungen problemlos anzunehmen.
 :::
 
-## Selling Merch vs. Selling Door Tickets
+## Tap to Pay einrichten
 
-You can use Tap to Pay across both in-person checkout flows in BandMath:
-* **At the Merch Stand (Bands):** Ring up shirts, vinyl, and hoodies in the **Shop / Cart** tabs.
-* **At the Box Office / Door (Venues, Tour Managers & Bands):** Tap **`[ QUICK SELL DOOR TICKETS ]`** on any event to ring up walk-up admissions via Tap to Pay directly into your own connected Stripe Merchant Account. See [Multi-Custodian Door Ticket POS](../Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md) for details on how door card sales reconcile in the Closing Room.
+Bevor ihr am Merch-Tisch oder an der Tür Karten annehmt:
+1. Öffne **`Menu (≡)` → `Settings`** (`BAND SETTINGS` oder `VENUE / PROMOTER SETTINGS` → `USER SETTINGS`) und verknüpfe dein **Stripe Payouts**-Konto.
+2. Aktiviere Tap to Pay (`Welcome to Tap to Pay`), wenn du dazu aufgefordert wirst – oder aktiviere es in den Settings, falls beim Checkout **`Tap to Pay is Not Enabled`** erscheint.
 
-:::tip Connecting Stripe for Venues & Tour Managers
-Using the **Venue** or **Tour Manager** account type? Open **User Settings** and use the **`MERCHANT & STRIPE PAYOUTS`** card to connect your Stripe account in minutes.
-:::
+![Tap to Pay Welcome Setup](./assets/ttp-welcome.png)
 
-## How to Accept a Payment (iPhone)
+## Merch-Verkauf vs. Abendkassen-Tickets
 
-When you are ready to check out a fan at the merch table or box office:
-1. Complete your checkout flow in the BandMath **Cart** as usual.
-2. Select **Tap to Pay on iPhone** as the payment method.
-3. Present your iPhone to the customer. The screen will clearly indicate the charge amount, your merchant name, and an instruction for the customer on where to tap.
-4. Ask the customer to hold their contactless card horizontally, or their device (like an iPhone or Apple Watch), at the **top edge of your iPhone**, over the contactless symbol.
-5. When you see the "Done" checkmark, the transaction is complete!
+Du kannst Tap to Pay in beiden Vor-Ort-Checkout-Abläufen von BandMath nutzen:
+* **Im Merch Store (Bands):** Wähle Artikel und Größen im **`Merch Store`**, öffne den schwebenden **Cart** (`SHOPPING CART`) und tippe auf **`Card`**.
+* **An der Abendkasse / Tür (Promoter, Venues, Tour Manager & Bands):** Öffne **`Event Details` → `TICKETS`** (oder ein gekoppeltes Hardware-Terminal), füge Abendkassen-Tickets hinzu (`ADD TICKET`) und wähle in **`SHOPPING CART`** die Option **`Card`**. Siehe [Abendkassen-POS, Terminals & Bouncer Mode](../Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md).
 
-## How to Accept a Payment (Android)
+![Enable Tap to Pay Prompt](./assets/enable-ttp-sheet.png)
 
-1. Complete your checkout flow in the BandMath **Cart** as usual.
-2. Select **Tap to Pay on Android** as the payment method.
-3. Present your Android phone to the customer. 
-4. Ask the customer to hold their contactless card or smart device against the **back of your phone**. 
-5. When the payment is approved, the transaction is complete!
+## So nimmst du eine Zahlung an (iPhone)
 
-### PIN Collection (SCA)
-If the customer's bank requires a PIN for security (common in Europe), the Android interface will automatically transform into a secure PIN pad, allowing the customer to type their PIN directly on your screen.
+1. Stelle deine Bestellung in **`SHOPPING CART`** zusammen und wähle **`Card`**.
+2. Halte dem Fan dein iPhone hin. Der Bildschirm zeigt Betrag, Händlername und das Kontaktlos-Symbol an.
+3. Bitte den Fan, seine kontaktlose Karte waagerecht oder sein iPhone / seine Apple Watch oben an den **oberen Rand deines iPhones** über das Kontaktlos-Symbol zu halten.
+4. Sobald das Häkchen erscheint, ist die Zahlung abgeschlossen!
 
-*Note: This requires the customer's physical card to support "Online PINs". Older cards that only support "Offline PINs" will be rejected because your smartphone does not have a physical microchip slot to read the offline PIN data.*
+## So nimmst du eine Zahlung an (Android)
 
-## Processing Fees
+1. Stelle deine Bestellung in **`SHOPPING CART`** zusammen und wähle **`Card`**.
+2. Halte dem Fan dein Android-Smartphone hin.
+3. Bitte den Fan, seine kontaktlose Karte oder sein Gerät an den **NFC-Bereich auf der Rückseite deines Smartphones** zu halten.
+4. Nach der Freigabe wird die Transaktion automatisch abgeschlossen!
 
-When you accept a payment via Tap to Pay on iPhone or Android, the transaction is processed securely through Stripe Terminal. It can be confusing because Stripe batches some of these fees together at the end of the day. Here is exactly how the fees break down for European cards:
+### PIN-Eingabe (SCA)
+Falls die Bank des Kunden eine PIN verlangt (in Europa häufig üblich), wechselt die Oberfläche automatisch zu einem sicheren PIN-Feld, damit der Fan seine PIN direkt auf dem Display eingeben kann *(erfordert eine kontaktlose Karte mit Online-PIN-Unterstützung)*.
 
-1. **Standard Transaction Fee (1.4% + €0.10)**: This is Stripe's standard payment processing fee, taken out of every single transaction individually at the time of the sale. (e.g., on a €15 charge, the fee is €0.21 + €0.10 = €0.31).
-2. **Terminal "Tap on Mobile" Fee (€0.10)**: Stripe charges an additional flat fee of €0.10 per physical tap/authorization. Instead of taking this out of each transaction, Stripe batches them up and bills you once at the end of the day (e.g., 9 taps = €0.90 billed for that day).
-3. **Radar Fraud Fee (€0.05)**: Normally, in-person Tap to Pay transactions do not incur this fee because the physical card is present. However, if a tap fails and you manually type the card number in, or you send the fan a payment link to pay on their own phone, Stripe treats it as an "online" transaction. This triggers their machine-learning fraud protection tool, Radar, which charges a single €0.05 fee per screened transaction.
+## Transaktionsgebühren {#processing-fees}
 
-## Security and Privacy
+Wenn du eine Tap-to-Pay-Zahlung annimmst, wird diese über Stripe Terminal abgewickelt. Für europäische Karten setzen sich die Stripe-Gebühren wie folgt zusammen:
 
-Tap to Pay uses the built-in features of your smartphone to keep your business and your customers' data private and secure. 
-* **Encrypted Transactions:** All transactions are encrypted and processed securely.
-* **No Stored Data:** Card numbers are not stored on your device or on merchant servers.
+1. **Standard-Transaktionsgebühr (`1.4% + €0.10`):** Stripes reguläre Gebühr pro Transaktion, direkt beim Verkauf abgezogen.
+2. **Terminal „Tap on Mobile“-Gebühr (`€0.10`):** Pauschalgebühr pro physischem Tap, die gesammelt und einmal täglich abgerechnet wird.
+3. **Radar-Betrugsschutzgebühr (`€0.05`):** Fällt nur bei Online-/manuell eingegebenen Zahlungen an (wie QR Checkout oder eingetippten Karten), nicht bei physischem Tap to Pay.
 
-## Accessibility Features
+## Sicherheit & Datenschutz
 
-The Tap to Pay PIN entry screen includes built-in accessibility options. This ensures that customers who are blind or have low vision can securely and independently enter their PIN with audio assistance if required. 
+* **Ende-zu-Ende-verschlüsselt:** Alle kontaktlosen Transaktionen werden über die Hardware-Sicherheitschips von Stripe Terminal / Apple / Google verschlüsselt und verarbeitet.
+* **Keine Speicherung von Kartendaten:** Kartennummern werden niemals auf deinem Telefon oder auf BandMath-Servern gespeichert.
 
-## Requirements
+## Geräteanforderungen
 
-**For iPhone:**
-* You must have an iPhone XS or later.
-* Your device must be running the latest version of iOS.
-
-**For Android:**
-* Your device must have NFC enabled.
-* **Developer Options must be turned OFF** in your Android Settings. If Developer Options are enabled, Stripe's security protocols will block PIN collection and fail the transaction.
+* **iPhone:** iPhone XS oder neuer mit der aktuellen iOS-Version.
+* **Android:** NFC aktiviert, aktive Google Play Services und **Entwickleroptionen (Developer Options) AUSGESCHALTET** in den Android-Einstellungen (Stripe blockiert PIN-/Tap-Sicherheit, solange Entwickleroptionen aktiv sind).
 
 <br />
 <small>
 
-[Terms apply.](../98_Terms_of_Service.md#apple-disclaimers)
+[Es gelten die Nutzungsbedingungen.](../98_Terms_of_Service.md#apple-disclaimers)
 
 </small>

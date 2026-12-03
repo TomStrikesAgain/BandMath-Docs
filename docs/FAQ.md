@@ -9,15 +9,15 @@ sidebar_label: FAQ
 <summary>How do I upgrade my subscription?</summary>
 
 
-All subscriptions are managed securely via our web portal. To upgrade, simply log in at [account.itsbandmath.com](https://account.itsbandmath.com) using your Admin credentials and select the tier that fits your band's needs. For more details, see [Upgrading and Downgrading](./Billing_and_Account/01_Upgrading_and_Downgrading.md).
+All subscriptions are managed securely via our web portal. To upgrade, simply log in at [account.itsbandmath.com](https://account.itsbandmath.com) using your Admin credentials (or Promoter / Venue / Tour Manager account) and select the tier that fits your needs. For more details, see [Upgrading and Downgrading](./Billing_and_Account/01_Upgrading_and_Downgrading.md).
 
 </details>
 
 <details name="faq_accordion">
-<summary>Can I be in multiple bands on BandMath?</summary>
+<summary>Can I belong to multiple bands or switch between Band, Promoter, Venue, and Tour Manager workspaces?</summary>
 
 
-Yes! BandMath supports multiple bands for each user. You can be a member of an unlimited number of bands and an Admin for up to 5 bands. You can easily switch between your bands at any time from the Band Dropdown on the User Settings page.
+Yes! You can belong to unlimited bands (serving as Admin for up to 5 created bands) alongside **Promoter**, **Venue**, and **Tour Manager** profiles under one login. Open the top-right **Menu Drawer (`≡`)** and tap **`Switch Workspace`** anytime to switch seamlessly.
 
 </details>
 
@@ -25,7 +25,7 @@ Yes! BandMath supports multiple bands for each user. You can be a member of an u
 <summary>Does BandMath handle multiple currencies for international tours?</summary>
 
 
-Yes! You do not need to create a new workspace or change your base currency when touring abroad. For in-person card payments, you can seamlessly accept foreign currencies using our [Stripe QR Codes](./Accept_Payments/02_Stripe_QR_Codes.md) workflow. Stripe handles the foreign exchange conversion dynamically, and deposits the funds into your home bank account. For physical cash, see our guide on the [Merch Float](./Advanced_Workflows/02_Multi_Currency_Touring.md#the-merch-float--foreign-cash-walkthrough).
+Yes! Never create a second band workspace when touring abroad—your **Home Currency** locks once ledger activity starts (`BASE CURRENCY 🔒 LOCKED`). For foreign card sales, use **`Pay by QR Code`** ([Stripe QR Codes](./Accept_Payments/02_Stripe_QR_Codes.md)) so Stripe converts automatically to your Home Currency bank account. For foreign physical cash, collect bills into **`Cashbox`** and settle differences in one tap with **`RECONCILE`** ([Multi-Currency Touring](./Advanced_Workflows/02_Multi_Currency_Touring.md)).
 
 </details>
 
@@ -33,7 +33,7 @@ Yes! You do not need to create a new workspace or change your base currency when
 <summary>What is the "Band Bank"?</summary>
 
 
-The Band Bank is a permanent member profile created automatically for your band. It acts as a proxy for your shared business checking account. Unlike traditional spreadsheets that only compute a flat percentage of overall ownership, BandMath continuously tracks exactly how much of that communal money belongs to each individual member on an ongoing basis. Learn more about entity-based accounting in [The Band Bank](./Team_Management/04_The_Band_Bank.md) article.
+The Band Bank is a permanent system account representing your band's shared business checking account. Unlike spreadsheets that only guess overall ownership, BandMath tracks every member's share of Band Bank funds per transaction using [The Band Bank](./Team_Management/04_The_Band_Bank.md).
 
 </details>
 
@@ -41,7 +41,7 @@ The Band Bank is a permanent member profile created automatically for your band.
 <summary>Can I use BandMath if some of my band members don't want to download the app?</summary>
 
 
-Yes! You can create a "Shadow Profile" for them. An Admin can log transactions on their behalf, allowing you to track their balances perfectly without them ever needing to open the app. Learn more in our [Shadow Profiles guide](./Team_Management/02_Shadow_Profiles.md).
+Yes! Every member added in **Settings → `BAND SETTINGS` → `Current Roster`** starts as a **Shadow Profile** so you can split fuel, hotels, merch, and payouts immediately—and tap-and-hold their name later if they ever want their 6-character join code. See [Shadow Profiles](./Team_Management/02_Shadow_Profiles.md).
 
 </details>
 
@@ -49,15 +49,15 @@ Yes! You can create a "Shadow Profile" for them. An Admin can log transactions o
 <summary>How does Automated Debt Settlement work?</summary>
 
 
-Instead of tracking a tangled web of "who owes who" for every individual receipt, BandMath analyzes the net balances of everyone in the band. It then calculates the absolute simplest way to settle all debts with the fewest number of cash transfers. For a deep dive into the math behind this, see [The Ledger](./Features/01_The_Ledger.md).
+Instead of managing a messy web of "who owes who" on paper, BandMath calculates every member's net balances on **Standings**. Tap any row to open **`Settle Up`** and see the single optimized **`SETTLEMENT PAYOUT`**, then tap **`RECORD PAYMENT`** (`Make a payment`) to settle via Cash, Card, or Bank Transfer. See [The Ledger](./Features/01_The_Ledger.md).
 
 </details>
 
 <details name="faq_accordion">
-<summary>How do we handle taxes on merch sales?</summary>
+<summary>How do we handle taxes on merch and ticket sales?</summary>
 
 
-BandMath features a "VAT Bank" – a special, automated profile that holds Value-Added Tax (or sales tax). When you sell merch, the tax portion is automatically transferred to the VAT Bank, ensuring you don't accidentally spend money you owe to the government. Learn exactly how this proxy account works in our [VAT Bank Guide](./Team_Management/06_The_VAT_Bank.md). If you ever need to apply taxes to past transactions, check out our guide on [Retroactive VAT](./Troubleshooting/01_Retroactive_VAT.md).
+Set your **Default Tax Rate (`%`)** in Band Settings (`BAND SETTINGS`) and BandMath automatically moves the tax portion of every sale into **`VAT RES.` (VAT Bank)** on **Standings** so you never spend government tax money. Ticket tax is configured per event and backed out before multi-band splits. See [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) and [Touring Tax & Nightly Settlements](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
 
 </details>
 
@@ -65,23 +65,23 @@ BandMath features a "VAT Bank" – a special, automated profile that holds Value
 <summary>What is a Groovatar?</summary>
 
 
-A Groovy Avatar! These are funky, musically-themed characters that pop up on loading screens throughout the app. They are also used as default placeholder images when transaction receipts or merch inventory photos are not available.
+A Groovy Avatar! These musically-themed characters appear as playful default placeholders when merch designs or receipt previews don't have uploaded photos yet.
 
 </details>
 
 <details name="faq_accordion">
-<summary>Can we export our data for tax season?</summary>
+<summary>Can we export our ledger data and fan mailing list?</summary>
 
 
-Absolutely. You can export your entire ledger to a detailed CSV file at any time, which includes every transaction, date, payer, and calculated balance. For more details on what's included and how to run the report, read about [Data Exports](./Features/07_Data_Exports.md).
+Yes! Open **`Menu (≡)` → `Settings`** (`BAND SETTINGS`), scroll to **`Data Export`**, and tap **`Ledger CSV`** for your complete accountant-ready ledger export or **`Fan Emails`** to download explicitly opted-in fan contacts (`Join Mailing List`). See [Data Exports](./Features/07_Data_Exports.md).
 
 </details>
 
 <details name="faq_accordion">
-<summary>What happens if I make a mistake on a transaction?</summary>
+<summary>How do I edit or refund a merch transaction?</summary>
 
 
-Anyone in the band can edit or delete any transaction at any time, regardless of who created it. For a walk-through on how to handle refunds or incorrect logs, see [Incorrect Merch Transactions](./Troubleshooting/03_Incorrect_Merch_Transaction.md) or [Issuing a Refund](./Troubleshooting/04_Issuing_a_Refund.md).
+Open the **Transaction Feed** tab, tap the transaction to open **Transaction Detail**, and tap **`Modify / Delete`**. For standard expenses/incomes you can edit fields or tap **`DELETE`**; for merch orders, use **`Modify Merch Transaction`** to change custody/splits (`SAVE CHANGES`) or tap **`PROCESS REFUND`** to refund via Stripe and auto-restock items. See [Issuing a Refund](./Troubleshooting/04_Issuing_a_Refund.md).
 
 </details>
 
@@ -89,7 +89,7 @@ Anyone in the band can edit or delete any transaction at any time, regardless of
 <summary>Can we sell items at-cost to band members?</summary>
 
 
-Yes! When logging a sale in the Point-of-Sale (POS) system, you can toggle the "At Cost" switch for any band member, which allows them to take an item at its exact unit cost rather than the retail markup. Read the full walkthrough on [At Cost Member Purchases](./Advanced_Workflows/01_At_Cost_Member_Purchase.md).
+Yes! Toggle **At Cost** in the POS cart for band member purchases so inventory deducts at wholesale unit cost without inflating retail profits or Sales Analyzer ROI. Read [At Cost Member Purchases](./Advanced_Workflows/01_At_Cost_Member_Purchase.md).
 
 </details>
 
@@ -97,7 +97,7 @@ Yes! When logging a sale in the Point-of-Sale (POS) system, you can toggle the "
 <summary>How does BandMath handle fractions of a cent?</summary>
 
 
-Our "Penny Catcher" algorithm ensures that when an expense is split unevenly (e.g. $10.00 split 3 ways), fractions of a cent are never lost or infinitely rounded. The ledger will always balance perfectly to the penny. For a deep dive into how we handle fractional remainders, read about [The Penny Catcher](./Features/06_The_Penny_Catcher.md).
+Our **Penny Catcher Algorithm** intercepts uneven remainders (e.g., `€10.00` split 3 ways) and rotates the extra cent fairly across transactions so your ledger balances to the exact penny. See [The Penny Catcher](./Features/06_The_Penny_Catcher.md).
 
 </details>
 
@@ -105,9 +105,7 @@ Our "Penny Catcher" algorithm ensures that when an expense is split unevenly (e.
 <summary>How can I get help or contact support?</summary>
 
 
-To get help, simply log into the BandMath app, open the end drawer (the menu on the right side of the screen), and tap **Support** at the bottom of the list. From there, you can send a message directly to our team, and you'll receive a response straight to your email inbox. 
-
-Alternatively, you can always reach out to us directly by emailing <span onClick={(e) => { e.preventDefault(); if (typeof navigator !== 'undefined') { navigator.clipboard.writeText('support@itsbandmath.com'); const originalText = e.target.innerText; e.target.innerText = 'Copied!'; setTimeout(() => e.target.innerText = originalText, 2000); } }} style={{cursor: 'pointer', color: 'var(--ifm-color-primary)', fontWeight: 'bold', textDecoration: 'underline'}} title="Click to copy email">support{'@'}itsbandmath.com</span>.
+Open the top-right **Menu Drawer (`≡`)** and tap **Support** to open **Contact Support** (complete with **`Attach Screenshots`** and **`Send Feedback`**), or click to email <span onClick={(e) => { e.preventDefault(); if (typeof navigator !== 'undefined') { navigator.clipboard.writeText('support@itsbandmath.com'); const originalText = e.target.innerText; e.target.innerText = 'Copied!'; setTimeout(() => e.target.innerText = originalText, 2000); } }} style={{cursor: 'pointer', color: 'var(--ifm-color-primary)', fontWeight: 'bold', textDecoration: 'underline'}} title="Click to copy email">support{'@'}itsbandmath.com</span>.
 
 </details>
 
@@ -115,85 +113,79 @@ Alternatively, you can always reach out to us directly by emailing <span onClick
 <summary>What are the processing fees for card payments?</summary>
 
 
-When you accept an in-person card payment using Tap to Pay on iPhone or Android, the transaction is processed through Stripe Terminal. The standard processing rate is **1.4% + €0.10** per transaction. 
-
-Additionally, Stripe charges a **€0.10** "Tap on Mobile" fee for every physical tap. Instead of taking this out of each transaction, Stripe batches them together and bills your account once at the end of the day. For a full breakdown of fees (including Radar fraud protection for manually entered cards), see the [Tap to Pay Guide](./Accept_Payments/01_Tap_to_Pay.md#processing-fees).
+BandMath charges **0% platform fees**. In-person Tap to Pay through Stripe Terminal incurs Stripe's standard **1.4% + €0.10** rate plus a **€0.10** daily-batched Tap on Mobile fee (and `€0.05` Radar screening for QR/online charges). See [Tap to Pay Fees](./Accept_Payments/01_Tap_to_Pay.md#processing-fees).
 
 </details>
 
 <details name="faq_accordion">
-<summary>How do I send receipts to my fans?</summary>
+<summary>How do I send or resend receipts to fans?</summary>
 
 
-Immediately after completing a transaction in the Merch Stand, you will be prompted with an option to email a receipt to the customer on the success screen. 
-
-If you accidentally close that screen, or if the customer typed their email address wrong, don't panic! Simply go to your **Transaction Feed**, tap on that specific transaction to open the detail page, and scroll to the bottom. From there, you can see where the receipt was sent, update the email address, and resend it.
-
-**For Automated & Refund Receipts:** Because BandMath uses Stripe Connect, your band owns its own merchant account. To automatically email your fans a receipt for refunds or successful payments without doing it manually, be sure to enable **Customer Emails** in your Stripe Dashboard. (Settings > Business Settings > Customer Emails).
+Right after checkout in **Merch Store** or **Door Ticket POS**, enter the customer's email on **`Sold! Send QR Tickets`** / **`Sold! Email Receipt?`** (with optional `Join Mailing List` opt-in). If you need to send it again later, open the order in **Transaction Feed** and tap **`Resend Customer Receipt`** at the bottom of **Transaction Detail**.
 
 </details>
 
 <details name="faq_accordion">
-<summary>What is the Cash Box?</summary>
+<summary>What is the Cash Box (`Cashbox`) and how does Reconcile work?</summary>
 
-The Cash Box is a special account that represents the physical cash currently sitting at your merch table. It acts as a temporary holding area for unclaimed cash that needs to be distributed or deposited before the end of the night. Learn more in our [Cash Box](./Team_Management/05_The_Cash_Box.md) guide.
+
+The built-in **Cash Box (`Cashbox`)** tracks physical cash sitting in your merch lockbox or tour pouch. At the end of a show or tour, tap **`RECONCILE`** directly on the **Cashbox** card inside **Standings** (`COUNT & RECONCILE PHYSICAL TILL`) to verify counted cash, tap **`DEPOSIT ALL`** to hand off to `Band Bank` or a member, and automatically book any till/FX variance. See [The Cash Box](./Team_Management/05_The_Cash_Box.md).
 
 </details>
 
 <details name="faq_accordion">
 <summary>What happens to the ledger if a member deletes their account?</summary>
 
-When a user deletes their account under GDPR or CCPA, BandMath securely anonymizes their profile instead of destroying it. Their name is permanently changed to "Deleted User" and their personal data is wiped, but the ledger math stays perfectly intact. You can read the full mechanical breakdown of this process in our [Deleted Users](./Team_Management/07_Deleted_Users.md) article.
+
+If a user is the sole Admin of an active band, BandMath shows **`RESOLVE BAND OWNERSHIP`** first. Once resolved, deleting the account permanently wipes personal PII and renames past historical ledger slots to `"Deleted User"` so the band's accounting never breaks. See [Deleted Users](./Team_Management/07_Deleted_Users.md).
 
 </details>
 
 <details name="faq_accordion">
-<summary>How do I log a merch sale?</summary>
+<summary>Where do I manage Merch Inventory and Stock now?</summary>
 
-Before you can log a sale, you first need to define your items and input your stock inside the **Merch Warehouse** on the **Shop** tab. Once your inventory is set up, tap the items in the **Merch Stand** to add them to your cart and complete the checkout. For a complete step-by-step walkthrough of this process, check out our guide on [The First Tour](./Getting_Started/00_The_First_Tour.md#3-stock-your-merch-warehouse).
 
-</details>
-
-<details name="faq_accordion">
-<summary>What is the difference between Band, Venue, and Tour Manager account types?</summary>
-
-BandMath supports three account types tailored to your role at the show:
-* **Band:** Gives you the full 5-tab workspace (`Home`, `Shop`, `Events`, `Standings`, `Cart`), multi-member ledger accounting, the Merch Warehouse, Setlist Organizer, and Band Calendar.
-* **Venue & Tour Manager:** Gives you a focused 3-tab box office and settlement hub (`Events`, `Bouncer`, `Cart`) with your own dedicated Merchant Account & Cashbox. You can switch between Band, Venue, and Tour Manager account types at any time inside **User Settings**. Read the full [Venues & Tour Managers Quickstart](./Getting_Started/03_Venues_and_Tour_Managers.md).
+Open the top-right **Menu Drawer (`≡`) → `Merch Warehouse`** for three dedicated tabs: **`STOCK`** (Inventory Summary, ROI, size breakdowns, and restock recommendations), **`ADD STOCK`** (cost/retail batches across sizes), and **`CATALOG`** (custom Merch Types via `+ Type` and design management). Tap the **Merch Store** tab (T-shirt icon) on the bottom bar to sell items to fans.
 
 </details>
 
 <details name="faq_accordion">
-<summary>How do multiple bands and venues connect to the same show?</summary>
+<summary>What is the difference between Band, Promoter, Venue, and Tour Manager workspaces?</summary>
 
-Every event in BandMath generates a unique **6-Character Show Access Code**. Any free Band, Venue, or Tour Manager can create the event (`[ + CREATE EVENT ]`) and share the 6-character code with everyone on the bill. Bands can join (`[ JOIN SHOW ]`) as Headliner, Co-Headliner, Support, or Opener at any time—even mid-show! See [Creating & Joining Multi-Band Shows](./Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).
+
+* **Band (`Artist`):** Full 5-tab touring workspace (**Standings**, **Transaction Feed**, **Add Transaction**, **Merch Store**, **Events**) plus **Menu Drawer (`≡`)** with **Merch Warehouse**, **Setlist Organizer**, **Settings**, and **Switch Workspace**.
+* **Promoter, Venue & Tour Manager:** Focused 3-tab Box Office & Settlement Hub (**Ledger** [`OPEN | SETTLED | ALL`], **Shows Calendar** [`LIVE SHOW | HOLD / PRIVATE EVENT | OFF DAY`], and **Staff & Box Office Tills** [`+ ADD TILL` / `HARDWARE TERMINAL`]). Read [Promoters, Venues & Tour Managers Quickstart](./Getting_Started/03_Venues_and_Tour_Managers.md).
+
+</details>
+
+<details name="faq_accordion">
+<summary>How do multiple bands, promoters, and venues connect to the same show?</summary>
+
+
+Every event generates a unique **Show Access Code** (`BILL & INFO`). Any free Band, Promoter, Venue, or Tour Manager can create the event and share the code so everyone links onto the same **Show Call Sheet** and nightly **Closing Room** settlement—even joining mid-show! See [Creating & Joining Multi-Band Shows](./Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).
 
 </details>
 
 <details name="faq_accordion">
 <summary>Who claims online ticket sales on a multi-band bill, and when does it lock?</summary>
 
-Any participant on the show with an active Pro subscription and connected Stripe account (Venue, Tour Manager, or Band) can click **`[ CLAIM ONLINE TICKETING ]`**. It remains switchable while `0` tickets have been sold, and permanently locks (`🔒`) the instant the first online ticket is purchased so all pre-sale funds and ticket tax set-asides remain unified in one merchant account. Learn more in [Online Ticketing & Promo Links](./Events_and_Closing_Room/02_Online_Ticketing_and_Promoter_Links.md).
+
+Any connected participant with an active Pro subscription and linked Stripe account can claim online ticketing while `0` tickets have sold. The instant Ticket #1 sells, BandMath locks online ticketing (`ONLINE TICKETING LOCKED`) so payouts, Stripe fees, and VAT stay cleanly inside one Merchant of Record. See [Online Ticketing & Promo Links](./Events_and_Closing_Room/02_Online_Ticketing_and_Promoter_Links.md).
 
 </details>
 
 <details name="faq_accordion">
-<summary>How do we track how many pre-sale tickets each band sold?</summary>
+<summary>How do we track pre-sale ticket attribution across bands?</summary>
 
-When any band on the bill taps **`[ Share Link ]`** on the event page, BandMath automatically attaches their band's attribution tag (`?ref=`) to their checkout link and QR flyer so the Closing Table tracks exact pre-sale tickets sold per band. Fans and street-team promoters can also share their own referral pass to climb the event's **Referral Leaderboard**! See [Online Ticketing & Promo Links](./Events_and_Closing_Room/02_Online_Ticketing_and_Promoter_Links.md#2-automatic-per-band-promoter-attribution-links-ref).
 
-</details>
-
-<details name="faq_accordion">
-<summary>Can I hand my phone to a door person to scan QR tickets without showing them our band's money?</summary>
-
-Yes! Open **Bouncer Mode** and enable the **Bouncer Safety Lock** before handing your phone to door staff. They will be able to scan QR tickets with the mobile camera (on iOS and Android) and check off the Guest List all night, but exiting Bouncer Mode requires your device's Face ID, Touch ID, or Passcode. Read more in [Door Tickets & Bouncer Mode](./Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md#2-bouncer-mode--the-hand-off-safety-lock).
+Tap **`Share`** on the show to open **`Share Ticket Link`**, select your **`ATTRIBUTION LINK TARGET`** (`My Link` or partner organization), and use **`Copy Link`**, **`Share Black QR Code`**, or **`Share White QR Code`**. Pre-sales automatically tabulate under **`WEB TICKET LINK ATTRIBUTION`** on the **`TICKETS`** tab alongside the fan **`TOP SHARES`** leaderboard.
 
 </details>
 
 <details name="faq_accordion">
-<summary>What happens when a band member pockets the cash payout envelope at the end of a show?</summary>
+<summary>Can I hand my phone to door staff without exposing our finances?</summary>
 
-When your band's payout or expense share is marked settled in [The Closing Room](./Events_and_Closing_Room/04_Multi_Band_Closing_Room.md#4-granular-settlement-to-ledger-commits), you choose **`Cash` vs. `Bank Transfer`** and select who received or paid it (`Cashbox`, `Band Bank`, or a specific active member like `John`). If John pockets the cash envelope, BandMath automatically credits every bandmate their share of the show income and records that John is holding the cash—updating your **Standings** immediately.
+
+Yes—either enable **Bouncer Safety Lock** (biometric/passcode exit lock + optional OS App Pinning / Guided Access), invite door staff via a **`6-character Till Code`** (`JOIN ORGANIZATION WITH TILL CODE`), or scan a pairing QR with **`PAIR AS DOOR / BOUNCER TERMINAL`** on a box-office device. See [Door Tickets, Terminals & Bouncer Mode](./Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md).
 
 </details>

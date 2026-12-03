@@ -1,71 +1,84 @@
 ---
 sidebar_position: 1
 ---
-# The First Tour: A Quick Walkthrough
+# Pierwsza trasa: Szybki przewodnik
 
-Ready to hit the road? Here is a quick 5-minute walkthrough of the core BandMath loop to get you started on your first tour.
+Gotowi wyruszyć w trasę? Oto szybki, 5-minutowy przewodnik po najważniejszych funkcjach BandMath, który pomoże Wam wystartować przed pierwszym koncertem.
 
-:::tip Playing as a Venue or Tour Manager?
-If you run a venue, promote shows, or manage tours for multiple artists, BandMath has a dedicated 3-tab workspace built specifically for box office ticketing, QR hardware door terminals, Bouncer QR scanning, and nightly multi-band settlements. Jump straight to the [Venues & Tour Managers Quickstart](./03_Venues_and_Tour_Managers.md).
+:::note Dopiero zakładacie zespół? Zacznijcie od Karty Zespołu
+Zanim zapiszecie pierwszy wydatek, poświęćcie 20 minut na ustalenie, co uznajecie za wspólne koszty, jakie są limity wydatków bez konsultacji i kiedy się rozliczacie: **[Zanim ruszycie w trasę: Karta Zespołu](./00_The_Band_Charter.md)**.
 :::
 
-## 1. Navigate the 5-Tab Band Workspace
+:::tip Działasz jako Promoter, Venue (Klub) lub Tour Manager?
+Jeśli organizujesz koncerty, zarządzasz klubem albo prowadzisz trasy dla wielu artystów, BandMath oferuje dedykowaną 3-zakładkową przestrzeń do rozliczeń i obsługi bramki — z własnym kalendarzem, księgą wielu koncertów, kasami personelu, terminalami QR na wejściu oraz nocnymi rozliczeniami wielu zespołów. Przejdź od razu do [Szybkiego startu dla Promoterów, Klubów i Tour Managerów](./03_Venues_and_Tour_Managers.md).
+:::
 
-When you log in as a **Band**, your bottom navigation bar gives you instant access to every part of your touring operation:
-* **Home:** Your live **Transaction Feed**, plus quick actions to log expenses, incomes, and transfers.
-* **Shop (Merch Stand):** Your in-person Point-of-Sale (POS) and access to the **Merch Warehouse** inventory manager.
-* **Events:** Your **Events List**, interactive **Band Calendar**, **Setlist Organizer**, online ticketing links, and nightly **Closing Room** settlements.
-* **Standings:** Your real-time member balances, **Band Bank**, **VAT Bank**, and one-tap **Automated Debt Settlement**.
-* **Cart:** Your live checkout cart for ringing up fans via **Tap to Pay**, **Stripe QR Codes**, or **Cash**.
+## 1. Nawigacja po 5-zakładkowej przestrzeni zespołu i Menu Drawer
 
-## 2. Log an Expense
+Gdy logujesz się jako **Zespół** (`Artist`), dolny pasek nawigacji daje Ci natychmiastowy, jednoprzyciskowy dostęp do każdego kluczowego obszaru pracy:
+* **Standings (Salda):** Twoje saldo w czasie rzeczywistym (`YOUR STANDING`), **Skarbiec zespołu (Band Treasury)** (**Band Bank**, **Rezerwa VAT (`VAT RES.`)** oraz **Kasa gotówkowa (`Cashbox`)** z przyciskiem **`RECONCILE`** do szybkiego rozliczenia kasy), a także indywidualne **Salda członków zespołu (Band Member Balances)**.
+* **Transaction Feed (Historia transakcji):** Przeszukiwalna historia z filtrami (`ALL`, `INFLOW`, `EXPENSE`, `MERCH`, `TRANSFER`) oraz przełącznikiem **`Group Daily Sales`** (grupowanie dziennej sprzedaży).
+* **Add Transaction (`+`) (Dodaj transakcję):** Zapisz dowolny wydatek (**`EXPENSE`**), przychód (**`INCOME`**) lub transfer (**`TRANSFER`**) w kilka sekund, dodaj zdjęcie paragonu i wskaż, kto uczestniczy w podziale kosztów.
+* **Merch Store (Stoisko z merchem / Merch Stand):** Twój system POS (Point-of-Sale) na żywo z podziałem na kategorie merchu oraz pływającym przyciskiem koszyka **Cart** w prawym dolnym rogu.
+* **Events (Wydarzenia):** Twój interaktywny **Kalendarz zespołu (Band Calendar)** (`Month` / `2 WEEKS`), plan dnia **Today** (`+ ADD`), nadchodzące koncerty (**Upcoming Events**), archiwum (**Past Events**), linki do sprzedaży biletów online oraz nocne rozliczenia **Closing Room**.
 
-Did someone buy gas for the van?
-1. Open the **Home** tab and tap to add a new transaction.
-2. Select **Expense**.
-3. Select *who paid* for the gas, enter the description (e.g., `Gas`) and amount, and select the band members who should split the cost under *who owes*.
-4. Upload a photo of the receipt. 
-5. BandMath automatically splits the expense (catching any uneven pennies via the [Penny Catcher](../Features/06_The_Penny_Catcher.md)) and updates everyone's internal balances.
-6. Check out the results in the Transaction Feed on **Home** and on the **Standings** tab.
+![Menu Drawer](./assets/menu-drawer.png)
+
+W dowolnym momencie otwórz **Menu Drawer (`≡`)** w prawym górnym rogu, aby przejść do narzędzi zaplecza i ustawień konta:
+* **Merch Warehouse (Magazyn merchu):** Wycena zapasów, rekomendacje uzupełniania towaru, dodawanie stanów magazynowych oraz zarządzanie wzorami i typami produktów.
+* **Setlist Organizer:** Bloki setów, czas trwania setu na żywo, kolejność utworów.
+* **Settings (Ustawienia):** (`BAND SETTINGS` oraz `USER SETTINGS`).
+* **Support (Wsparcie):** Okno wsparcia i przesyłania opinii w aplikacji.
+* **Switch Workspace (Zmień przestrzeń):** Błyskawiczne przełączanie między wieloma profilami Zespołu (`Artist`), Organizatora (`Promoter`), Klubu (`Venue`) lub `Tour Manager`.
+
+## 2. Zapisz wydatek
+
+Ktoś zatankował busa?
+1. Stuknij środkową zakładkę **`+` (`Add Transaction`)** na dolnym pasku nawigacji.
+2. Pozostań w zakładce **`EXPENSE`** (lub przełącz się na **`INCOME`** / **`TRANSFER`**).
+3. Ustaw datę (**Date**), wybierz **Paid by** (kto zapłacił: członek zespołu, **Band Bank** lub **Cashbox**), wpisz tytuł (**Title**, np. `Paliwo` / `Gas`) i kwotę (**Amount**), a w sekcji **`WHO OWES?`** zaznacz członków zespołu, którzy dzielą koszt.
+4. Stuknij **`+ Add Receipt (optional)`** → **`ATTACH`**, aby zapisać zdjęcie papierowego paragonu.
+5. Stuknij **`SAVE EXPENSE`**. BandMath automatycznie dzieli wydatek (wyłapując niepodzielne grosze dzięki [Algorytmowi Penny Catcher](../Features/06_The_Penny_Catcher.md)) i aktualizuje salda wszystkich członków.
+6. Sprawdź wpis w zakładce **Transaction Feed** oraz na ekranie **Standings**.
 
 ![Log Expense](./assets/log-expense.png)
 
-## 3. Stock Your Merch Warehouse
+## 3. Zaopatrz swój Merch Warehouse (Magazyn merchu)
 
-Before you can sell merchandise at a show, set up your catalog and stock levels inside the **Merch Warehouse**:
+Zanim zaczniesz sprzedawać merch na koncercie, skonfiguruj katalog i stany magazynowe w **`Menu (≡)` → `Merch Warehouse`**, podzielonym na trzy zakładki (`STOCK`, `ADD STOCK`, `CATALOG`):
 
-1. **Create Merch Types:** Define what you print on—from T-Shirts and hoodies to vinyl, hats, lighters, or custom tour posters. Merch types are completely customizable and unlimited.
+1. **Utwórz typy merchu (`CATALOG` → `+ Type`):** Zdefiniuj rodzaje produktów — od koszulek (T-Shirts), bluz i winyli po czapki czy zapalniczki. Typy merchu są w pełni konfigurowalne i nielimitowane.
 
 ![Create Merch Types](./assets/create-items-1.png)
 
-2. **Add Designs:** Attach designs to your merch types. Give the design a name and upload artwork—or submit right away to use a default Groovatar placeholder.
+2. **Dodaj wzory (`CATALOG` → `+ ADD <TYPE> DESIGN`):** Przypisz wzory do wybranych typów merchu. Nazwij wzór i wgraj grafikę — albo zapisz od razu, aby użyć domyślnego awatara Groovatar.
 
 ![Add Designs](./assets/add-designs.png)
 
-3. **Add Inventory:** Choose your Product Type and Design, input the unit production cost and retail price, and enter the quantity on hand for each size (items without sizes like vinyl, hats, or stickers use `N/A`).
+3. **Dodaj stany magazynowe (`ADD STOCK`):** Wybierz typ merchu i wzór, wpisz **Unit price** (koszt zakupu/produkcji) oraz **Retail price** (cenę detaliczną), podaj ilości dla każdego rozmiaru (`XS`, `S`, `M`, `L`, `XL`, `XXL` lub `N/A` dla produktów bez rozmiarów, takich jak winyle czy czapki), a następnie stuknij **`ADD TO STOCK`**.
 
 ![Add Inventory Flow](./assets/add-inventory-flow.png)
 
-## 4. Ring Up a Sale in the Merch Stand
+## 4. Nabij sprzedaż w Merch Store
 
-When you are at the merch table after a set:
-1. Open the **Shop (Merch Stand)** tab.
-2. Tap the items and sizes the fan wants to buy to add them to your active **Cart**.
+Gdy stoisz przy stoisku z merchem po koncercie:
+1. Otwórz zakładkę **Merch Store** (ikona koszulki) i przefiltruj po kategorii (`T-SHIRT`, `HAT` itd.) lub wyszukaj po nazwie wzoru.
+2. Stuknij przycisk ceny przy wybranym rozmiarze (np. `€20`), aby dodać go do pływającego koszyka **Cart** (lub przytrzymaj dowolny wiersz, aby szybko edytować stan magazynowy).
 
 ![POS Add to Cart](./assets/pos-add-to-cart.png)
 
-3. Open the **Cart** tab, select the payment method (**Cash**, **Tap to Pay**, or **Stripe QR Code**), and hit **Checkout**.
+3. Stuknij pływający przycisk **Cart** w prawym dolnym rogu, aby sprawdzić ilości, dodać napiwek (**Tip**) lub rabat (**Discount**), wybrać płatność **`Card`** (**Tap to Pay**), **`Cash`** (z jawnym przypisaniem gotówki w `Who received it?`) albo **`Pay by QR Code`** i zakończyć transakcję.
 
 ![POS Checkout](./assets/pos-checkout.png)
 
-BandMath atomically deducts the items from your inventory, sets aside any configured sales tax into your **VAT Bank**, and records the net profit across your band roster.
+BandMath atomowo odejmuje sprzedane sztuki z magazynu, odkłada skonfigurowany podatek do **`VAT RES.` (VAT Bank)** i otwiera szczegółowy paragon transakcji **Transaction Detail** (z opcją **`Resend Customer Receipt`** dostępną w dowolnym momencie).
 
 ![POS Log Sale](./assets/pos-log-sale.png)
 
-## 5. Settle the Show & Check Standings
+## 5. Rozlicz koncert i sprawdź Standings
 
-At the end of the night:
-* Head to the **Events** tab to settle door tickets, shared show expenses, and venue merch cuts in [The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md).
-* Open the **Standings** tab to see [Automated Debt Settlement](../Features/01_The_Ledger.md#automated-debt-settlement) in action—computing the exact minimum number of transfers required for every member to be 100% square.
+Na koniec wieczoru:
+* Przejdź do zakładki **Events** i otwórz swój koncert, aby rozliczyć bilety na bramce, wspólne koszty koncertu oraz prowizję klubu od merchu w [Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md).
+* Otwórz zakładkę **Standings**, aby uzgodnić fizyczną gotówkę (**`RECONCILE`** na karcie **Cashbox**) lub stuknij dowolny wiersz członka zespołu albo banku, aby użyć **`Settle Up`** i **`Make a payment`** — wszystko napędza [Automatyczne rozliczanie długów](../Features/01_The_Ledger.md#automatyczne-rozliczanie-długów-standings--settle-up), dzięki czemu każdy wyrówna rachunki w minimalnej liczbie przelewów.
 
 ![Standings Summary](./assets/standings-summary.png)

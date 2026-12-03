@@ -1,18 +1,45 @@
-# The Cash Box
+# Die Cash Box (`Cashbox`)
 
-When you set up a band in BandMath, you are automatically provisioned a special account known as the **Cash Box**. 
+Wenn du eine Band in BandMath einrichtest, wird automatisch ein dauerhaftes Systemkonto namens **Cash Box (`Cashbox`)** angelegt.
 
-While the [Band Bank](./04_The_Band_Bank.md) represents the overarching pool of money owned by the business entity, the **Cash Box** serves a very specific, physical purpose: it represents the actual, physical cash sitting at your merch table.
+Während die **[Band Bank](./04_The_Band_Bank.md)** digitales Guthaben auf eurem gemeinsamen Geschäftskonto abbildet, steht die **Cash Box** für die **tatsächlichen physischen Geldscheine und Münzen** in eurer Merch-Kasse oder Tour-Geldtasche – prominent angezeigt unter **`BAND TREASURY` → `CASHBOX`** auf **Standings**.
 
-## Why Do We Need a Cash Box?
+:::danger Erstelle niemals ein Shadow Profile für deine Cash Box
+Deine integrierte **`Cashbox`** ist ein Systemkonto, das automatisch von Ausgaben- und Gewinnaufteilungen zwischen Mitgliedern ausgeschlossen ist. Erstelle **niemals** ein [Shadow Profile](./02_Shadow_Profiles.md) namens *„Merch Cashbox“* – BandMath behandelt Shadow Profiles wie menschliche Bandmitglieder und würde deiner Metallkasse sonst `1/N` jeder Tankrechnung belasten und ihr einen Anteil am Merch-Gewinn gutschreiben!
+:::
 
-When you sell merchandise for cash, that money physically exists at the merch table. Until someone takes that cash home or deposits it into a real bank account, it is considered "unclaimed."
+---
 
-If you log a cash sale directly to a band member, it assumes that member put the money straight into their pocket. However, in reality, the cash usually goes into a lockbox or a zipper pouch at the table for the duration of the show.
+## Warum brauchen wir eine Cash Box?
 
-## How to Use the Cash Box
+Wenn du Merch oder Abendkassen-Tickets gegen Bargeld verkaufst, liegt dieses Geld physisch in eurer Kasse, bis es eingezahlt oder aufgeteilt wird:
+* Wenn du einen Barverkauf direkt einem Mitglied zuweist, geht BandMath davon aus, dass diese Person das Bargeld privat eingesteckt hat.
+* Wenn du unter **`SELECT PAYEE` / `Received by`** hingegen **`Cashbox`** wählst, bleibt dein Kassenbestand sauber von den Taschen einzelner Mitglieder getrennt, bis du die Scheine einzahlst oder übergibst.
 
-1. **Accepting Cash:** When logging a cash sale in the Point-of-Sale (POS) system, select the **Cash Box** as the recipient. This tells BandMath that the money is sitting in the lockbox.
-2. **End of Night Distribution:** At the end of the night, you should never leave cash in the box unattended. When a band member takes the cash home for safekeeping (or to deposit it into a real bank account the next day), you simply log a **Cash Transfer** from the Cash Box to that band member.
+---
 
-By using the Cash Box as a temporary holding area, your digital ledger will always perfectly reflect the physical reality of where your cash is located at any given moment.
+## So nutzt du die Cash Box
+
+### 1. Start-Wechselgeld einlegen (`The Merch Float`)
+Wenn ein Bandmitglied (**Alice**) vor Einlass `€100.00` in Wechselgeld-Scheinen in die Tasche legt, öffne **Add Transaction (`+`) → `TRANSFER`** und buche **`Alice` → `Cashbox`** über `€100.00`. Alice erhält sofort `+€100.00` Guthaben unter **Standings**, und `Cashbox` zeigt `€100.00`.
+
+### 2. Barverkäufe annehmen & Ausgaben direkt aus der Kasse zahlen
+* **Barverkäufe:** Wähle im **Merch Store** oder Door POS **`Cash`** → **`Cashbox`**.
+* **Barausgaben:** Wenn du Bargeld aus der Tasche nimmst, um Stagehands, Tontechniker oder Maut zu bezahlen, öffne **Add Transaction (`+`) → `EXPENSE`** und wähle **`Paid by: Cashbox`**.
+
+:::note Physikalisches Gesetz: Die Cash Box kann nicht ins Minus gehen (`>= 0`-Untergrenze)
+Da in einer physischen Geldkassette keine negativen Geldscheine liegen können, verhindert BandMath jede **Expense** oder jeden **Transfer** (`Paid by: Cashbox`), die den aktuellen `Cashbox`-Bestand übersteigen würden. Buche immer zuerst deinen **Merch Float** (`Transfer → Cashbox`) oder deine Barverkäufe ein – oder wähle das Bandmitglied aus, das aus eigener Tasche vorgestreckt hat!
+:::
+
+### 3. Kassensturz & Einzahlung per 1-Tap (`Standings` → `RECONCILE`)
+Am Ende des Abends (oder nach dem Umtauschen von Fremdwährung auf einer Auslandstour) tippe direkt auf der **Cashbox**-Karte unter **Standings** auf **`RECONCILE`**, um **`COUNT & RECONCILE PHYSICAL TILL`** zu öffnen:
+
+![Count & Reconcile Physical Till Sheet](./assets/reconcile-cashbox.png)
+
+1. **`COUNTED CASH VALUE` eingeben:** Tippe den exakt gezählten Bargeldbetrag in der Kasse (oder deinen umgerechneten Betrag in Heimatwährung) ein. BandMath berechnet die **Variance** (Abweichung) live (`Balanced`, Überschuss oder Fehlbetrag).
+2. **Einzahlen / Entnehmen (`DEPOSIT ALL`):** Tippe auf **`DEPOSIT ALL`** (oder gib eine Teil-Einzahlung ein, damit dein Start-Wechselgeld unter **`Ending Cashbox Balance (Retained Float)`** in der Kasse bleibt) und wähle aus, wer das Geld übernimmt (**Band Bank** oder ein bestimmtes Mitglied).
+3. **Optionale Notiz hinzufügen & speichern:** BandMath bucht mit einem Tipp atomar sowohl die Umbuchung hinaus als auch eine eventuelle `"FX & Till Reconciliation"`-Differenzbuchung anteilig auf alle Merch-Cut-Mitglieder!
+
+:::tip Mit fremder Währung auf Auslandstour?
+Deine integrierte **`Cashbox`** funktioniert gleichzeitig als Fremdwährungs-Umschlag – du kannst Artikel in Heimatwährung abkassieren, während du am Tisch `£ GBP`, `CHF` oder `PLN`-Banknoten entgegennimmst. Lies **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)** für alle 3 Abschlusswege am Ende der Tour!
+:::

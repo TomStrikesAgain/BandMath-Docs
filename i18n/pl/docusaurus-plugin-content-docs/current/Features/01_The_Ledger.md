@@ -1,57 +1,62 @@
-# The Ledger
+# Księga Główna (The Ledger)
 
-The Ledger is the core of BandMath. It is a double-entry accounting system tailored specifically for the complexities of touring bands.
+**The Ledger** to serce BandMath. Jest to system księgowości podwójnego zapisu zaprojektowany specjalnie pod realia koncertujących zespołów.
 
-## Transactions
+## Transaction Feed i rejestrowanie transakcji
 
-Adding, modifying, and deleting transactions is simple. BandMath supports recording:
+Cała aktywność finansowa znajduje się w zakładce **Transaction Feed** (druga zakładka na dolnym pasku zespołu). Możesz przeszukiwać transakcje po nazwie lub filtrować po **`ALL`**, **`INFLOW`**, **`EXPENSE`**, **`MERCH`** albo **`TRANSFER`**, a także włączyć przełącznik **`Group Daily Sales`**, aby zwinąć pojedyncze zamówienia przy stoisku z merchem w przejrzyste dzienne sumy.
 
-### Income
-Anything from nightly venue payouts, to tips, to merch sales.
+![Transaction Feed](./assets/transaction-feed.png)
+
+Stuknij środkową zakładkę **`+` (`Add Transaction`)** na dolnym pasku nawigacji, aby przełączać się między **`EXPENSE`**, **`INCOME`** i **`TRANSFER`**:
+
+### Przychody (`INCOME`)
+Wszystko od nocnych wypłat z klubu, przez udział z baru, po gwarancje koncertowe — przypisane dokładnie do **Band Bank**, **Cashbox** lub konkretnego członka zespołu.
 
 ![Add Income](./assets/add-modify-and-delete-transactions_02.png)
 
-### Expenses
-Gas for the van, hotels, gear repairs, or just a round of beers at the bar.
+### Wydatki (`EXPENSE`)
+Paliwo do busa, hotele, realizator dźwięku, naprawy sprzętu czy posiłki w trasie — z opcjonalnym załącznikiem zdjęcia paragonu (**`+ Add Receipt`**) oraz natychmiastowym podglądem podziału na osoby (`WHO OWES?`).
 
 ![Add Expense](./assets/add-modify-and-delete-transactions_01.png)
 
-### Transfers
-Moving money between the Band Bank, VAT Bank, or individual members.
+### Transfery (`TRANSFER`)
+Przesuwanie pieniędzy między **Band Bank**, **Cashbox**, **VAT Bank (`VAT RES.`)** lub poszczególnymi członkami zespołu (np. wrzucenie drobnych na wydawanie reszty jako Merch Float albo przekazanie gotówki po koncercie).
 
 ![Add Transfer](./assets/add-modify-and-delete-transactions_03.png)
 
-### Modifying & Deleting
-You have full editing capabilities to ensure the ledger is always perfectly accurate.
+### Edycja i usuwanie (`Modify / Delete`)
+Każdy standardowy wpis w księdze posiada pełną kontrolę podglądu i edycji w **`Modify / Delete`** (`SAVE CHANGES` lub `DELETE`), dzięki czemu Wasze księgi zawsze odzwierciedlają rzeczywistość.
 
 ![Modify Transaction](./assets/shared-expenses-credits_01.png)
 
-## Shared Expenses & Credits
+## Wspólne wydatki i uznania
 
-Touring is a team effort. Anyone in the band can pay for an expense and automatically debit any combination of the other members. 
+Trasa to gra zespołowa. Każda osoba w zespole może opłacić wydatek i rozdzielić go między dowolną kombinację aktywnych członków (`Split by`). Podobnie każdy może odebrać gotówkową wypłatę od klubu i uznać udział całego zespołu, podczas gdy BandMath precyzyjnie zapisuje, kto fizycznie trzyma pieniądze w **Transaction Detail**.
 
-Similarly, anyone can take a payout (like the cash from the venue) and automatically credit the other members for their cut.
+![Transaction Detail](./assets/shared-expenses-credits_02.png)
 
-![Shared Expenses](./assets/shared-expenses-credits_02.png)
+## Automatyczne rozliczanie długów (`Standings` → `Settle Up`)
 
-## Automated Debt Settlement
+To właśnie tutaj tkwi magia BandMath. Zamiast tworzyć splątaną sieć „kto komu ile wisi” (np. perkusista wisi wokaliście za paliwo, a wokalista gitarzyście za zaliczki za hotel), BandMath analizuje salda netto każdego użytkownika na wszystkich kontach w zakładce **Standings**.
 
-This is the magic of BandMath. Instead of creating a complex web of "who owes who" (e.g., the drummer owes the singer for gas, but the singer owes the guitarist for dinner), the algorithm analyzes the net balances of everyone in the band.
+Stuknij dowolny wiersz członka lub swój baner salda, aby otworzyć **`Settle Up`**:
+* **Zoptymalizowana wypłata rozliczeniowa:** Pokazuje dokładnie jeden minimalny przelew potrzebny do wyrównania rachunków (np. `Kika OWES Band Bank €25`) wraz ze wszystkimi **Bezpośrednimi saldami (Direct Balances)** (`Band Bank`, `Cashbox`, `VAT Bank` i poszczególni członkowie zespołu) oraz rozwijanymi saldami grupowymi.
 
-It outputs the absolute simplest way to settle all debts with the fewest number of cash transfers.
+![Settle Up Overview](./assets/automated-debt-settlement_01.png)
 
-![Automated Debt Settlement](./assets/automated-debt-settlement_01.png)
+* **Zapisz płatność (`Make a payment`):** Stuknij **`RECORD PAYMENT`**, aby jednym kliknięciem zapisać datę, **`Payment From`**, **`Pay to`**, **`Amount`** oraz **`Payment Method`** (**`Cash`**, **`Card`** lub **`Bank Transfer`**).
 
-## Advanced Profit Splitting (The Penny Catcher)
+![Make a Payment](./assets/make-payment.png)
 
-When an expense or income is split among multiple members, the division rarely works out to clean integers ($10.00 split 3 ways is $3.33333...). 
+## Zaawansowany podział zysków (Algorytm Penny Catcher)
 
-Our proprietary Penny Catcher algorithm ensures that fractions of a cent are never lost or infinitely rounded, guaranteeing that the ledger balances perfectly to the penny.
+Gdy wydatek lub przychód dzieli się między kilka osób, wynik rzadko wypada w równych liczbach całkowitych (`€10.00` podzielone na 3 daje `€3.33333...`). Nasz autorski **[Algorytm Penny Catcher](./06_The_Penny_Catcher.md)** pilnuje, aby ułamki grosza/centa nigdy nie ginęły przy zaokrągleniach, gwarantując stuprocentową zgodność księgi co do centa.
 
-## Event Settlement & VAT Integration
+## Rozliczanie koncertów i integracja z VAT
 
-Need to settle a multi-band show, calculate a venue merch cut, or split door tickets and shared show expenses? BandMath's [Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) handles the entire nightly settlement and commits your band's exact payout or expense share directly into the Ledger—letting you specify whether it was paid via **Cash** or **Bank Transfer** and whether it landed in the **Cash Box**, **Band Bank**, or a specific band member's pocket.
+Potrzebujesz rozliczyć wielozespołowy koncert, policzyć prowizję klubu od merchu albo podzielić wpływy z biletów na bramce i wspólne koszty koncertu? Moduł [Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) obsługuje całe nocne rozliczenie w zakładce **`DEAL SHEET`** i zapisuje dokładną wypłatę lub udział w kosztach Twojego zespołu bezpośrednio w **The Ledger** — pozwalając wskazać **`Cash`**, **`Bank Transfer`** albo rozbicie płatności między **Cashbox**, **Band Bank** lub wybranego członka zespołu.
 
-When you sell merch or log taxable income, the tax portion of the sale is automatically transferred to the **[VAT Bank](../Team_Management/06_The_VAT_Bank.md)**. This ensures you don't accidentally spend money that you owe to the government.
+Gdy sprzedajesz merch lub bilety, skonfigurowana część podatkowa trafia automatycznie na konto **[VAT Bank](../Team_Management/06_The_VAT_Bank.md)** (`VAT RES.`), więc nigdy przypadkowo nie wydasz pieniędzy należnych fiskusowi.
 
 ![Event Settlement & Ledger Sync](./assets/shared-expenses-credits_03.png)

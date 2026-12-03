@@ -1,29 +1,25 @@
-# Accepting Cash
+# Bargeld annehmen
 
-BandMath's cash management system is built around the concept of **Cash Custody**. Because BandMath tracks every penny your band, venue, or tour package earns, it needs to know exactly who is holding the physical cash at the end of the night so the ledger stays perfectly balanced.
+Das Bargeldsystem von BandMath basiert auf eindeutiger **Kassenverwahrung (Cash Custody)**. Da BandMath jeden Cent verfolgt, den deine Band, Promoter-Agentur, dein Venue oder deine Tour einnimmt, dokumentiert die App am Ende des Abends genau, wer die physischen Geldscheine in Händen hält, damit alle Kontostände jederzeit stimmen.
 
-## How to Accept a Cash Payment
+## So nimmst du eine Barzahlung an
 
-When a fan wants to pay with physical cash at the merch table or box office:
+Wenn ein Fan am Merch-Stand oder an der Abendkasse bar bezahlt:
+1. Stelle die Bestellung im **Merch Store** zusammen (oder tippe im Door Ticket POS auf **Add Ticket**) und öffne **`SHOPPING CART`**.
+2. Wähle unter **`Payment Method`** die Option **`Cash`**.
+3. **Verwahrung zuweisen (`SELECT PAYEE` / `Who received it?`):** Wähle **`Cashbox`** (die gemeinsame Merch-/Abendkasse) oder das konkrete Bandmitglied, das die Scheine physisch entgegennimmt.
+4. Lege das Geld in die Kasse oder stecke es ein und schließe die Bestellung ab.
 
-1. **Build the Cart:** Add merchandise items in the **Merch Stand** (or tap **`[ QUICK SELL DOOR TICKETS ]`** to add door admission tickets to your cart).
-2. **Select Cash:** Choose **Cash** as the payment method.
-3. **Assign Custody:** You will see a dropdown asking **"Who received it?"** Select your own name, the **Cashbox**, or the name of the band member physically taking the money.
-4. **Pocket the Cash:** Take the physical cash from the fan and place it in your cash box, lockbox, or pocket.
-5. **Complete the Sale:** Tap to finalize the order.
+![Payee & Cash Custody Selector](./assets/cash-custody-selector.png)
 
-## How the Ledger Handles Cash
+## Wie das Ledger Barverwahrung verbucht
 
-When you select your own name as the person who received the cash, you are taking "custody" of that money. 
+Wenn du Bargeld einem Bandmitglied (z. B. `James`) zuweist, vermerkt BandMath, dass James Band-Bargeld verwahrt – oder erhöht bei Auswahl von **`Cashbox`** den physischen Kassenbestand unter **Standings**:
+* Verbucht den Verkaufserlös und leitet konfigurierte Steueranteile automatisch an **`VAT RES.` (VAT Bank)** weiter.
+* Zieht verkaufte Merch-Größen vom **Merch Warehouse**-Bestand ab (oder zählt verkaufte Abendkassen-Tickets).
+* Berechnet die Gewinnanteile automatisch über alle aktiven Merch-Cut-Mitglieder.
+* Belastet die Verwahrungsstelle (**`Cashbox`** oder das jeweilige Mitglied), was sich später nahtlos über **`RECONCILE`** (`COUNT & RECONCILE PHYSICAL TILL`) oder **Settle Up** ausgleichen lässt.
 
-Behind the scenes, BandMath automatically does the heavy lifting:
-* It logs the total revenue for the band (and routes any applicable tax set-aside into the [VAT Bank](../Team_Management/06_The_VAT_Bank.md)).
-* It deducts the items from your inventory (or increments the Door Ticket count on the event).
-* It instantly calculates the profit splits for the rest of the group.
-* It debits your personal account in the ledger, because you are now holding the band's money. 
-
-At the end of the tour, you don't have to worry about counting up huge stacks of cash and dividing it manually. The **Standings** page will simply show that you owe the band money, which is perfectly offset by the cash already sitting in your pocket!
-
-:::tip Multi-Custodian Door Cash & The Cashbox
-When a **Venue**, **Tour Manager**, or **Band** rings up cash Door Tickets via `[ QUICK SELL DOOR TICKETS ]`, BandMath tracks those cash receipts under `Door Tickets by Custodian` in [The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) and automatically nets that already-collected cash against your final settlement envelope. For foreign cash tours, see our [Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md#the-merch-float--foreign-cash-walkthrough) guide.
+:::tip Tür-Bargeld mehrerer Kassierer & Box Office Tills
+Wenn ein **Promoter**, **Venue**, **Tour Manager**, ein **gekoppeltes Hardware-Terminal** oder eine **Band** Abendkassen-Tickets bar verkauft, verfolgt BandMath diese Barbeträge pro Verwahrer in **[Shift Reports & Cash Drops](../Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md)** und verrechnet bereits eingenommenes Bargeld automatisch mit der Endabrechnung in **[The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)**. Für Touren mit Fremdwährungen siehe **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
 :::

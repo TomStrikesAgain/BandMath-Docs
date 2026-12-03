@@ -1,29 +1,25 @@
-# Accepting Cash
+# Przyjmowanie gotówki
 
-BandMath's cash management system is built around the concept of **Cash Custody**. Because BandMath tracks every penny your band, venue, or tour package earns, it needs to know exactly who is holding the physical cash at the end of the night so the ledger stays perfectly balanced.
+System zarządzania gotówką w BandMath opiera się na zasadzie **Opieki nad gotówką (Cash Custody)**. Ponieważ BandMath śledzi każdy grosz zarobiony przez Twój zespół, agencję promotorską, klub lub trasę, rejestruje dokładnie, kto fizycznie trzyma banknoty na koniec nocy, aby salda zawsze się zgadzały.
 
-## How to Accept a Cash Payment
+## Jak przyjąć płatność gotówką
 
-When a fan wants to pay with physical cash at the merch table or box office:
+Gdy fan płaci fizyczną gotówką przy stoisku z merchem lub w kasie biletowej:
+1. Zbuduj zamówienie w **Merch Store** (lub stuknij **Add Ticket** w Door Ticket POS) i otwórz **`SHOPPING CART`**.
+2. Wybierz **`Cash`** w sekcji **`Payment Method`**.
+3. **Przypisz opiekuna gotówki (`SELECT PAYEE` / `Who received it?`):** Wskaż **`Cashbox`** (wspólną kasetkę na merch/bramkę) albo konkretnego członka zespołu, który fizycznie przyjął banknoty.
+4. Włóż gotówkę do kasetki lub kieszeni i zatwierdź zamówienie.
 
-1. **Build the Cart:** Add merchandise items in the **Merch Stand** (or tap **`[ QUICK SELL DOOR TICKETS ]`** to add door admission tickets to your cart).
-2. **Select Cash:** Choose **Cash** as the payment method.
-3. **Assign Custody:** You will see a dropdown asking **"Who received it?"** Select your own name, the **Cashbox**, or the name of the band member physically taking the money.
-4. **Pocket the Cash:** Take the physical cash from the fan and place it in your cash box, lockbox, or pocket.
-5. **Complete the Sale:** Tap to finalize the order.
+![Payee & Cash Custody Selector](./assets/cash-custody-selector.png)
 
-## How the Ledger Handles Cash
+## Jak księga rozlicza opiekę nad gotówką
 
-When you select your own name as the person who received the cash, you are taking "custody" of that money. 
+Gdy przypiszesz gotówkę do członka zespołu (np. `James`), BandMath zapisuje, że James trzyma gotówkę zespołu — a jeśli wybierzesz **`Cashbox`**, dodaje kwotę do stanu fizycznej kasy widocznego w **Standings**:
+* Rejestruje przychód ze sprzedaży i kieruje skonfigurowany podatek do **`VAT RES.` (VAT Bank)**.
+* Odejmuje sprzedane rozmiary merchu ze stanu **Merch Warehouse** (lub zapisuje liczbę biletów bramkowych).
+* Automatycznie wylicza podział zysku między aktywnych członków z prawem do udziału w merchu (`Merch cut`).
+* Obciąża opiekuna (`Cashbox` lub członka trzymającego gotówkę), co później bezproblemowo rozliczysz przez **`RECONCILE`** (`COUNT & RECONCILE PHYSICAL TILL`) lub **Settle Up**.
 
-Behind the scenes, BandMath automatically does the heavy lifting:
-* It logs the total revenue for the band (and routes any applicable tax set-aside into the [VAT Bank](../Team_Management/06_The_VAT_Bank.md)).
-* It deducts the items from your inventory (or increments the Door Ticket count on the event).
-* It instantly calculates the profit splits for the rest of the group.
-* It debits your personal account in the ledger, because you are now holding the band's money. 
-
-At the end of the tour, you don't have to worry about counting up huge stacks of cash and dividing it manually. The **Standings** page will simply show that you owe the band money, which is perfectly offset by the cash already sitting in your pocket!
-
-:::tip Multi-Custodian Door Cash & The Cashbox
-When a **Venue**, **Tour Manager**, or **Band** rings up cash Door Tickets via `[ QUICK SELL DOOR TICKETS ]`, BandMath tracks those cash receipts under `Door Tickets by Custodian` in [The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) and automatically nets that already-collected cash against your final settlement envelope. For foreign cash tours, see our [Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md#the-merch-float--foreign-cash-walkthrough) guide.
+:::tip Gotówka na bramce u wielu opiekunów i kasy biletowe
+Gdy **Promoter**, **Venue**, **Tour Manager**, **Sparowany Terminal Sprzętowy** lub **Band** sprzedaje bilety bramkowe za gotówkę, BandMath śledzi sumy gotówkowe według opiekunów w **[Raportach zmianowych i zrzutach gotówki (Shift Reports & Cash Drops)](../Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md)** i automatycznie kompensuje już zebraną gotówkę z końcowymi wypłatami za koncert w **[Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)**. W przypadku tras w obcych walutach zobacz **[Trasy wielowalutowe](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
 :::

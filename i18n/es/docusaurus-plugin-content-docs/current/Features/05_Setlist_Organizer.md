@@ -1,37 +1,37 @@
 ---
 sidebar_position: 5
-sidebar_label: Setlist Organizer
+sidebar_label: Organizador de Setlists
 ---
-# The Setlist Organizer
+# El Organizador de Setlists (`Setlist Organizer`)
 
-Great tours run on tight sets. Built directly into your band workspace alongside your shows and calendar, BandMath's **Setlist Organizer** lets your band build a reusable song catalog, craft show-specific setlists, and time your performance down to the minute.
+Las grandes giras funcionan con repertorios precisos. Integrado directamente en tu **Menú Lateral (`≡`) → `Setlist Organizer`** (y enlazado directo desde **Event Details → `Setlist Organizer`**), BandMath ayuda a tu banda a gestionar múltiples repertorios, pausas cronometradas y verificar la duración real antes de abrir puertas.
 
----
-
-## 1. Building Your Master Song Catalog
-
-Instead of typing out song titles from scratch before every gig, you maintain a central **Song Catalog** for your band:
-* **Song Details:** Store each song's title, duration (`mm:ss`), musical key, tempo (BPM), tuning notes, and transition cues (e.g., *Segues directly into Track 4* or *Capo 2*).
-* **Shared Across the Band:** Every member of your band has live access to the updated catalog on their own phone.
+![Organizador de Setlists](./assets/setlist-organizer.png)
 
 ---
 
-## 2. Crafting & Reordering Show Setlists
+## 1. Organizar Múltiples Sets (`Set 1`, `Set 2`, `+`)
 
-Whether you are playing a 30-minute festival opener slot or a 90-minute headlining set, you can build custom setlists and link them directly to upcoming shows on your [Band Calendar](./08_Band_Calendar_and_Events.md):
-
-1. **Add Songs from Your Catalog:** Tap songs from your master catalog to drop them into the setlist, or add one-off covers, medleys, and stage banter/tuning breaks.
-2. **Drag-and-Drop Reordering:** Audition different set flows by dragging songs up or down the list.
-3. **Encore & Set Dividers:** Group songs into main set and encore blocks so the pacing is crystal clear on stage.
+Tanto si tocas un set compacto de 35 minutos como telonero en festival como dos pases completos más bis en una residencia de sala:
+* Cambia entre **`Set 1`**, **`Set 2`** o pulsa **`+`** para crear pestañas de setlist adicionales para distintas duraciones de sala o tramos de gira.
+* Cada compañero de banda con acceso a la app ve el mismo orden sincronizado del setlist directamente en su móvil.
 
 ---
 
-## 3. Automatic Runtime vs. Stage Slot Timing
+## 2. Añadir Canciones, Pausas de Escenario y Reordenar
 
-Curfew penalties at venues are real. As you add, remove, or reorder songs in a setlist, BandMath automatically calculates your **Total Set Duration**:
-* **Live Runtime Tally:** See your cumulative music runtime updated instantaneously as you tweak the order.
-* **Stage Slot Comparison:** When your band is assigned a **Run-of-Show Stage Time** (`set_start_time` and `set_duration_minutes`, such as a `45-minute` support slot) on an Event, you can immediately see whether your setlist leaves enough breathing room for tuning and stage transitions before your changeover.
+Arma y ajusta el ritmo de tu directo hasta la misma prueba de sonido:
+1. **Añadir Canciones y Pausas (`+ ADD SONG`):** Añade temas con duración exacta `mm:ss`, o inserta pausas cronometradas explícitas (p. ej., **`BREAK` `01:00`** para afinación, charla con el público o cambios de guitarra).
+2. **Activar o Desactivar Canciones con Casillas:** Marca o desmarca canciones para el concierto de esta noche (`6 of 6 songs checked`), o pulsa **`[ CLEAR ]`** para desmarcar temas limpiamente sin borrarlos de tu setlist.
+3. **Reordenar Arrastrando (`=`):** Sujeta el tirador a la derecha de cualquier tarjeta de canción para reordenar apertura, transiciones y cierre sobre la marcha.
 
-:::tip Stage Times Never Restrict Your Merch Table
-Setting a `45-minute` stage slot (`8:00 PM – 8:45 PM`) on a show helps everyone stay on schedule for the Run of Show and Setlist Organizer, while your band's **Event Merch Window** remains open across the full show day (`3:00 PM – 4:00 AM`) so every shirt sold before doors or after the headliner counts toward your show summary.
+---
+
+## 3. Conteo de Duración en Vivo (`ACTIVE SET LENGTH`)
+
+Las penalizaciones por pasarse de hora (*curfew*) en las salas son muy reales. Conforme marcas, desmarcas o añades canciones, BandMath calcula **`ACTIVE SET LENGTH`** de forma dinámica al segundo exacto (p. ej., **`22m 58s`**):
+* **Comprobación de Franja en Tiempo Real:** Compara **`ACTIVE SET LENGTH`** frente a tu duración asignada en el orden de actuación (`45 min`, `30 min`, etc.) visible en **Event Details → `BILL & INFO`** para no pasarte nunca del horario de cierre.
+
+:::tip Los Horarios de Escenario Nunca Limitan tu Puesto de Merch
+Fijar un turno de escenario de `45 min` en un concierto mantiene alineados tu orden de actuación y tu setlist, mientras que la **Ventana de Merch del Evento (`Event Merch Window`)** de tu banda (por defecto `3:00 PM – 4:00 AM`, o cualquier franja personalizada que fije el organizador) cubre todo el día del concierto antes y después de tu actuación.
 :::

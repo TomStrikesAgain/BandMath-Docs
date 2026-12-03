@@ -3,36 +3,35 @@ sidebar_position: 3
 ---
 # Inviting the Band
 
-BandMath is built for collaboration. To get the most out of the platform, you should invite your bandmates and tour managers to join your band's workspace.
+BandMath is built for collaboration. Invite your bandmates so everyone can view live balances, snap receipts on tour, and verify payouts—or create **Shadow Profiles** for members who prefer not to download the app.
 
-:::tip
-
-If you are working with hired, hourly merch sellers, we recommend setting up generic profiles rather than inviting them directly. See [Working with Hired Merch Sellers](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
-
+:::tip Working with Hourly or Temporary Merch Sellers?
+If you hire local hourly workers at the merch table, avoid cluttering your main band splits by setting up dedicated Merch Station accounts. See [Working with Hired Merch Sellers](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
 :::
+
 ## How to Invite Members
 
-As an Admin, you can invite new members to your band by generating an **Invite Code**.
+As an Admin, you can invite new bandmates from the **`Current Roster`** table in **Band Settings**:
 
-1. Navigate to the **Band Settings** page.
-2. Select **Manage Members**.
-3. Click **Add Member** and enter their name and role.
-4. An invite code will be automatically generated. Once the new member appears in the roster, **press and hold on their card** and the invite code will be copied to your clipboard to easily share with them.
+1. Open the top-right **Menu Drawer (`≡`)** and tap **Settings** (making sure the top toggle is on **`BAND SETTINGS`**).
+2. Scroll to **`Current Roster`**.
+3. Type the bandmate's name into **`ADD MEMBER`** and tap **`+ ADD`**.
+4. BandMath creates their roster slot with an automatic **6-character join code**.
+5. Right in **`Current Roster`**, **tap and hold on any member's name** to copy their personal join code to your clipboard *(or double-tap any name to rename them; use the checkboxes to toggle **`Active`**, **`Merch cut`**, and **`Admin`** permissions)*.
 
-![Team Roster Invite](./assets/team-roster-invite.png)
+![Band Settings & Current Roster](./assets/team-roster-invite.png)
 
-## The Invite Code Process
+## Claiming an Invite Code
 
-When your bandmate downloads the BandMath app, they will create their own user account. On the welcome screen, they will select **Join Existing Band** and enter the 6-character invite code you provided. 
-
-This securely links their user account to your band's workspace and grants them access to view the ledger and log transactions.
+When your bandmate installs BandMath and creates their personal account with their email or Google login:
+1. They select **Join Existing Band** (or enter their invite code during onboarding).
+2. They enter the 6-character join code you copied from **`Current Roster`**.
+3. BandMath binds their login directly to their member profile so they immediately see the band's **Transaction Feed**, **Standings**, **Merch Store**, and **Events**.
 
 ## Shadow Profiles (For Members Without the App)
 
-We know that not everyone in the band will want to download a finance app (we're looking at you, drummers!). 
+Not everyone in the band wants another app on their phone—and BandMath never slows you down when someone doesn't install it.
 
-BandMath solves this with **Shadow Profiles**. When you add a member to the roster, they are initially created as a Shadow Profile. This means they exist in the ledger so you can track their shares, debts, and payouts, even if they never download the app.
+Every newly added roster member starts as a **[Shadow Profile](../Team_Management/02_Shadow_Profiles.md)**. They behave identically in **The Ledger** so you can track their fuel payments, hotel splits, merch cuts, and show payouts from day one. If they ever decide to download the app later and enter their 6-character join code, their account claims that historical Shadow Profile seamlessly with zero lost transactions.
 
-If a member *does* eventually download the app and uses their invite code, their account is instantly bound to their Shadow Profile, and they gain access to all their historical transaction data.
-
-For more details on member permissions, see [Admins vs. Members](../Team_Management/01_Admins_vs_Members.md).
+For permissions and removing or leaving members, see [Admins vs. Members](../Team_Management/01_Admins_vs_Members.md).

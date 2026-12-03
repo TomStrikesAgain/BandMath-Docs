@@ -1,42 +1,45 @@
 ---
 sidebar_position: 8
-sidebar_label: Band Calendar & Events
+sidebar_label: Calendrier du Groupe & Concerts
 ---
-# Events Dashboard & Band Calendar
+# Tableau de Bord `Events` & Calendrier du Groupe
 
-Tour routing, rehearsal schedules, studio lockouts, and multi-band show settlements all live inside the **Events** tab. BandMath lets you toggle effortlessly between the chronological **Events List** and the interactive **Band Calendar View** so your entire band always knows where they need to be and when.
+Itinéraire de tournée, plannings de répétitions, options de dates (`holds`), jours off et clôtures multi-groupes : tout est centralisé dans l'onglet **`Events`** (icône `Calendar` sur la barre inférieure des espaces **Band**, **Promoter**, **Venue** et **Tour Manager**).
 
----
-
-## 1. Events List vs. Interactive Band Calendar
-
-At the top of the **Events** tab, you can switch between two synchronized views:
-* **Events List View:** A focused, chronological feed of upcoming and past events with quick access to ticket links, Bouncer QR scanning, setlists, and the **Closing Room**.
-* **Band Calendar View:** An interactive monthly and agenda calendar that visually color-codes your band's schedule so you can spot routing gaps, double-bookings, and member blackouts at a glance.
+![Band Events & Calendar Dashboard](./assets/events-calendar.png)
 
 ---
 
-## 2. Supported Calendar Event Types
+## 1. Grille de Calendrier Unifiée, Agenda & Fil de Concerts
 
-Tour life is more than just show nights. When adding an entry to the **Band Calendar**, you can categorize it by type so everyone in the band knows what the day entails:
-
-| Event Type | Best Used For |
-| :--- | :--- |
-| **Show / Concert** | Full live performances with ticketing, Run-of-Show stage times, setlists, and **Closing Room** settlement. |
-| **Rehearsal** | Practice space sessions, pre-tour production rehearsals, and soundchecks. |
-| **Studio Date** | Tracking, mixing, or mastering sessions with studio call times and notes. |
-| **Travel Day** | Long van drives, flights, ferry crossings, and hotel check-in details. |
-| **Promo / Press** | Radio sessions, podcast interviews, photo shoots, and content days. |
-| **Blackout / Unavailable** | Dates when one or more band members have personal commitments or work conflicts so nobody books a gig by mistake. |
+L'écran **`Events`** rassemble tout votre planning dans un hub unique fluide :
+* **Calendrier `Month` / `2 WEEKS` :** Basculez entre la vue mensuelle complète et une bande compacte **`2 WEEKS`**. Des indicateurs colorés sous chaque date signalent :
+  * **Espace Band :** **`LIVE SHOW`** (vert citron), **`REHEARSAL / ACTIVITY`** (cyan) et **`MEMBER UNAVAILABLE`** (rouge).
+  * **Espace `Promoter` / `Venue` / `Tour Manager` :** **`LIVE SHOW`** (vert citron), **`HOLD / PRIVATE EVENT`** (cyan) et **`OFF DAY / BLACKOUT`** ou **`DARK DAY`** (rouge).
+* **Agenda `TODAY` + `+ ADD` :** Appuyez sur n'importe quel jour de la grille pour voir ce qui est prévu à cette date et appuyez sur **`+ ADD`** pour créer directement un concert ou un élément de planning ce jour-là.
+* **Recherche, `UPCOMING EVENTS` & `PAST EVENTS` :** Recherchez des concerts passés ou à venir par nom, salle ou Show Code, et dépliez **`PAST EVENTS`** à tout moment pour consulter les clôtures et comptages de billets passés.
 
 ---
 
-## 3. Owned Shows + Joined Multi-Band Shows in One Calendar
+## 2. Éléments de Planning, Options (`Holds`) & Répétitions Récurrentes (`New Schedule Item`)
 
-On tour, your band won't always be the one creating the event in BandMath—often the **Venue**, **Tour Manager**, or **Headliner** creates the show and hands you a **6-Character Show Access Code**.
+La vie en tournée ne se résume pas aux concerts payants clôturés. Appuyer sur **`+ ADD`** permet de planifier des entrées de calendrier non billetterie ou pré-réservées avec des règles de récurrence personnalisées :
 
-Whenever your band taps **`[ JOIN SHOW ]`** and enters a Show Code, BandMath automatically merges that joined multi-band event directly into your **Events List** and **Band Calendar View** alongside the events your band created.
+![New Schedule Item Sheet](./assets/calendar-event-sheet.png)
+
+* **Types d'Entrées :** Suivez les répétitions, jours studio, options de salle **`DATE HOLD`** (pour Promoteurs/Salles/TM), ou jours **`OFF DAY`** / indisponibilités de membres afin que personne ne confirme une date en conflit.
+* **Heures & Mode Journée Entière :** Précisez **`START TIME`** et **`END TIME`** ou activez **`ALL DAY`**.
+* **Répétition du Planning (`Repeat Schedule`) :** Configurez des blocs récurrents automatiques sur **`ONCE`**, **`WEEKLY`**, **`2 WEEKS`** ou **`MONTHLY`** (idéal pour les répétitions fixes du mardi soir).
+* **Notes Salle / Avancée :** Conservez les dates d'expiration d'options, contacts de bookeurs, horaires de chargement ou notes d'itinéraire directement rattachés à la date du calendrier.
+
+---
+
+## 3. Concerts Créés + Concerts Multi-Groupes Rejoints dans un Seul Calendrier
+
+En tournée, ce n'est pas toujours votre groupe qui crée l'événement dans BandMath — bien souvent, la **Salle (`Venue`)**, le **Promoteur (`Promoter`)** ou le **`Tour Manager`** crée la date et vous transmet un **Code d'Accès Concert à 6 Caractères (`Show Access Code`)**.
+
+Dès que votre groupe rejoint un concert via son **Show Code**, BandMath ajoute automatiquement ce concert à votre calendrier **`Events`** et à votre liste **`UPCOMING EVENTS`**, aux côtés des événements que vous avez créés vous-même.
 
 :::tip
-Tap any **Show** on your Band Calendar to jump straight into its event details—where you can grab your band's [Promoter Attribution Link (`?ref=`)](../Events_and_Closing_Room/02_Online_Ticketing_and_Promoter_Links.md), check your Run-of-Show stage time, attach your [Setlist](./05_Setlist_Organizer.md), or open [The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md).
+Appuyez sur n'importe quel **`Live Show`** pour ouvrir directement **`Event Details` (`BILL & INFO`, `TICKETS`, `DEAL SHEET`)** — où vous pouvez partager votre [Lien d'Attribution Promoteur (`?ref=`) & Flyers QR](../Events_and_Closing_Room/02_Online_Ticketing_and_Promoter_Links.md), vérifier votre horaire de passage, ouvrir **[`Setlist Organizer`](./05_Setlist_Organizer.md)** ou clôturer dans **[The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)**.
 :::

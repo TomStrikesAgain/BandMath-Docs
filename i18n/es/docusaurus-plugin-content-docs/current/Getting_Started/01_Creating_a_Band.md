@@ -4,52 +4,60 @@ sidebar_label: Tipos de Cuenta y Crear una Banda
 ---
 # Elegir tu Tipo de Cuenta y Crear una Banda
 
-¡Bienvenido a BandMath! Ya sea que toques en una banda en gira, dirijas una sala de conciertos independiente o trabajes como Tour Manager, BandMath adapta tu espacio de trabajo a tu rol exacto en el show.
+¡Bienvenido a BandMath! Ya sea que toques en una banda independiente de gira, promociones conciertos en clubes locales, gestiones una sala de música independiente o dirijas giras multibanda, BandMath adapta tu espacio de trabajo exactamente a tu rol en el concierto.
 
-## 1. Inicio de Sesión Rápido sin Contraseña (Código OTP de 6 Dígitos)
+## 1. Iniciar Sesión (OTP por Correo sin Contraseña, Google, Contraseña y Emparejamiento de Terminal)
 
-Al abrir la app de BandMath o el portal web en **[account.itsbandmath.com](https://account.itsbandmath.com)**, puedes registrarte o iniciar sesión mediante:
-* **Código Único por Correo (OTP de 6 dígitos):** Introduce tu correo electrónico y escribe el código de verificación de 6 dígitos enviado a tu bandeja de entrada.
-* **Inicio de Sesión con Google o Apple:** Autenticación en un solo toque.
+Cuando abres la aplicación BandMath (o visitas **[account.itsbandmath.com](https://account.itsbandmath.com)** para facturación web), puedes iniciar sesión mediante:
+* **Verificación por Correo sin Contraseña (Passwordless Email Verification):** Introduce tu dirección de correo electrónico y pulsa **`Continue`** para autenticarte con un código de verificación / OTP por email—ideal durante una prueba de sonido o carga ruidosa.
+* **Iniciar sesión con Google (Sign in with Google):** Acceso OAuth en un toque vinculado a tu correo electrónico.
+* **Correo + Contraseña:** Inicio de sesión desplegable mediante **`Login with Password`**.
+* **`PAIR AS DOOR / BOUNCER TERMINAL`:** Emparejamiento instantáneo por código QR para teléfonos de taquilla y tablets de puerta sin tener que escribir credenciales personales.
 
-## 2. Elegir tu Tipo de Cuenta (`Band`, `Venue` o `Tour Manager`)
+![Inicio de Sesión / Registro](./assets/login-screen.png)
 
-Durante la configuración inicial, puedes elegir tu tipo de cuenta:
-* **Band (Banda — Por defecto):** Desbloquea el espacio completo de 5 pestañas (**Home**, **Shop**, **Events**, **Standings**, **Cart**), contabilidad compartida, **Merch Warehouse**, **Setlist Organizer** y **Band Calendar**.
-* **Venue (Sala):** Desbloquea una consola ágil de 3 pestañas (**Events**, **Bouncer**, **Cart**) diseñada para crear eventos, escanear entradas QR, vender entradas en puerta y liquidar conciertos multi-banda.
-* **Tour Manager:** Desbloquea la consola de 3 pestañas (**Events**, **Bouncer**, **Cart**) para coordinar el bote común del show y enviar recibos finales de liquidación.
+## 2. Espacios de Trabajo y Tipos de Cuenta (`Artist`, `Promoter`, `Venue`, `Tour Manager`)
 
-:::tip Cambia de Tipo de Cuenta en Cualquier Momento
-¿Cumples varios roles en tu escena musical? Abre **User Settings** (arriba a la derecha) en cualquier momento para cambiar tu tipo de cuenta activo entre **Band**, **Venue** y **Tour Manager**. Consulta nuestra [Guía Rápida para Salas y Tour Managers](./03_Venues_and_Tour_Managers.md).
+BandMath admite cuatro roles organizativos de espacio de trabajo, además de acceso limitado para personal de puerta y taquilla (**Door / Box Office Staff**):
+* **Band / Artist (Predeterminado):** Desbloquea el espacio completo de 5 pestañas para bandas (**Standings**, **Transaction Feed**, **Add Transaction**, **Merch Store**, **Events**), además del Menú Lateral (`≡`) con **Merch Warehouse**, **Setlist Organizer**, **Settings** y **Switch Workspace**.
+* **Promoter (Promotor):** Desbloquea un espacio de trabajo específico de 3 pestañas para taquilla y liquidaciones (**Ledger**, **Shows Calendar**, **Staff & Box Office Tills**) pensado para programar carteles, fijar cachés fijos, recaudar taquilla, gestionar terminales de puerta emparejados y emitir hojas de cierre nocturno.
+* **Venue (Sala):** Desbloquea el mismo centro ágil de 3 pestañas para operaciones de puerta y liquidación, adaptado al calendario propio de la sala, gastos de sala / comisiones de merch (`Hall Fees`) y cierres de caja.
+* **Tour Manager:** Desbloquea el espacio de 3 pestañas para liquidación y producción (*advancing*), gestionando el bote común del concierto (*Shared Show Pot*) en carteles multibanda y verificando los pagos.
+
+:::tip Cambia de Espacio de Trabajo en Cualquier Momento (`Switch Workspace`)
+¿Desempeñas varios papeles en tu escena musical local, como tocar el bajo en dos bandas y promocionar noches en salas los fines de semana? Abre el **Menú Lateral (`≡`)** arriba a la derecha y pulsa **`Switch Workspace`** para alternar al instante entre tus perfiles de **Artist**, **Promoter**, **Venue** y **Tour Manager** bajo una sola cuenta. Consulta la [Guía Rápida para Promotores, Salas y Tour Managers](./03_Venues_and_Tour_Managers.md) para flujos de organizaciones externas.
 :::
 
 ## 3. Configurar el Perfil de tu Banda
 
-Con el tipo de cuenta **Band**, podrás crear tu primer **Perfil de Banda** (o unirte a una banda existente con un código de invitación).
+Al crear un nuevo espacio de **Banda** (durante el registro o mediante **Create new band**), introduce el nombre de la banda, tu nombre visible como miembro y selecciona tu **Moneda Base (Base Currency)** (`EUR €`, `USD $`, `GBP £`, etc.).
 
-### Configurar tu Moneda Base
+![Panel de Creación de Banda](./assets/band-creation-dashboard.png)
 
-Durante la creación, selecciona la moneda base de tu banda (por ejemplo, `EUR`, `USD`, `GBP`, `PLN`).
-
-![Band Creation Dashboard](./assets/band-creation-dashboard.png)
-
-:::note
-BandMath realiza todos los cálculos internamente con centavos enteros, por lo que la moneda es un **símbolo de visualización**. Para giras internacionales, consulta nuestra guía de [Giras Multi-Moneda](../Advanced_Workflows/02_Multi_Currency_Touring.md).
+:::note La Moneda Local se Bloquea Permanentemente Tras la Primera Actividad (`BASE CURRENCY 🔒 LOCKED`)
+BandMath opera todos los libros contables `1:1` en céntimos enteros exactos en tu **Moneda Local (Home Currency)** elegida. Aunque una banda recién creada y vacía te permite revisar la moneda en Ajustes antes de empezar, **en cuanto se registra cualquier transacción, pedido de merch o evento, tu Moneda Base se bloquea permanentemente (`LOCKED`)** para proteger el historial contable, la base de coste de inventario y las liquidaciones de Stripe. Si sales de gira al extranjero, consulta **[Giras Multidivisa (Multi-Currency Touring)](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
 :::
 
-## 4. Las Cuentas del Sistema por Defecto
+## 4. Las Cuentas del Sistema Predeterminadas
 
-Al crear tu banda, BandMath configura automáticamente cuentas especiales para la contabilidad de partida doble:
-1. **[The Band Bank](../Team_Management/04_The_Band_Bank.md):** Representa la cuenta bancaria compartida del grupo.
-2. **[The Cash Box](../Team_Management/05_The_Cash_Box.md):** Registra el efectivo físico en tu caja de merch o sobre de liquidación.
-3. **[The VAT Bank](../Team_Management/06_The_VAT_Bank.md):** Reserva automáticamente el IVA o impuesto sobre las ventas recaudado para no gastar dinero que pertenece a Hacienda.
+Cada nuevo espacio de Banda aprovisiona automáticamente tres cuentas de sistema integradas en tu plantilla para hacer posible la contabilidad de partida doble:
+1. **[The Band Bank](../Team_Management/04_The_Band_Bank.md):** Representa el dinero común guardado en la cuenta bancaria compartida de la banda.
+2. **[The Cash Box (`Cashbox`)](../Team_Management/05_The_Cash_Box.md):** Registra los billetes físicos en tu caja de merch o bolsa de liquidación antes de ingresarlos o cuadrarlos.
+3. **[The VAT Bank (`VAT RES.`)](../Team_Management/06_The_VAT_Bank.md):** Aparta automáticamente el IVA o impuesto sobre ventas recaudado a los fans para que nunca gastes por error dinero de impuestos.
 
-## 5. Gestionar Múltiples Bandas
+Estas cuentas del sistema no se pueden eliminar y quedan excluidas automáticamente del reparto de gastos entre miembros.
 
-Puedes ser miembro de un número ilimitado de bandas y Administrador de hasta 5 bandas simultáneamente. Cambia entre tus bandas desde el menú desplegable en **User Settings**.
+## 5. Cambiar entre Bandas y Organizaciones (`Switch Workspace`)
 
-![Band Dropdown](./assets/band-dropdown.png)
+¡BandMath admite múltiples espacios de trabajo bajo un mismo inicio de sesión! Puedes pertenecer a cualquier combinación de bandas (como miembro activo o Administrador de hasta 5 bandas creadas) junto con espacios de `Promoter`, `Venue` y `Tour Manager`.
+
+Para cambiar de espacio de trabajo activo en cualquier momento:
+1. Abre el **Menú Lateral (`≡`)** en la esquina superior derecha.
+2. Pulsa **`Switch Workspace`**.
+3. Elige cualquier espacio listado (etiquetado claramente como **`ARTIST`**, **`PROMOTER`**, **`VENUE`** o **`TOUR MANAGER`**).
+
+![Selector Switch Workspace](./assets/band-dropdown.png)
 
 ## Próximos Pasos
 
-Una vez creado el perfil de tu banda, eres asignado automáticamente como **Admin**. El siguiente paso es [invitar a los miembros de tu banda](./02_Inviting_the_Band.md).
+Una vez creado tu espacio de banda, quedas asignado automáticamente como **Admin**. A continuación, arma tu plantilla [invitando a los miembros de tu banda](./02_Inviting_the_Band.md).

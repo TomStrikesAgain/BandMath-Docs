@@ -1,73 +1,55 @@
 ---
 sidebar_position: 4
-sidebar_label: The Closing Room & Settlement
+sidebar_label: The Closing Room & Abrechnung
 ---
-# The Multi-Band Closing Room & Nightly Settlement
+# Der Multi-Band Closing Room & die Abendabrechnung
 
-At the end of the night, the back-office settlement shouldn't require a messy spreadsheet, three calculators, and scribbled paper napkins. BandMath's **Closing Room ("The Closing Table")** brings the Venue, Promoter, Tour Manager, and every Band on the bill into a live, mathematically verified Deal Sheet and settlement engine that connects directly to each band's internal Ledger.
+Am Ende der Nacht sollte die Abrechnung einer Show weder eine kaputte Excel-Tabelle noch bekritzelte Zettel erfordern. BandMaths **Closing Room** (`Event Details` → **`DEAL SHEET`**) verbindet **Promoter**, **Venue**, **Tour Manager** und jede **Band** auf dem Billing in einem gemeinsamen, mathematisch geprüften Abrechnungs-Ledger.
 
-![Closing Room Deal Sheet](./assets/closing-room-deal-sheet.png)
+![Promoter Master Deal Sheet](./assets/closing-room-deal-sheet.png)
 
 ---
 
-## 1. Shared Show Pot vs. Band-Specific Deal Sheet Items
+## 1. Master Deal Sheet (Promoter / Haus) vs. Band-Privatsicht
 
-In a multi-band settlement, some costs and revenues belong to the **entire show**, while others belong to a **single band** or the **house**:
+Nicht jede Partei muss die vertragliche Gage einer anderen Band sehen:
+* **Organisator- / Master Deal Sheet (Promoter, Venue, Tour Manager):** Bietet ein **`SWITCH`**-Dropdown (`Deal sheet 5 of 6`), um zwischen der Gesamtübersicht für Promoter/Venue und dem individuellen Deal Sheet jeder Band zu wechseln, **`$ FLAT FEE`**-Garantien zu verwalten, aufgeschlüsselte Venue Merch Cuts zu prüfen, die **`Settlement Checklist (Nightly Closeout)`** abzuhaken, das **`Merch Window`** anzupassen, **`CASHBOX & NIGHTLY CLOSEOUT`**-Einträge (`+ INCOME`) zu buchen und Abschlussberichte zu versenden.
+* **Band-Privatsicht:** Zeigt **`PRIVATE DEAL VIEW • MANAGED BY ...`** mit euren transparenten Splits (`Web Ticket Sales`, `Door Sales`, `Venue Merch Cut`), **`TOTAL DEAL PAYOUT`**, Abrechnungsstatus (**`SETTLED`**) und aktivem **`Merch Window`**, während vertrauliche Gagen anderer Acts privat bleiben.
 
-### A. The Shared Show Pot (Dynamic Rebalancing)
-The **Closing Officer** (the Tour Manager, Promoter, Venue, or originating/merchant Band) can log shared event incomes and expenses—such as a sound engineer fee, door security, shared backline rental, or a hospitality buyout—and split them across the bill by:
-* **Equal Split (`1/N`):** Automatically divides the item equally across all bands on the bill (utilizing the [Penny Catcher](../Features/06_The_Penny_Catcher.md) so no cent is ever lost).
-* **Custom Percentage (`%`):** Splits according to agreed deal percentages (e.g., `60% Headliner / 25% Support / 15% Opener`).
-* **Fixed Amount (`€ / $`):** Assigns exact dollar/euro amounts per party.
+![Band Private Deal Sheet View](./assets/band-deal-sheet.png)
 
-:::tip Dynamic Mid-Show Rebalancing
-If another band joins the bill via `[ JOIN SHOW ]` after shared items have already been entered, BandMath dynamically rebalances all unsettled `1/N` shared items to `1/(N+1)`—while strictly preserving any band rows that have already been marked settled (`is_settled = true`)!
+---
+
+## 2. Garantien, Shared Show Pot & Venue Merch Cuts
+
+In **`DEAL SHEET`** kombinieren Veranstalter Ticket-Splits, Festgagen, gemeinsame Produktionskosten und Merch-Beteiligungen sauber an einem Ort:
+
+* **Festgarantien & Saalmiete (`$ FLAT FEE`):** Wähle Schnellvorlagen (`€100`, `€200`, `€300`, `€500` oder `Custom`) und lege fest, ob **Venue** oder **Promoter** zahlt.
+
+![Flat Guarantee Term Sheet](./assets/flat-deal-term.png)
+
+* **Shared Show Pot (`1/N`, `%`, Fixed):** Teile gemeinsame Produktionskosten (Tontechnik, Security, Catering) oder gemeinsame Einnahmen auf das Line-up auf – mit automatischer Cent-Rundung durch **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** und Live-Neuberechnung, falls eine Band erst mitten am Abend beitritt.
+* **Venue Merch Cuts (Hall Fees) & Aufschlüsselungen:** BandMath sammelt automatisch alle POS-Merch-Bestellungen im konfigurierten **Merch Window**, zieht zunächst die deklarierte **Merch Tax Rate** jeder Band sowie Stripe-Kartengebühren ab und berechnet vereinbarte Hallenprozente (`15%–25%`) ausschließlich auf den **Netto-Merch-Umsatz** – inklusive vollständiger Artikel-/COGS-/Gewinnprüfung unter **`MERCH BREAKDOWN`**.
+
+![Event Merch Breakdown Sheet](./assets/event-merch-breakdown.png)
+
+---
+
+## 3. Multi-Custodian-Verrechnung & Ledger-Buchung
+
+Da Tickets online von einem Veranstalter und an der Tür von mehreren Kassenführern verkauft werden können, berechnen Deal Sheets automatisch Netto-Auszahlungsumschläge – Ticketanteile und Garantien werden gutgeschrieben, während gemeinsame Produktionskosten, Venue Merch Cuts und bereits von dieser Partei eingenommenes Tür-Bargeld oder Kartenzahlungen direkt verrechnet werden.
+
+Sobald ein Abrechnungsposten als abgerechnet markiert wird:
+* **Verwahrungs-Tracking (`Cash` vs. `Bank Transfer` / Split-Tender):** Lege fest, ob der Betrag in **`Band Bank`**, **`Cashbox`** oder in der Tasche eines konkreten aktiven Bandmitglieds gelandet ist.
+* **Sofortiger Band-Ledger-Sync:** Dein **Transaction Feed** und deine **Standings** aktualisieren sich automatisch (`Show Payout` + `Cashbox` / Mitgliederverwahrung) – ganz ohne doppelte Dateneingabe.
+
+---
+
+## 4. Finale Abschlussabrechnungen per E-Mail mit einem Tipp
+
+Sobald die **`Settlement Checklist`** abgeschlossen ist, tippt die abrechnende Person ganz unten in **`DEAL SHEET`** auf **`Email Final Closing Receipts`**:
+* BandMath versendet datenschutzkonforme, buchhaltungsfertige HTML-Abschlussabrechnungen an Venue, Promoter, Tour Manager und jede Band auf dem Billing (einschließlich unverknüpfter/Offline-Band-Slots mit hinterlegter E-Mail-Adresse).
+
+:::tip Internationale Touring-Bands (abweichende Heimatwährung)
+Da ein Multi-Band Closing Room in einer einzigen gemeinsamen Währung arbeitet, bleiben Gastbands aus dem Ausland mit anderer Home Currency als **Offline-/unverknüpfte Slots** mit ihrer E-Mail-Adresse auf dem Deal Sheet des Veranstalters. Sie erhalten trotzdem per E-Mail das vollständige, aufgeschlüsselte **Event Closing Statement** in der lokalen Show-Währung und verbuchen ihre umgerechnete Auszahlung im eigenen Heimatwährungs-Ledger! Siehe **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
 :::
-
-### B. Venue Merch Cuts & Two-Tier Tax Transparency
-The standalone Venue Split Calculator is built right into each band's **Deal Sheet** inside the Closing Room:
-* BandMath automatically pulls every band's POS merchandise sales rung up during the **Event Merch Window** (`3:00 PM – 4:00 AM`).
-* Each band's declared **Merch Tax Rate** (and Stripe card processing fees) is backed out first so venue merch cuts (`15%–25%`) are calculated strictly on **Net Merch Revenue**—with the exact math printed right on the Deal Sheet (e.g., `15% of €228.77 (Net of 19% VAT & Stripe)`). For full details on EU & US tax math, see [Live Music Touring Tax & Nightly Settlements](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
-
----
-
-## 2. Role-Scoped Privacy Views
-
-Not everyone in the room needs to see another band's private buyout or internal finances:
-* **Master / House View (Closing Officer, Tour Manager, Promoter & Venue):** Displays the complete box office summary, `Door Tickets by Custodian`, the Shared Show Pot, and the Net Closing Envelopes for every party on the show.
-* **Band Privacy View:** Every participating band sees the transparent **Shared Show Pot** (ticket pool and shared show expenses) plus **only their own band's specific line items, merch totals, and payout envelope**—keeping other bands' private guarantees or side expenses confidential.
-
----
-
-## 3. Net Closing Envelopes & Multi-Custodian Netting
-
-Because tickets may have been sold online by one merchant and at the door by multiple custodians, BandMath calculates a final **Net Closing Envelope** for each band and the house:
-* **Credits:** Your share of the Net Ticket Pool + any band guarantees/buyouts.
-* **Less Deductions:** Your share of Shared Show Expenses + any Venue Merch Cut owed to the house + any **Door Ticket Cash/Card you already collected in your own POS** (net of the Ticket Tax set-aside you keep to pay the tax authority).
-
----
-
-## 4. Granular Settlement-to-Ledger Commits (Including Split-Tender)
-
-When a band is handed their payout envelope (or pays out their share of a venue expense), BandMath **never** silently dumps the money into a generic bucket.
-
-When you tap **Settle** on your band's closing item, BandMath prompts you for explicit custody selection (supporting both single-method and **Split-Tender Cash + Bank Transfer** payouts):
-1. **Payment Method:** Was it settled via **`Cash`**, **`Bank Transfer`**, or a **Split-Tender** combination of both?
-2. **Received By / Paid Out By:** Who physically took custody of the cash or received the wire transfer?
-   * **`Cashbox`** (your band's physical cash till)
-   * **`Band Bank`** (your band's shared business checking account)
-   * **A Specific Active Band Member (e.g., `John`)**
-
-### Why This Is Magic for Touring Bands
-Suppose the promoter hands your guitarist **John** a `€400` cash envelope at the end of the night, and John puts it in his jacket pocket so the band can hit the highway. When you select **`Cash` → Received By: `John`**, BandMath commits the settlement straight into your band's **Transaction Feed (`Home`)** and **Standings**:
-* Every band member is credited their equal share of the `€400` show payout.
-* John's personal balance is debited `€400` because he is holding the physical cash.
-* Your band's [Automated Debt Settlement](../Features/01_The_Ledger.md#automated-debt-settlement) updates instantaneously—zero double-entry data entry required!
-
----
-
-## 5. One-Tap Automated Final Closing Statement Emails
-
-Once the numbers are settled, tap **`[ EMAIL FINAL CLOSING RECEIPTS ]`**:
-* BandMath dispatches itemized, accountant-ready HTML closing statements to the **Venue**, the **Tour Manager / Promoter**, and **every Band on the bill**.
-* Each email is strictly **privacy-scoped**: the Venue and Closing Officer receive the full Master/House statement, while each Band receives the Shared Show Pot breakdown alongside their own band's itemized settlement and payout confirmation.

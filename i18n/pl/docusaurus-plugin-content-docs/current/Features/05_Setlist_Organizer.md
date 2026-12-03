@@ -2,36 +2,36 @@
 sidebar_position: 5
 sidebar_label: Setlist Organizer
 ---
-# The Setlist Organizer
+# Setlist Organizer
 
-Great tours run on tight sets. Built directly into your band workspace alongside your shows and calendar, BandMath's **Setlist Organizer** lets your band build a reusable song catalog, craft show-specific setlists, and time your performance down to the minute.
+Świetne trasy opierają się na dopiętych setach. Wbudowany bezpośrednio w **Menu Drawer (`≡`) → `Setlist Organizer`** (oraz podlinkowany wprost z **Event Details → `Setlist Organizer`**), pomaga zespołowi układać wieloczęściowe setlisty, planować przerwy i sprawdzać dokładny czas trwania występu przed otwarciem drzwi.
 
----
-
-## 1. Building Your Master Song Catalog
-
-Instead of typing out song titles from scratch before every gig, you maintain a central **Song Catalog** for your band:
-* **Song Details:** Store each song's title, duration (`mm:ss`), musical key, tempo (BPM), tuning notes, and transition cues (e.g., *Segues directly into Track 4* or *Capo 2*).
-* **Shared Across the Band:** Every member of your band has live access to the updated catalog on their own phone.
+![Setlist Organizer](./assets/setlist-organizer.png)
 
 ---
 
-## 2. Crafting & Reordering Show Setlists
+## 1. Organizacja wielu setów (`Set 1`, `Set 2`, `+`)
 
-Whether you are playing a 30-minute festival opener slot or a 90-minute headlining set, you can build custom setlists and link them directly to upcoming shows on your [Band Calendar](./08_Band_Calendar_and_Events.md):
-
-1. **Add Songs from Your Catalog:** Tap songs from your master catalog to drop them into the setlist, or add one-off covers, medleys, and stage banter/tuning breaks.
-2. **Drag-and-Drop Reordering:** Audition different set flows by dragging songs up or down the list.
-3. **Encore & Set Dividers:** Group songs into main set and encore blocks so the pacing is crystal clear on stage.
+Niezależnie od tego, czy gracie jeden zwarty, 35-minutowy slot supportowy na festiwalu, czy dwa pełne sety plus bis podczas rezydencji klubowej:
+* Przełączaj się między **`Set 1`**, **`Set 2`** lub stuknij **`+`**, aby utworzyć kolejne zakładki setów pod różne długości występów i etapy trasy.
+* Każdy członek zespołu z dostępem do aplikacji widzi na bieżąco zsynchronizowaną kolejność setlisty na własnym telefonie.
 
 ---
 
-## 3. Automatic Runtime vs. Stage Slot Timing
+## 2. Dodawanie utworów, przerw scenicznych i zmiana kolejności
 
-Curfew penalties at venues are real. As you add, remove, or reorder songs in a setlist, BandMath automatically calculates your **Total Set Duration**:
-* **Live Runtime Tally:** See your cumulative music runtime updated instantaneously as you tweak the order.
-* **Stage Slot Comparison:** When your band is assigned a **Run-of-Show Stage Time** (`set_start_time` and `set_duration_minutes`, such as a `45-minute` support slot) on an Event, you can immediately see whether your setlist leaves enough breathing room for tuning and stage transitions before your changeover.
+Układaj i szlifuj dynamikę koncertu aż do samego soundchecku:
+1. **Dodawaj utwory i przerwy (`+ ADD SONG`):** Wpisuj utwory z dokładnym czasem `mm:ss` lub wstawiaj jawne przerwy czasowe (np. **`BREAK` `01:00`** na strojenie, konferansjerkę albo zmianę gitary).
+2. **Włączaj i wyłączaj utwory polami wyboru:** Zaznaczaj lub odznaczaj utwory na dzisiejszy koncert (`6 of 6 songs checked`), albo stuknij **`[ CLEAR ]`**, aby odznaczyć kawałki bez usuwania ich z zapisanej setlisty.
+3. **Zmiana kolejności przeciąganiem (`=`):** Złap uchwyt po prawej stronie dowolnej karty utworu, aby w locie przestawić otwieracz, przejścia lub numer na finał.
 
-:::tip Stage Times Never Restrict Your Merch Table
-Setting a `45-minute` stage slot (`8:00 PM – 8:45 PM`) on a show helps everyone stay on schedule for the Run of Show and Setlist Organizer, while your band's **Event Merch Window** remains open across the full show day (`3:00 PM – 4:00 AM`) so every shirt sold before doors or after the headliner counts toward your show summary.
+---
+
+## 3. Licznik czasu na żywo (`ACTIVE SET LENGTH`)
+
+Kary za przekroczenie curfew w klubach potrafią boleć. Gdy zaznaczasz, odznaczasz lub dodajesz utwory, BandMath wylicza **`ACTIVE SET LENGTH`** dynamicznie co do sekundy (np. **`22m 58s`**):
+* **Kontrola slotu w czasie rzeczywistym:** Porównuj **`ACTIVE SET LENGTH`** z przydzielonym czasem w harmonogramie Run-of-Show (`45 min`, `30 min` itd.) widocznym w **Event Details → `BILL & INFO`**, aby nigdy nie przekroczyć ustalonej godziny zejścia ze sceny.
+
+:::tip Czasy sceniczne nigdy nie ograniczają stoiska z merchem
+Ustawienie 45-minutowego slotu scenicznego na koncercie porządkuje Run of Show i setlistę, natomiast **Event Merch Window** Twojego zespołu (domyślnie `3:00 PM – 4:00 AM` lub dowolne okno ustawione przez organizatora) obejmuje cały dzień koncertowy przed i po Waszym występie.
 :::

@@ -4,39 +4,42 @@ sidebar_label: Band Calendar & Events
 ---
 # Events Dashboard & Band Calendar
 
-Tour routing, rehearsal schedules, studio lockouts, and multi-band show settlements all live inside the **Events** tab. BandMath lets you toggle effortlessly between the chronological **Events List** and the interactive **Band Calendar View** so your entire band always knows where they need to be and when.
+Tour routing, rehearsal schedules, date holds, blackouts, and multi-band show settlements all live inside the **Events** tab (`Calendar` icon on the bottom bar across Band, Promoter, Venue, and Tour Manager workspaces).
+
+![Band Events & Calendar Dashboard](./assets/events-calendar.png)
 
 ---
 
-## 1. Events List vs. Interactive Band Calendar
+## 1. Unified Calendar Grid, Agenda & Event Feed
 
-At the top of the **Events** tab, you can switch between two synchronized views:
-* **Events List View:** A focused, chronological feed of upcoming and past events with quick access to ticket links, Bouncer QR scanning, setlists, and the **Closing Room**.
-* **Band Calendar View:** An interactive monthly and agenda calendar that visually color-codes your band's schedule so you can spot routing gaps, double-bookings, and member blackouts at a glance.
+The **Events** screen brings your entire schedule into one scrollable hub:
+* **Month / `2 WEEKS` Toggle Calendar:** Flip between the full monthly view and a compact **`2 WEEKS`** strip. Colored indicators beneath each date highlight:
+  * **Band Workspace:** **`LIVE SHOW`** (lime), **`REHEARSAL / ACTIVITY`** (cyan), and **`MEMBER UNAVAILABLE`** (red).
+  * **Promoter / Venue / Tour Manager Workspace:** **`LIVE SHOW`** (lime), **`HOLD / PRIVATE EVENT`** (cyan), and **`OFF DAY / BLACKOUT`** or **`DARK DAY`** (red).
+* **`TODAY` Agenda + `+ ADD`:** Tap any day on the grid to see what is scheduled for that date and tap **`+ ADD`** to create a show or schedule item directly on that day.
+* **Search, `UPCOMING EVENTS` & `PAST EVENTS`:** Search past or upcoming shows by name, venue, or Show Code, and expand **`PAST EVENTS`** anytime to review historical settlements and ticket counts.
 
 ---
 
-## 2. Supported Calendar Event Types
+## 2. Schedule Items, Holds & Recurring Rehearsals (`New Schedule Item`)
 
-Tour life is more than just show nights. When adding an entry to the **Band Calendar**, you can categorize it by type so everyone in the band knows what the day entails:
+Tour life involves far more than settled ticketed gigs. Tapping **`+ ADD`** lets you schedule non-ticketed or pre-booked calendar entries with custom recurrence rules:
 
-| Event Type | Best Used For |
-| :--- | :--- |
-| **Show / Concert** | Full live performances with ticketing, Run-of-Show stage times, setlists, and **Closing Room** settlement. |
-| **Rehearsal** | Practice space sessions, pre-tour production rehearsals, and soundchecks. |
-| **Studio Date** | Tracking, mixing, or mastering sessions with studio call times and notes. |
-| **Travel Day** | Long van drives, flights, ferry crossings, and hotel check-in details. |
-| **Promo / Press** | Radio sessions, podcast interviews, photo shoots, and content days. |
-| **Blackout / Unavailable** | Dates when one or more band members have personal commitments or work conflicts so nobody books a gig by mistake. |
+![New Schedule Item Sheet](./assets/calendar-event-sheet.png)
+
+* **Entry Types:** Track rehearsals, studio dates, **`DATE HOLD`** room holds (for Promoters/Venues/TMs), or **`OFF DAY`** / member availability blackouts so nobody books a conflicting show.
+* **Time & All-Day Toggle:** Specify **`START TIME`** and **`END TIME`** or toggle **`ALL DAY`**.
+* **Repeat Schedule:** Set automatic recurring blocks for **`ONCE`**, **`WEEKLY`**, **`2 WEEKS`**, or **`MONTHLY`** (ideal for standing Tuesday night band rehearsals).
+* **Venue / Advancing Notes:** Keep hold expirations, agent contacts, load-in instructions, or routing notes attached directly to the calendar date.
 
 ---
 
 ## 3. Owned Shows + Joined Multi-Band Shows in One Calendar
 
-On tour, your band won't always be the one creating the event in BandMath—often the **Venue**, **Tour Manager**, or **Headliner** creates the show and hands you a **6-Character Show Access Code**.
+On tour, your band won't always be the one creating the event in BandMath—often the **Venue**, **Promoter**, or **Tour Manager** creates the show and hands you a **6-Character Show Access Code**.
 
-Whenever your band taps **`[ JOIN SHOW ]`** and enters a Show Code, BandMath automatically merges that joined multi-band event directly into your **Events List** and **Band Calendar View** alongside the events your band created.
+Whenever your band joins a show via its **Show Code**, BandMath automatically adds that show into your **Events** calendar and **Upcoming Events** list alongside events you created yourself.
 
 :::tip
-Tap any **Show** on your Band Calendar to jump straight into its event details—where you can grab your band's [Promoter Attribution Link (`?ref=`)](../Events_and_Closing_Room/02_Online_Ticketing_and_Promoter_Links.md), check your Run-of-Show stage time, attach your [Setlist](./05_Setlist_Organizer.md), or open [The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md).
+Tap any **Live Show** to jump straight into **Event Details (`BILL & INFO`, `TICKETS`, `DEAL SHEET`)**—where you can share your band's [Promoter Attribution Link (`?ref=`) & QR Flyers](../Events_and_Closing_Room/02_Online_Ticketing_and_Promoter_Links.md), check your Run-of-Show stage slot, open **[Setlist Organizer](./05_Setlist_Organizer.md)**, or settle in **[The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)**.
 :::

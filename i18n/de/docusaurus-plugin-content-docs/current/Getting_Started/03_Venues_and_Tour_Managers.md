@@ -1,28 +1,67 @@
 ---
 sidebar_position: 4
-sidebar_label: Venues & Tour Manager
+sidebar_label: Promoter, Venues & Tour Manager
 ---
-# Schnellstart für Venues & Tour Manager
+# Schnellstart für Promoter, Venues & Tour Manager
 
-BandMath wurde ebenso für **unabhängige Musikclubs (Venues)**, **Veranstalter** und **Tour Manager** entwickelt, die Abendkasse, Einlass und die nächtliche Show-Abrechnung leiten.
+BandMath ist nicht nur für Bands auf der Bühne gedacht – es wurde genauso für **unabhängige Promoter**, **Venue Manager** und **Tour Manager** entwickelt, die Line-ups buchen, Termine blocken (Holds), Abendkassen besetzen, QR-Tickets am Einlass scannen und den Abend im Backoffice sauber abrechnen.
 
-Wenn du beim Onboarding (oder in den **User Settings**) den Kontotyp **Venue** oder **Tour Manager** wählst, verwandelt sich BandMath in eine fokussierte Abendkassen- und Abrechnungskonsole.
-
----
-
-## 1. Die Fokussierte 3-Icon-Navigationsleiste
-
-1. **Events:** Erstelle neue Shows (`[ + CREATE EVENT ]`), schalte bestehende Shows per **6-stelligem Show-Code** frei, verwalte das Multi-Band-Lineup und leite den **Closing Room**.
-2. **Bouncer:** Öffne den **QR-Ticket-Scanner & Gästeliste** mit **Bouncer Lock** für dein Einlasspersonal.
-3. **Cart:** Verkaufe Abendkassen-Tickets in Sekunden über **`[ QUICK SELL DOOR TICKETS ]`** per **Tap to Pay** oder **Bargeld (Cash)**.
+Wenn du einen **Promoter**-, **Venue**- oder **Tour Manager**-Arbeitsbereich erstellst oder zu ihm wechselst (über Hamburger-Menü **`≡` → `Switch Workspace`**), schaltet BandMath in einen fokussierten **3-Tab-Hub für Abendkasse & Abrechnung**.
 
 ---
 
-## 2. Dein Eigenes Händlerkonto & Stripe-Auszahlungen
+## 1. Die 3-Tab-Leiste für Abendkasse & Abrechnung
 
-In den **User Settings** findest du die Karte **`MERCHANT & STRIPE PAYOUTS`**, über die du:
-* **Stripe Verbinden kannst:** Verknüpfe dein Bankkonto via Stripe Connect für Online-Vorverkäufe und kontaktloses **Tap to Pay** an der Abendkasse.
-* **Deine Basiswährung wählst:** Lege dein Währungssymbol (`€`, `$`, `£` usw.) fest.
-* **Dein Abo verwaltest (`account.itsbandmath.com`):** Öffne das Abrechnungsportal (`20 €/Monat` Pro oder `100 €` **Bootstrapper's Club** Lifetime-Pass).
+Externe Organisationen brauchen keine T-Shirt-Größenmatrizen auf dem Bildschirm, während der Einlass läuft. Deine untere Navigationsleiste bietet direkten Zugriff auf drei spezialisierte Tabs:
 
-Alle Details zum Show-Ablauf findest du unter [Shows Erstellen & Beitreten](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).
+1. **Ledger (Listen-Symbol):** Showübergreifendes Finanzbuch, filterbar nach **`OPEN`**, **`SETTLED`** und **`ALL`** (plus Zeitraumwahl wie **`ALL TIME`**). Zeigt auf einen Blick Kacheln für **`PROMOTER / VENUE / TOUR MGR TAKE-HOME`**, **`BAND PAYOUTS`**, **`CREW PAYOUTS`** sowie live **`CASHBOX & ACTIVE TILLS`** – mit Sofortfilterung und **`VIEW SETTLED LEDGER`**.
+
+![Promoter Ledger Hub](./assets/promoter-ledger-hub.png)
+
+2. **Calendar / Shows (Kalender-Symbol):** Farbcodierter Monats- und **`2 WEEKS`**-Kalender (`LIVE SHOW`, `HOLD / PRIVATE EVENT`, `OFF DAY / BLACKOUT` bzw. `DARK DAY`), **`TODAY`**-Tagesansicht mit **`+ ADD`** (`New Schedule Item`), Suche über kommende und vergangene Shows sowie direkter Einstieg in Multi-Band-**Event Details**.
+
+![Promoter Shows Calendar](./assets/promoter-shows-calendar.png)
+
+3. **Staff (`Staff & Box Office Tills` — Kassen-Symbol):** Verwalte Logins für Kassenpersonal und gekoppelte **Hardware Terminals**. Tippe auf **`+ ADD TILL`**, um Personal per `6-character Till Code` einzubinden, kopple dedizierte Einlassgeräte (`QR / RE-PAIR`), prüfe aktive Kassenschichten (**`CHECK IN / CASH DROP`**) oder trenne Geräte jederzeit per **`UNPAIR`**.
+
+![Promoter Staff & Box Office Tills](./assets/promoter-staff-tills.png)
+
+---
+
+## 2. Eigenes Händlerkonto, Einstellungen & `6-Character Till Codes`
+
+Auch wenn ihr keine mehrköpfige Band seid, richtet BandMath im Hintergrund für jeden **Promoter**-, **Venue**- und **Tour Manager**-Workspace automatisch ein eigenes **Händlerkonto & eine Cashbox** ein.
+
+Öffne **`Menu (≡)` → `Settings`**, um zwischen den Organisationseinstellungen (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) und **`USER SETTINGS`** zu wechseln:
+* **Profil & Kontaktdaten:** Speichere Organisationsname, Stadt/Standort, Ansprechpartner und Telefonnummer.
+* **Händlerkonto & Abrechnung (`Stripe Payouts Connected`):** Verknüpfe Stripe, um Online-Ticketvorverkäufe zu beanspruchen und an der Tür kontaktlos per **Tap to Pay** mit **0 % BandMath-Plattformprovision** abzukassieren. Prüfe dein Tarif-Badge (wie **`BOOTSTRAPPER LIFETIME`**) und öffne das Web-Billing unter `account.itsbandmath.com`.
+* **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`):** Sperrt sich auf deine Heimatwährung, sobald Buchungsaktivität im Ledger startet.
+* **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`):** Unter **`USER SETTINGS`** können engagierte Türsteher oder Abendkassenkräfte einen **6-stelligen Till Code** eingeben, um ihr eigenes Smartphone direkt als **`DOOR STAFF / BOX OFFICE`** zu verknüpfen – ohne Zugriff auf Admin-Auszahlungen oder Bankdaten.
+
+:::note Kostenlose Show-Erstellung & Abrechnungsteilnahme
+Jeder kostenlose **Promoter**-, **Venue**-, **Tour Manager**- oder **Band**-Arbeitsbereich kann kostenlos Shows erstellen, 6-stellige Show Codes teilen, Holds & Dark Days planen und die komplette Closing-Room-Abrechnungslogik nutzen. Ein kostenpflichtiger Tarif sowie ein verknüpftes Stripe-Konto sind erst erforderlich, wenn echte Kartenzahlungen abgewickelt werden (Online-Vorverkauf oder Tap to Pay).
+:::
+
+---
+
+## 3. Zentraler Ablauf am Show-Abend
+
+### Schritt 1: Holds oder Shows im Kalender anlegen
+* **Einen Hold vorplanen:** Tippe an einem beliebigen Kalendertag auf **`+ ADD`** (`New Schedule Item`), um einen **`DATE HOLD`** oder **`OFF DAY`** (`DARK DAY`) anzulegen, Wiederholungsregeln (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`) zu setzen sowie Venue-/Agenturkontakte und Advancing-Notizen zu hinterlegen.
+* **Show erstellen oder freischalten:** Lege die Live-Show direkt an (mit Ticketstufen, Steuersatz und Line-up), um einen **6-stelligen Show Access Code** zu erzeugen, oder gib den Code einer bestehenden Show ein, um deinen Promoter- / Venue- / Tour-Manager-Arbeitsbereich anzudocken.
+
+![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
+
+### Schritt 2: Terminals & Einlasspersonal zuweisen
+Gib jeder Kassenkraft entweder einen **6-stelligen Till Code** (`Staff & Box Office Tills` → `+ ADD TILL`) oder kopple ein Venue-Telefon über **`QR / RE-PAIR`** (`PAIR AS DOOR / BOUNCER TERMINAL` auf dem Login-Screen). Anfangsbestand (Float) und Barverkäufe jeder Kasse werden sauber in **`SHIFT REPORTS`** abgestimmt.
+
+### Schritt 3: Online-Ticketing beanspruchen & Attribution verfolgen
+Tippe im Tab **Tickets** auf **`Claim Online Ticketing`** (wechselbar solange `0` Tickets verkauft sind; dauerhaft gesperrt ab Ticket #1). Teile **`Black QR Code`**, **`White QR Code`** oder getrackte **`?ref=`**-Links pro Band, Promoter, Venue und Tour Manager direkt über **`Share Ticket Link`**.
+
+### Schritt 4: Deal Sheets konfigurieren, abrechnen & Abschlussbelege mailen
+Im Tab **`DEAL SHEET`** der **Event Details**:
+* Nutze **`SWITCH`** (`Deal sheet X of Y`), um zwischen der Gesamtübersicht für Haus/Promoter und jeder Band im Line-up zu wechseln.
+* Ergänze **`$ FLAT FEE`**-Garantien oder **Venue Merch Cuts (Hall Fees)** pro Merch-Kategorie, passe das **Merch Window** an (`Evening 3 PM – 4 AM`, `Weekend Festival 48h` usw.) und buche Auszahlungen über **Band Bank** oder **Cashbox (Tonight's Physical Till)**.
+* Tippe auf **`Email Final Closing Receipts`**, um datenschutzkonforme, aufgeschlüsselte Abschlussabrechnungen an Venue, Tour Manager, Promoter und jede Band auf dem Billing zu versenden.
+
+Alle Details zum Multi-Band-Ablauf findest du unter [Shows erstellen & beitreten](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).

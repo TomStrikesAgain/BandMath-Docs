@@ -1,38 +1,37 @@
 ---
 sidebar_position: 3
 ---
-# Inviting the Band
+# Invitar a la Banda
 
-BandMath is built for collaboration. To get the most out of the platform, you should invite your bandmates and tour managers to join your band's workspace.
+BandMath está pensado para colaborar. Invita a tus compañeros de banda para que todos puedan consultar balances en vivo, subir fotos de recibos en ruta y verificar pagos—o crea **Perfiles Sombra (Shadow Profiles)** para quienes prefieran no descargarse la aplicación.
 
-:::tip
-
-If you are working with hired, hourly merch sellers, we recommend setting up generic profiles rather than inviting them directly. See [Working with Hired Merch Sellers](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
-
+:::tip ¿Trabajas con Vendedores de Merch por Horas o Temporales?
+Si contratas personal local por horas en el puesto de merch, evita ensuciar los repartos principales de tu banda configurando cuentas dedicadas de Estación de Merch. Consulta [Trabajar con Vendedores de Merch Contratados](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
 :::
-## How to Invite Members
 
-As an Admin, you can invite new members to your band by generating an **Invite Code**.
+## Cómo Invitar Miembros
 
-1. Navigate to the **Band Settings** page.
-2. Select **Manage Members**.
-3. Click **Add Member** and enter their name and role.
-4. An invite code will be automatically generated. Once the new member appears in the roster, **press and hold on their card** and the invite code will be copied to your clipboard to easily share with them.
+Como **Admin**, puedes invitar a nuevos compañeros desde la tabla **`Current Roster`** (Plantilla Actual) dentro de **Band Settings**:
 
-![Team Roster Invite](./assets/team-roster-invite.png)
+1. Abre el **Menú Lateral (`≡`)** arriba a la derecha y pulsa **Settings** (asegurándote de que el selector superior esté en **`BAND SETTINGS`**).
+2. Desplázate hasta **`Current Roster`**.
+3. Escribe el nombre de tu compañero en **`ADD MEMBER`** y pulsa **`+ ADD`**.
+4. BandMath crea su hueco en la plantilla con un **código de unión de 6 caracteres** automático.
+5. Directamente en **`Current Roster`**, **mantén pulsado el nombre de cualquier miembro** para copiar su código personal de invitación al portapapeles *(o haz doble toque sobre cualquier nombre para renombrarlo; usa las casillas para activar/desactivar **`Active`**, **`Merch cut`** y permisos de **`Admin`**)*.
 
-## The Invite Code Process
+![Ajustes de Banda y Current Roster](./assets/team-roster-invite.png)
 
-When your bandmate downloads the BandMath app, they will create their own user account. On the welcome screen, they will select **Join Existing Band** and enter the 6-character invite code you provided. 
+## Canjear un Código de Invitación
 
-This securely links their user account to your band's workspace and grants them access to view the ledger and log transactions.
+Cuando tu compañero instala BandMath y crea su cuenta personal con su correo o inicio de sesión de Google:
+1. Selecciona **Join Existing Band** (o introduce el código durante el proceso de bienvenida).
+2. Introduce el código de 6 caracteres que copiaste desde **`Current Roster`**.
+3. BandMath vincula su cuenta directamente con su perfil de miembro para que vea al instante el **Transaction Feed**, **Standings**, **Merch Store** y **Events** de la banda.
 
-## Shadow Profiles (For Members Without the App)
+## Perfiles Sombra (`Shadow Profiles` para Miembros sin la App)
 
-We know that not everyone in the band will want to download a finance app (we're looking at you, drummers!). 
+No todo el mundo en una banda quiere tener otra aplicación en el teléfono, y BandMath nunca te frena cuando alguien no la instala.
 
-BandMath solves this with **Shadow Profiles**. When you add a member to the roster, they are initially created as a Shadow Profile. This means they exist in the ledger so you can track their shares, debts, and payouts, even if they never download the app.
+Cada miembro recién añadido a la plantilla empieza como un **[Perfil Sombra (Shadow Profile)](../Team_Management/02_Shadow_Profiles.md)**. Funcionan exactamente igual en **El Libro Mayor (The Ledger)** para que puedas registrar sus pagos de gasolina, divisiones de hotel, porcentajes de merch y pagos de conciertos desde el primer día. Si más adelante deciden descargar la app e introducir su código de 6 caracteres, su cuenta reclama ese `Shadow Profile` histórico sin perder ni una sola transacción.
 
-If a member *does* eventually download the app and uses their invite code, their account is instantly bound to their Shadow Profile, and they gain access to all their historical transaction data.
-
-For more details on member permissions, see [Admins vs. Members](../Team_Management/01_Admins_vs_Members.md).
+Para detalles sobre permisos, expulsar miembros o abandonar una banda, consulta [Administradores vs. Miembros](../Team_Management/01_Admins_vs_Members.md).

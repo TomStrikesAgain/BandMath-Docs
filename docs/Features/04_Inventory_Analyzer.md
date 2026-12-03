@@ -1,34 +1,32 @@
-# Inventory Analyzer
+# Merch Warehouse & Inventory Analyzer
 
-The **Inventory Analyzer** is a powerful built-in tool that provides deep insights into your current merchandise stock. Instead of just showing you a simple list of items, the analyzer automatically calculates the financial weight of your physical inventory, helping you make smarter decisions about reordering and capital allocation.
+Accessible directly from the top-right **Menu Drawer (`≡`) → `Merch Warehouse`**, the **STOCK** tab serves as your real-time **Inventory Analyzer**—calculating the financial weight, profit potential, and restock urgency of your physical merch boxes.
 
-## Key Insights Provided
+![Merch Warehouse Stock View](./assets/merch-warehouse-stock.png)
 
-When you open the Inventory Analyzer, it immediately calculates a global summary of your entire merch spread:
+## Key Insights Provided (`INVENTORY SUMMARY`)
 
-* **Total Stock Value:** The total amount of money you paid to manufacture or purchase the items you currently have on hand. This tells you exactly how much capital is tied up in physical boxes.
-* **Total Potential Profit:** The total amount of pure profit you stand to make once every single item in your current inventory is sold at its set retail price. 
-* **Total Units:** A simple count of every physical item you have in stock across all categories.
-* **Return on Investment (ROI):** A percentage metric showing your expected return. For example, a 150% ROI means if you spend $100 on merch, you will generate $150 in pure profit (walking away with $250 total). A 100% ROI means you are exactly doubling your money (spending $100 to make $100 in profit). A 0% ROI means you are breaking even.
+At the top of **Merch Warehouse → `STOCK`**, BandMath computes a live global snapshot of your tour stock:
 
-## Breakdown by Category and Size
+* **Stock Value (`STOCK VALUE`):** The total wholesale cost you paid to manufacture or print the units currently on hand.
+* **Potential Profit (`POT. PROFIT`):** The total pure profit you stand to make once every item currently in stock sells at its set retail price.
+* **Total Units (`TOTAL UNITS`):** Total physical units in stock across every category and size.
+* **Return on Investment (`ROI`):** Expected return on capital based on current cost vs. retail price (e.g., `112.6%` means every `€100` in stock returns `€112.60` in profit on top of your cost).
 
-Below the high-level financial metrics, the analyzer provides a distribution breakdown:
-* **Category Distribution:** A quick view of how your total units are distributed across categories (e.g., how many Shirts vs. Vinyls vs. Accessories).
-* **Size Distribution:** A aggregated count of all apparel sizes currently in stock (e.g., 120 Mediums, 80 Larges). This is incredibly useful for spotting overall sizing trends and knowing what sizes you need to order more of globally.
+## Merch Type & Size Distributions
 
-## Item-Level Analysis
+Immediately below the financial summary, BandMath breaks down unit totals across:
+* **Merch Type Distribution:** Total units per product type (e.g., `T-shirt: 173 · Lighter: 19 · Hat: 4`).
+* **Size Distribution (Units):** Aggregated apparel counts across sizes (`XS`, `S`, `M`, `L`, `XL`, `XXL`) so you spot missing Medium or Large sizes before loading the van.
 
-The bottom half of the analyzer breaks down your inventory design by design. 
+## Stock Alert Recommendations
 
-For every specific item and size variation (e.g., "Tour Tee - Large"), the analyzer shows you:
-* **Current Quantity**
-* **Unit Cost vs Retail Price**
-* **Stock Value:** How much capital is tied up in this specific size.
-* **Potential Profit:** How much profit this specific size will generate.
+The **`Recommendations`** panel monitors sales velocity across recent shows and flags SKUs at risk of selling out (e.g., *"You only have 4 left. You will run out in 1 show!"*). Adjust the **`Shows until stock alert`** threshold directly inside the card to match your printer's turnaround time.
 
-This line-by-line breakdown allows you to instantly spot which items are your most valuable assets, and which slow-moving items are tying up your capital. 
+## Design-by-Design Breakdown & Quick Edits (`UPDATE INVENTORY DETAILS`)
 
-## Quick Updates
+The lower section of **`STOCK`** lists every active design and size variation with exact unit counts, retail prices, and total retail value per size row.
 
-The Inventory Analyzer isn't just for looking at data. If you spot a discrepancy or need to make a quick adjustment, simply **tap on any item row**. This will instantly slide up the **Update Quantity** sheet, allowing you to seamlessly adjust the stock level, unit cost, or retail price without having to navigate back to the main Merch Stand.
+If you count an extra shirt in a box or need to adjust pricing mid-tour, **tap any item row** to slide up the **`UPDATE INVENTORY DETAILS`** sheet—updating **Quantity**, **Retail Price**, or **Unit Cost** immediately (`SAVE UPDATES`).
+
+![Update Inventory Details Sheet](./assets/merch-update-qty.png)

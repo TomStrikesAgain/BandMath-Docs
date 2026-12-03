@@ -1,29 +1,25 @@
-# Accepting Cash
+# Accepter les Espèces (`Cash`)
 
-BandMath's cash management system is built around the concept of **Cash Custody**. Because BandMath tracks every penny your band, venue, or tour package earns, it needs to know exactly who is holding the physical cash at the end of the night so the ledger stays perfectly balanced.
+Le système de gestion des espèces de BandMath repose sur la **Garde des Espèces (`Cash Custody`)**. Parce que BandMath suit chaque centime gagné par votre groupe, votre société de production, votre salle ou votre tournée, il enregistre exactement qui détient les billets physiques en fin de soirée afin que les soldes soient toujours justes.
 
-## How to Accept a Cash Payment
+## Comment Accepter un Paiement en Espèces
 
-When a fan wants to pay with physical cash at the merch table or box office:
+Lorsqu'un fan paie en billets au stand de merch ou au guichet :
+1. Préparez la commande dans **`Merch Store`** (ou appuyez sur **`Add Ticket`** dans le POS Billetterie Porte) et ouvrez **`SHOPPING CART`**.
+2. Sélectionnez **`Cash`** sous **`Payment Method`**.
+3. **Assigner la Garde (`SELECT PAYEE` / `Who received it?`) :** Choisissez **`Cashbox`** (la caisse partagée du merch ou de la porte) ou le membre précis du groupe qui encaisse physiquement les billets.
+4. Mettez les espèces dans la caisse ou la poche et validez la commande.
 
-1. **Build the Cart:** Add merchandise items in the **Merch Stand** (or tap **`[ QUICK SELL DOOR TICKETS ]`** to add door admission tickets to your cart).
-2. **Select Cash:** Choose **Cash** as the payment method.
-3. **Assign Custody:** You will see a dropdown asking **"Who received it?"** Select your own name, the **Cashbox**, or the name of the band member physically taking the money.
-4. **Pocket the Cash:** Take the physical cash from the fan and place it in your cash box, lockbox, or pocket.
-5. **Complete the Sale:** Tap to finalize the order.
+![Payee & Cash Custody Selector](./assets/cash-custody-selector.png)
 
-## How the Ledger Handles Cash
+## Comment le Grand Livre Gère la Garde des Espèces
 
-When you select your own name as the person who received the cash, you are taking "custody" of that money. 
+Lorsque vous assignez des espèces à un membre (ex. `James`), BandMath enregistre que James détient de l'argent du groupe — ou si vous choisissez **`Cashbox`**, ajoute le montant au solde de caisse physique affiché dans **`Standings`** :
+* Enregistre le chiffre d'affaires de la vente et transfère toute taxe configurée vers **`VAT RES.` (VAT Bank)**.
+* Déduit les tailles vendues du stock dans **`Merch Warehouse`** (ou comptabilise les billets vendus à la porte).
+* Calcule automatiquement la répartition des bénéfices entre les membres actifs bénéficiant de la part merch (`Merch cut`).
+* Débite la garde (`Cashbox` ou le membre détenant les billets), ce qui se régularise proprement ensuite via **`RECONCILE`** (`COUNT & RECONCILE PHYSICAL TILL`) ou **`Settle Up`**.
 
-Behind the scenes, BandMath automatically does the heavy lifting:
-* It logs the total revenue for the band (and routes any applicable tax set-aside into the [VAT Bank](../Team_Management/06_The_VAT_Bank.md)).
-* It deducts the items from your inventory (or increments the Door Ticket count on the event).
-* It instantly calculates the profit splits for the rest of the group.
-* It debits your personal account in the ledger, because you are now holding the band's money. 
-
-At the end of the tour, you don't have to worry about counting up huge stacks of cash and dividing it manually. The **Standings** page will simply show that you owe the band money, which is perfectly offset by the cash already sitting in your pocket!
-
-:::tip Multi-Custodian Door Cash & The Cashbox
-When a **Venue**, **Tour Manager**, or **Band** rings up cash Door Tickets via `[ QUICK SELL DOOR TICKETS ]`, BandMath tracks those cash receipts under `Door Tickets by Custodian` in [The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) and automatically nets that already-collected cash against your final settlement envelope. For foreign cash tours, see our [Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md#the-merch-float--foreign-cash-walkthrough) guide.
+:::tip Espèces à la Porte Multi-Dépositaires & Caisses Guichet (`Box Office Tills`)
+Lorsqu'un **`Promoter`**, une **`Venue`**, un **`Tour Manager`**, un **Terminal Matériel Appairé (`Paired Hardware Terminal`)** ou un **`Band`** vend des billets porte en espèces, BandMath suit ces totaux d'espèces par dépositaire dans **[Rapports de Shift & Dépôts d'Espèces](../Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md)** et déduit automatiquement toute somme déjà encaissée des règlements finaux du concert dans **[The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)**. Pour les tournées avec devises étrangères en espèces, consultez **[Tournées Multi-Devises](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
 :::

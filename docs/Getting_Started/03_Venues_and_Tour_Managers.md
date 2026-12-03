@@ -1,56 +1,67 @@
 ---
 sidebar_position: 4
-sidebar_label: Venues & Tour Managers
+sidebar_label: Promoters, Venues & Tour Managers
 ---
-# Venues & Tour Managers Quickstart
+# Promoters, Venues & Tour Managers Quickstart
 
-BandMath isn't just for bands on stage—it is built for the **Independent Venues**, **Promoters**, and **Tour Managers** who run the box office, manage the door, and settle the night's numbers in the back office.
+BandMath isn't just for bands on stage—it is built for the **Independent Promoters**, **Venue Managers**, and **Tour Managers** who book bills, advance holds, staff box-office tills, scan QR tickets at the door, and settle the night in the back office.
 
-When you select the **Venue** or **Tour Manager** account type during onboarding (or switch account types inside **User Settings**), BandMath transforms into a focused, high-speed box office and settlement console.
-
----
-
-## 1. The Focused 3-Icon Navigation Bar
-
-Venues and Tour Managers don't need T-shirt size matrices or band rehearsal calendars cluttering their screen during doors. Your bottom navigation bar is streamlined into three dedicated workspaces:
-
-1. **Events:** Create new shows (`[ + CREATE EVENT ]`), unlock any existing show via its **6-Character Show Access Code**, manage the multi-band lineup, and run **The Closing Room** settlement table.
-2. **Bouncer:** Open the dedicated **QR Ticket Scanner & Guest List** with the **Bouncer Lock** so door staff can check in fans without accessing financial tabs.
-3. **Cart:** Ring up walk-up fans in seconds using **`[ QUICK SELL DOOR TICKETS ]`** via **Tap to Pay** or **Cash**, with a live item-count badge.
+When you create or switch to a **Promoter**, **Venue**, or **Tour Manager** workspace (via Hamburger Menu **`≡` → `Switch Workspace`**), BandMath switches into a focused **3-Tab Box Office & Settlement Hub**.
 
 ---
 
-## 2. Your Dedicated Merchant Account & Stripe Payouts
+## 1. The 3-Tab Box Office & Settlement Bar
 
-Even though you aren't a multi-member band, BandMath automatically provisions a dedicated **Merchant Account & Cashbox** behind the scenes for your Venue or Tour Manager profile.
+External organizations don't need T-shirt size matrices cluttering the screen while doors are open. Your bottom navigation bar gives instant access to three dedicated tabs:
 
-In **User Settings**, the standard `My Bands` card is replaced by the **`MERCHANT & STRIPE PAYOUTS`** hub, where you can:
-* **Connect to Stripe:** Link your business or personal bank account via Stripe Connect so you can claim online pre-sale ticketing for shows you promote and accept contactless **Tap to Pay** at the box office.
-* **Set Your Base Currency:** Choose the currency symbol (`€`, `$`, `£`, etc.) used across your events and door POS.
-* **Manage Billing (`account.itsbandmath.com`):** Launch the dedicated **Billing-Only Merchant Portal** to manage your `€20/mo` Pro subscription or claim one of the strictly limited `€100` **Bootstrapper's Club** lifetime passes.
+1. **Ledger (List Icon):** Cross-show financial ledger filtered by **`OPEN`**, **`SETTLED`**, and **`ALL`** (plus date range selector such as **`ALL TIME`**). Displays at-a-glance boxes for your **`PROMOTER / VENUE / TOUR MGR TAKE-HOME`**, **`BAND PAYOUTS`**, **`CREW PAYOUTS`**, and live **`CASHBOX & ACTIVE TILLS`**, with instant filtering and **`VIEW SETTLED LEDGER`**.
+
+![Promoter Ledger Hub](./assets/promoter-ledger-hub.png)
+
+2. **Calendar / Shows (Calendar Icon):** Color-coded monthly and **`2 WEEKS`** calendar (`LIVE SHOW`, `HOLD / PRIVATE EVENT`, `OFF DAY / BLACKOUT` or `DARK DAY`), **`TODAY`** agenda with **`+ ADD`** (`New Schedule Item`), search across upcoming and past shows, and direct entry into multi-band **Event Details**.
+
+![Promoter Shows Calendar](./assets/promoter-shows-calendar.png)
+
+3. **Staff (`Staff & Box Office Tills` — Register Icon):** Manage box-office staff logins and paired **Hardware Terminals**. Tap **`+ ADD TILL`** to onboard staff via `6-character Till Code`, pair dedicated door devices (`QR / RE-PAIR`), inspect active cash shifts (**`CHECK IN / CASH DROP`**), or **`UNPAIR`** devices anytime.
+
+![Promoter Staff & Box Office Tills](./assets/promoter-staff-tills.png)
+
+---
+
+## 2. Dedicated Merchant Account, Settings & `6-Character Till Codes`
+
+Even though you aren't a multi-member band, BandMath provisions a dedicated **Merchant Account & Cashbox** behind the scenes for every **Promoter**, **Venue**, and **Tour Manager** workspace.
+
+Open **`Menu (≡)` → `Settings`** to switch between Organization Settings (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) and **`USER SETTINGS`**:
+* **Profile & Contact Info:** Save organization name, city/location, contact name, and phone number.
+* **Merchant & Billing (`Stripe Payouts Connected`):** Connect Stripe so you can claim online ticket pre-sales and accept contactless **Tap to Pay** at the door with **0% BandMath platform commission**. Check your plan badge (such as **`BOOTSTRAPPER LIFETIME`**) and launch web billing at `account.itsbandmath.com`.
+* **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`):** Locks to your Home Currency once ledger activity begins.
+* **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`):** Under **`USER SETTINGS`**, hired door staff or box office operators can enter a **6-character Till Code** to attach their own phone directly as **`DOOR STAFF / BOX OFFICE`** without touching admin payouts or bank settings.
 
 :::note Free Show Creation & Settlement Participation
-Any free Venue, Tour Manager, or Band account can create an event, join a show via Show Code, and participate in the Closing Room settlement math at zero cost. A Merchant subscription and connected Stripe account are only required when you want to process live card payments (Online Pre-Sale Ticketing or Tap to Pay at the door).
+Any free **Promoter**, **Venue**, **Tour Manager**, or **Band** workspace can create shows, share 6-character Show Codes, schedule Holds & Dark Days, and run full Closing Room settlement math at zero cost. A Merchant subscription and connected Stripe account are only required when processing live card payments (Online Pre-Sale Ticketing or Tap to Pay).
 :::
 
 ---
 
-## 3. Core Night-of-Show Workflow for Venues & Tour Managers
+## 3. Core Night-of-Show Workflow
 
-### Step 1: Create or Unlock the Show
-* **Creating the Show:** Tap **`[ + CREATE EVENT ]`** on the **Events** tab to set the event title, date, venue details, ticket tiers, and the agreed **Event Ticket Tax Rate**. BandMath automatically generates a unique **6-Character Show Access Code**.
-* **Unlocking a Band-Created Show:** If a band on the bill already created the event in BandMath, simply tap **Unlock / Join by Show Code** and enter their 6-character code to attach your Venue or Tour Manager account to the show.
+### Step 1: Create Holds or Shows on Your Calendar
+* **Advancing a Hold:** Tap **`+ ADD`** on any calendar date (`New Schedule Item`) to log a **`DATE HOLD`** or **`OFF DAY`** (`DARK DAY`), set repeat rules (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`), and store venue/agent contact & advancing notes.
+* **Creating or Unlocking a Show:** Create the live show directly (setting ticket tiers, tax rate, and bill lineup) to generate a **6-Character Show Access Code**, or enter an existing show's code to attach your Promoter / Venue / Tour Manager workspace.
 
-### Step 2: Share the Show Code with the Bill
-Give the 6-character Show Code to the Headliner, Co-Headliner, Support, and Opener acts. Each band taps **`[ JOIN SHOW ]`** in their own BandMath app—automatically linking their band's pre-sale referral link (`?ref=`), POS merch window, and settlement envelope to the shared Closing Room.
+![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
 
-### Step 3: Sell & Scan Tickets at the Door
-* **Door Sales:** Tap **`[ QUICK SELL DOOR TICKETS ]`** to ring up walk-up admissions in **Cash** or **Tap to Pay**. Because BandMath uses **Multi-Custodian Door POS**, any door money you collect lands in your own Merchant Account / Cashbox and is automatically tracked under `Door Tickets by Custodian` on the Closing Table.
-* **Door Check-In:** Open the **Bouncer** tab, enable the **Bouncer Lock**, and hand the device to your door person to scan fan QR tickets and check off the Guest List.
+### Step 2: Assign Terminals & Door Staff
+Give each box-office worker either a **6-character Till Code** (`Staff & Box Office Tills` → `+ ADD TILL`) or pair a venue phone with **`QR / RE-PAIR`** (`PAIR AS DOOR / BOUNCER TERMINAL` on login). Every till's starting cash float and cash sales reconcile cleanly inside **`SHIFT REPORTS`**.
 
-### Step 4: Settle the Room & Email Final Receipts
-At the end of the night, open the **Closing Room** inside the event:
-* Enter **Shared Show Pot** expenses and incomes (such as sound engineer fees, security, catering, or promoter guarantees) and review each band's net payout envelope.
-* Tap **`[ EMAIL FINAL CLOSING RECEIPTS ]`** to send itemized, privacy-scoped HTML closing statements to the house, the tour manager, and every band on the bill in a single tap.
+### Step 3: Claim Online Ticketing & Track Attribution
+Tap **`Claim Online Ticketing`** inside the **Tickets** tab (switchable while `0` tickets are sold; permanently locked on Ticket #1). Share **`Black QR Code`**, **`White QR Code`**, or tracked **`?ref=`** links per band, promoter, venue, and tour manager right from **`Share Ticket Link`**.
 
-For a complete breakdown of show mechanics, continue to [Events & The Closing Room](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).
+### Step 4: Configure Deal Sheets, Settle the Room & Email Closing Receipts
+Inside the **`DEAL SHEET`** tab of **Event Details**:
+* Use **`SWITCH`** (`Deal sheet X of Y`) to jump between the House/Promoter master view and every band on the bill.
+* Add **`$ FLAT FEE`** guarantees or **Venue Merch Cuts (Hall Fees)** per merch category, customize the **Merch Window** (`Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.), and record payouts via **Band Bank** or **Cashbox (Tonight's Physical Till)**.
+* Tap **`Email Final Closing Receipts`** to dispatch privacy-scoped itemized closing statements to the Venue, Tour Manager, Promoter, and every band on the bill.
+
+For complete multi-band mechanics, continue to [Creating & Joining Multi-Band Shows](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).

@@ -1,45 +1,43 @@
 # Admins vs. Members
 
-BandMath uses a simple but strict role-based permission system to ensure your financial data remains secure and organized. There are two primary roles in any band workspace: **Admins** and **Members**.
+BandMath uses a simple but strict role-based permission system inside **`BAND SETTINGS` → `Current Roster`** so your financial ledger stays clean and secure.
 
-![Admin vs Member Roles](./assets/admin-member-roles.png)
+![Band Settings Current Roster Matrix](./assets/admin-member-roles.png)
+
+## Current Roster Controls (`Active`, `Merch cut`, `Admin`)
+
+From **`Menu (≡)` → `Settings`** (`BAND SETTINGS`), Admins manage every member row directly in **`Current Roster`**:
+* **`Active`:** Active members appear in expense split lists (`WHO OWES?`) and standings.
+* **`Merch cut`:** Controls whether a member participates in Merch Store revenue splits and till variance adjustments *(great for excluding hired crew or members who skipped a merch batch)*.
+* **`Admin`:** Grants administrative permissions. Tap and hold any member to copy their join code, or double-tap to rename them.
 
 ## Admins
 
-The user who creates the band profile is automatically assigned as the first Admin. 
-
-Admins have full control over the band's workspace. Their capabilities include:
-* **Managing Members:** Adding new members, generating invite codes, and removing members.
-* **Managing Settings:** Changing the band's name, base currency, and other core settings.
-* **Managing Billing:** Upgrading or downgrading the band's subscription tier.
-* **Merch Management:** Full access to add, edit, and delete merchandise inventory and product definitions.
+The user who creates the band workspace is automatically assigned as the first **Admin**. Admins can:
+* **Manage Roster & Roles:** Add members (`+ ADD`), promote/demote Admins, toggle **`Active`** and **`Merch cut`**, and copy join codes.
+* **Configure Band Settings:** Edit the band name, configure **`DEFAULT TAX RATE (%)`**, connect **Stripe Payouts**, export **`Ledger CSV`** / **`Fan Emails`**, or **`Delete Band Forever`**.
+* **Manage Billing:** Upgrade or pause subscriptions at `account.itsbandmath.com`.
+* **Manage Merch Warehouse:** Add stock, customize categories, and edit costs/prices.
 
 ## Members
 
-Members are the standard users within a band workspace. They have the ability to participate in the financial ecosystem but with restricted administrative access.
+Standard Members can participate fully on tour with safe guardrails on core settings:
+* **Log & Edit Transactions:** Add expenses, incomes, and transfers in **Add Transaction (`+`)** and edit entries in **Transaction Feed**.
+* **View Standings & Settle Up:** View live balances and record repayments.
+* **Sell at the Merch Store & Events:** Run POS checkouts, join shows, and organize setlists.
 
-Members can:
-* **Log Transactions:** Add new expenses, incomes, or transfers to the ledger.
-* **Edit Transactions:** Edit or delete any transaction in the ledger, regardless of who created it.
-* **View the Ledger:** See all transactions and the current standings/settlements.
-* **Sell Merchandise:** Use the Point-of-Sale (POS) system to log merch sales.
+Members **cannot** remove other members, modify tax/Stripe settings, manage billing tiers, or delete the band.
 
-Members **cannot**:
-* Access the Band Settings page.
-* Remove other members from the band.
-* Change the band's core settings or billing tier.
-
-
-:::tip
-
-A band can have multiple Admins. An existing Admin can promote any Member to an Admin role from the Band Settings page.
-
+:::tip Multiple Admins Welcome
+A band can have as many Admins as you like—promoting at least two Admins guarantees your band is never locked out if someone switches phones or steps away.
 :::
 
 ## Leaving a Band vs. Removing a Member
 
-Lineups change, and BandMath makes it clean to step away from a band without breaking historical accounting:
+Lineups evolve, and BandMath lets anyone step away cleanly without breaking past ledger balances:
 
-* **Leaving a Band Voluntarily (`Leave Band`):** Any member can leave a band at any time from **Settings**. Leaving a band marks your membership profile as inactive (`is_active = false` and `receives_merch_cut = false`). You will no longer be included in future expense splits or merch sales, while 100% of your past transactions and historical ledger math remain intact.
-* **The Sole Admin Guard:** Every active band must have at least one Admin. If you are the **only Admin** in a band that still has other active members, BandMath will prevent you from leaving until you first promote another bandmate to **Admin** in Band Settings (or, if you are the final remaining member, you can delete the band workspace).
-* **Leaving vs. Deleting Your Account:** Leaving a single band only disconnects you from that specific band workspace—your personal BandMath login and any other bands you belong to remain completely untouched. For full GDPR/CCPA account deletion across all bands, see [Deleted Users](./07_Deleted_Users.md).
+![Leave Band Unsettled Balance Advisory](./assets/leave-band-sheet.png)
+
+* **Leaving Voluntarily (`Leave This Band`):** Any member can tap **`Leave This Band`** at the bottom of Band Settings. If you have an open balance (money owed to you or by you), BandMath displays an **Unsettled Balance Advisory** reminder before confirming—marking your profile inactive while keeping 100% of historical accounting intact.
+* **The Sole Admin Guard:** Every active band with members requires at least one Admin. If you are the **only Admin**, BandMath blocks leaving or account deletion until you promote another member to Admin (or delete the band).
+* **Leaving vs. Deleting Your Account:** Leaving a band disconnects you from that single workspace while keeping your login and other bands intact. For GDPR/CCPA account deletion, see [Deleted Users](./07_Deleted_Users.md).

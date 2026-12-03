@@ -1,54 +1,61 @@
 ---
 sidebar_position: 1
-sidebar_label: Creating & Joining Shows
+sidebar_label: Crear y Unirse a Conciertos
 ---
-# Creating & Joining Multi-Band Shows
+# Crear y Unirse a Conciertos Multibanda
 
-Live shows are rarely solo operations. On any given night, a show brings together a **Venue**, a **Promoter / Tour Manager**, a **Headliner**, and one or more **Support / Opener** bands. BandMath connects every party on the bill into a single shared event using a **6-Character Show Access Code**.
+Los conciertos en directo rara vez los organiza una sola persona. En cualquier noche, un show reúne a una **Sala (`Venue`)**, un **Promotor (`Promoter`)**, un **Tour Manager**, un **Cabeza de Cartel (`Headliner`)** y una o más bandas invitadas (**`Support` / `Opener`**). BandMath conecta a todas las partes del cartel en un único evento compartido—visible dentro de tu **Hoja de Ruta del Show (`Show Call Sheet`)**—usando un **Código de Acceso al Show de 6 Caracteres (Show Access Code)**.
 
-![Venue Settlement Hub](./assets/venue-settlement-hub.png)
-
----
-
-## 1. Anyone Can Create the Show (100% Free)
-
-You never need to wait on a specific person to set up the show in BandMath:
-* **Bands:** Tap **`[ + CREATE EVENT ]`** inside the **Events** tab to create a show for your band or a multi-band bill.
-* **Venues, Promoters & Tour Managers:** Tap **`[ + CREATE EVENT ]`** inside your 3-tab settlement hub to create the event on behalf of the house or tour package.
-
-Creating an event, adding ticket tiers, inviting bands to the lineup, and running the **Closing Room** math is **100% free** for every account type.
+![Calendario de Conciertos de la Sala](./assets/venue-settlement-hub.png)
 
 ---
 
-## 2. The 6-Character Show Access Code (`[ JOIN SHOW ]`)
+## 1. Cualquiera Puede Crear el Concierto (100% Gratis)
 
-Every event in BandMath automatically generates a unique **6-Character Show Access Code** visible in the event details header.
+Nunca tienes que esperar a que una persona concreta configure el concierto en BandMath:
+* **Bandas:** Crea un **Live Show** dentro de la pestaña **Events** (`+ ADD` en cualquier fecha del calendario).
+* **Promotores, Salas y Tour Managers:** Crea el evento dentro de la pestaña **Calendar / Shows** de tu centro de liquidación de 3 pestañas y añade franjas del cartel, tipos de entrada y horarios de citación.
 
-### Joining as a Band (`Headliner`, `Co-Headliner`, `Support`, `Opener`)
-When your band arrives at the venue (or when advancing the show weeks beforehand):
-1. Open the **Events** tab and tap **`[ JOIN SHOW ]`**.
-2. Enter the 6-character Show Access Code shared by the Venue, Promoter, Tour Manager, or originating Band.
-3. Choose your billing role (`Headliner`, `Co-Headliner`, `Support`, or `Opener`) and optional stage time.
+Crear un evento, configurar tarifas de entradas, asignar personal de puerta, invitar bandas al cartel y ejecutar las cuentas en **The Closing Room** es **100% gratuito** para todos los tipos de cuenta.
 
-### Joining Mid-Show (Retroactive Merch & Split Sync)
-Forgot to join the show code before doors opened? **No problem.** A band can join a show via **`[ JOIN SHOW ]`** at any time—even mid-show or right before walking into the settlement room:
-* **Retroactive Merch Pickup:** BandMath automatically links any POS merchandise sales your band rang up during that day's **Event Merch Window** (`3:00 PM – 4:00 AM`) to your band's Show Call Sheet.
-* **Dynamic Shared-Pot Rebalancing:** Any unsettled equal-split (`1/N`) shared show expenses or incomes automatically rebalance from `1/N` to `1/(N+1)` across the updated lineup without disturbing any items that were already marked settled.
-
-### Unlocking as a Venue, Promoter, or Tour Manager
-If a band created the event first, the Venue, Promoter, or Tour Manager can enter the exact same **6-Character Show Code** in their **Events** hub to unlock the show, ring up Door Tickets, scan fans in Bouncer Mode, and coordinate the Closing Room.
+![Show Call Sheet en Event Details](./assets/event-call-sheet.png)
 
 ---
 
-## 3. Run-of-Show Stage Times vs. The Event Merch Window
+## 2. El Código de Acceso al Show de 6 Caracteres (`JOIN SHOW`)
 
-BandMath cleanly separates **when a band is on stage** from **when a band is selling merch**:
+Cada evento en BandMath genera un **Show Access Code** único y un Event ID mostrados en el **Show Call Sheet (`BILL & INFO`)**.
 
-| Schedule Window | How It Works |
+### Unirse como Banda (`Headliner`, `Co-Headliner`, `Support`, `Opener`)
+Cuando tu banda llega al club (o mientras organiza la fecha con semanas de antelación):
+1. Abre la pestaña **Events** e introduce el código del concierto compartido por el Promoter, Venue, Tour Manager o la Banda organizadora.
+2. Confirma tu posición en el cartel (`Headliner`, `Support` u `Opener`) y tu hora de actuación en el **Show Call Sheet**.
+
+### Unirse a Mitad de Concierto (Sincronización Retroactiva de Merch y Repartos)
+¿Se os olvidó introduciros con el código del concierto antes de abrir puertas? **Sin problema.** Una banda puede unirse en cualquier momento—incluso en mitad del concierto o justo antes de pasar por oficina a liquidar:
+* **Captura Retroactiva de Merch:** BandMath vincula automáticamente cada venta de merch en el POS que tu banda haya cobrado durante la **Ventana de Merch del Evento (`Event Merch Window`)** directamente con tu Deal Sheet.
+* **Reequilibrio Dinámico del Bote Común:** Cualquier gasto o ingreso compartido a partes iguales (`1/N`) que siga sin liquidar se recalcula automáticamente de `1/N` a `1/(N+1)` entre el cartel actualizado sin alterar las filas ya liquidadas.
+
+### Desbloquear como `Promoter`, `Venue` o `Tour Manager`
+Si una banda creó primero el evento, el Promoter, Venue o Tour Manager puede introducir exactamente el mismo código del show en su panel para vincular su organización, gestionar cajas de taquilla, rastrear atribución y liquidar la noche.
+
+:::note Conciertos Internacionales y Regla de Misma Moneda al Vincular
+Para mantener 100% exacto el libro mayor de cada parte, **todos los espacios vinculados mediante un Show Code deben compartir la misma Moneda Local (`Home Currency`)** (p. ej., todos en `€ EUR` o todos en `£ GBP`). Si tu banda está de gira en el extranjero y toca en una sala cuya sala de liquidación (`Closing Room`) opera en otra moneda (por ejemplo, una banda de `€ EUR` tocando en una sala de `PLN` en Varsovia), **no os vinculéis mediante el Show Code**—en su lugar, pide al Organizador que mantenga a tu banda como una **franja offline/sin vincular** con vuestra dirección de correo para recibir igualmente por email el **Estado de Cierre del Evento (`Event Closing Statement`)** oficial y desglosado. Consulta **[Giras Multidivisa](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
+:::
+
+---
+
+## 3. Horarios de Escenario vs. Ventanas de Merch Personalizables
+
+BandMath mantiene separado **cuándo toca una banda sobre el escenario** de **cuándo se atribuyen sus ventas de merch al concierto**:
+
+| Franja Horaria | Cómo Funciona |
 | :--- | :--- |
-| **Run-of-Show Stage Slot** (`set_start_time` & `set_duration_minutes`) | Optional stage time (e.g., `8:15 PM · 45 mins`) displayed on the Show Call Sheet and linked to your [Setlist Organizer](../Features/05_Setlist_Organizer.md). |
-| **Event Merch Window** (`3:00 PM – 4:00 AM`) | The shared full-night window during which every band on the bill sells merchandise at the venue. Your stage slot **never** restricts when your Merch Stand sales count toward the show! |
+| **Turno de Escenario (`Run-of-Show Stage Slot`)** (`8:15 PM · 45 min`) | Hora opcional de actuación mostrada en el **`BILL & INFO` Show Call Sheet** y emparejada limpiamente con tu [Organizador de Setlists (Setlist Organizer)](../Features/05_Setlist_Organizer.md). |
+| **Ventana Horaria de Ventas de Merch (`MERCH WINDOW`)** | Controla qué ventas de **Merch Store** y Tap to Pay se asignan automáticamente a este concierto en **`DEAL SHEET`**. Elige Preajustes Rápidos (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`** o **`Weekend Festival (48h)`**) o define cualquier fecha y hora de inicio/fin personalizada. |
 
-:::tip Next Step: Claiming Online Ticketing
-Once your event is created, who processes the online pre-sale tickets? Read [Online Ticketing, First-Sale Lock & Promo Links](./02_Online_Ticketing_and_Promoter_Links.md) to see how any connected merchant on the bill can claim online ticketing.
+![Hoja de Ventana Horaria de Merch](./assets/event-merch-window.png)
+
+:::tip Siguiente Paso: Reclamar Venta Online de Entradas
+Una vez creado tu evento, lee [Venta Online, Bloqueo en Primera Venta y Enlaces de Promoción](./02_Online_Ticketing_and_Promoter_Links.md) para ver cómo cualquier comercio conectado del cartel puede activar venta anticipada y compartir flyers QR con seguimiento.
 :::

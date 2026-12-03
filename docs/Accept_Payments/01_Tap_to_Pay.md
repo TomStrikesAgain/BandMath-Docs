@@ -2,73 +2,64 @@
 
 ![Apple Tap to Pay on iPhone Lifestyle](./assets/apple_tap_to_pay_goods.jpg)
 
-Accepting in-person contactless payments is easier than ever with **Tap to Pay on iPhone** and **Tap to Pay on Android**. 
+Accepting in-person contactless payments is easier than ever with **Tap to Pay on iPhone** and **Tap to Pay on Android**.
 
-These technologies turn your standard smartphone into a secure contactless card reader. This allows **Bands**, **Venues**, and **Tour Managers** to accept physical contactless credit and debit cards, as well as digital wallets like **Apple Pay** and **Google Pay**, directly on your device—no extra terminals or dongles needed.
+These technologies turn your standard smartphone into a secure contactless card reader. This allows **Bands**, **Promoters**, **Venues**, and **Tour Managers** to accept physical contactless credit and debit cards, as well as digital wallets like **Apple Pay** and **Google Pay**, directly on your device—no extra card readers or dongles needed.
 
 :::warning International Touring Limitation
-Due to strict banking regulations, Tap to Pay on iPhone and Tap to Pay on Android will **only function in your home country** (the country where your bank account is registered). If you are embarking on an international tour, you must use the [Stripe QR Codes](./02_Stripe_QR_Codes.md) workflow to accept card payments.
+Due to banking regulations, Tap to Pay on iPhone and Tap to Pay on Android will **only function in your home country** (the country where your Stripe bank account is registered). When touring abroad, use [Stripe QR Codes](./02_Stripe_QR_Codes.md) (`Pay by QR Code` in Checkout) to accept card payments seamlessly.
 :::
+
+## Setting Up Tap to Pay
+
+Before tapping cards at the merch table or door:
+1. Open **`Menu (≡)` → `Settings`** (`BAND SETTINGS` or `VENUE / PROMOTER SETTINGS` → `USER SETTINGS`) and connect your **Stripe Payouts** account.
+2. Enable Tap to Pay (`Welcome to Tap to Pay`) when prompted—or enable it from Settings if you see **`Tap to Pay is Not Enabled`** at checkout.
+
+![Tap to Pay Welcome Setup](./assets/ttp-welcome.png)
 
 ## Selling Merch vs. Selling Door Tickets
 
 You can use Tap to Pay across both in-person checkout flows in BandMath:
-* **At the Merch Stand (Bands):** Ring up shirts, vinyl, and hoodies in the **Shop / Cart** tabs.
-* **At the Box Office / Door (Venues, Tour Managers & Bands):** Tap **`[ QUICK SELL DOOR TICKETS ]`** on any event to ring up walk-up admissions via Tap to Pay directly into your own connected Stripe Merchant Account. See [Multi-Custodian Door Ticket POS](../Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md) for details on how door card sales reconcile in the Closing Room.
+* **At the Merch Store (Bands):** Tap items and sizes in **`Merch Store`**, open the floating **Cart** (`SHOPPING CART`), and select **`Card`**.
+* **At the Box Office / Door (Promoters, Venues, Tour Managers & Bands):** Open **`Event Details` → `TICKETS`** (or a paired Hardware Terminal), add door tickets (`ADD TICKET`), and select **`Card`** inside **`SHOPPING CART`**. See [Door Ticket POS, Terminals & Bouncer Mode](../Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md).
 
-:::tip Connecting Stripe for Venues & Tour Managers
-Using the **Venue** or **Tour Manager** account type? Open **User Settings** and use the **`MERCHANT & STRIPE PAYOUTS`** card to connect your Stripe account in minutes.
-:::
+![Enable Tap to Pay Prompt](./assets/enable-ttp-sheet.png)
 
 ## How to Accept a Payment (iPhone)
 
-When you are ready to check out a fan at the merch table or box office:
-1. Complete your checkout flow in the BandMath **Cart** as usual.
-2. Select **Tap to Pay on iPhone** as the payment method.
-3. Present your iPhone to the customer. The screen will clearly indicate the charge amount, your merchant name, and an instruction for the customer on where to tap.
-4. Ask the customer to hold their contactless card horizontally, or their device (like an iPhone or Apple Watch), at the **top edge of your iPhone**, over the contactless symbol.
-5. When you see the "Done" checkmark, the transaction is complete!
+1. Complete your order inside **`SHOPPING CART`** and select **`Card`**.
+2. Present your iPhone to the customer. The screen shows the charge amount, merchant name, and tap prompt.
+3. Ask the customer to hold their contactless card horizontally, or their iPhone / Apple Watch, at the **top edge of your iPhone** over the contactless symbol.
+4. When you see the checkmark, the payment is complete!
 
 ## How to Accept a Payment (Android)
 
-1. Complete your checkout flow in the BandMath **Cart** as usual.
-2. Select **Tap to Pay on Android** as the payment method.
-3. Present your Android phone to the customer. 
-4. Ask the customer to hold their contactless card or smart device against the **back of your phone**. 
-5. When the payment is approved, the transaction is complete!
+1. Complete your order inside **`SHOPPING CART`** and select **`Card`**.
+2. Present your Android phone to the customer.
+3. Ask the customer to hold their contactless card or smart device against the **back NFC antenna area of your phone**.
+4. When approved, the transaction completes automatically!
 
 ### PIN Collection (SCA)
-If the customer's bank requires a PIN for security (common in Europe), the Android interface will automatically transform into a secure PIN pad, allowing the customer to type their PIN directly on your screen.
-
-*Note: This requires the customer's physical card to support "Online PINs". Older cards that only support "Offline PINs" will be rejected because your smartphone does not have a physical microchip slot to read the offline PIN data.*
+If the customer's bank requires a PIN (common in Europe), the interface automatically switches to a secure PIN pad so the fan can enter their PIN on screen *(requires a contactless card supporting Online PIN)*.
 
 ## Processing Fees
 
-When you accept a payment via Tap to Pay on iPhone or Android, the transaction is processed securely through Stripe Terminal. It can be confusing because Stripe batches some of these fees together at the end of the day. Here is exactly how the fees break down for European cards:
+When you accept a Tap to Pay payment, it processes through Stripe Terminal. For European cards, Stripe fees break down cleanly as:
 
-1. **Standard Transaction Fee (1.4% + €0.10)**: This is Stripe's standard payment processing fee, taken out of every single transaction individually at the time of the sale. (e.g., on a €15 charge, the fee is €0.21 + €0.10 = €0.31).
-2. **Terminal "Tap on Mobile" Fee (€0.10)**: Stripe charges an additional flat fee of €0.10 per physical tap/authorization. Instead of taking this out of each transaction, Stripe batches them up and bills you once at the end of the day (e.g., 9 taps = €0.90 billed for that day).
-3. **Radar Fraud Fee (€0.05)**: Normally, in-person Tap to Pay transactions do not incur this fee because the physical card is present. However, if a tap fails and you manually type the card number in, or you send the fan a payment link to pay on their own phone, Stripe treats it as an "online" transaction. This triggers their machine-learning fraud protection tool, Radar, which charges a single €0.05 fee per screened transaction.
+1. **Standard Transaction Fee (`1.4% + €0.10`):** Stripe's standard per-transaction processing fee deducted at sale time.
+2. **Terminal "Tap on Mobile" Fee (`€0.10`):** Flat per-tap Stripe fee batched and billed daily.
+3. **Radar Fraud Fee (`€0.05`):** Only triggered on online/keyed transactions (like QR Checkout or manually entered cards), not physical contactless taps.
 
-## Security and Privacy
+## Security & Privacy
 
-Tap to Pay uses the built-in features of your smartphone to keep your business and your customers' data private and secure. 
-* **Encrypted Transactions:** All transactions are encrypted and processed securely.
-* **No Stored Data:** Card numbers are not stored on your device or on merchant servers.
+* **Encrypted End-to-End:** All contactless transactions are encrypted and processed via Stripe Terminal / Apple / Google hardware security elements.
+* **Zero Card Data Stored:** Card numbers are never stored on your phone or BandMath servers.
 
-## Accessibility Features
+## Device Requirements
 
-The Tap to Pay PIN entry screen includes built-in accessibility options. This ensures that customers who are blind or have low vision can securely and independently enter their PIN with audio assistance if required. 
-
-## Requirements
-
-**For iPhone:**
-* You must have an iPhone XS or later.
-* Your device must be running the latest version of iOS.
-
-**For Android:**
-* Your device must have NFC enabled.
-* **Developer Options must be turned OFF** in your Android Settings. If Developer Options are enabled, Stripe's security protocols will block PIN collection and fail the transaction.
+* **iPhone:** iPhone XS or later running the latest iOS version.
+* **Android:** NFC enabled, Google Play Services active, and **Developer Options turned OFF** in Android Settings (Stripe blocks PIN/tap security when Developer Options are enabled).
 
 <br />
 <small>

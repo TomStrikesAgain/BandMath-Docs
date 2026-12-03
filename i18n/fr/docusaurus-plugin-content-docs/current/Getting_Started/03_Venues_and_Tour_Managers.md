@@ -1,28 +1,67 @@
 ---
 sidebar_position: 4
-sidebar_label: Salles & Tour Managers
+sidebar_label: Promoteurs, Salles & Tour Managers
 ---
-# Guide Rapide : Salles & Tour Managers
+# Guide Rapide : Promoteurs, Salles & Tour Managers
 
-BandMath est également conçu pour les **Salles de Concert Indépendantes (Venues)**, les **Promoteurs** et les **Tour Managers** qui gèrent la billetterie, l'accueil à la porte et la clôture financière en fin de soirée.
+BandMath n'est pas réservé aux groupes sur scène : il est conçu pour les **Promoteurs Indépendants (`Promoter`)**, les **Responsables de Salle (`Venue`)** et les **Tour Managers (`Tour Manager`)** qui programment des affiches, posent des options (`holds`), dotent les guichets d'entrée, scannent les billets QR à la porte et règlent la soirée en loge.
 
-Lorsque vous sélectionnez le type de compte **Venue** ou **Tour Manager** lors de l'inscription (ou via **User Settings**), BandMath affiche une console dédiée à la billetterie et au règlement des concerts.
-
----
-
-## 1. La Barre de Navigation à 3 Icônes
-
-1. **Events :** Créez des événements (`[ + CREATE EVENT ]`), déverrouillez un concert existant via son **Code d'Accès à 6 Caractères (Show Code)**, gérez l'affiche multi-groupes et pilotez la table de règlement (**The Closing Room**).
-2. **Bouncer :** Ouvrez le **Scanner QR & Liste d'Invités** avec le verrouillage de sécurité (**Bouncer Lock**) pour le personnel d'entrée.
-3. **Cart :** Encaissez les billets sur place via **`[ QUICK SELL DOOR TICKETS ]`** en **Tap to Pay** ou en **Espèces (Cash)**.
+Lorsque vous créez ou basculez vers un espace **`Promoter`**, **`Venue`** ou **`Tour Manager`** (via le Menu Hamburger **`≡` → `Switch Workspace`**), BandMath passe sur un **Hub Billetterie & Règlements à 3 Onglets**.
 
 ---
 
-## 2. Votre Compte Marchand & Paiements Stripe
+## 1. La Barre Billetterie & Règlements à 3 Onglets
 
-Dans **User Settings**, la carte **`MERCHANT & STRIPE PAYOUTS`** vous permet de :
-* **Connecter Stripe :** Reliez votre compte bancaire via Stripe Connect pour réclamer la billetterie en ligne et accepter le **Tap to Pay** à l'entrée.
-* **Choisir votre Devise :** Définissez le symbole monétaire (`€`, `$`, `£`, etc.).
-* **Gérer votre Abonnement (`account.itsbandmath.com`) :** Accédez au portail de facturation dédié (`20 €/mois` Pro ou passe à vie **Bootstrapper's Club** à `100 €`).
+Les organisations externes n'ont pas besoin de grilles de tailles de T-shirts à l'écran lorsque les portes ouvrent. Votre barre de navigation inférieure vous donne un accès instantané à trois onglets dédiés :
 
-Pour découvrir l'ensemble des fonctionnalités de clôture, consultez [Créer & Rejoindre des Concerts](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).
+1. **`Ledger` (Icône Liste) :** Grand livre financier multi-concerts filtrable par **`OPEN`**, **`SETTLED`** et **`ALL`** (ainsi que par plage de dates comme **`ALL TIME`**). Affiche en un coup d'œil vos indicateurs **`PROMOTER / VENUE / TOUR MGR TAKE-HOME`**, **`BAND PAYOUTS`**, **`CREW PAYOUTS`** et **`CASHBOX & ACTIVE TILLS`** en direct, avec filtrage instantané et **`VIEW SETTLED LEDGER`**.
+
+![Promoter Ledger Hub](./assets/promoter-ledger-hub.png)
+
+2. **`Calendar / Shows` (Icône Calendrier) :** Calendrier mensuel et **`2 WEEKS`** codé par couleur (`LIVE SHOW`, `HOLD / PRIVATE EVENT`, `OFF DAY / BLACKOUT` ou `DARK DAY`), agenda **`TODAY`** avec **`+ ADD`** (`New Schedule Item`), recherche dans les concerts à venir et passés, et accès direct aux fiches **Event Details** multi-groupes.
+
+![Promoter Shows Calendar](./assets/promoter-shows-calendar.png)
+
+3. **`Staff` (`Staff & Box Office Tills` — Icône Caisse) :** Gérez les connexions du personnel de guichet et les **Terminaux Matériels (`Hardware Terminals`)** appairés. Appuyez sur **`+ ADD TILL`** pour intégrer un membre du staff via un `6-character Till Code`, appairer des appareils d'entrée dédiés (`QR / RE-PAIR`), inspecter les shifts de caisse actifs (**`CHECK IN / CASH DROP`**) ou dissocier (**`UNPAIR`**) des appareils à tout moment.
+
+![Promoter Staff & Box Office Tills](./assets/promoter-staff-tills.png)
+
+---
+
+## 2. Compte Marchand Dédié, Réglages & `6-Character Till Codes`
+
+Même si vous n'êtes pas un groupe multi-membres, BandMath provisionne en arrière-plan un **Compte Marchand & Cashbox** dédié pour chaque espace **`Promoter`**, **`Venue`** et **`Tour Manager`**.
+
+Ouvrez **`Menu (≡)` → `Settings`** pour basculer entre les réglages de l'organisation (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) et **`USER SETTINGS`** :
+* **Profil & Coordonnées :** Enregistrez le nom de l'organisation, la ville/le lieu, le nom du contact et le numéro de téléphone.
+* **Marchand & Facturation (`Stripe Payouts Connected`) :** Connectez Stripe pour réclamer les préventes en ligne et accepter le **Tap to Pay** sans contact à l'entrée avec **0% de commission BandMath**. Vérifiez votre badge de formule (comme **`BOOTSTRAPPER LIFETIME`**) et ouvrez la facturation web sur `account.itsbandmath.com`.
+* **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`) :** Se verrouille sur votre Devise de Base dès le début de l'activité comptable.
+* **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`) :** Sous **`USER SETTINGS`**, les agents d'entrée ou opérateurs de caisse embauchés peuvent saisir un **code Till à 6 caractères** pour rattacher leur propre téléphone directement comme **`DOOR STAFF / BOX OFFICE`** sans accéder aux versements admin ni aux réglages bancaires.
+
+:::note Création de Concert & Règlement Gratuits
+Tout espace **`Promoter`**, **`Venue`**, **`Tour Manager`** ou **`Band`** gratuit peut créer des concerts, partager des codes Show à 6 caractères, planifier des options (`Holds`) et jours off (`Dark Days`), et effectuer l'ensemble des calculs de règlement dans la Closing Room sans aucun frais. Un abonnement Marchand et un compte Stripe connecté ne sont requis que pour encaisser des paiements par carte en direct (Billetterie Prévente en Ligne ou Tap to Pay).
+:::
+
+---
+
+## 3. Workflow Type du Soir de Concert
+
+### Étape 1 : Créer des Options (`Holds`) ou Concerts sur votre Calendrier
+* **Poser une Option (`Hold`) :** Appuyez sur **`+ ADD`** sur n'importe quelle date (`New Schedule Item`) pour enregistrer un **`DATE HOLD`** ou **`OFF DAY`** (`DARK DAY`), définir des règles de récurrence (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`) et conserver les coordonnées salle/agent et notes d'avancée.
+* **Créer ou Déverrouiller un Concert :** Créez directement le concert (`Live Show`) en configurant les tarifs de billets, le taux de taxe et l'affiche pour générer un **Code d'Accès Concert à 6 Caractères (`Show Access Code`)**, ou saisissez le code d'un concert existant pour y rattacher votre espace **Promoter** / **Venue** / **Tour Manager**.
+
+![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
+
+### Étape 2 : Assigner les Terminaux & le Personnel d'Entrée
+Donnez à chaque membre de billetterie soit un **`6-character Till Code`** (`Staff & Box Office Tills` → `+ ADD TILL`), soit appairez un téléphone de la salle avec **`QR / RE-PAIR`** (`PAIR AS DOOR / BOUNCER TERMINAL` à la connexion). Le fond de caisse initial et les ventes espèces de chaque caisse se rapprochent proprement dans **`SHIFT REPORTS`**.
+
+### Étape 3 : Réclamer la Billetterie en Ligne & Suivre l'Attribution
+Appuyez sur **`Claim Online Ticketing`** dans l'onglet **`TICKETS`** (modifiable tant que `0` billet a été vendu ; verrouillé définitivement dès le billet n°1). Partagez les visuels **`Black QR Code`**, **`White QR Code`** ou les liens suivis **`?ref=`** pour chaque groupe, promoteur, salle et tour manager directement depuis **`Share Ticket Link`**.
+
+### Étape 4 : Configurer les Feuilles de Deal, Clôturer la Salle & Envoyer les Relevés
+Dans l'onglet **`DEAL SHEET`** d'**Event Details** :
+* Utilisez **`SWITCH`** (`Deal sheet X of Y`) pour passer de la vue maître Salle/Promoteur à chaque groupe à l'affiche.
+* Ajoutez des cachets fixes **`$ FLAT FEE`** ou des **Pourcentages Merch Salle (Hall Fees)** par catégorie de merch, personnalisez la **Fenêtre Merch (`Merch Window`)** (`Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.) et enregistrez les paiements via **`Band Bank`** ou **`Cashbox`** (la caisse physique du soir).
+* Appuyez sur **`Email Final Closing Receipts`** pour envoyer des relevés de clôture détaillés et cloisonnés par confidentialité à la Salle (`Venue`), au `Tour Manager`, au Promoteur (`Promoter`) et à chaque groupe à l'affiche.
+
+Pour découvrir tous les mécanismes multi-groupes, poursuivez vers [Créer & Rejoindre des Concerts Multi-Groupes](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).

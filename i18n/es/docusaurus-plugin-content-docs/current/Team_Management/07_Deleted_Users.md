@@ -1,22 +1,28 @@
-# Deleted Users
+# Usuarios Eliminados (`Deleted Users`)
 
-Under privacy laws like GDPR and CCPA, users have the right to completely delete their accounts and all associated personal data. However, in a double-entry accounting system like BandMath, simply deleting a member from the database would mathematically destroy every historical transaction they were ever a part of, throwing the entire band's ledger out of balance.
+Bajo normativas de privacidad como el RGPD (GDPR) y la CCPA, los usuarios tienen derecho a eliminar sus cuentas y datos personales. Sin embargo, en un libro contable de partida doble como BandMath, borrar físicamente el registro de un miembro rompería cada recibo y reparto histórico en el que participó, descuadrando la contabilidad de la banda.
 
-BandMath handles this elegantly through a secure anonymization process:
+BandMath resuelve esto de forma limpia mediante la **Anonimización de Perfil** combinada con la **Protección de Único Administrador**.
 
-## 1. Profile Anonymization
+## 1. Resolver la Titularidad de la Banda Antes de Borrar (`RESOLVE BAND OWNERSHIP`)
 
-Instead of removing the member's profile from the band entirely, BandMath securely wipes all Personally Identifiable Information (PII):
-* The member's name is permanently changed to **"Deleted User"**.
-* Their underlying authentication `user_id` connection is completely severed.
-* Their profile is marked as inactive, meaning they are automatically excluded from any future splits (like the Penny Catcher or venue settlements) and will no longer receive a cut of merch sales.
+Desde **`Menu (≡)` → `Settings` → `USER SETTINGS` → `Delete Account`**, BandMath comprueba si actualmente eres el **único Admin** de algún espacio de banda activo que todavía tenga otros miembros:
 
-## 2. Preserving Mathematical Integrity
+![Protección Resolve Band Ownership](./assets/delete-account-guard.png)
 
-By preserving this anonymized "ghost" profile, all historical ledger math remains perfectly intact. If that user paid for gas or owed the band $50 before they left, the ledger will accurately reflect those past balances attributed to "Deleted User". 
+* Si eres el único Admin en una banda compartida, BandMath pausa el borrado con **`RESOLVE BAND OWNERSHIP`** y te pide primero **ascender a otro miembro a Admin** en `BAND SETTINGS` → `Current Roster` o **eliminar el espacio de la banda** (`Delete Band Forever`).
 
-This ensures that the rest of the band's finances and historical records are never compromised when someone decides to delete their account.
+## 2. Anonimización del Perfil (`"Deleted User"`)
 
-:::note Leaving One Band vs. Deleting Your Entire Account
-If a bandmate is simply leaving your band (or wrapping up a tour as a hired session player) and does **not** want to erase their entire BandMath account, they should use **Leave Band** in Settings (or an Admin can deactivate them in **Band Settings**). Deactivating a member excludes them from future splits and merch cuts while keeping their name and historical ledger records intact. See [Admins vs. Members](./01_Admins_vs_Members.md#leaving-a-band-vs-removing-a-member) for details.
+Una vez resuelta la titularidad de la banda y confirmado el borrado, BandMath elimina toda la Información Personal Identificable (PII):
+* Tu nombre visible en los libros contables pasados pasa a ser **`"Deleted User"`**.
+* Tu `user_id` de autenticación, correo electrónico y vínculo personal de inicio de sesión se eliminan permanentemente.
+* Tu perfil de miembro queda marcado como inactivo (`Active = false`, `Merch cut = false`) para quedar excluido de todos los repartos y ventas futuras.
+
+## 3. Preservar la Integridad Matemática
+
+Como las filas históricas del libro conservan la referencia anonimizada, cada recibo de gasolina, liquidación de concierto y pago de giras anteriores permanece 100% cuadrado para tus compañeros restantes.
+
+:::note Salir de Una Banda vs. Eliminar Toda tu Cuenta
+Si simplemente te marchas de una banda (o terminas una gira como músico de sesión contratado) y quieres conservar tu inicio de sesión de BandMath y tus otras bandas intactas, pulsa **`Leave This Band`** al final de `BAND SETTINGS` en lugar de eliminar tu cuenta. Consulta [Administradores vs. Miembros](./01_Admins_vs_Members.md).
 :::

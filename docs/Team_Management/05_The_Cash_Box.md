@@ -2,42 +2,44 @@
 
 When you set up a band in BandMath, you are automatically provisioned a permanent system account known as the **Cash Box (`Cashbox`)**.
 
-While the **[Band Bank](./04_The_Band_Bank.md)** represents the digital money sitting in your band's shared business checking account, the **Cash Box** serves a specific physical purpose: it represents the **actual physical paper bills and coins** sitting inside your merch table lockbox or tour cash pouch (`Cashbox (Physical Till)`).
+While the **[Band Bank](./04_The_Band_Bank.md)** represents digital funds in your shared business checking account, the **Cash Box** represents the **actual physical paper bills and coins** sitting inside your merch lockbox or tour cash pouch—featured prominently under **`BAND TREASURY` → `CASHBOX`** on **Standings**.
 
 :::danger Never Create a Shadow Profile for Your Cash Box
-Your built-in **`Cashbox`** is a system account (`is_system_account = true`) that is automatically excluded from member expense and profit splits. **Never** create a [Shadow Profile](./03_Shadow_Profiles.md) named *"Merch Cashbox"*—BandMath treats Shadow Profiles as human bandmates, which would charge your metal lockbox a `1/N` share of every tank of gas and give it a share of your merch profits!
+Your built-in **`Cashbox`** is a system account automatically excluded from member expense and profit splits. **Never** create a [Shadow Profile](./02_Shadow_Profiles.md) named *"Merch Cashbox"*—BandMath treats Shadow Profiles as human bandmates, which would charge your metal lockbox a `1/N` share of every tank of gas and give it a share of merch profits!
 :::
 
 ---
 
 ## Why Do We Need a Cash Box?
 
-When you sell merchandise or door tickets for cash, that money physically exists at the merch table. Until someone deposits that cash into the bank or takes it home, it belongs to the band but is sitting inside the physical pouch.
-
-If you log a cash sale directly to a band member, BandMath assumes that member put the money straight into their personal pocket. By routing tabletop cash into the **Cash Box** instead, your ledger tracks the exact physical cash balance sitting in your lockbox at any given moment.
+When you sell merch or door tickets for cash, that money physically sits inside your pouch until deposited or divided:
+* Logging a cash sale directly to a member means BandMath assumes they pocketed the cash personally.
+* Selecting **`Cashbox`** under **`SELECT PAYEE` / `Received by`** keeps your lockbox balance isolated from individual members' pockets until you deposit or hand off the physical bills.
 
 ---
 
 ## How to Use the Cash Box
 
-### 1. Seeding Your Starting Change (`The Merch Float`)
-Before doors open, if a bandmate (**Alice**) puts `€100.00` of change into the merch box from her personal wallet (or an ATM withdrawal), log a **Transfer** from **`Alice` → `Cashbox`** for `€100.00`. Alice is immediately credited `+€100.00` in **Standings**, and the `Cashbox` now holds `€100.00`.
+### 1. Seeding Starting Change (`The Merch Float`)
+Before doors open, if a bandmate (**Alice**) puts `€100.00` of change bills into the pouch, open **Add Transaction (`+`) → `TRANSFER`** and log **`Alice` → `Cashbox`** for `€100.00`. Alice is immediately credited `+€100.00` on **Standings**, and `Cashbox` shows `€100.00`.
 
-### 2. Accepting Cash Sales & Paying Tabletop Cash Expenses
-* **Cash Merch & Ticket Sales:** In the **Merch Stand** (or Door POS), select **`Cash` → Received by: `Cashbox`**.
-* **Paying Cash Expenses Out of the Box:** If you pull cash directly out of the lockbox to pay a local sound engineer, highway toll, or venue parking, log an **Expense** and select **`Paid by: Cashbox`**. BandMath shows your live `"Available in Cashbox"` balance right on the Expense screen.
+### 2. Accepting Cash Sales & Paying Tabletop Expenses
+* **Cash Sales:** In **Merch Store** or Door POS, select **`Cash`** → **`Cashbox`**.
+* **Cash Expenses:** When pulling physical cash from the pouch to pay stagehands, sound crew, or tolls, open **Add Transaction (`+`) → `EXPENSE`** and select **`Paid by: Cashbox`**.
 
 :::note Physical Law: The Cash Box Cannot Go Negative (`>= 0` Floor)
-Because a physical lockbox cannot hold negative paper bills, BandMath blocks any **Expense** or **Transfer** (`Paid by: Cashbox`) that exceeds the current `Cashbox` balance. If your `Cashbox` shows `€0.00` in the app even though you have physical bills in the pouch, log your starting float (`Transfer → Cashbox`) or your cash sales first—or select the band member who paid out of their own pocket!
+Because a physical cash box cannot hold negative paper bills, BandMath prevents any **Expense** or **Transfer** (`Paid by: Cashbox`) from exceeding the live `Cashbox` balance. Always seed your **Merch Float** (`Transfer → Cashbox`) or log your cash sales first—or choose the band member who paid out of pocket!
 :::
 
-### 3. 1-Tap End-of-Night or End-of-Tour Till Closeout (`[ COUNT / RECONCILE TILL ]`)
-At the end of the night (or the end of an international tour leg), open the **Standings** page and tap **`[ COUNT / RECONCILE TILL ]`** on the **`Cashbox (Physical Till)`** card:
+### 3. 1-Tap Till Count & Deposit (`Standings` → `RECONCILE`)
+At the end of the night (or after converting foreign cash on an international leg), tap **`RECONCILE`** directly on the **Cashbox** card on **Standings** to open **`COUNT & RECONCILE PHYSICAL TILL`**:
 
-1. **Enter Counted Cash Value:** Type the actual physical cash counted in the box (or the exact Home Currency amount you received after converting foreign tour cash at a bank or currency desk).
-2. **Optional Deposit / Hand-Off (`[ DEPOSIT ALL ]`):** Choose whether to transfer the counted cash to **`Band Bank`** (if depositing into the band checking account), to a **Specific Band Member** (if someone is taking the cash home for safekeeping), or leave `Deposit: €0` to keep the float in the box.
-3. **Automatic Till & FX Reconciliation:** If your physical cash count differs from the expected book balance—whether from dropping €2 into a tip jar, making change at a dark merch table, or converting foreign banknotes on an international tour—BandMath atomically logs an **`"FX & Till Reconciliation"`** adjustment (split across your band's merch-cut recipients) and updates your `Cashbox` balance in a single tap!
+![Count & Reconcile Physical Till Sheet](./assets/reconcile-cashbox.png)
+
+1. **Enter `COUNTED CASH VALUE`:** Type the exact physical cash counted in the box (or your converted Home Currency proceeds). BandMath calculates **Variance** live (`Balanced`, overage, or shortage).
+2. **Deposit / Drop Out of Till (`DEPOSIT ALL`):** Tap **`DEPOSIT ALL`** (or enter a partial deposit leaving your starting float in **`Ending Cashbox Balance (Retained Float)`**) and select who took custody (`Band Bank` or a specific member).
+3. **Add Optional Note & Save:** BandMath atomically logs the transfer out AND any `"FX & Till Reconciliation"` variance adjustment across merch-cut members in one tap!
 
 :::tip Touring Abroad with Foreign Cash?
-Your built-in **`Cashbox`** doubles as your foreign currency envelope when touring across borders—letting you ring up normal Home Currency merch items while collecting `£ GBP`, `CHF`, or `PLN` banknotes at the table. Read the complete **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)** guide for the full walkthrough!
+Your built-in **`Cashbox`** doubles as your foreign currency envelope—letting you ring Home Currency SKUs while collecting `£ GBP`, `CHF`, or `PLN` banknotes at the table. Read **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)** for all 3 end-of-tour closeout paths!
 :::

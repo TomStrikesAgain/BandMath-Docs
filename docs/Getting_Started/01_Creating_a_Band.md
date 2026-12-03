@@ -4,56 +4,60 @@ sidebar_label: Account Types & Creating a Band
 ---
 # Choosing Your Account Type & Creating a Band
 
-Welcome to BandMath! Whether you play in a touring DIY band, run an independent music venue, or manage multi-band tours, BandMath tailors your workspace to your exact role at the show.
+Welcome to BandMath! Whether you play in a touring DIY band, promote local club bills, run an independent music venue, or manage multi-band tours, BandMath adapts your workspace to your exact role at the show.
 
-## 1. Fast, Passwordless Login (6-Digit Email OTP)
+## 1. Logging In (Passwordless Email OTP, Google, Password & Terminal Pairing)
 
-When you open the BandMath app or visit the web portal at **[account.itsbandmath.com](https://account.itsbandmath.com)**, you can sign up or log in using:
-* **6-Digit Email One-Time Code (OTP):** Enter your email address and type in the 6-digit verification code sent straight to your inbox—no passwords to remember at a dark load-in door.
-* **Google or Apple Sign-In:** One-tap OAuth login linked to your email address.
+When you open the BandMath app (or visit **[account.itsbandmath.com](https://account.itsbandmath.com)** for web billing), you can sign in using:
+* **Passwordless Email Verification:** Enter your email address and tap **`Continue`** to authenticate via email verification code / OTP—ideal during a loud load-in.
+* **Sign in with Google:** One-tap OAuth sign-in linked to your email address.
+* **Email + Password:** Expandable password login via **`Login with Password`**.
+* **`PAIR AS DOOR / BOUNCER TERMINAL`:** Instant QR hardware terminal pairing for box-office phones and entrance tablets without typing personal login credentials.
 
-## 2. Choosing Your Account Type (`Band`, `Venue`, or `Tour Manager`)
+![Login / Sign Up](./assets/login-screen.png)
 
-During onboarding, BandMath asks how you operate in the live music ecosystem:
-* **Band (Default):** Unlocks the full 5-tab band workspace (**Home**, **Shop**, **Events**, **Standings**, **Cart**), multi-member ledger accounting, the **Merch Warehouse**, **Setlist Organizer**, and **Band Calendar**.
-* **Venue:** Unlocks a streamlined 3-tab box office and settlement workspace (**Events**, **Bouncer**, **Cart**) built for creating shows, scanning tickets, ringing up door sales, and running nightly multi-band settlements.
-* **Tour Manager:** Unlocks the 3-tab settlement & box office workspace (**Events**, **Bouncer**, **Cart**) designed for advancing shows, managing the Shared Show Pot across multi-band bills, and issuing final closing receipts.
+## 2. Workspaces & Account Types (`Artist`, `Promoter`, `Venue`, `Tour Manager`)
 
-:::tip Switch Account Types Anytime
-Wear multiple hats in your local music scene? You are never locked into a single account type. Open **User Settings** (top-right gear/profile menu) at any time to switch your active account type between **Band**, **Venue**, and **Tour Manager**. See our [Venues & Tour Managers Guide](./03_Venues_and_Tour_Managers.md) for full details on external merchant accounts.
+BandMath supports four organizational workspace roles—plus scoped **Door / Box Office Staff** access:
+* **Band / Artist (Default):** Unlocks the full 5-tab band workspace (**Standings**, **Transaction Feed**, **Add Transaction**, **Merch Store**, **Events**), plus the Hamburger Menu (`≡`) with **Merch Warehouse**, **Setlist Organizer**, **Settings**, and **Switch Workspace**.
+* **Promoter:** Unlocks a dedicated 3-tab box-office and settlement workspace (**Ledger**, **Shows Calendar**, **Staff & Box Office Tills**) for booking bills, setting flat guarantees, collecting box office revenue, managing paired door terminals, and issuing nightly closing statements.
+* **Venue:** Unlocks the same streamlined 3-tab settlement & door operations hub tailored for house show calendars, hall fees / venue merch cuts, and room settlements.
+* **Tour Manager:** Unlocks the 3-tab settlement & advancing workspace designed for advancing shows, managing the Shared Show Pot across multi-band bills, and verifying payouts.
+
+:::tip Switch Workspaces Anytime (`Switch Workspace`)
+Wear multiple hats in your local music scene—like playing bass in two bands while promoting club nights on weekends? Open the top-right **Menu Drawer (`≡`)** and tap **`Switch Workspace`** to flip seamlessly between your **Artist**, **Promoter**, **Venue**, and **Tour Manager** profiles under a single login. See [Promoters, Venues & Tour Managers Quickstart](./03_Venues_and_Tour_Managers.md) for external organization workflows.
 :::
 
 ## 3. Setting Up Your Band Profile
 
-When using the **Band** account type, you will be prompted to create your first **Band Profile** (or join an existing band via invite code). This profile acts as the central hub for your band's financial ledger, merchandise inventory, events, and team members.
-
-### Setting Your Base Currency
-
-During setup, select your band's base currency (e.g., `EUR`, `USD`, `GBP`, `PLN`).
+When creating a new **Band** workspace (via signup or **Create new band**), enter your band name, your member display name, and select your **Base Currency** (`EUR €`, `USD $`, `GBP £`, etc.).
 
 ![Band Creation Dashboard](./assets/band-creation-dashboard.png)
 
-:::note
-BandMath handles all math natively using exact integer cents, which means the currency setting is a **display symbol**. You can change your workspace's currency symbol at any time in settings. For tours across currency borders, check out our [Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md) guide.
+:::note Home Currency Permanently Locks After Activity (`BASE CURRENCY 🔒 LOCKED`)
+BandMath operates all ledgers `1:1` in exact integer cents in your chosen **Home Currency**. While an empty new band lets you review currency settings before starting, **once any transaction, merch order, or event is recorded, your Base Currency permanently locks (`LOCKED`)** to preserve historical accounting, inventory cost basis, and Stripe settlements. When touring abroad, see **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
 :::
 
 ## 4. The Default System Accounts
 
-Upon creating your band, BandMath automatically provisions special system accounts in your roster to power double-entry accounting:
-1. **[The Band Bank](../Team_Management/04_The_Band_Bank.md):** Represents the communal pool of money held in your band's shared business bank account.
-2. **[The Cash Box](../Team_Management/05_The_Cash_Box.md):** Tracks physical cash sitting in your merch till or show settlement envelope before it is deposited or divided.
-3. **[The VAT Bank](../Team_Management/06_The_VAT_Bank.md):** Automatically sets aside value-added tax (VAT) or sales tax collected during merch sales so you never accidentally spend government tax money.
+Every new Band workspace automatically provisions three built-in system accounts in your roster to power double-entry accounting:
+1. **[The Band Bank](../Team_Management/04_The_Band_Bank.md):** Represents the communal money held in your band's shared business checking account.
+2. **[The Cash Box (`Cashbox`)](../Team_Management/05_The_Cash_Box.md):** Tracks physical paper bills sitting in your merch till or show settlement pouch before being deposited or reconciled.
+3. **[The VAT Bank (`VAT RES.`)](../Team_Management/06_The_VAT_Bank.md):** Automatically sets aside VAT or sales tax collected from fans so you never accidentally spend government tax money.
 
-These system accounts cannot be deleted, and they stay out of your way when their balances are zero.
+These system accounts cannot be deleted and are automatically excluded from member expense splits.
 
-## 5. Managing Multiple Bands in User Settings
+## 5. Switching Between Bands & Organizations (`Switch Workspace`)
 
-BandMath supports multiple bands under a single login! You can be a member of an unlimited number of bands, and you can create or serve as an Admin for up to 5 bands simultaneously.
+BandMath supports multiple workspaces under a single login! You can belong to any combination of bands (as an active member or Admin for up to 5 created bands) alongside Promoter, Venue, and Tour Manager workspaces.
 
-To switch between your bands, open **User Settings** and use the **Band Switcher** dropdown to select the active band workspace.
+To switch active workspaces at any time:
+1. Open the top-right **Menu Drawer (`≡`)**.
+2. Tap **`Switch Workspace`**.
+3. Pick any listed workspace (badged clearly as **`ARTIST`**, **`PROMOTER`**, **`VENUE`**, or **`TOUR MANAGER`**).
 
-![Band Dropdown](./assets/band-dropdown.png)
+![Switch Workspace Sheet](./assets/band-dropdown.png)
 
 ## Next Steps
 
-Once your band profile is created, you are automatically assigned as the **Admin**. Your next step is to build out your roster by [inviting your band members](./02_Inviting_the_Band.md).
+Once your band workspace is created, you are automatically assigned as the **Admin**. Next, build out your roster by [inviting your band members](./02_Inviting_the_Band.md).

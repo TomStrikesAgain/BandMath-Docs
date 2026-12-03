@@ -1,45 +1,43 @@
-# Admins vs. Members
+# Admins vs. Mitglieder
 
-BandMath uses a simple but strict role-based permission system to ensure your financial data remains secure and organized. There are two primary roles in any band workspace: **Admins** and **Members**.
+BandMath nutzt in **`BAND SETTINGS` → `Current Roster`** ein einfaches, aber striktes rollenbasiertes Berechtigungssystem, damit euer Finanzbuch sauber und geschützt bleibt.
 
-![Admin vs Member Roles](./assets/admin-member-roles.png)
+![Band Settings Current Roster Matrix](./assets/admin-member-roles.png)
+
+## Steuerung in Current Roster (`Active`, `Merch cut`, `Admin`)
+
+Über **`Menu (≡)` → `Settings`** (`BAND SETTINGS`) verwalten Admins jede Mitgliederzeile direkt in **`Current Roster`**:
+* **`Active`:** Aktive Mitglieder erscheinen in den Ausgaben-Aufteilungen (`WHO OWES?`) und in den Standings.
+* **`Merch cut`:** Steuert, ob ein Mitglied an Merch-Store-Erlösen und Kassen-Differenzbuchungen beteiligt wird *(ideal, um engagierte Crew oder Mitglieder auszuschließen, die eine Merch-Auflage übersprungen haben)*.
+* **`Admin`:** Gewährt administrative Rechte. Halte ein Mitglied gedrückt, um seinen Join-Code zu kopieren, oder tippe doppelt darauf, um es umzubenennen.
 
 ## Admins
 
-The user who creates the band profile is automatically assigned as the first Admin. 
+Der Benutzer, der den Band-Arbeitsbereich anlegt, wird automatisch als erster **Admin** eingetragen. Admins können:
+* **Roster & Rollen verwalten:** Mitglieder hinzufügen (`+ ADD`), Admins ernennen oder herabstufen, **`Active`** und **`Merch cut`** umschalten und Join-Codes kopieren.
+* **Band-Einstellungen konfigurieren:** Den Bandnamen bearbeiten, **`DEFAULT TAX RATE (%)`** festlegen, **Stripe Payouts** verknüpfen, **`Ledger CSV`** / **`Fan Emails`** exportieren oder **`Delete Band Forever`** auslösen.
+* **Abrechnung verwalten:** Tarife unter `account.itsbandmath.com` upgraden oder pausieren.
+* **Merch Warehouse verwalten:** Lagerbestand hinzufügen, Kategorien anpassen sowie Einkaufs- und Verkaufspreise bearbeiten.
 
-Admins have full control over the band's workspace. Their capabilities include:
-* **Managing Members:** Adding new members, generating invite codes, and removing members.
-* **Managing Settings:** Changing the band's name, base currency, and other core settings.
-* **Managing Billing:** Upgrading or downgrading the band's subscription tier.
-* **Merch Management:** Full access to add, edit, and delete merchandise inventory and product definitions.
+## Mitglieder (Members)
 
-## Members
+Reguläre Mitglieder können auf Tour voll mitarbeiten – mit sicheren Leitplanken bei sensiblen Einstellungen:
+* **Transaktionen erfassen & bearbeiten:** Ausgaben, Einnahmen und Umbuchungen über **Add Transaction (`+`)** erfassen und Einträge im **Transaction Feed** bearbeiten.
+* **Standings ansehen & ausgleichen:** Live-Kontostände prüfen und Ausgleichszahlungen erfassen.
+* **Im Merch Store & bei Events verkaufen:** POS-Checkouts durchführen, Shows beitreten und Setlists pflegen.
 
-Members are the standard users within a band workspace. They have the ability to participate in the financial ecosystem but with restricted administrative access.
+Mitglieder können **keine** anderen Mitglieder entfernen, Steuer-/Stripe-Einstellungen ändern, Abo-Tarife verwalten oder die Band löschen.
 
-Members can:
-* **Log Transactions:** Add new expenses, incomes, or transfers to the ledger.
-* **Edit Transactions:** Edit or delete any transaction in the ledger, regardless of who created it.
-* **View the Ledger:** See all transactions and the current standings/settlements.
-* **Sell Merchandise:** Use the Point-of-Sale (POS) system to log merch sales.
-
-Members **cannot**:
-* Access the Band Settings page.
-* Remove other members from the band.
-* Change the band's core settings or billing tier.
-
-
-:::tip
-
-A band can have multiple Admins. An existing Admin can promote any Member to an Admin role from the Band Settings page.
-
+:::tip Mehrere Admins sind ausdrücklich erwünscht
+Eine Band kann beliebig viele Admins haben – mindestens zwei Admins zu ernennen stellt sicher, dass eure Band niemals ausgesperrt wird, falls jemand sein Handy wechselt oder ausfällt.
 :::
 
-## Leaving a Band vs. Removing a Member
+## Eine Band verlassen vs. ein Mitglied entfernen
 
-Lineups change, and BandMath makes it clean to step away from a band without breaking historical accounting:
+Besetzungen verändern sich, und BandMath ermöglicht es jedem, sauber auszusteigen, ohne historische Kontostände zu zerstören:
 
-* **Leaving a Band Voluntarily (`Leave Band`):** Any member can leave a band at any time from **Settings**. Leaving a band marks your membership profile as inactive (`is_active = false` and `receives_merch_cut = false`). You will no longer be included in future expense splits or merch sales, while 100% of your past transactions and historical ledger math remain intact.
-* **The Sole Admin Guard:** Every active band must have at least one Admin. If you are the **only Admin** in a band that still has other active members, BandMath will prevent you from leaving until you first promote another bandmate to **Admin** in Band Settings (or, if you are the final remaining member, you can delete the band workspace).
-* **Leaving vs. Deleting Your Account:** Leaving a single band only disconnects you from that specific band workspace—your personal BandMath login and any other bands you belong to remain completely untouched. For full GDPR/CCPA account deletion across all bands, see [Deleted Users](./07_Deleted_Users.md).
+![Leave Band Unsettled Balance Advisory](./assets/leave-band-sheet.png)
+
+* **Freiwillig austreten (`Leave This Band`):** Jedes Mitglied kann ganz unten in den Band Settings auf **`Leave This Band`** tippen. Besteht noch ein offener Saldo (Guthaben oder Schulden), zeigt BandMath vor der Bestätigung einen Hinweis (**Unsettled Balance Advisory**) an – dein Profil wird als inaktiv markiert, während 100 % der historischen Buchhaltung erhalten bleiben.
+* **Schutzregel für den letzten Admin:** Jede aktive Band mit Mitgliedern benötigt mindestens einen Admin. Wenn du der **einzige Admin** bist, blockiert BandMath den Austritt oder die Kontolöschung so lange, bis du ein anderes Mitglied zum Admin ernennst (oder die Band löschst).
+* **Band verlassen vs. Konto löschen:** Wenn du eine Band verlässt, trennst du dich nur von diesem einen Arbeitsbereich – dein Login und andere Bands bleiben erhalten. Informationen zur DSGVO-/CCPA-Kontolöschung findest du unter [Gelöschte Benutzer](./07_Deleted_Users.md).

@@ -1,87 +1,89 @@
 ---
 sidebar_position: 3
-sidebar_label: Door Terminals, Cash Drops & Bouncer Mode
+sidebar_label: Terminale bramkowe, kasy i Tryb Bramkarza
 ---
-# Door Ticket POS, QR Hardware Terminals & Bouncer Mode
+# POS biletów bramkowych, kasy biletowe i Tryb Bramkarza
 
-Once doors open at a venue or festival, walk-up fans are buying **Door Tickets** while pre-sale ticket holders are getting their **QR Tickets** scanned. BandMath gives venues, promoters, tour managers, and bands a complete box-office hardware and door-staff ecosystem—without ever exposing private financial ledgers.
-
----
-
-## 1. Multi-Custodian Door Ticket POS (`[ QUICK SELL DOOR TICKETS ]`)
-
-At a live show, the person who ran online pre-sales isn't always the person sitting at the door with a cash box or phone terminal. Sometimes the **Venue** rings up door tickets, sometimes the **Tour Manager** runs the door, and sometimes a **Band** member sells walk-up tickets next to the merch table.
-
-1. Any authorized participant on the show (**Venue**, **Promoter**, **Tour Manager**, or **Band**) can tap **`[ QUICK SELL DOOR TICKETS ]`** (or use the **Cart** tab in the 3-icon Venue/TM bar).
-2. Select the ticket tier and ring up the fan via **[Tap to Pay](../Accept_Payments/01_Tap_to_Pay.md)** or **[Cash](../Accept_Payments/03_Accepting_Cash.md)**.
-3. **Zero Cross-Merchant Bleed:** Whoever rings up the Door Ticket collects those funds directly into **their own Merchant Account or Cashbox**.
-4. **Automatic Closing Table Netting:** In [The Closing Room](./04_Multi_Band_Closing_Room.md), BandMath breaks down `Door Tickets by Custodian` and automatically deducts whatever cash or card funds each party already collected at the door from their final **Net Closing Envelope** (while keeping the agreed [Event Ticket Tax Set-Aside](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) with the custodian who processed the sale).
+Gdy otwierają się drzwi klubu lub festiwalu, fani z kolejki kupują **bilety na bramce (Door Tickets)**, podczas gdy posiadacze biletów z przedsprzedaży mają skanowane swoje **bilety QR**. BandMath zapewnia promoterom, klubom, tour managerom i zespołom kompletny wielotelefonowy system kasy biletowej i skanera wejściowego — bez ujawniania ksiąg finansowych zaplecza.
 
 ---
 
-## 2. QR Hardware Door Terminal Pairing ("The Box of 25 Phones")
+## 1. Wieloopiekunowy POS biletów bramkowych (`ADD TICKET`)
 
-Large venues and festivals often keep a fleet of dedicated box-office smartphones or iPads at the entrance. You shouldn't have to create 25 fake email accounts or type your master admin password onto staff devices.
+Na koncercie organizator, który prowadził przedsprzedaż online, nie zawsze jest tą samą osobą, która przyjmuje gotówkę lub karty przy wejściu. Każdy uprawniony uczestnik wydarzenia może nabijać bilety z wejścia na własne połączone konto sprzedawcy (Merchant Account) lub do kasy `Cashbox`:
+
+1. Stuknij sprzedaż wybranej puli biletowej na koncercie (otwierając **`ADD TICKET`**), wybierz ilość i zdecyduj, czy od razu wpuścić fana na salę (**`Check in immediately (Walk-up door entry)`**), czy zostawić pole odznaczone dla **sprzedaży stacjonarnej z wyprzedzeniem** *(która wysyła e-mailem aktywny, niezeskanowany bilet QR na wieczór koncertowy)*.
+
+![Add Door Ticket Sheet](./assets/door-add-ticket.png)
+
+2. Otwórz **`SHOPPING CART`** i rozlicz fana metodą **`Card`** (**Tap to Pay**), **`Cash`** lub **`Pay by QR Code`**.
+3. Jeśli fan otrzymuje przepustkę QR na e-mail, pobierz jego adres na ekranie **`Sold! Send QR Tickets`** (z opcjonalną zgodą GDPR **`Join Mailing List`**) — a przy natychmiastowym wejściu z bramki (`Check in immediately`) wyślij paragon lub stuknij **`Skip Receipt`** na ekranie **`Sold! Email Receipt?`**, aby kolejka przy drzwiach szła błyskawicznie!
+
+![Sold! Send QR Tickets](./assets/email-qr-tickets.png)
+
+![Sold! Email Receipt with Skip Option](./assets/email-receipt-skip.png)
+
+4. **Automatyczna kompensacja na stole rozliczeniowym:** W [Closing Room](./04_Multi_Band_Closing_Room.md) BandMath rozdziela `Web Sales Net` od `Door Sales Net` według opiekunów i automatycznie potrąca zebraną gotówkę z końcowych wypłat.
+
+---
+
+## 2. Personel i kasy biletowe (`6-Character Till Codes` i parowanie terminali QR)
+
+Większe sale i festiwale obsługują jednocześnie kilka telefonów na wejściu. W swojej przestrzeni Promoter, Venue lub Tour Manager otwórz 3. dolną zakładkę — **`Staff & Box Office Tills`** — aby zarządzać każdym operatorem bramki:
+
+![Staff & Box Office Tills Hub](./assets/promoter-staff-tills.png)
+
+* **Przypisuj personel przez `6-Character Till Code` (`+ ADD TILL`):** Wygeneruj osobisty kod Till Code dla zatrudnionego bramkarza lub kasjera. Na własnym telefonie pracownik otwiera **`Settings` → `USER SETTINGS`** i wpisuje **6-znakowy Till Code** w sekcji **`JOIN ORGANIZATION WITH TILL CODE`**, uzyskując ograniczoną rolę **`DOOR & BOX OFFICE STAFF`**.
+* **Paruj dedykowane urządzenia klubowe (`QR / RE-PAIR`):** Stuknij **`QR / RE-PAIR`** przy wierszu **`HARDWARE TERMINAL`**, aby wyświetlić jednorazowy kod QR do parowania. Na ekranie logowania klubowego telefonu zapasowego stuknij **`PAIR AS DOOR / BOUNCER TERMINAL`** i zeskanuj kod — podpinając telefon natychmiast do Twojego konta sprzedawcy bez wpisywania hasła admina.
 
 ![Terminal QR Pairing Sheet](./assets/terminal-qr-pairing-sheet.png)
 
-### How Zero-Email QR Terminal Pairing Works
-1. **Generate a Pairing QR Code:** In your main **Venue / Promoter User Settings**, open the **Hardware Door Terminals** panel and tap **Pair New Terminal** (e.g., `Terminal 1 — Sarah` or `Box Office East`).
-2. **Scan from the Door Device:** On the hardware phone, tap **Pair as Door Terminal** on the login screen and scan the pairing QR code.
-3. **Instant Scoped Provisioning:** The device is immediately bound to your Venue/Promoter merchant account in restricted **Door Terminal Mode**—ready to ring up door tickets via Tap to Pay or Cash and scan QR tickets, with zero access to admin settings or payout bank details.
+---
+
+## 3. Aktywne pogotowia kasowe i raporty zmianowe (`SHIFT REPORTS`)
+
+Każda zmiana na kasie biletowej śledzi niezależnie swoje pogotowie kasowe (cash float), sprzedaż kartą oraz sprzedaż gotówkową, dzięki czemu wieczory z wieloosobową obsługą rozliczają się co do grosza:
+
+* Stuknij **`SHIFT REPORTS`** w `Event Details` → **`TICKETS`** (lub **`CHECK IN / CASH DROP`** w **`Staff & Box Office Tills`**), aby skontrolować każdą otwartą i zamkniętą zmianę terminala na tym wydarzeniu (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` oraz **`Actual Cash Dropped`** z automatycznym statusem **`EXACT MATCH`** lub oznaczeniem rozbieżności).
+
+![Terminal Shift Reports Sheet](./assets/end-shift-cash-drop-modal.png)
 
 ---
 
-## 3. Active Shift Float & End-of-Shift Cash Drop Reconciliation
+## 4. Tryb Bramkarza (Bouncer Mode), Lista Gości i Blokada Przekazania Telefonu
 
-When multiple box-office staff members work the door across a night, tracking physical cash tills is critical:
-
-![End Shift Cash Drop Modal](./assets/end-shift-cash-drop-modal.png)
-
-* **Starting Cash Float:** When a staff member opens a shift on a paired terminal (e.g., `Terminal 1 — Sarah`), they log their starting change float (e.g., `€100.00`).
-* **Live Cash Accumulation:** Every cash door ticket rung up during their shift automatically increments their expected drawer total (e.g., `€100.00 Float + €320.00 Cash Sales = €420.00 Expected`).
-* **End-of-Shift Cash Drop Modal:** When closing out their shift, the operator counts the physical cash envelope and submits the **End-of-Shift Cash Drop**. BandMath automatically flags any over/short variance and logs the verified cash drop directly into the night's box office settlement.
-
----
-
-## 4. Bouncer Mode & The "Hand-Off" Safety Lock
-
-### The Real-World Door Problem
-At an independent club or DIY show, a Band Admin, Tour Manager, or Venue Operator often needs to hand their own smartphone to a hired door person or volunteer at the entrance to scan tickets for two hours—**without** letting that person snoop through band bank balances, member standings, or settlement numbers.
+### Skanowanie QR na żywo i ochrona przed złym koncertem
+Otwórz **Bouncer Mode** i włącz **Bouncer Safety Lock** przed przekazaniem telefonu osobie na bramce lub wolontariuszowi:
 
 ![Bouncer Scanner Live](./assets/bouncer-scanner-live.png)
 
-### How the Bouncer Lock Solves It
-1. Open the **Bouncer** tab (from the Event page or the 3-icon Venue/TM navigation bar).
-2. Toggle on the **Bouncer Safety Lock** and hand your phone to your door staff.
-3. While locked in **Bouncer Mode**, the screen is strictly restricted to:
-   * **Live Camera QR Ticket Scanner:** Instant validation of fan QR tickets with clear visual and haptic feedback for valid check-ins, duplicate scans, or wrong-date tickets.
-   * **Wrong-Date / Wrong-Show Guard:** If a fan presents a ticket for tomorrow night's show on a multi-night run, Bouncer Mode triggers an unmistakable **Wrong Show Date** alert showing the ticket's actual event date so door staff never let the wrong ticket through.
-   * **Live Guest List & Manual Check-In:** Searchable guest list and ticket holder roster for fans whose phone battery died.
-   * **Headcount Progress Bar:** Real-time `Checked In / Total Sold` counter.
-4. **Authentication Required to Exit:** If the door person taps to exit Bouncer Mode or tries to switch back to `Standings`, `Home`, or `Settings`, BandMath requires **biometric / device authentication (Face ID, Touch ID, or Passcode)** before unlocking the rest of the app.
+* **Natychmiastowa walidacja QR i alert złej daty:** Weryfikuje bilety kupujących w ułamku sekundy z wibracją haptyczną i wyświetla wyraźne ostrzeżenie **Wrong Show Date**, jeśli fan zeskanuje bilet na inną noc wielodniowej rezydencji.
+* **Wyjście chronione biometrią / kodem:** Próba wyjścia z Bouncer Mode do `Standings`, `Ledger` lub `Settings` wymaga uwierzytelnienia urządzeniem (Face ID, Touch ID lub kod blokady ekranu).
 
 ![Bouncer Wrong Show Date Guard](./assets/bouncer-wrong-show-date.png)
 
-### Locking the Home Swipe Too: Android App Pinning & iOS Guided Access
+### Lista gości na żywo (`Guest List`)
+W **`Event Details` → `TICKETS`** (przewiń na dół) lub bezpośrednio w trybie bramki otwórz **`Guest List`**, aby śledzić postęp wejść na żywo (`116 / 191 checked in`), sprawdzać adresy e-mail kupujących i liczbę biletów (`1 Ticket`, `Scanned`, `All Scanned`) oraz ręcznie wpuszczać uczestników, którym rozładował się telefon.
 
-BandMath's **Bouncer Safety Lock** keeps door staff from switching tabs or viewing your band's finances *inside* BandMath. If you also want to block the phone's **Home swipe / App Switcher** so they cannot leave the BandMath app at all, pair it with your phone's built-in kiosk lock:
+![Event Guest List Sheet](./assets/guest-list-sheet.png)
 
-#### On Android (App Pinning)
-1. **One-time setup:** Open Android **Settings** → **Security & privacy** (or **Security**) → **More security & privacy** (or **Advanced**) → **App pinning** *(called **Pin windows** on Samsung One UI)* and toggle it **On**. Turn on **Ask for PIN before unpinning** (or biometric unlock) so only you can unpin.
-2. **Pin BandMath:** Open BandMath, turn on **Bouncer Safety Lock**, and then open **Overview** *(Android's name for the **Recents / App Switcher** screen where your open app cards are stacked)*:
-   * **Gesture navigation (no bottom buttons):** Swipe up slowly from the very bottom edge of the screen and **hold** for half a second until your open app cards appear.
-   * **3-button navigation:** Tap the **square (`■`) Recents button** at the bottom of the screen.
-3. Tap the **BandMath app icon** at the top center of the BandMath card *(tap the icon itself, not the preview card)*, then tap **Pin** (or **Pin this app**).
-4. **To unpin:**
-   * **Gesture navigation:** Swipe up from the bottom edge and **hold** for a second, then enter your PIN / fingerprint / face unlock.
-   * **3-button navigation:** Press and **hold** both **Back (`◀`)** and **Recents (`■`)** at the same time, then enter your PIN / biometric unlock.
+### Blokada gestu wyjścia do pulpitu: Przypinanie aplikacji na Androidzie i Dostęp nadzorowany na iOS
 
-#### On iPhone & iPad (Guided Access)
-1. **One-time setup:** Open iOS **Settings** → **Accessibility** → **Guided Access** and toggle it **On**. Tap **Passcode Settings** to set a Guided Access passcode (and optionally turn on **Face ID** or **Touch ID**).
-2. **Lock into BandMath:** Open BandMath and turn on **Bouncer Safety Lock**, then **triple-click the Side button** *(or Home button on older devices)* and tap **Start** in the top-right corner.
-3. **To exit:** **Triple-click the Side button** *(or double-click if Face ID / Touch ID is enabled)*, enter your passcode or authenticate, and tap **End** in the top-left corner.
+**Bouncer Safety Lock** w BandMath blokuje personelowi bramki przełączanie zakładek wewnątrz aplikacji. Połącz ją z systemową blokadą kiosku w telefonie, aby zablokować także **gest powrotu do ekranu głównego / przełącznik aplikacji**:
 
-:::note Mobile Camera Requirement for Live QR Scanning
-Live camera QR ticket scanning in **Bouncer Mode** is a native mobile app feature available on **iOS and Android**. On desktop web browsers, you can view and search the live Guest List and check in attendees manually.
+#### Na Androidzie (App Pinning / Przypinanie aplikacji)
+1. **Konfiguracja jednorazowa:** Otwórz **Ustawienia (Settings)** Androida → **Bezpieczeństwo i prywatność (Security & privacy)** (lub **Security**) → **Więcej ustawień zabezpieczeń (More security & privacy)** (lub **Advanced**) → **Przypinanie aplikacji (App pinning)** *(na Samsung One UI nazywa się to **Przypnij okna / Pin windows**)*, włącz opcję (**On**) i zaznacz **Pytaj o PIN przed odpięciem (Ask for PIN before unpinning)**.
+2. **Przypnij BandMath:** Włącz **Bouncer Safety Lock** w BandMath, następnie otwórz **Przegląd (Overview)** *(ekran ostatnich aplikacji / App Switcher w Androidzie)*:
+   * **Nawigacja gestami:** Przesuń palcem powoli w górę od dolnej krawędzi i **przytrzymaj**, aż pojawią się karty aplikacji.
+   * **Nawigacja 3-przyciskowa:** Stuknij **kwadratowy (`■`) przycisk ostatnich aplikacji**.
+3. Stuknij **ikonę aplikacji BandMath** nad kartą podglądu, a następnie wybierz **Przypnij (Pin)** (lub **Pin this app**).
+4. **Aby odpiąć:** Przesuń w górę i **przytrzymaj** *(lub przytrzymaj **Wstecz (`◀`) + Ostatnie (`■`)** w trybie 3 przycisków)* i odblokuj PIN-em / biometrią.
+
+#### Na iPhonie i iPadzie (Dostęp nadzorowany / Guided Access)
+1. **Konfiguracja jednorazowa:** Otwórz w iOS **Ustawienia (Settings)** → **Dostępność (Accessibility)** → **Dostęp nadzorowany (Guided Access)** → **Włącz (On)** i ustaw **Ustawienia kodu (Passcode Settings)** / **Face ID / Touch ID**.
+2. **Zablokuj w BandMath:** Włącz **Bouncer Safety Lock**, **kliknij trzykrotnie przycisk boczny** *(lub przycisk Początek)* i stuknij **Start**.
+3. **Aby wyjść:** **Kliknij trzykrotnie przycisk boczny** *(lub dwukrotnie z Face ID / Touch ID)*, uwierzytelnij się i stuknij **Koniec (End)**.
+
+:::note Wymagany aparat mobilny do skanowania QR na żywo
+Skanowanie biletów QR kamerą na żywo w **Bouncer Mode** jest dostępne w aplikacjach mobilnych **iOS i Android**. W przeglądarkach internetowych korzystaj z podglądu **Guest List** na żywo do ręcznego sprawdzania uczestników.
 :::

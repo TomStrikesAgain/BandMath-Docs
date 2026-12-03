@@ -2,56 +2,61 @@
 
 The Ledger is the core of BandMath. It is a double-entry accounting system tailored specifically for the complexities of touring bands.
 
-## Transactions
+## The Transaction Feed & Recording Transactions
 
-Adding, modifying, and deleting transactions is simple. BandMath supports recording:
+All financial activity lives in your **Transaction Feed** (second tab on the Band bottom bar). You can search transactions by title or filter by **`ALL`**, **`INFLOW`**, **`EXPENSE`**, **`MERCH`**, or **`TRANSFER`**, and toggle **`Group Daily Sales`** to roll up individual merch table orders into clean daily totals.
+
+![Transaction Feed](./assets/transaction-feed.png)
+
+Tap the center **`+` (`Add Transaction`)** tab on the bottom navigation bar to switch between **`EXPENSE`**, **`INCOME`**, and **`TRANSFER`**:
 
 ### Income
-Anything from nightly venue payouts, to tips, to merch sales.
+Anything from nightly venue payouts, to bar pay, to show guarantees—assigned cleanly to **Band Bank**, **Cashbox**, or a band member.
 
 ![Add Income](./assets/add-modify-and-delete-transactions_02.png)
 
 ### Expenses
-Gas for the van, hotels, gear repairs, or just a round of beers at the bar.
+Gas for the van, hotels, sound crew, gear repairs, or meals on the road—complete with optional **`+ Add Receipt`** photo attachments and instant per-person split previews (`WHO OWES?`).
 
 ![Add Expense](./assets/add-modify-and-delete-transactions_01.png)
 
 ### Transfers
-Moving money between the Band Bank, VAT Bank, or individual members.
+Moving money between the **Band Bank**, **Cashbox**, **VAT Bank (`VAT RES.`)**, or individual band members (such as seeding your starting Merch Float or handing cash over after a gig).
 
 ![Add Transfer](./assets/add-modify-and-delete-transactions_03.png)
 
 ### Modifying & Deleting
-You have full editing capabilities to ensure the ledger is always perfectly accurate.
+Every standard ledger entry includes full inspection and editing controls via **Modify / Delete** (`SAVE CHANGES` or `DELETE`), so your books always reflect reality.
 
 ![Modify Transaction](./assets/shared-expenses-credits_01.png)
 
 ## Shared Expenses & Credits
 
-Touring is a team effort. Anyone in the band can pay for an expense and automatically debit any combination of the other members. 
+Touring is a team effort. Anyone in the band can pay for an expense and split it across any combination of active members (`Split by`). Similarly, anyone can accept a cash payout from a venue and credit the entire band for their share while BandMath tracks custody cleanly in **Transaction Detail**.
 
-Similarly, anyone can take a payout (like the cash from the venue) and automatically credit the other members for their cut.
+![Transaction Detail](./assets/shared-expenses-credits_02.png)
 
-![Shared Expenses](./assets/shared-expenses-credits_02.png)
+## Automated Debt Settlement (`Standings` → `Settle Up`)
 
-## Automated Debt Settlement
+This is the magic of BandMath. Instead of creating a tangled web of "who owes who" (e.g., the drummer owes the singer for gas, while the singer owes the guitarist for hotel deposits), BandMath analyzes everyone's net balances across every account on **Standings**.
 
-This is the magic of BandMath. Instead of creating a complex web of "who owes who" (e.g., the drummer owes the singer for gas, but the singer owes the guitarist for dinner), the algorithm analyzes the net balances of everyone in the band.
+Tap any member row or your personal standing banner to open **`Settle Up`**:
+* **Optimized Settlement Payout:** Shows the exact single minimum-transfer payout needed (`e.g. Kika OWES Band Bank €25`) alongside all **Direct Balances** (`Band Bank`, `Cashbox`, `VAT Bank`, and individual bandmates) plus collapsible group balances.
 
-It outputs the absolute simplest way to settle all debts with the fewest number of cash transfers.
+![Settle Up Overview](./assets/automated-debt-settlement_01.png)
 
-![Automated Debt Settlement](./assets/automated-debt-settlement_01.png)
+* **Record a Payment (`Make a payment`):** Tap **`RECORD PAYMENT`** to log the date, **`Payment From`**, **`Pay to`**, **`Amount`**, and **`Payment Method`** (**`Cash`**, **`Card`**, or **`Bank Transfer`**) in one tap.
+
+![Make a Payment](./assets/make-payment.png)
 
 ## Advanced Profit Splitting (The Penny Catcher)
 
-When an expense or income is split among multiple members, the division rarely works out to clean integers ($10.00 split 3 ways is $3.33333...). 
-
-Our proprietary Penny Catcher algorithm ensures that fractions of a cent are never lost or infinitely rounded, guaranteeing that the ledger balances perfectly to the penny.
+When an expense or income is split among multiple members, division rarely works out to clean integers (`€10.00` split 3 ways is `€3.33333...`). Our proprietary **[Penny Catcher Algorithm](./06_The_Penny_Catcher.md)** ensures fractions of a cent are never lost or rounded away, guaranteeing the ledger balances perfectly to the exact penny.
 
 ## Event Settlement & VAT Integration
 
-Need to settle a multi-band show, calculate a venue merch cut, or split door tickets and shared show expenses? BandMath's [Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) handles the entire nightly settlement and commits your band's exact payout or expense share directly into the Ledger—letting you specify whether it was paid via **Cash** or **Bank Transfer** and whether it landed in the **Cash Box**, **Band Bank**, or a specific band member's pocket.
+Need to settle a multi-band show, calculate a venue merch cut, or split door tickets and shared show expenses? BandMath's [Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) handles the entire nightly settlement inside **`DEAL SHEET`** and commits your band's exact payout or expense share directly into the Ledger—letting you specify **`Cash`**, **`Bank Transfer`**, or split-tender custody between **Cashbox**, **Band Bank**, or a specific member.
 
-When you sell merch or log taxable income, the tax portion of the sale is automatically transferred to the **[VAT Bank](../Team_Management/06_The_VAT_Bank.md)**. This ensures you don't accidentally spend money that you owe to the government.
+When you sell merch or tickets, the configured tax portion is automatically set aside into the **[VAT Bank](../Team_Management/06_The_VAT_Bank.md)** (`VAT RES.`) so you never accidentally spend tax money owed to the government.
 
 ![Event Settlement & Ledger Sync](./assets/shared-expenses-credits_03.png)

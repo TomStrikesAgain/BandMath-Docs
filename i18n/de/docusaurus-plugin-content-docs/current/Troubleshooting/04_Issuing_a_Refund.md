@@ -1,40 +1,34 @@
-# Issuing a Refund (Merch Returns)
+# Eine Rückerstattung ausstellen (Merch-Retouren & Belege)
 
-**The Scenario:** 
-You sell a customer a shirt, but they immediately realize it's the wrong size. You don't have their correct size in stock, so they ask for their money back.
+**Das Szenario:**
+Ein Fan kauft nach dem Set ein Shirt, merkt, dass er die falsche Größe erwischt hat, und möchte es zurückgeben – oder du musst eine versehentlich erfasste Merch-Bestellung stornieren und die Artikel wieder einbuchen.
 
-**The Best Practice:**
-When a customer needs a full refund, you need to return their money and take the physical item back. BandMath handles the accounting for this beautifully through our "Self-Healing Ledger."
+## Vollständige Merch-Rückerstattungen (`PROCESS REFUND`)
 
-1. **Refund the Money:** Hand the cash back to the customer, or issue a refund through your credit card processor's app (Stripe, Square, etc.).
-2. **Delete the Transaction in BandMath:** Go to the **Transaction Feed** (the Ledger), locate the original Merch Sale, and tap **Delete**.
+BandMath erledigt sowohl die Kartenrückerstattung an den Kunden (falls über Stripe bezahlt) als auch die Korrektur in der Buchhaltung und im Lagerbestand automatisch über **Modify Merch Transaction**:
 
-**Why this works flawlessly:**
-When you hit "Delete" on a Merch Sale to process a return, the backend triggers a cascading self-heal:
-* **The Math Realignment:** The primary transaction and all associated profit splits are instantly removed, perfectly resetting every band member's standings back to where they were before the sale. You are no longer financially responsible for that income.
-* **The Auto-Restock:** The backend opens up the associated order, looks at every single item and size that was in the cart, and automatically adds those exact quantities back into your active inventory (since you physically took the shirt back).
-* **The Analytics:** The order records are purged, meaning your Sales Analyzer's ROI and velocity metrics remain completely uncontaminated by the refunded sale.
+1. Öffne den Tab **Transaction Feed** und tippe auf den ursprünglichen **Merch Sale**-Eintrag, um **Transaction Detail** zu öffnen.
+2. Scrolle nach unten und tippe auf **`Modify / Delete`**, um **Modify Merch Transaction** zu öffnen *(dort lassen sich auch `Received by`-Verwahrung und `Split by`-Mitglieder direkt über `SAVE CHANGES` anpassen)*.
 
-## Issuing a Partial Refund
+![Modify Merch Transaction Screen](./assets/modify-merch-transaction.png)
 
-Sometimes a full return isn't necessary. For example, if you accidentally overcharge a fan by €3 because the physical sign at the merch stand was outdated, or if there was a miscommunication on pricing, you can issue a **partial refund** without deleting the original transaction in BandMath.
+3. Tippe ganz unten auf **`PROCESS REFUND`** und bestätige im Dialog **Process Refund** mit **`Confirm Refund`**.
 
-Because BandMath provisions your band with a fully-featured Standard Stripe Connect account, you have direct control over your transactions. 
+![Process Refund Confirmation Sheet](./assets/process-refund-sheet.png)
 
-1. **Log into your Stripe Dashboard** (the same account you connected to BandMath).
-2. Locate the specific payment in your **Payments** tab.
-3. Click the **Refund** button and enter the exact amount you want to return to the fan (e.g., €3.00).
+### Was `PROCESS REFUND` automatisch erledigt
+* **Kartenrückerstattungen über Stripe:** Wurde die Bestellung per **Tap to Pay** oder **Pay by QR Code** bezahlt, löst BandMath automatisch eine Rückerstattung auf die Karte des Kunden über Stripe aus (sauber gedeckt über **`Band Bank`**). Bei Barbestellungen gibst du dem Fan einfach das Bargeld zurück.
+* **Buchhaltungs-Abgleich:** Storniert die Merch-Transaktion und alle Gewinnaufteilungen zwischen Mitgliedern in **The Ledger**, sodass die Standings wieder exakt stimmen.
+* **Automatische Wiedereinlagerung & saubere Analysen:** Bucht jede erstattete Größe automatisch wieder in das **Merch Warehouse**-Inventar ein und entfernt die stornierte Bestellung aus den ROI-/Verkaufsgeschwindigkeits-Statistiken.
 
-For more detailed help on navigating your merchant account, check out the [Stripe Knowledge Base on Issuing Refunds](https://support.stripe.com/questions/how-to-issue-a-refund).
+## Einen Fan-Beleg erneut senden (`Resend Customer Receipt`)
 
-## Sending Automated Refund Receipts
+Du hast am Stand vergessen, die E-Mail-Adresse des Fans aufzunehmen, oder es gab einen Tippfehler? Öffne die Merch-Bestellung im **Transaction Feed** und tippe ganz unten in **Transaction Detail** auf **`Resend Customer Receipt`**!
 
-Because BandMath uses Stripe Connect (Standard), your band acts as the actual merchant of record and you own your own fully-featured Stripe account. This gives you complete liability protection, but it also means that automated email receipts are controlled by *your* Stripe settings, not BandMath's platform.
+## Eine Teil-Rückerstattung ausstellen
 
-To automatically email your fans a receipt when you issue a refund (or a successful payment), you must turn it on in your Stripe Dashboard:
+Wenn du nur einen Teilbetrag einer Bestellung erstatten musst (z. B. weil ein Merch-Schild veraltet war und `€3` zu viel berechnet wurden), nutze dein verknüpftes **Stripe Dashboard**:
+1. Melde dich in deinem verknüpften Stripe-Konto an → **Payments** (Zahlungen).
+2. Öffne die Zahlung, klicke auf **Refund** (Rückerstattung) und gib den exakten Teilbetrag (`€3.00`) ein.
 
-1. Log into your band's connected Stripe dashboard.
-2. Click the **Settings** gear icon in the top right.
-3. Under the *Business settings* section, click on **Customer emails**.
-4. In the *Email customers about...* section, toggle on **Successful refunds** (and **Successful payments** if desired).
-5. Hit **Save**.
+Für automatische Stripe-E-Mail-Belege bei Zahlungen und Rückerstattungen aktiviere **Customer emails → Successful refunds** unter **Stripe Dashboard → Settings → Business settings**. Siehe auch den [Stripe-Leitfaden für Rückerstattungen](https://support.stripe.com/questions/how-to-issue-a-refund).
