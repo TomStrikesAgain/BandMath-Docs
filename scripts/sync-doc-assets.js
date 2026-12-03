@@ -47,7 +47,7 @@ function syncAssetsForTree(sourceRoot, targetRoot) {
   return count;
 }
 
-function verifyMarkdownAssetIntegrity(baseDir) {
+function verifyMarkdownAssetIntegrity(baseDir, canonicalRoot = null) {
   if (!fs.existsSync(baseDir)) return;
   const mdFiles = [];
   function walk(dir) {
@@ -74,11 +74,17 @@ function verifyMarkdownAssetIntegrity(baseDir) {
     ];
     for (const rawSrc of matches) {
       if (rawSrc.startsWith('http://') || rawSrc.startsWith('https://') || rawSrc.startsWith('/')) continue;
-      const resolved = path.resolve(path.dirname(mdFile), rawSrc);
-      if (!fs.existsSync(resolved)) {
-        console.error(`[ASSET ERROR] Missing local image ${rawSrc} referenced in ${mdFile} (expected at ${resolved})`);
+      const localResolved = path.resolve(path.dirname(mdFile), rawSrc);
+      if (fs.existsSync(localResolved)) continue;
+      if (canonicalRoot) {
+        const relDir = path.relative(baseDir, path.dirname(mdFile));
+        const canonicalResolved = path.resolve(canonicalRoot, relDir, rawSrc);
+        if (fs.existsSync(canonicalResolved)) continue;
+        console.error(`[ASSET ERROR] Missing image ${rawSrc} referenced in ${mdFile} (checked ${localResolved} and canonical ${canonicalResolved})`);
         process.exit(1);
       }
+      console.error(`[ASSET ERROR] Missing local image ${rawSrc} referenced in ${mdFile} (expected at ${localResolved})`);
+      process.exit(1);
     }
   }
 }
@@ -87,20 +93,30 @@ function main() {
   // 1. Copy static/img -> public/img
   copyDirRecursive(path.join(STATIC_DIR, 'img'), path.join(PUBLIC_DIR, 'img'));
 
-  // 2. Sync docs/<Category>/assets/* -> public/doc-assets/en/<Category>/assets/*
-  let total = syncAssetsForTree(DOCS_DIR, path.join(PUBLIC_DIR, 'doc-assets', 'en'));
+  // 2. Clean stale public/doc-assets/ before syncing single canonical store
+  const docAssetsRoot = path.join(PUBLIC_DIR, 'doc-assets');
+  fs.rmSync(docAssetsRoot, { recursive: true, force: true });
 
-  // 3. Sync i18n/<locale>/.../assets/* -> public/doc-assets/<locale>/<Category>/assets/*
+  // 3. Sync canonical docs/<Category>/assets/* -> public/doc-assets/shared/<Category>/assets/*
+  const sharedCount = syncAssetsForTree(DOCS_DIR, path.join(docAssetsRoot, 'shared'));
+
+  // 4. Sync optional locale-specific overrides (if any exist) -> public/doc-assets/<locale>/<Category>/assets/*
+  let overrideCount = 0;
   for (const loc of LOCALES) {
     const locDocsDir = path.join(I18N_DIR, loc, 'docusaurus-plugin-content-docs', 'current');
-    total += syncAssetsForTree(locDocsDir, path.join(PUBLIC_DIR, 'doc-assets', loc));
+    overrideCount += syncAssetsForTree(locDocsDir, path.join(docAssetsRoot, loc));
   }
 
-  // 4. Verify zero automated-assets leaks and zero missing image files
+  // 5. Verify zero automated-assets leaks and zero missing image files across EN + all 4 locales
   verifyMarkdownAssetIntegrity(DOCS_DIR);
-  verifyMarkdownAssetIntegrity(I18N_DIR);
+  for (const loc of LOCALES) {
+    const locDocsDir = path.join(I18N_DIR, loc, 'docusaurus-plugin-content-docs', 'current');
+    verifyMarkdownAssetIntegrity(locDocsDir, DOCS_DIR);
+  }
 
-  console.log(`[sync-doc-assets] Synced ${total} documentation screenshots to public/doc-assets/ (0 broken image links).`);
+  console.log(
+    `[sync-doc-assets] Synced ${sharedCount} canonical shared screenshots (+ ${overrideCount} locale overrides) to public/doc-assets/ (0 broken image links across all 5 locales).`
+  );
 }
 
 main();

@@ -1,9 +1,9 @@
 {
-  "version": 2,
-  "description": "Canonical mapping from BandMathApp mobile design-audit shots (390x844 @2x) to BandMath-Docs source assets. capture_design_audit.mjs and sync_design_audit.py read this file to auto-refresh docs/<Category>/assets/* and i18n/{de,es,fr,pl}/.../assets/*.",
+  "version": 3,
+  "description": "Canonical mapping from BandMathApp mobile design-audit shots (390x844 @2x) to the single canonical BandMath-Docs screenshot store (docs/<Category>/assets/*). All 5 locales (en, de, es, fr, pl) resolve ./assets/* to /doc-assets/shared/<Category>/assets/* with zero i18n binary duplication.",
   "sourceDir": "/Users/tomhome/Development/BandMath/BandMath-Backend/BandMath-Admin/public/design-audit",
   "docsRoot": "/Users/tomhome/Development/BandMath/BandMath-Docs",
-  "syncLocales": ["en", "de", "es", "fr", "pl"],
+  "syncLocales": ["en"],
   "desktopUsage": "none (Sticky Phone Viewer renders portrait 9:19.2 mobile mockups; 390x844 @2x fits natively without letterboxing)",
   "mappings": [
     {

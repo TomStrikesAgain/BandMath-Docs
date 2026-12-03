@@ -122,10 +122,22 @@ function rewriteImageSrc(src, locale, categoryId) {
     return src;
   }
   const cleanRel = src.replace(/^\.\//, '');
-  if (categoryId) {
-    return `/doc-assets/${locale}/${categoryId}/${cleanRel}`;
+  // Use locale-specific override only if a localized binary physically exists;
+  // otherwise resolve all 5 locales to the single canonical shared store.
+  if (locale !== 'en') {
+    const locOverridePath = categoryId
+      ? path.join(I18N_DIR, locale, 'docusaurus-plugin-content-docs', 'current', categoryId, cleanRel)
+      : path.join(I18N_DIR, locale, 'docusaurus-plugin-content-docs', 'current', cleanRel);
+    if (fs.existsSync(locOverridePath)) {
+      return categoryId
+        ? `/doc-assets/${locale}/${categoryId}/${cleanRel}`
+        : `/doc-assets/${locale}/${cleanRel}`;
+    }
   }
-  return `/doc-assets/${locale}/${cleanRel}`;
+  if (categoryId) {
+    return `/doc-assets/shared/${categoryId}/${cleanRel}`;
+  }
+  return `/doc-assets/shared/${cleanRel}`;
 }
 
 function extractSectionsAndScreens(body, locale, categoryId, docTitle) {
