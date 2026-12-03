@@ -817,37 +817,60 @@ function synthesizeOfflineKbAnswer(
   const secondary = topArticles.slice(1, 4);
 
   // Score individual sections of the primary article using BM25 IDF weights
-  const rankedSections = [...primary.sections].sort((a, b) => {
-    const scoreA =
-      scoreTextBm25(a.heading, expandedTokens, idfMap, 6, 1.5, 0.4) * 2.5 +
-      scoreTextBm25(a.content, expandedTokens, idfMap, 70, 1.5, 0.6);
-    const scoreB =
-      scoreTextBm25(b.heading, expandedTokens, idfMap, 6, 1.5, 0.4) * 2.5 +
-      scoreTextBm25(b.content, expandedTokens, idfMap, 70, 1.5, 0.6);
-    return scoreB - scoreA;
-  });
+  const extractCleanSnippet = (content: string, maxLines = 3) =>
+    content
+      .replace(/!\[[^\]]*\]\([^)]+\)/g, "")
+      .replace(/<[^>]+>/g, "")
+      .replace(/:::(note|tip|info|warning|danger|caution).*$/gm, "")
+      .replace(/^:::$/gm, "")
+      .replace(/^---$/gm, "")
+      .trim()
+      .split(/\r?\n/)
+      .map((l) => l.trim().replace(/^[-*]\s+/, ""))
+      .filter((l) => l.length > 15 && !l.startsWith("|"))
+      .slice(0, maxLines)
+      .join(" ");
 
-  // Extract clean, well-formatted bullets from top matching sections
-  const sectionBullets = rankedSections
-    .filter((sec) => sec.heading.toLowerCase() !== primary.title.toLowerCase())
+  const rankedSections = primary.sections
+    .map((sec, idx) => ({
+      sec,
+      idx,
+      score:
+        scoreTextBm25(sec.heading, expandedTokens, idfMap, 6, 1.5, 0.4) * 2.5 +
+        scoreTextBm25(sec.content, expandedTokens, idfMap, 70, 1.5, 0.6),
+    }))
+    .filter((item) => item.sec.heading.toLowerCase() !== primary.title.toLowerCase())
+    .sort((a, b) => b.score - a.score)
     .slice(0, 3)
-    .map((sec) => {
-      const cleanSnippet = sec.content
-        .replace(/!\[[^\]]*\]\([^)]+\)/g, "")
-        .replace(/<[^>]+>/g, "")
-        .replace(/:::(note|tip|info|warning|danger|caution).*$/gm, "")
-        .replace(/^:::$/gm, "")
-        .replace(/^---$/gm, "")
-        .trim()
-        .split(/\r?\n/)
-        .map((l) => l.trim().replace(/^[-*]\s+/, ""))
-        .filter((l) => l.length > 15 && !l.startsWith("|"))
-        .slice(0, 2)
-        .join(" ");
-      return `* **${sec.heading}:** ${cleanSnippet}`;
-    })
+    // Preserve natural document order so numbered headings (1., 2., 3.) never render out of order
+    .sort((a, b) => a.idx - b.idx);
+
+  // Extract clean, well-formatted bullets from top matching sections (up to 3 lines so paired sub-bullets stay intact)
+  const sectionBullets = rankedSections
+    .map(({ sec }) => `* **${sec.heading}:** ${extractCleanSnippet(sec.content, 3)}`)
     .filter((b) => b.length > 20)
     .join("\n");
+
+  // For compound questions spanning two guides, surface the top matching section from secondary[0] as well
+  let secondaryBlock = "";
+  if (secondary.length > 0 && rawTokens.length >= 4) {
+    const secArt = secondary[0];
+    const bestSec = [...secArt.sections]
+      .filter((s) => s.heading.toLowerCase() !== secArt.title.toLowerCase())
+      .map((s) => ({
+        s,
+        score:
+          scoreTextBm25(s.heading, expandedTokens, idfMap, 6, 1.5, 0.4) * 2.5 +
+          scoreTextBm25(s.content, expandedTokens, idfMap, 70, 1.5, 0.6),
+      }))
+      .sort((a, b) => b.score - a.score)[0];
+    if (bestSec && bestSec.score >= 3.5) {
+      const snippet = extractCleanSnippet(bestSec.s.content, 2);
+      if (snippet.length > 20) {
+        secondaryBlock = `\n\nFrom **[${secArt.title}](${secArt.url})** *(${secArt.categoryLabel})*:\n\n* **${bestSec.s.heading}:** ${snippet}`;
+      }
+    }
+  }
 
   const topFaq = matchedFaqs[0];
   const relatedLinks = secondary
@@ -882,7 +905,9 @@ function synthesizeOfflineKbAnswer(
     `From **[${primary.title}](${primary.url})** *(${primary.categoryLabel})*:`
   );
   replyParts.push("");
-  replyParts.push(sectionBullets || primary.plainText.slice(0, 450) + "...");
+  replyParts.push(
+    (sectionBullets || primary.plainText.slice(0, 450) + "...") + secondaryBlock
+  );
 
   if (relatedLinks) {
     replyParts.push("");
