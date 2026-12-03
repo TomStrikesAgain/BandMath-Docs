@@ -322,11 +322,38 @@ const STOPWORDS = new Set([
   "jest",
 ]);
 
+// Disambiguate item/merch/ticket pricing ("unit price", "retail price", "at cost", "ticket price")
+// from BandMath SaaS subscription pricing ("subscription", "upgrade", "bootstrapper", "how much is BandMath")
+const ITEM_OR_MERCH_PRICE_CONTEXT_RE =
+  /\b(unit price|retail price|wholesale|at cost|cogs|cost of goods|manufacturing cost|merch warehouse|add stock|merch stand|merch store|inventory|catalog|has sizes|without sizes|vinyl|t-shirt|shirt|hoodie|poster|cd|sku|ticket price|door price)\b/i;
+
+const EXPLICIT_SUBSCRIPTION_INTENT_RE =
+  /\b(subscription|subscriptions|subscribe|plan|plans|tier|tiers|upgrade|downgrade|billing|monthly|lifetime|bootstrapper|bootstrappers|abonnement|tarif|abo|suscripci[oó]n|subskrypcj[ai])\b/i;
+
+function isSubscriptionPricingQuery(query: string): boolean {
+  const q = query.toLowerCase();
+  if (EXPLICIT_SUBSCRIPTION_INTENT_RE.test(q)) {
+    return true;
+  }
+  if (ITEM_OR_MERCH_PRICE_CONTEXT_RE.test(q)) {
+    return false;
+  }
+  return (
+    /\b(cost|costs|price|pricing|prix|kosten|preis|precio|cena)\b/i.test(q) ||
+    (q.includes("how much") && !q.includes("fee") && !q.includes("tap to pay"))
+  );
+}
+
 // Musician & Touring Synonym Expansion Dictionary
-const TOURING_SYNONYM_GROUPS: Array<{ pattern: RegExp; expansion: string[] }> = [
+const TOURING_SYNONYM_GROUPS: Array<{
+  pattern: RegExp;
+  exclude?: RegExp;
+  expansion: string[];
+}> = [
   {
     pattern:
       /\b(how much|cost|costs|price|pricing|subscription|subscriptions|subscribe|plan|plans|tier|tiers|upgrade|downgrade|billing|monthly|lifetime|bootstrapper|bootstrappers|free|pro|€15|€20|€99|€249|€100|abonnement|tarif|prix|kosten|preis|abo|suscripci[oó]n|precio|subskrypcj[ai]|cena)\b/i,
+    exclude: ITEM_OR_MERCH_PRICE_CONTEXT_RE,
     expansion: [
       "upgrading",
       "downgrading",
@@ -338,6 +365,21 @@ const TOURING_SYNONYM_GROUPS: Array<{ pattern: RegExp; expansion: string[] }> = 
       "€99",
       "€249",
       "€100",
+    ],
+  },
+  {
+    pattern:
+      /\b(unit price|retail price|add stock|merch warehouse|merch catalog|has sizes|without sizes|vinyl|inventory|stock alert|restock|at cost|wholesale)\b/i,
+    expansion: [
+      "merch",
+      "warehouse",
+      "stock",
+      "inventory",
+      "catalog",
+      "sizes",
+      "retail",
+      "unit",
+      "pos",
     ],
   },
   {
@@ -464,7 +506,7 @@ function expandQueryTokens(query: string): {
   }
 
   for (const group of TOURING_SYNONYM_GROUPS) {
-    if (group.pattern.test(query)) {
+    if (group.pattern.test(query) && (!group.exclude || !group.exclude.test(query) || EXPLICIT_SUBSCRIPTION_INTENT_RE.test(query))) {
       for (const syn of group.expansion) {
         if (!weightMap.has(syn)) {
           weightMap.set(syn, 0.65);
@@ -776,13 +818,8 @@ function synthesizeOfflineKbAnswer(
     };
   }
 
-  // Direct Subscription / Pricing / Cost Answer
-  if (
-    /\b(subscription|subscriptions|subscribe|cost|costs|price|pricing|plan|plans|tier|tiers|upgrade|downgrade|billing|monthly|lifetime|bootstrapper|bootstrappers|abonnement|tarif|prix|kosten|preis|abo|suscripci[oó]n|precio|subskrypcj[ai]|cena)\b/i.test(
-      q
-    ) ||
-    (q.includes("how much") && !q.includes("fee") && !q.includes("tap to pay"))
-  ) {
+  // Direct Subscription / Pricing / Cost Answer (only when NOT asking about merch/item/ticket pricing)
+  if (isSubscriptionPricingQuery(q)) {
     const upgradeUrl =
       locale === "en"
         ? "/docs/Billing_and_Account/Upgrading_and_Downgrading"
