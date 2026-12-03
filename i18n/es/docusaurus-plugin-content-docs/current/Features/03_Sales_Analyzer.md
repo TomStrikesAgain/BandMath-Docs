@@ -1,20 +1,30 @@
-# El Analizador de Ventas (`Sales Analyzer`)
+---
+sidebar_label: Analítica de Ventas y Alertas de Stock
+---
 
-Los datos son poder. El **Analizador de Ventas (`Sales Analyzer`)** te ofrece estadísticas detalladas y acotadas por rango horario sobre el rendimiento de tu puesto de merch—para que veas el beneficio real tras costes de fabricación, el desglose entre tarjeta y efectivo, los impuestos recaudados y los artículos más rentables para tu próxima gira.
+# Analítica de Ventas y Recomendaciones de Reposición
 
-![Panel del Sales Analyzer](./assets/merch-analyzer-dashboard.png)
+Los datos son poder. BandMath integra las estadísticas de ventas, beneficios e inventario en tiempo real directamente en los dos lugares donde más las necesitas: el panel **`Merch Warehouse → STOCK`** y la hoja **`MERCH BREAKDOWN`** dentro del **`Deal Sheet` / `Closing Room`** de cada evento.
 
-## Estadísticas de Merch por Rango Horario y Trofeos (`Merch Stats` & `Trophies`)
+## Resumen de Inventario y Recomendaciones (`Merch Warehouse → STOCK`)
 
-Filtra cualquier intervalo de **`Start Time`** y **`End Time`** en la parte superior del **Sales Analyzer** para revisar:
-* **Trofeos (`Trophies`):** Destaca automáticamente tus artículos **`Most Popular`** (más vendidos), **`Top Grossing`** (mayor facturación) y **`Highest Margin`** (mayor margen) dentro de la ventana seleccionada.
-* **Estadísticas de Merch (`Merch Stats`):** Desglosa **`Total Profit`** (beneficio total), **`Gross Revenue`** (ingresos brutos), **`Cost of goods sold`** (coste de los bienes vendidos), **`Average order value`** (ticket medio), **`Cash vs. Card`** (efectivo vs. tarjeta), **`Total orders`** (pedidos totales), **`Total Items Sold`** (artículos vendidos), **`Total tips`** (propinas), **`Total discounts`** (descuentos) y **`Total tax`** (impuestos).
-* **Tabla de Artículos Vendidos (`Items Sold Table`):** Muestra fila por fila **`Qty`**, **`Income`**, **`Cost`** y **`Profit`** exactos para cada producto y talla.
+Abre **`Menu (≡)` → `Merch Warehouse` → `STOCK`** para consultar en directo el valor de tu catálogo, tus márgenes y los avisos automáticos de reposición:
 
-## Recomendaciones de Reposición (`Merch Warehouse → STOCK`)
+![Resumen de Stock y Recomendaciones en Merch Warehouse](./assets/merch-warehouse-stock.png)
 
-Nunca te quedes sin tus productos estrella a mitad de gira. Las alertas automáticas de velocidad de venta y avisos de reposición viven dentro de **`Menu (≡)` → `Merch Warehouse` → `STOCK`** bajo **`Recommendations`**, donde configuras tu margen personalizado en **`Shows until stock alert`**:
+* **`INVENTORY SUMMARY`:** Muestra en directo **`STOCK VALUE`** (al coste de fabricación), **`POT. PROFIT`** (beneficio potencial), **`TOTAL UNITS`**, el **`ROI`** global, **`Merch Type Distribution`** y **`Size Distribution (Units)`**.
+* **`Recommendations` y `Shows until stock alert`:** Nunca te quedes sin tus productos estrella a mitad de gira. Configura tu margen en **`Shows until stock alert`** y BandMath automáticamente:
+  1. **Calcula la Velocidad por Concierto:** Divide las unidades vendidas por SKU/talla en conciertos recientes con ventas de merch entre el número de shows con ventas.
+  2. **Proyecta los Conciertos Restantes:** Divide tu stock físico actual entre tu velocidad por concierto para predecir cuántos bolos quedan antes de agotarse.
+  3. **Activa Alertas Accionables:** Destaca dentro de **`Recommendations`** cualquier artículo o talla cuya autonomía caiga por debajo de tu umbral **`Shows until stock alert`**.
 
-1. **Calcular la Velocidad por Concierto:** Divide las unidades vendidas por SKU/talla en conciertos recientes con merch entre el número de shows con ventas de merch.
-2. **Proyectar Conciertos Restantes:** Divide tu stock físico actual en mano entre tu velocidad por concierto para predecir cuántos bolos quedan antes de agotarse.
-3. **Activar Alertas Accionables:** Te avisa dentro de **`Merch Warehouse → STOCK`** cada vez que una talla cae por debajo de tu umbral configurado en **`Shows until stock alert`**.
+## Analítica de Merch por Concierto (`Event → MERCH BREAKDOWN`)
+
+Para revisar el beneficio exacto de una noche tras impuestos y costes de fabricación, abre cualquier concierto en **`Events`**, entra en **`Deal Sheet` / `Closing Room`** y pulsa **`MERCH BREAKDOWN`**:
+
+![Hoja Merch Breakdown del Evento](./assets/event-merch-breakdown.png)
+
+* **`Gross Merch Sales`:** Muestra el total de artículos vendidos, número de pedidos, desglose **`Cash` vs. `Card`** y ticket medio (**`Avg Order`**) dentro de la ventana personalizable **`Merch Sales Time Window`** del evento.
+* **`Less Tax Set Aside`:** Muestra los impuestos / IVA apartados automáticamente hacia tu **`VAT Bank`**.
+* **`Net Merch Revenue (Excl. Tax)`:** Base neta sin impuestos utilizada para calcular el porcentaje de merch de la sala (**Venue Merch Cut**).
+* **`Less Cost of Goods Sold (COGS)` y `MERCH PROFIT`:** Resta el coste de fabricación de los artículos vendidos para mostrar tu verdadero **`MERCH PROFIT`** (`After Tax & COGS`), junto con el listado detallado de **`ITEMS SOLD`** del concierto.

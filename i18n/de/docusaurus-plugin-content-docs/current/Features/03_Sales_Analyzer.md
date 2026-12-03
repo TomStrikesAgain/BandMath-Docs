@@ -1,20 +1,30 @@
-# Der Sales Analyzer
+---
+sidebar_label: Verkaufsanalyse & Bestands-Alerts
+---
 
-Daten sind Macht. Der **Sales Analyzer** liefert dir tiefe, zeitlich eingrenzbare Einblicke in die Performance deines Merch-Stands – damit du deinen echten Gewinn nach Produktionskosten, die Aufteilung zwischen Bar- und Kartenzahlung, abgeführte Steuern und deine Top-Seller-SKUs für die nächste Tour exakt im Blick hast.
+# Verkaufsanalyse & Nachbestell-Empfehlungen
 
-![Sales Analyzer Dashboard](./assets/merch-analyzer-dashboard.png)
+Daten sind Macht. BandMath integriert Echtzeit-Verkaufs-, Gewinn- und Bestandsanalysen direkt dort, wo du sie brauchst: in deinem **`Merch Warehouse → STOCK`**-Dashboard sowie im **`MERCH BREAKDOWN`**-Sheet jedes Events im **`Deal Sheet` / `Closing Room`**.
 
-## Zeitlich eingrenzbare Merch Stats & Trophies
+## Bestandsübersicht & Nachbestell-Empfehlungen (`Merch Warehouse → STOCK`)
 
-Filtere ganz oben im **Sales Analyzer** einen beliebigen Zeitraum über **`Start Time`** und **`End Time`**, um Folgendes auszuwerten:
-* **Trophies:** Hebt im gewählten Zeitfenster automatisch deine **`Most Popular`**-, **`Top Grossing`**- und **`Highest Margin`**-Artikel hervor.
-* **Merch Stats:** Schlüsselt **`Total Profit`**, **`Gross Revenue`**, **`Cost of goods sold`**, **`Average order value`**, **`Cash vs. Card`**, **`Total orders`**, **`Total Items Sold`**, **`Total tips`**, **`Total discounts`** und **`Total tax`** detailliert auf.
-* **Items Sold-Tabelle:** Zeigt Zeile für Zeile exakte Werte für **`Qty`**, **`Income`**, **`Cost`** und **`Profit`** für jedes Produkt und jede Größe.
+Öffne **`Menu (≡)` → `Merch Warehouse` → `STOCK`**, um deinen aktuellen Lagerwert, potenzielle Gewinne und automatische Nachbestell-Warnungen auf einen Blick zu sehen:
 
-## Nachbestell-Empfehlungen (`Merch Warehouse → STOCK`)
+![Merch Warehouse Bestandsübersicht und Empfehlungen](./assets/merch-warehouse-stock.png)
 
-Gehe mitten auf Tour nie bei deinen Bestsellern leer aus. Automatisierte Abverkaufs-Warnungen und Nachbestell-Hinweise findest du unter **`Menu (≡)` → `Merch Warehouse` → `STOCK`** im Bereich **`Recommendations`**, wo du deinen individuellen Schwellenwert **`Shows until stock alert`** festlegst:
+* **`INVENTORY SUMMARY`:** Zeigt live **`STOCK VALUE`** (zum Einkaufspreis), **`POT. PROFIT`** (potenzieller Gewinn), **`TOTAL UNITS`**, deinen Gesamt-**`ROI`**, **`Merch Type Distribution`** und **`Size Distribution (Units)`**.
+* **`Recommendations` & `Shows until stock alert`:** Gehe mitten auf Tour nie bei deinen Bestsellern leer aus. Lege deinen individuellen Schwellenwert **`Shows until stock alert`** fest, und BandMath:
+  1. **Berechnet den Abverkauf pro Show:** Teilt die verkauften Stückzahlen pro SKU/Größe über die letzten Shows mit Merch-Verkäufen durch die Anzahl dieser Shows.
+  2. **Rechnet verbleibende Shows hoch:** Teilt deinen aktuellen physischen Lagerbestand durch den Abverkauf pro Show, um vorherzusagen, wie viele Shows der Vorrat noch reicht.
+  3. **Löst konkrete Warnungen aus:** Meldet jeden Artikel und jede Größe direkt in **`Recommendations`**, sobald die Reichweite unter **`Shows until stock alert`** fällt.
 
-1. **Abverkauf pro Show berechnen:** Teilt die verkauften Stückzahlen pro SKU/Größe über die letzten Merch-Shows hinweg durch die Anzahl der Shows mit Merch-Verkäufen.
-2. **Verbleibende Shows hochrechnen:** Teilt deinen aktuellen physischen Lagerbestand durch den Abverkauf pro Show, um vorherzusagen, wie viele Shows der Vorrat noch reicht.
-3. **Konkrete Warnungen auslösen:** Warnt dich direkt in **`Merch Warehouse → STOCK`**, sobald eine Größe unter deinen Schwellenwert **`Shows until stock alert`** fällt.
+## Merch-Auswertung pro Show (`Event → MERCH BREAKDOWN`)
+
+Um deinen exakten Show-Gewinn nach Steuern und Herstellungskosten zu prüfen, öffne ein Event unter **`Events`**, gehe ins **`Deal Sheet` / `Closing Room`** und tippe auf **`MERCH BREAKDOWN`**:
+
+![Event Merch Breakdown Sheet](./assets/event-merch-breakdown.png)
+
+* **`Gross Merch Sales`:** Zeigt verkaufte Artikel, Anzahl der Bestellungen, die Aufteilung **`Cash` vs. `Card`** sowie den **`Avg Order`**-Wert innerhalb des anpassbaren **`Merch Sales Time Window`** des Events.
+* **`Less Tax Set Aside`:** Zeigt exakt die Steuer / MwSt., die automatisch in deine **`VAT Bank`** zurückgelegt wird.
+* **`Net Merch Revenue (Excl. Tax)`:** Die Netto-Berechnungsgrundlage für einen eventuellen **Venue Merch Cut**.
+* **`Less Cost of Goods Sold (COGS)` & `MERCH PROFIT`:** Zieht die Produktionskosten aller verkauften Artikel ab, damit du deinen echten **`MERCH PROFIT`** (`After Tax & COGS`) inklusive detaillierter **`ITEMS SOLD`**-Liste für die Show siehst.

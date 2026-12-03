@@ -46,10 +46,6 @@
       "targets": ["Getting_Started/assets/pos-add-to-cart.png"]
     },
     {
-      "shotId": "band_sales_analyzer",
-      "targets": ["Features/assets/merch-analyzer-dashboard.png"]
-    },
-    {
       "shotId": "band_merch_warehouse_stock",
       "targets": ["Features/assets/merch-warehouse-stock.png"]
     },
@@ -265,7 +261,10 @@
     },
     {
       "shotId": "sheet_event_merch_breakdown",
-      "targets": ["Events_and_Closing_Room/assets/event-merch-breakdown.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/event-merch-breakdown.png",
+        "Features/assets/event-merch-breakdown.png"
+      ]
     },
     {
       "shotId": "sheet_event_ticket_breakdown",
