@@ -34,7 +34,7 @@ Auch wenn ihr keine mehrköpfige Band seid, richtet BandMath im Hintergrund für
 
 Öffne **`Menu (≡)` → `Settings`**, um zwischen den Organisationseinstellungen (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) und **`USER SETTINGS`** zu wechseln:
 * **Profil & Kontaktdaten:** Speichere Organisationsname, Stadt/Standort, Ansprechpartner und Telefonnummer.
-* **Händlerkonto & Abrechnung (`Stripe Payouts Connected`):** Verknüpfe Stripe, um Online-Ticketvorverkäufe zu beanspruchen und an der Tür kontaktlos per **Tap to Pay** mit **0 % BandMath-Plattformprovision** abzukassieren. Prüfe dein Tarif-Badge (wie **`BOOTSTRAPPER LIFETIME`**) und öffne das Web-Billing unter `account.itsbandmath.com`.
+* **Händlerkonto & Abrechnung (`Stripe Payouts Connected`):** Verknüpfe Stripe, um Online-Ticketvorverkäufe zu beanspruchen und an der Tür kontaktlos per **Tap to Pay** mit **0 % BandMath-Plattformprovision** abzukassieren. Verwalte deinen Tarif (**`€99/mo`** Promoter / Venue / Tour Manager Merchant bis 200 digitale Tickets/Event, **`€249/mo`** Pro für `200+`-Kapazitäten & Festivals oder **`€100`** **`BOOTSTRAPPER LIFETIME`**-Pass) über `account.itsbandmath.com`.
 * **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`):** Sperrt sich auf deine Heimatwährung, sobald Buchungsaktivität im Ledger startet.
 * **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`):** Unter **`USER SETTINGS`** können engagierte Türsteher oder Abendkassenkräfte einen **6-stelligen Till Code** eingeben, um ihr eigenes Smartphone direkt als **`DOOR STAFF / BOX OFFICE`** zu verknüpfen – ohne Zugriff auf Admin-Auszahlungen oder Bankdaten.
 

@@ -326,7 +326,7 @@ const STOPWORDS = new Set([
 const TOURING_SYNONYM_GROUPS: Array<{ pattern: RegExp; expansion: string[] }> = [
   {
     pattern:
-      /\b(how much|cost|costs|price|pricing|subscription|subscriptions|subscribe|plan|plans|tier|tiers|upgrade|downgrade|billing|monthly|lifetime|bootstrapper|bootstrappers|free|pro|€20|€100|abonnement|tarif|prix|kosten|preis|abo|suscripci[oó]n|precio|subskrypcj[ai]|cena)\b/i,
+      /\b(how much|cost|costs|price|pricing|subscription|subscriptions|subscribe|plan|plans|tier|tiers|upgrade|downgrade|billing|monthly|lifetime|bootstrapper|bootstrappers|free|pro|€15|€20|€99|€249|€100|abonnement|tarif|prix|kosten|preis|abo|suscripci[oó]n|precio|subskrypcj[ai]|cena)\b/i,
     expansion: [
       "upgrading",
       "downgrading",
@@ -334,7 +334,9 @@ const TOURING_SYNONYM_GROUPS: Array<{ pattern: RegExp; expansion: string[] }> = 
       "tiers",
       "billing",
       "bootstrapper",
-      "€20",
+      "€15",
+      "€99",
+      "€249",
       "€100",
     ],
   },
@@ -793,11 +795,12 @@ function synthesizeOfflineKbAnswer(
     const reply = [
       botConfig.offlinePricingIntro,
       "",
-      `* **Free Tier (\`€0\` — Core Ledger & Events):** 100% free forever for unlimited expense & income splits, **Automated Debt Settlement**, **Band Calendar**, **Setlist Organizer**, creating or joining multi-band shows via 6-Character Show Code, and participating in nightly **Closing Room** settlements.`,
-      `* **Pro Merchant Plan (\`€20 / month\`):** Unlocks commercial **Merch Stand** Point-of-Sale (POS), **Tap to Pay** on iPhone & Android, **Stripe QR Codes**, **Online Event Ticketing**, the **Sales Analyzer**, and the **Inventory Analyzer**. *(Only one subscription is required per band workspace—covering every member in the band).*`,
-      `* **The Bootstrapper's Club (\`€100\` One-Time Lifetime Pass):** Strictly capped at **100 public founding spots**, unlocking lifetime Pro access for a single one-time payment with zero recurring monthly fees at **[account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers)**.`,
+      `* **Core Free Forever (\`€0\`):** Unlimited members, Shadow Profiles & events, **Standings** & **Settle Up** debt math, **Band Bank / Cashbox / VAT Bank**, **Unlimited Cash POS** (Merch & Door Tickets at **0%** fees), **QR Terminal Pairing**, **Bouncer Mode**, **Merch Warehouse**, **Setlist Organizer**, and **Multi-Band Closing Room** settlements.`,
+      `* **Artist / Band Merchant Account (\`€15 / month\` · \`€99 / month\` Artist Pro for 200+ ticket shows):** Unlocks commercial **Tap to Pay** (iPhone & Android NFC), **Stripe QR Codes (\`Pay by QR Code\`)**, **Online Event Ticketing** (up to **200** digital tickets/event on €15/mo, unlimited 200+ on Artist Pro), and **Automated Stripe Fee Reconciliation** — all at **0% BandMath commission** *(only ONE subscription required per band workspace)*.`,
+      `* **Venue, Promoter & Tour Manager Merchant Account (\`€99 / month\` up to 200 digital tickets/event · \`€249 / month\` Pro for 200+ capacity & festivals):** Unlocks multi-device box-office & bouncer workflows, online & door card ticketing, and multi-stage settlement routing at **0% BandMath commission**.`,
+      `* **The Bootstrapper's Club (\`€100\` One-Time Lifetime Pass):** Strictly capped at **100 public founding spots**, unlocking lifetime **Tap to Pay**, **Stripe QR POS**, and **200+ digital ticket capacity** with **€0 monthly fees** at **[account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers)**.`,
       "",
-      `For step-by-step instructions on upgrading, switching account types, or pausing between tours, see **[Upgrading and Downgrading](${upgradeUrl})** and **[Cancellations and Data Export](${cancelUrl})**.`,
+      `*(Physical cash door tickets remain unlimited across every tier.)* For step-by-step instructions on upgrading, switching workspaces, or pausing between tours, see **[Upgrading and Downgrading](${upgradeUrl})** and **[Cancellations and Data Export](${cancelUrl})**.`,
     ].join("\n");
 
     return {

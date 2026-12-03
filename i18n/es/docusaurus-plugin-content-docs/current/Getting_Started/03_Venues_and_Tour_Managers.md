@@ -34,7 +34,7 @@ Aunque no seas una banda de varios músicos, BandMath aprovisiona automáticamen
 
 Abre **`Menu (≡)` → `Settings`** para alternar entre Ajustes de la Organización (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) y **`USER SETTINGS`**:
 * **Perfil e Información de Contacto:** Guarda el nombre de la organización, ciudad/ubicación, persona de contacto y teléfono.
-* **Comercio y Facturación (`Stripe Payouts Connected`):** Conecta Stripe para reclamar la venta anticipada de entradas online y aceptar pagos sin contacto **Tap to Pay** en puerta con **0% de comisión de plataforma de BandMath**. Comprueba tu insignia de plan (como **`BOOTSTRAPPER LIFETIME`**) y abre el portal web de facturación en `account.itsbandmath.com`.
+* **Comercio y Facturación (`Stripe Payouts Connected`):** Conecta Stripe para reclamar la venta anticipada de entradas online y aceptar pagos sin contacto **Tap to Pay** en puerta con **0% de comisión de plataforma de BandMath**. Gestiona tu plan (**`€99/mo`** Promoter / Venue / Tour Manager Merchant hasta 200 entradas digitales/evento, **`€249/mo`** Pro para salas y festivales `200+`, o el pase vitalicio **`€100`** **`BOOTSTRAPPER LIFETIME`**) en `account.itsbandmath.com`.
 * **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`):** Se bloquea en tu Moneda Local en cuanto comienza la actividad contable.
 * **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`):** En **`USER SETTINGS`**, el personal de puerta o taquillero contratado puede introducir un **código de caja de 6 caracteres (`6-character Till Code`)** para vincular su propio teléfono directamente como **`DOOR STAFF / BOX OFFICE`** sin tocar pagos administrativos ni cuentas bancarias.
 

@@ -34,7 +34,7 @@ Choć nie jesteś wieloosobowym zespołem, BandMath automatycznie zakłada w tle
 
 Otwórz **`Menu (≡)` → `Settings`**, aby przełączać się między ustawieniami organizacji (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) a **`USER SETTINGS`**:
 * **Profil i dane kontaktowe:** Zapisz nazwę organizacji, miasto/lokalizację, osobę kontaktową i numer telefonu.
-* **Merchant & Billing (`Stripe Payouts Connected`):** Podłącz Stripe, aby przejąć przedsprzedaż biletów online i przyjmować zbliżeniowe płatności **Tap to Pay** na bramce z **0% prowizji platformy BandMath**. Sprawdź oznaczenie swojego planu (np. **`BOOTSTRAPPER LIFETIME`**) i otwórz panel rozliczeń na `account.itsbandmath.com`.
+* **Merchant & Billing (`Stripe Payouts Connected`):** Podłącz Stripe, aby przejąć przedsprzedaż biletów online i przyjmować zbliżeniowe płatności **Tap to Pay** na bramce z **0% prowizji platformy BandMath**. Zarządzaj planem (**`€99/mo`** Promoter / Venue / Tour Manager Merchant do 200 biletów cyfrowych/wydarzenie, **`€249/mo`** Pro dla obiektów `200+` i festiwali lub dożywotnim pakietem **`€100`** **`BOOTSTRAPPER LIFETIME`**) na `account.itsbandmath.com`.
 * **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`):** Blokuje się na Twojej walucie domowej po pierwszym zapisie w księdze.
 * **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`):** W zakładce **`USER SETTINGS`** zatrudniona obsługa bramki lub kasjerzy mogą wpisać **6-znakowy Till Code**, aby podpiąć własny telefon bezpośrednio jako **`DOOR STAFF / BOX OFFICE`** bez dostępu do wypłat admina i ustawień bankowych.
 

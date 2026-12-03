@@ -34,7 +34,7 @@ Even though you aren't a multi-member band, BandMath provisions a dedicated **Me
 
 Open **`Menu (≡)` → `Settings`** to switch between Organization Settings (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) and **`USER SETTINGS`**:
 * **Profile & Contact Info:** Save organization name, city/location, contact name, and phone number.
-* **Merchant & Billing (`Stripe Payouts Connected`):** Connect Stripe so you can claim online ticket pre-sales and accept contactless **Tap to Pay** at the door with **0% BandMath platform commission**. Check your plan badge (such as **`BOOTSTRAPPER LIFETIME`**) and launch web billing at `account.itsbandmath.com`.
+* **Merchant & Billing (`Stripe Payouts Connected`):** Connect Stripe so you can claim online ticket pre-sales and accept contactless **Tap to Pay** at the door with **0% BandMath platform commission**. Manage your plan (**`€99/mo`** Promoter / Venue / Tour Manager Merchant up to 200 digital tickets/event, **`€249/mo`** Pro for `200+` capacity halls & festivals, or **`€100`** **`BOOTSTRAPPER LIFETIME`** founding pass) via `account.itsbandmath.com`.
 * **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`):** Locks to your Home Currency once ledger activity begins.
 * **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`):** Under **`USER SETTINGS`**, hired door staff or box office operators can enter a **6-character Till Code** to attach their own phone directly as **`DOOR STAFF / BOX OFFICE`** without touching admin payouts or bank settings.
 

@@ -1,51 +1,44 @@
-# Upgrading and Downgrading
+# Passer à la Formule Supérieure et Rétrograder
 
-BandMath offers flexible plans built for working musicians, independent venues, and tour managers. For garage bands and local acts, the core financial ledger, band calendar, setlist organizer, and show creation tools are 100% free. When you are ready to process live card payments—whether via **Tap to Pay**, **Stripe QR Codes**, or **Online Event Ticketing**—you can upgrade in seconds via our Web Accounts Portal.
+BandMath est conçu pour que **100 % des outils de base de comptabilité, d'inventaire, d'encaissement espèces et de clôture multi-groupes restent gratuits à vie**. Lorsque vous êtes prêt à encaisser des paiements par carte Stripe — via **Tap to Pay sur iPhone & Android**, **Stripe QR Codes (`Pay by QR Code`)** ou **Billetterie en Ligne** — les formules s'adaptent équitablement à votre type d'espace avec **0 % de commission BandMath**.
 
 ![Accounts Portal Billing](./assets/pricing-tiers-upgrade.png)
 
-## The Web Accounts Portal (`account.itsbandmath.com`)
+## Le Portail Web (`account.itsbandmath.com`)
 
-All subscriptions and billing settings are managed through **[account.itsbandmath.com](https://account.itsbandmath.com)**—one unified, cross-platform portal that works seamlessly across **iOS, Android, and Web**, keeping billing simple and platform-agnostic with one subscription covering the whole band.
+Tous les abonnements sont gérés sur **[account.itsbandmath.com](https://account.itsbandmath.com)** — compatible **iOS, Android et Web**, avec **un seul abonnement couvrant l'ensemble du groupe**.
 
-### Logging In with 6-Digit Email OTP
-You can sign in to **[account.itsbandmath.com](https://account.itsbandmath.com)** from any desktop or mobile browser using:
-* **6-Digit Email One-Time Code (OTP):** Enter your email address and input the 6-digit verification code sent to your inbox.
-* **Google or Apple Sign-In:** One-click OAuth authentication.
+### Connexion
+Connectez-vous sur **[account.itsbandmath.com](https://account.itsbandmath.com)** via **Code OTP par e-mail**, **Google Sign-In** ou **Mot de passe**.
 
-## Subscription Tiers
+## Formules & Tarifs par Type de Compte
 
-All Core Ledger and Event Planning features in BandMath are 100% free. Upgrading unlocks live merchant payment processing and advanced commercial tools:
+Toutes les formules incluent **0 % de commission BandMath** et des **ventes illimitées en espèces** au merch et à la porte. Les formules Marchand payantes débloquent exclusivement les paiements numériques via Stripe Connect :
 
-* **Free Tier (Core Ledger & Events):** Unlimited expense/income tracking, Automated Debt Settlement, Band Calendar, Setlist Organizer, creating or joining multi-band shows via Show Code, and participating in nightly Closing Room settlements.
-* **Pro Merchant Plan (`€20/mo`):** Unlocks the commercial **Merch Stand** Point-of-Sale (POS), **Tap to Pay** on iPhone & Android, **Stripe QR Codes**, **Online Event Ticketing**, the **Sales Analyzer**, and the **Inventory Analyzer**.
-* **The Bootstrapper's Club (`€100` One-Time Lifetime Pass):** Strictly capped at **100 public founding spots**, the Bootstrapper's Club unlocks lifetime Pro access for a single one-time payment with zero recurring monthly fees.
+* **Core Free Forever (`€0`) :** Membres, Shadow Profiles et concerts illimités, **Standings** et règlement automatisé **Settle Up**, **Band Bank / Cashbox / VAT Bank**, **POS Espèces illimité**, **Appairage de Terminaux QR & Shift Cash Drops**, **Bouncer Mode**, **Merch Warehouse**, **Setlist Organizer**, **Events Calendar** et **Closing Room** 4 types de comptes.
+* **Artist / Band Merchant Account (`€15 / mois` · `€99 / mois` Artist Pro `200+` billets) :** Débloque **Tap to Pay** (iPhone & Android NFC), **Stripe QR Codes (`Pay by QR Code`)**, la **Billetterie en Ligne** *(jusqu'à **200** billets numériques par concert à `€15/mois`, ou capacité illimitée `200+` sur **`Artist Pro €99/mois`**)* et le rapprochement automatique des frais Stripe. **Un seul abonnement suffit pour tout le groupe.**
+* **Venue, Promoter & Tour Manager Merchant Account (`€99 / mois` jusqu'à 200 billets/concert · `€249 / mois` Pro `200+` & festivals) :** Conçu pour les billetteries multi-terminaux, scanners Bouncer illimités et règlements de festivals (`€99/mois` jusqu'à 200 billets numériques/concert ; **`Venue, Promoter & Tour Manager Pro €249/mois`** pour `200+` billets numériques).
+* **The Bootstrapper's Club (`€100` Paiement Unique à Vie) :** Strictement limité aux **100 premières places fondatrices** (groupes, promoteurs, salles ou tour managers) — débloque à vie **Tap to Pay**, **Stripe QR POS** et une capacité de **200+ billets numériques** avec **€0/mois** sur **[account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers)**.
 
-## Band Workspaces vs. Venue & Tour Manager Portals
+## Fonctionnement du Seuil de `200` Billets Numériques
 
-The Web Accounts Portal automatically adapts to your active account type:
-* **For Bands:** Select which of your administrated bands you want to upgrade from the band selector, then open the **Billing** tab. Remember: **only one subscription is required per band workspace**, unlocking Pro features for every member of that band!
-* **For Venues & Tour Managers (Billing-Only Merchant Portal):** When logged in as a **Venue** or **Tour Manager**, `account.itsbandmath.com` presents a focused **Billing-Only View** tied directly to your external Merchant Account. You can also jump straight to this portal from the **`MERCHANT & STRIPE PAYOUTS`** card inside **User Settings** in the mobile app.
+Les formules mensuelles standards (`€15/mois` Artist et `€99/mois` Venue/Promoter/Tour Manager) incluent un **POS Merch illimité** et **jusqu'à 200 billets numériques (préventes en ligne + carte à la porte) par événement**, tandis que les **billets en espèces à la porte restent toujours illimités**. Au-delà de 200 billets numériques sur une date, passez à **Artist Pro (`€99/mois`)**, **Venue, Promoter & Tour Manager Pro (`€249/mois`)** ou au **Pass à Vie Bootstrapper (`€100`)**.
 
-## How to Upgrade
+## Comment Souscrire
 
-1. Navigate to **[account.itsbandmath.com](https://account.itsbandmath.com)** and log in via **6-Digit Email OTP** or OAuth.
-2. For Band accounts, select your band from the dashboard and open the **Billing** tab (Venues and Tour Managers land directly on their Billing view).
-3. Choose **Pro (`€20/mo`)** or **Bootstrapper's Club (`€100` Lifetime)** and click **Subscribe** / **Get Lifetime**.
-4. Complete checkout through our secure Stripe Checkout page.
+1. Ouvrez **`Menu (≡)` → `Settings`** ou rendez-vous sur **[account.itsbandmath.com](https://account.itsbandmath.com)**.
+2. Pour un Groupe (`Band`), sélectionnez le groupe administré et ouvrez **Billing** (les espaces `Promoter`, `Venue` et `Tour Manager` arrivent directement sur leur facturation Marchand).
+3. Choisissez la formule adaptée ou le **Bootstrapper's Club (`€100`)** et finalisez via Stripe.
 
 ![Stripe Customer Portal](./assets/stripe-customer-portal.png)
 
 :::warning
-For Band accounts, only **Admins** have permission to manage the band's subscription tier. If you are a standard Member and need to upgrade, ask a band Admin to log in at `account.itsbandmath.com`.
+Pour les groupes (`Band`), seuls les **Admins** peuvent gérer l'abonnement.
 :::
 
-## Downgrading or Pausing Between Tours
+## Mettre en Pause ou Rétrograder Entre Deux Tournées
 
-If your tour is over and you want to pause your monthly subscription until your next run of shows, you can downgrade at any time:
+1. Ouvrez **[account.itsbandmath.com](https://account.itsbandmath.com)** → **Customer Portal**.
+2. Annulez ou suspendez votre abonnement dans le portail Stripe.
 
-1. Go to **[account.itsbandmath.com](https://account.itsbandmath.com)** and open the **Billing** tab.
-2. Click **Customer Portal** under "Manage Billing".
-3. Cancel or pause your subscription inside the secure Stripe Customer Portal.
-
-Your Pro features remain active until the end of your current billing cycle. All of your historical merch sales, event settlements, and ledger data are 100% preserved so you can pick right back up whenever you hit the road again.
+Vos fonctionnalités Marchand restent actives jusqu'à la fin de la période en cours et **100 % de votre historique reste accessible sur Core Free Forever (`€0`)**.
