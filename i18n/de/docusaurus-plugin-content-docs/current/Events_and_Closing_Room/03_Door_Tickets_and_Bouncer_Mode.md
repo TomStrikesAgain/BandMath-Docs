@@ -44,6 +44,10 @@ Größere Clubs und Festivals arbeiten parallel mit mehreren Einlassgeräten. Ö
 
 Jede Abendkassenschicht führt ihr eigenes Start-Wechselgeld (Float) sowie Karten- und Barverkäufe unabhängig, damit Abende mit mehreren Mitarbeitern exakt aufgehen:
 
+* **Tippe auf dem Türgerät auf `CHECK OUT TERMINAL & START SHIFT`:** Bevor Tickets gescannt oder an der Abendkasse verkauft werden, gibt die Einlasskraft in **`STANDBY / READY FOR SHIFT`** ihren Namen sowie das optionale Start-Wechselgeld ein, um ihre prüfbare Schicht zu eröffnen.
+
+![Terminal Shift Check-Out Screen](./assets/terminal-shift-checkout.png)
+
 * Tippe auf **`SHIFT REPORTS`** unter `Event Details` → **`TICKETS`** (oder **`CHECK IN / CASH DROP`** unter **`Staff & Box Office Tills`**), um jede aktive und geschlossene Terminal-Schicht dieses Events zu prüfen (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` sowie **`Actual Cash Dropped`** mit automatischer Markierung **`EXACT MATCH`** oder Abweichungshinweis).
 
 ![Terminal Shift Reports Sheet](./assets/end-shift-cash-drop-modal.png)

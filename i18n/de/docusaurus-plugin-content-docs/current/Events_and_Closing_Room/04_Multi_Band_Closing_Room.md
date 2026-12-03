@@ -29,7 +29,9 @@ In **`DEAL SHEET`** kombinieren Veranstalter Ticket-Splits, Festgagen, gemeinsam
 ![Flat Guarantee Term Sheet](./assets/flat-deal-term.png)
 
 * **Shared Show Pot (`1/N`, `%`, Fixed):** Teile gemeinsame Produktionskosten (Tontechnik, Security, Catering) oder gemeinsame Einnahmen auf das Line-up auf – mit automatischer Cent-Rundung durch **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** und Live-Neuberechnung, falls eine Band erst mitten am Abend beitritt.
-* **Venue Merch Cuts (Hall Fees) & Aufschlüsselungen:** BandMath sammelt automatisch alle POS-Merch-Bestellungen im konfigurierten **Merch Window**, zieht zunächst die deklarierte **Merch Tax Rate** jeder Band sowie Stripe-Kartengebühren ab und berechnet vereinbarte Hallenprozente (`15%–25%`) ausschließlich auf den **Netto-Merch-Umsatz** – inklusive vollständiger Artikel-/COGS-/Gewinnprüfung unter **`MERCH BREAKDOWN`**.
+* **Venue Merch Cuts (Hall Fees) & Aufschlüsselungen:** Veranstalter können feste oder individuelle Hallenprozente (**`10%`**, **`15%`**, **`20%`**, **`25%`**, **`Custom`**) konfigurieren, **`Net of Tax`** und **`Less Stripe`** umschalten und pro Band exakt festlegen, welche Merch-Kategorien unter **`VENUE MERCH CUTS (HALL FEES)`** einbezogen werden. BandMath summiert alle POS-Merch-Bestellungen im konfigurierten **Merch Window** und prüft die exakten Artikel-/COGS-/Gewinnsummen unter **`MERCH BREAKDOWN`**.
+
+![Venue Merch Cuts Sheet](./assets/venue-merch-cuts-sheet.png)
 
 ![Event Merch Breakdown Sheet](./assets/event-merch-breakdown.png)
 

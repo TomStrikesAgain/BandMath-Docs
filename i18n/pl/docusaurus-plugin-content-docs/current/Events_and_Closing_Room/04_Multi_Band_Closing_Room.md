@@ -29,7 +29,9 @@ W zakładce **`DEAL SHEET`** organizatorzy czysto łączą podziały z biletów,
 ![Flat Guarantee Term Sheet](./assets/flat-deal-term.png)
 
 * **Wspólna pula koncertu (`1/N`, `%`, Fixed):** Podziel wspólne koszty produkcji (realizator dźwięku, ochrona, catering) lub wspólne przychody pomiędzy zespoły ze składu z automatycznym zaokrąglaniem co do centa przez **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** oraz przeliczaniem na żywo, jeśli któryś zespół dołączy w trakcie wieczoru.
-* **Prowizje klubu od merchu (Hall Fees) i zestawienia:** BandMath automatycznie zbiera zamówienia POS z merchu ze skonfigurowanego okna **Merch Window**, najpierw odejmuje zadeklarowaną przez dany zespół stawkę **Merch Tax Rate** oraz prowizje kartowe Stripe, a następnie wylicza umówiony procent klubu (`15%–25%`) wyłącznie od **przychodu netto z merchu (Net Merch Revenue)** — z pełną weryfikacją sztuk, kosztów zakupu (COGS) i zysku w **`MERCH BREAKDOWN`**.
+* **Prowizje klubu od merchu (Hall Fees) i zestawienia:** Organizatorzy mogą ustawić gotowe lub własne stawki procentowe klubu (**`10%`**, **`15%`**, **`20%`**, **`25%`**, **`Custom`**), przełączać opcje **`Net of Tax`** oraz **`Less Stripe`** i wybierać dokładnie, które kategorie merchu podlegają prowizji dla danego zespołu w **`VENUE MERCH CUTS (HALL FEES)`**. BandMath zbiera zamówienia POS z merchu ze skonfigurowanego okna **Merch Window** i weryfikuje dokładne sumy sztuk, kosztów zakupu (COGS) oraz zysku w **`MERCH BREAKDOWN`**.
+
+![Venue Merch Cuts Sheet](./assets/venue-merch-cuts-sheet.png)
 
 ![Event Merch Breakdown Sheet](./assets/event-merch-breakdown.png)
 

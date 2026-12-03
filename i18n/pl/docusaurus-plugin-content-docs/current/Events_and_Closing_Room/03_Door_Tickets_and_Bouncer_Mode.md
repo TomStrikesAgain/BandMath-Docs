@@ -44,6 +44,10 @@ Większe sale i festiwale obsługują jednocześnie kilka telefonów na wejściu
 
 Każda zmiana na kasie biletowej śledzi niezależnie swoje pogotowie kasowe (cash float), sprzedaż kartą oraz sprzedaż gotówkową, dzięki czemu wieczory z wieloosobową obsługą rozliczają się co do grosza:
 
+* **Stuknij `CHECK OUT TERMINAL & START SHIFT` na urządzeniu bramkowym:** Zanim zaczniesz skanować lub sprzedawać bilety na wejściu, operator bramki wpisuje swoje imię oraz opcjonalne początkowe pogotowie kasowe na ekranie **`STANDBY / READY FOR SHIFT`**, aby otworzyć rejestrowaną zmianę.
+
+![Terminal Shift Check-Out Screen](./assets/terminal-shift-checkout.png)
+
 * Stuknij **`SHIFT REPORTS`** w `Event Details` → **`TICKETS`** (lub **`CHECK IN / CASH DROP`** w **`Staff & Box Office Tills`**), aby skontrolować każdą otwartą i zamkniętą zmianę terminala na tym wydarzeniu (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` oraz **`Actual Cash Dropped`** z automatycznym statusem **`EXACT MATCH`** lub oznaczeniem rozbieżności).
 
 ![Terminal Shift Reports Sheet](./assets/end-shift-cash-drop-modal.png)

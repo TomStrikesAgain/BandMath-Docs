@@ -32,11 +32,16 @@ Les organisations externes n'ont pas besoin de grilles de tailles de T-shirts à
 
 Même si vous n'êtes pas un groupe multi-membres, BandMath provisionne en arrière-plan un **Compte Marchand & Cashbox** dédié pour chaque espace **`Promoter`**, **`Venue`** et **`Tour Manager`**.
 
-Ouvrez **`Menu (≡)` → `Settings`** pour basculer entre les réglages de l'organisation (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) et **`USER SETTINGS`** :
+Ouvrez **`Menu (≡)` → `Settings`** pour basculer entre les réglages de l'organisation (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) et **`USER SETTINGS`** (où les opérateurs commerciaux peuvent également choisir leur **`Organization Role Badge`** : **`VENUE`**, **`PROMOTER`** ou **`TOUR MANAGER`**) :
 * **Profil & Coordonnées :** Enregistrez le nom de l'organisation, la ville/le lieu, le nom du contact et le numéro de téléphone.
 * **Marchand & Facturation (`Stripe Payouts Connected`) :** Connectez Stripe pour réclamer les préventes en ligne et accepter le **Tap to Pay** sans contact à l'entrée avec **0% de commission BandMath**. Gérez votre formule (**`€99/mo`** Promoter / Venue / Tour Manager Merchant jusqu'à 200 billets numériques/concert, **`€249/mo`** Pro pour les salles & festivals `200+`, ou **`€100`** **`BOOTSTRAPPER LIFETIME`** à vie) sur `account.itsbandmath.com`.
 * **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`) :** Se verrouille sur votre Devise de Base dès le début de l'activité comptable.
+
+![Organization Role Badge in User Settings](./assets/external-user-settings.png)
+
 * **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`) :** Sous **`USER SETTINGS`**, les agents d'entrée ou opérateurs de caisse embauchés peuvent saisir un **code Till à 6 caractères** pour rattacher leur propre téléphone directement comme **`DOOR STAFF / BOX OFFICE`** sans accéder aux versements admin ni aux réglages bancaires.
+
+![Door Staff Settings & Till Code Entry](./assets/door-staff-settings.png)
 
 :::note Création de Concert & Règlement Gratuits
 Tout espace **`Promoter`**, **`Venue`**, **`Tour Manager`** ou **`Band`** gratuit peut créer des concerts, partager des codes Show à 6 caractères, planifier des options (`Holds`) et jours off (`Dark Days`), et effectuer l'ensemble des calculs de règlement dans la Closing Room sans aucun frais. Un abonnement Marchand et un compte Stripe connecté ne sont requis que pour encaisser des paiements par carte en direct (Billetterie Prévente en Ligne ou Tap to Pay).

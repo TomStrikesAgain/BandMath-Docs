@@ -32,11 +32,16 @@ External organizations don't need T-shirt size matrices cluttering the screen wh
 
 Even though you aren't a multi-member band, BandMath provisions a dedicated **Merchant Account & Cashbox** behind the scenes for every **Promoter**, **Venue**, and **Tour Manager** workspace.
 
-Open **`Menu (≡)` → `Settings`** to switch between Organization Settings (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) and **`USER SETTINGS`**:
+Open **`Menu (≡)` → `Settings`** to switch between Organization Settings (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) and **`USER SETTINGS`** (where commercial operators can also pick their **`Organization Role Badge`**: **`VENUE`**, **`PROMOTER`**, or **`TOUR MANAGER`**):
 * **Profile & Contact Info:** Save organization name, city/location, contact name, and phone number.
 * **Merchant & Billing (`Stripe Payouts Connected`):** Connect Stripe so you can claim online ticket pre-sales and accept contactless **Tap to Pay** at the door with **0% BandMath platform commission**. Manage your plan (**`€99/mo`** Promoter / Venue / Tour Manager Merchant up to 200 digital tickets/event, **`€249/mo`** Pro for `200+` capacity halls & festivals, or **`€100`** **`BOOTSTRAPPER LIFETIME`** founding pass) via `account.itsbandmath.com`.
 * **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`):** Locks to your Home Currency once ledger activity begins.
+
+![Organization Role Badge in User Settings](./assets/external-user-settings.png)
+
 * **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`):** Under **`USER SETTINGS`**, hired door staff or box office operators can enter a **6-character Till Code** to attach their own phone directly as **`DOOR STAFF / BOX OFFICE`** without touching admin payouts or bank settings.
+
+![Door Staff Settings & Till Code Entry](./assets/door-staff-settings.png)
 
 :::note Free Show Creation & Settlement Participation
 Any free **Promoter**, **Venue**, **Tour Manager**, or **Band** workspace can create shows, share 6-character Show Codes, schedule Holds & Dark Days, and run full Closing Room settlement math at zero cost. A Merchant subscription and connected Stripe account are only required when processing live card payments (Online Pre-Sale Ticketing or Tap to Pay).

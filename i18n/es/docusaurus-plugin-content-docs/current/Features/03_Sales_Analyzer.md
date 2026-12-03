@@ -1,27 +1,20 @@
-# The Sales Analyzer
+# El Analizador de Ventas (`Sales Analyzer`)
 
-Data is power. The Sales Analyzer is an advanced analytics suite available to Merch Stand subscribers. It provides deep insights into your inventory performance so you can make smarter decisions for the next tour.
+Los datos son poder. El **Analizador de Ventas (`Sales Analyzer`)** te ofrece estadísticas detalladas y acotadas por rango horario sobre el rendimiento de tu puesto de merch—para que veas el beneficio real tras costes de fabricación, el desglose entre tarjeta y efectivo, los impuestos recaudados y los artículos más rentables para tu próxima gira.
 
-![Sales Analyzer Dashboard](./assets/merch-analyzer-dashboard.png)
+![Panel del Sales Analyzer](./assets/merch-analyzer-dashboard.png)
 
-## Profit & ROI Tracking
+## Estadísticas de Merch por Rango Horario y Trofeos (`Merch Stats` & `Trophies`)
 
-Stop guessing which designs are actually making you money. The Sales Analyzer breaks down:
-* Total revenue generated per item.
-* Exact profit margins (factoring in historical production costs).
-* Return on Investment (ROI) for specific merchandise runs.
+Filtra cualquier intervalo de **`Start Time`** y **`End Time`** en la parte superior del **Sales Analyzer** para revisar:
+* **Trofeos (`Trophies`):** Destaca automáticamente tus artículos **`Most Popular`** (más vendidos), **`Top Grossing`** (mayor facturación) y **`Highest Margin`** (mayor margen) dentro de la ventana seleccionada.
+* **Estadísticas de Merch (`Merch Stats`):** Desglosa **`Total Profit`** (beneficio total), **`Gross Revenue`** (ingresos brutos), **`Cost of goods sold`** (coste de los bienes vendidos), **`Average order value`** (ticket medio), **`Cash vs. Card`** (efectivo vs. tarjeta), **`Total orders`** (pedidos totales), **`Total Items Sold`** (artículos vendidos), **`Total tips`** (propinas), **`Total discounts`** (descuentos) y **`Total tax`** (impuestos).
+* **Tabla de Artículos Vendidos (`Items Sold Table`):** Muestra fila por fila **`Qty`**, **`Income`**, **`Cost`** y **`Profit`** exactos para cada producto y talla.
 
-## Restock Warnings
+## Recomendaciones de Reposición (`Merch Warehouse → STOCK`)
 
-Never run out of your best sellers mid-tour. The Sales Analyzer tracks your average sales velocity and visually flags items that are running dangerously low on stock.
+Nunca te quedes sin tus productos estrella a mitad de gira. Las alertas automáticas de velocidad de venta y avisos de reposición viven dentro de **`Menu (≡)` → `Merch Warehouse` → `STOCK`** bajo **`Recommendations`**, donde configuras tu margen personalizado en **`Shows until stock alert`**:
 
-While this might be giving away some of our "secret sauce", we believe in full transparency so you can decide if you want to make purchasing decisions based on this model. Here is exactly how the restock warning algorithm works under the hood:
-
-1. **Calculate the Timebox Duration:** First, the analyzer looks at the date range you've selected for the report. By default, the app automatically sets the **End Time** to right now, and the **Start Time** to 12 hours ago (which is perfect for analyzing a single night's sales). However, if you manually expand this to analyze a full tour, it will calculate exactly how many days you played a show during that selected timebox (e.g., 14 shows).
-2. **Calculate Sales Velocity:** For every individual item and size, it takes the total quantity sold during that timebox and divides it by the number of shows played to get your **Per-Show Sales Velocity**. (e.g., If you sold 28 Large Tour Tees across 14 shows, your velocity is `2.0 / show`).
-3. **Project Shows Remaining:** It then takes your current physical stock on hand for that item and divides it by the Per-Show Sales Velocity to predict exactly how many shows worth of inventory you have left. (e.g., If you have 4 Large Tour Tees left, and you're selling 2.0 a show, you have `2.0 shows` of stock remaining).
-4. **The Trigger:** If the projection determines you have less than your customized **"Shows until stock alert"** threshold of stock remaining at your current sales velocity, it triggers an Actionable Warning in the UI, recommending that you restock.
-
-## Trophy Awards
-
-We've gamified merch sales! The Analyzer automatically awards trophies to your best-performing items (e.g., "Fastest Seller", "Highest Profit Margin"), so you can quickly identify the stars of your merch table at a glance.
+1. **Calcular la Velocidad por Concierto:** Divide las unidades vendidas por SKU/talla en conciertos recientes con merch entre el número de shows con ventas de merch.
+2. **Proyectar Conciertos Restantes:** Divide tu stock físico actual en mano entre tu velocidad por concierto para predecir cuántos bolos quedan antes de agotarse.
+3. **Activar Alertas Accionables:** Te avisa dentro de **`Merch Warehouse → STOCK`** cada vez que una talla cae por debajo de tu umbral configurado en **`Shows until stock alert`**.

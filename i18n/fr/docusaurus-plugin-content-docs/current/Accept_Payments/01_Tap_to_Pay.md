@@ -28,6 +28,8 @@ Vous pouvez utiliser Tap to Pay dans les deux flux d'encaissement en personne de
 
 ## Comment Accepter un Paiement (iPhone)
 
+![Tap to Pay Merchant Education Guide](./assets/ttp-merchant-education.png)
+
 1. Finalisez votre commande dans **`SHOPPING CART`** et sélectionnez **`Card`**.
 2. Présentez votre iPhone au client. L'écran affiche le montant facturé, le nom du marchand et l'invite sans contact.
 3. Demandez au client de maintenir sa carte sans contact horizontalement, ou son iPhone / Apple Watch, contre le **bord supérieur de votre iPhone**, au-dessus du symbole sans contact.

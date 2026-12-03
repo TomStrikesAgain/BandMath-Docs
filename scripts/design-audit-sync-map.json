@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "description": "Canonical mapping from BandMathApp mobile design-audit shots (390x844 @2x) to BandMath-Docs source assets. capture_design_audit.mjs and sync_design_audit.py read this file to auto-refresh docs/<Category>/assets/* and i18n/{de,es,fr,pl}/.../assets/*.",
   "sourceDir": "/Users/tomhome/Development/BandMath/BandMath-Backend/BandMath-Admin/public/design-audit",
   "docsRoot": "/Users/tomhome/Development/BandMath/BandMath-Docs",
@@ -34,8 +34,20 @@
       ]
     },
     {
+      "shotId": "band_add_transaction_income",
+      "targets": ["Features/assets/add-modify-and-delete-transactions_02.png"]
+    },
+    {
+      "shotId": "band_add_transaction_transfer",
+      "targets": ["Features/assets/add-modify-and-delete-transactions_03.png"]
+    },
+    {
       "shotId": "band_merch_dashboard",
       "targets": ["Getting_Started/assets/pos-add-to-cart.png"]
+    },
+    {
+      "shotId": "band_sales_analyzer",
+      "targets": ["Features/assets/merch-analyzer-dashboard.png"]
     },
     {
       "shotId": "band_merch_warehouse_stock",
@@ -74,6 +86,10 @@
     {
       "shotId": "band_setlist_organizer",
       "targets": ["Features/assets/setlist-organizer.png"]
+    },
+    {
+      "shotId": "band_user_settings",
+      "targets": ["Getting_Started/assets/door-staff-settings.png"]
     },
     {
       "shotId": "band_settings",
@@ -140,15 +156,35 @@
       "targets": ["Getting_Started/assets/tm-shows-calendar.png"]
     },
     {
+      "shotId": "terminal_shows_pos",
+      "targets": ["Events_and_Closing_Room/assets/terminal-shift-checkout.png"]
+    },
+    {
+      "shotId": "terminal_user_settings",
+      "targets": ["Getting_Started/assets/external-user-settings.png"]
+    },
+    {
+      "shotId": "terminal_bouncer_scanner",
+      "targets": ["Events_and_Closing_Room/assets/bouncer-scanner-live.png"]
+    },
+    {
+      "shotId": "terminal_bouncer_wrong_date",
+      "targets": ["Events_and_Closing_Room/assets/bouncer-wrong-show-date.png"]
+    },
+    {
       "shotId": "sheet_add_ticket_to_cart",
       "targets": ["Events_and_Closing_Room/assets/door-add-ticket.png"]
     },
     {
       "shotId": "sheet_cart_review",
+      "targets": ["Accept_Payments/assets/pos-checkout-cart.png"]
+    },
+    {
+      "shotId": "sheet_cart_review_merch",
       "targets": [
+        "Advanced_Workflows/assets/pos-at-cost-toggle.png",
         "Features/assets/pos-checkout-cart.png",
-        "Getting_Started/assets/pos-checkout.png",
-        "Accept_Payments/assets/pos-checkout-cart.png"
+        "Getting_Started/assets/pos-checkout.png"
       ]
     },
     {
@@ -158,6 +194,10 @@
     {
       "shotId": "sheet_collect_email_skip",
       "targets": ["Events_and_Closing_Room/assets/email-receipt-skip.png"]
+    },
+    {
+      "shotId": "sheet_terminal_qr_pair",
+      "targets": ["Events_and_Closing_Room/assets/terminal-qr-pairing-sheet.png"]
     },
     {
       "shotId": "sheet_terminal_shift_reports",
@@ -196,6 +236,10 @@
       "targets": ["Team_Management/assets/delete-account-guard.png"]
     },
     {
+      "shotId": "sheet_ttp_merchant_education",
+      "targets": ["Accept_Payments/assets/ttp-merchant-education.png"]
+    },
+    {
       "shotId": "sheet_ttp_welcome",
       "targets": ["Accept_Payments/assets/ttp-welcome.png"]
     },
@@ -230,6 +274,10 @@
     {
       "shotId": "sheet_flat_deal_term",
       "targets": ["Events_and_Closing_Room/assets/flat-deal-term.png"]
+    },
+    {
+      "shotId": "sheet_merch_cut_term",
+      "targets": ["Events_and_Closing_Room/assets/venue-merch-cuts-sheet.png"]
     }
   ],
   "externalManualAssets": [
@@ -238,13 +286,5 @@
     "Billing_and_Account/assets/stripe-customer-portal.png",
     "Events_and_Closing_Room/assets/fan-ticketing-checkout.png"
   ],
-  "requestedNewDesignAuditShots": [
-    "band_add_transaction_income",
-    "band_add_transaction_transfer",
-    "band_sales_analyzer",
-    "sheet_cart_review_merch",
-    "sheet_terminal_qr_pair",
-    "terminal_bouncer_scanner",
-    "terminal_bouncer_wrong_date"
-  ]
+  "requestedNewDesignAuditShots": []
 }

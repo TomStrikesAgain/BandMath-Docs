@@ -29,7 +29,9 @@ Inside **`DEAL SHEET`**, organizers combine ticket splits, flat fees, shared exp
 ![Flat Guarantee Term Sheet](./assets/flat-deal-term.png)
 
 * **Shared Show Pot (`1/N`, `%`, Fixed):** Divide shared production expenses (sound engineer, security, catering) or shared incomes across the lineup with automatic **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** cent rounding and live rebalancing if a band joins mid-night.
-* **Venue Merch Cuts (Hall Fees) & Breakdowns:** BandMath automatically aggregates POS merch orders inside the configured **Merch Window**, subtracts each band's declared **Merch Tax Rate** and Stripe card fees first, and computes agreed hall percentages (`15%–25%`) strictly on **Net Merch Revenue**—with full item/COGS/profit verification inside **`MERCH BREAKDOWN`**.
+* **Venue Merch Cuts (Hall Fees) & Breakdowns:** Organizers can configure preset or custom hall percentages (**`10%`**, **`15%`**, **`20%`**, **`25%`**, **`Custom`**), toggle **`Net of Tax`** and **`Less Stripe`**, and select exact participating merch categories per band inside **`VENUE MERCH CUTS (HALL FEES)`**. BandMath aggregates POS merch orders inside the configured **Merch Window** and verifies exact item/COGS/profit totals inside **`MERCH BREAKDOWN`**.
+
+![Venue Merch Cuts Sheet](./assets/venue-merch-cuts-sheet.png)
 
 ![Event Merch Breakdown Sheet](./assets/event-merch-breakdown.png)
 

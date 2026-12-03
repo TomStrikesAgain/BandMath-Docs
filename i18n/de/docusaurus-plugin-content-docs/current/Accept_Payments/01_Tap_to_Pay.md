@@ -28,6 +28,8 @@ Du kannst Tap to Pay in beiden Vor-Ort-Checkout-Abläufen von BandMath nutzen:
 
 ## So nimmst du eine Zahlung an (iPhone)
 
+![Tap to Pay Merchant Education Guide](./assets/ttp-merchant-education.png)
+
 1. Stelle deine Bestellung in **`SHOPPING CART`** zusammen und wähle **`Card`**.
 2. Halte dem Fan dein iPhone hin. Der Bildschirm zeigt Betrag, Händlername und das Kontaktlos-Symbol an.
 3. Bitte den Fan, seine kontaktlose Karte waagerecht oder sein iPhone / seine Apple Watch oben an den **oberen Rand deines iPhones** über das Kontaktlos-Symbol zu halten.

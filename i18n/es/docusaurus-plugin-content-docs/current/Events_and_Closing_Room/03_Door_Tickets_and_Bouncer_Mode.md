@@ -44,6 +44,10 @@ Las salas concurridas y festivales operan varios teléfonos en puerta a la vez. 
 
 Cada turno de taquilla registra su propio fondo inicial en efectivo, ventas con tarjeta y ventas en efectivo por separado para que las noches con varios empleados cuadren sin confusiones:
 
+* **Pulsa `CHECK OUT TERMINAL & START SHIFT` en el Dispositivo de Puerta:** Antes de escanear o vender entradas en taquilla, el operador de puerta introduce su nombre y un fondo inicial de cambio opcional dentro de **`STANDBY / READY FOR SHIFT`** para abrir su turno auditable.
+
+![Pantalla de Apertura de Turno del Terminal](./assets/terminal-shift-checkout.png)
+
 * Pulsa **`SHIFT REPORTS`** dentro de `Event Details` → **`TICKETS`** (o **`CHECK IN / CASH DROP`** desde **`Staff & Box Office Tills`**) para auditar cada turno activo y cerrado de ese evento (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` y **`Actual Cash Dropped`** con indicadores automáticos de **`EXACT MATCH`** o descuadre).
 
 ![Hoja Terminal Shift Reports](./assets/end-shift-cash-drop-modal.png)

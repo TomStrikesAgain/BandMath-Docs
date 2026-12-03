@@ -32,11 +32,16 @@ Externe Organisationen brauchen keine T-Shirt-Größenmatrizen auf dem Bildschir
 
 Auch wenn ihr keine mehrköpfige Band seid, richtet BandMath im Hintergrund für jeden **Promoter**-, **Venue**- und **Tour Manager**-Workspace automatisch ein eigenes **Händlerkonto & eine Cashbox** ein.
 
-Öffne **`Menu (≡)` → `Settings`**, um zwischen den Organisationseinstellungen (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) und **`USER SETTINGS`** zu wechseln:
+Öffne **`Menu (≡)` → `Settings`**, um zwischen den Organisationseinstellungen (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) und **`USER SETTINGS`** zu wechseln (wo gewerbliche Betreiber außerdem ihr **`Organization Role Badge`** auswählen können: **`VENUE`**, **`PROMOTER`** oder **`TOUR MANAGER`**):
 * **Profil & Kontaktdaten:** Speichere Organisationsname, Stadt/Standort, Ansprechpartner und Telefonnummer.
-* **Händlerkonto & Abrechnung (`Stripe Payouts Connected`):** Verknüpfe Stripe, um Online-Ticketvorverkäufe zu beanspruchen und an der Tür kontaktlos per **Tap to Pay** mit **0 % BandMath-Plattformprovision** abzukassieren. Verwalte deinen Tarif (**`€99/mo`** Promoter / Venue / Tour Manager Merchant bis 200 digitale Tickets/Event, **`€249/mo`** Pro für `200+`-Kapazitäten & Festivals oder **`€100`** **`BOOTSTRAPPER LIFETIME`**-Pass) über `account.itsbandmath.com`.
+* **Händlerkonto & Abrechnung (`Stripe Payouts Connected`):** Verknüpfe Stripe, um Online-Ticketvorverkäufe zu beanspruchen und an der Tür kontaktlos per **Tap to Pay** mit **0 % BandMath-Plattformprovision** abzukassieren. Verwalte deinen Tarif (**`€99/mo`** Promoter / Venue / Tour Manager Merchant bis 200 digitale Tickets/Event, **`€249/mo`** Pro für Hallen & Festivals mit `200+` Kapazität oder **`€100`** **`BOOTSTRAPPER LIFETIME`** Gründer-Pass) über `account.itsbandmath.com`.
 * **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`):** Sperrt sich auf deine Heimatwährung, sobald Buchungsaktivität im Ledger startet.
+
+![Organization Role Badge in User Settings](./assets/external-user-settings.png)
+
 * **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`):** Unter **`USER SETTINGS`** können engagierte Türsteher oder Abendkassenkräfte einen **6-stelligen Till Code** eingeben, um ihr eigenes Smartphone direkt als **`DOOR STAFF / BOX OFFICE`** zu verknüpfen – ohne Zugriff auf Admin-Auszahlungen oder Bankdaten.
+
+![Door Staff Settings & Till Code Entry](./assets/door-staff-settings.png)
 
 :::note Kostenlose Show-Erstellung & Abrechnungsteilnahme
 Jeder kostenlose **Promoter**-, **Venue**-, **Tour Manager**- oder **Band**-Arbeitsbereich kann kostenlos Shows erstellen, 6-stellige Show Codes teilen, Holds & Dark Days planen und die komplette Closing-Room-Abrechnungslogik nutzen. Ein kostenpflichtiger Tarif sowie ein verknüpftes Stripe-Konto sind erst erforderlich, wenn echte Kartenzahlungen abgewickelt werden (Online-Vorverkauf oder Tap to Pay).

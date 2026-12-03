@@ -44,6 +44,10 @@ Les grandes salles et festivals utilisent plusieurs téléphones à l'entrée si
 
 Chaque shift de billetterie suit indépendamment son fond de caisse initial, ses ventes par carte et ses ventes en espèces afin que les soirées multi-opérateurs s'équilibrent sans erreur :
 
+* **Appuyez sur `CHECK OUT TERMINAL & START SHIFT` sur l'appareil d'entrée :** Avant de scanner ou de vendre des billets sur place, l'opérateur à la porte saisit son nom et son fond de caisse initial facultatif dans **`STANDBY / READY FOR SHIFT`** pour ouvrir son shift auditable.
+
+![Terminal Shift Check-Out Screen](./assets/terminal-shift-checkout.png)
+
 * Appuyez sur **`SHIFT REPORTS`** dans `Event Details` → **`TICKETS`** (ou **`CHECK IN / CASH DROP`** depuis **`Staff & Box Office Tills`**) pour auditer chaque shift de terminal actif ou clôturé pour cet événement (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` et **`Actual Cash Dropped`** avec indicateurs automatiques **`EXACT MATCH`** ou d'écart).
 
 ![Terminal Shift Reports Sheet](./assets/end-shift-cash-drop-modal.png)

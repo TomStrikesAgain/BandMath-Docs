@@ -28,6 +28,8 @@ Możesz używać Tap to Pay w obu ścieżkach sprzedaży bezpośredniej w BandMa
 
 ## Jak przyjąć płatność (iPhone)
 
+![Tap to Pay Merchant Education Guide](./assets/ttp-merchant-education.png)
+
 1. Skompletuj zamówienie w **`SHOPPING CART`** i wybierz **`Card`**.
 2. Podaj swojego iPhone'a klientowi. Ekran wyświetli kwotę do zapłaty, nazwę sprzedawcy oraz symbol zbliżeniowy.
 3. Poproś klienta o przyłożenie karty zbliżeniowej poziomo albo swojego iPhone'a / Apple Watcha do **górnej krawędzi Twojego iPhone'a** nad symbolem płatności zbliżeniowej.

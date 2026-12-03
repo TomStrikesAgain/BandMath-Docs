@@ -28,6 +28,8 @@ You can use Tap to Pay across both in-person checkout flows in BandMath:
 
 ## How to Accept a Payment (iPhone)
 
+![Tap to Pay Merchant Education Guide](./assets/ttp-merchant-education.png)
+
 1. Complete your order inside **`SHOPPING CART`** and select **`Card`**.
 2. Present your iPhone to the customer. The screen shows the charge amount, merchant name, and tap prompt.
 3. Ask the customer to hold their contactless card horizontally, or their iPhone / Apple Watch, at the **top edge of your iPhone** over the contactless symbol.

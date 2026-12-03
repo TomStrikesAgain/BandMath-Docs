@@ -28,6 +28,8 @@ Puedes utilizar Tap to Pay en ambos flujos de cobro presencial dentro de BandMat
 
 ## Cómo Aceptar un Pago (iPhone)
 
+![Guía para Comercios de Tap to Pay](./assets/ttp-merchant-education.png)
+
 1. Completa el pedido dentro de **`SHOPPING CART`** y selecciona **`Card`**.
 2. Muestra tu iPhone al cliente. La pantalla muestra el importe a cobrar, el nombre del comercio y el símbolo de aproximación.
 3. Pide al cliente que sujete su tarjeta contactless en horizontal, o su iPhone / Apple Watch, sobre el **borde superior de tu iPhone** encima del símbolo sin contacto.

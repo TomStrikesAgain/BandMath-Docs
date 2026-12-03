@@ -32,11 +32,16 @@ Organizacje zewnętrzne nie potrzebują matryc rozmiarów koszulek zaśmiecając
 
 Choć nie jesteś wieloosobowym zespołem, BandMath automatycznie zakłada w tle dedykowane konto **Merchant Account & Cashbox** dla każdej przestrzeni **Promoter**, **Venue** i **Tour Manager**.
 
-Otwórz **`Menu (≡)` → `Settings`**, aby przełączać się między ustawieniami organizacji (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) a **`USER SETTINGS`**:
+Otwórz **`Menu (≡)` → `Settings`**, aby przełączać się między ustawieniami organizacji (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) a **`USER SETTINGS`** (gdzie operatorzy komercyjni mogą również wybrać swój **`Organization Role Badge`**: **`VENUE`**, **`PROMOTER`** lub **`TOUR MANAGER`**):
 * **Profil i dane kontaktowe:** Zapisz nazwę organizacji, miasto/lokalizację, osobę kontaktową i numer telefonu.
 * **Merchant & Billing (`Stripe Payouts Connected`):** Podłącz Stripe, aby przejąć przedsprzedaż biletów online i przyjmować zbliżeniowe płatności **Tap to Pay** na bramce z **0% prowizji platformy BandMath**. Zarządzaj planem (**`€99/mo`** Promoter / Venue / Tour Manager Merchant do 200 biletów cyfrowych/wydarzenie, **`€249/mo`** Pro dla obiektów `200+` i festiwali lub dożywotnim pakietem **`€100`** **`BOOTSTRAPPER LIFETIME`**) na `account.itsbandmath.com`.
 * **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`):** Blokuje się na Twojej walucie domowej po pierwszym zapisie w księdze.
+
+![Organization Role Badge in User Settings](./assets/external-user-settings.png)
+
 * **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`):** W zakładce **`USER SETTINGS`** zatrudniona obsługa bramki lub kasjerzy mogą wpisać **6-znakowy Till Code**, aby podpiąć własny telefon bezpośrednio jako **`DOOR STAFF / BOX OFFICE`** bez dostępu do wypłat admina i ustawień bankowych.
+
+![Door Staff Settings & Till Code Entry](./assets/door-staff-settings.png)
 
 :::note Darmowe tworzenie koncertów i udział w rozliczeniach
 Każda darmowa przestrzeń **Promoter**, **Venue**, **Tour Manager** lub **Band** może bez żadnych opłat tworzyć koncerty, udostępniać 6-znakowe kody koncertów (Show Codes), planować rezerwacje terminów (`Holds`) i dni wolne (`Dark Days`) oraz przeprowadzać pełne wyliczenia w Closing Room. Subskrypcja Merchant oraz podłączone konto Stripe są wymagane wyłącznie przy przetwarzaniu płatności kartą na żywo (przedsprzedaż biletów online lub Tap to Pay).

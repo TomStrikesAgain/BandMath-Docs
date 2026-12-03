@@ -44,6 +44,10 @@ Busy rooms and festivals run multiple door phones at once. Inside your Promoter,
 
 Every box-office shift tracks its own starting cash float, card sales, and cash sales independently so multi-staff nights balance cleanly:
 
+* **Tap `CHECK OUT TERMINAL & START SHIFT` on the Door Device:** Before scanning or selling walk-up tickets, the door operator enters their name and optional starting change float inside **`STANDBY / READY FOR SHIFT`** to open their auditable shift.
+
+![Terminal Shift Check-Out Screen](./assets/terminal-shift-checkout.png)
+
 * Tap **`SHIFT REPORTS`** inside `Event Details` → **`TICKETS`** (or **`CHECK IN / CASH DROP`** from **`Staff & Box Office Tills`**) to audit every active and closed terminal shift for that event (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop`, and **`Actual Cash Dropped`** with automatic **`EXACT MATCH`** or discrepancy flags).
 
 ![Terminal Shift Reports Sheet](./assets/end-shift-cash-drop-modal.png)

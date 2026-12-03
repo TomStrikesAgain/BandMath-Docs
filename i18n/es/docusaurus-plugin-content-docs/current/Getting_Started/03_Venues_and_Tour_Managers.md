@@ -32,11 +32,16 @@ Las organizaciones externas no necesitan matrices de tallas de camisetas ocupand
 
 Aunque no seas una banda de varios músicos, BandMath aprovisiona automáticamente una **Cuenta de Comercio y Cashbox** dedicada para cada espacio **`Promoter`**, **`Venue`** y **`Tour Manager`**.
 
-Abre **`Menu (≡)` → `Settings`** para alternar entre Ajustes de la Organización (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) y **`USER SETTINGS`**:
+Abre **`Menu (≡)` → `Settings`** para alternar entre Ajustes de la Organización (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) y **`USER SETTINGS`** (donde los operadores comerciales también pueden elegir su **`Organization Role Badge`**: **`VENUE`**, **`PROMOTER`** o **`TOUR MANAGER`**):
 * **Perfil e Información de Contacto:** Guarda el nombre de la organización, ciudad/ubicación, persona de contacto y teléfono.
-* **Comercio y Facturación (`Stripe Payouts Connected`):** Conecta Stripe para reclamar la venta anticipada de entradas online y aceptar pagos sin contacto **Tap to Pay** en puerta con **0% de comisión de plataforma de BandMath**. Gestiona tu plan (**`€99/mo`** Promoter / Venue / Tour Manager Merchant hasta 200 entradas digitales/evento, **`€249/mo`** Pro para salas y festivales `200+`, o el pase vitalicio **`€100`** **`BOOTSTRAPPER LIFETIME`**) en `account.itsbandmath.com`.
+* **Comercio y Facturación (`Stripe Payouts Connected`):** Conecta Stripe para reclamar la venta anticipada de entradas online y aceptar pagos sin contacto **Tap to Pay** en puerta con **0% de comisión de plataforma de BandMath**. Gestiona tu plan (**`€99/mo`** Promoter / Venue / Tour Manager Merchant hasta 200 entradas digitales/evento, **`€249/mo`** Pro para salas de `200+` de aforo y festivales, o el pase fundador **`€100`** **`BOOTSTRAPPER LIFETIME`**) en `account.itsbandmath.com`.
 * **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`):** Se bloquea en tu Moneda Local en cuanto comienza la actividad contable.
+
+![Insignia Organization Role Badge en User Settings](./assets/external-user-settings.png)
+
 * **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`):** En **`USER SETTINGS`**, el personal de puerta o taquillero contratado puede introducir un **código de caja de 6 caracteres (`6-character Till Code`)** para vincular su propio teléfono directamente como **`DOOR STAFF / BOX OFFICE`** sin tocar pagos administrativos ni cuentas bancarias.
+
+![Ajustes de Personal de Puerta e Introducción de Till Code](./assets/door-staff-settings.png)
 
 :::note Creación de Conciertos y Participación en Liquidaciones Gratis
 Cualquier espacio gratuito de **Promoter**, **Venue**, **Tour Manager** o **Band** puede crear conciertos, compartir Códigos de Show de 6 caracteres, programar `Holds` y `Dark Days`, y ejecutar todo el cálculo de liquidación en **The Closing Room** a coste cero. Solo se requiere una suscripción Merchant y cuenta Stripe conectada para procesar pagos con tarjeta en vivo (venta anticipada online o Tap to Pay).
