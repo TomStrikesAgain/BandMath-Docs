@@ -145,7 +145,7 @@ Jeśli użytkownik jest jedynym Adminem aktywnego zespołu, BandMath wyświetla 
 <summary>Gdzie zarządzam teraz stanami i magazynem merchu?</summary>
 
 
-Otwórz **Menu Drawer (`≡`) → `Merch Warehouse`** w prawym górnym rogu, gdzie czekają trzy dedykowane zakładki: **`STOCK`** (Podsumowanie magazynu, ROI, rozbicie na rozmiary i rekomendacje uzupełniania), **`ADD STOCK`** (partie kosztowe/detaliczne dla rozmiarów) oraz **`CATALOG`** (własne typy merchu przez `+ Type` i zarządzanie wzorami). Zakładka **Merch Store** (ikona koszulki) na dolnym pasku służy do sprzedaży fanom.
+Otwórz **Menu Drawer (`≡`) → `Merch Warehouse`** w prawym górnym rogu, gdzie czekają trzy dedykowane zakładki: **`STOCK`** (Podsumowanie magazynu, ROI, rozbicie na rozmiary i rekomendacje uzupełniania), **`ADD STOCK`** (partie kosztowe/detaliczne dla rozmiarów) oraz **`CATALOG`** (własne typy merchu przez `+ Create Your First Merch Type` / `+ Edit Types` i zarządzanie wzorami). Zakładka **Merch Store** (ikona koszulki) na dolnym pasku służy do sprzedaży fanom.
 
 </details>
 

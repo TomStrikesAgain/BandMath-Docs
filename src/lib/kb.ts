@@ -216,7 +216,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
     hubSubtitle:
       "Instant answers grounded in our official touring guides, Closing Room deal sheets, Stripe Tap to Pay setup, and multi-member ledger math.",
     askPlaceholder:
-      "Ask how to settle a multi-band show, pair a QR door terminal, or split tour gas...",
+      "Ask about Closing Room, QR terminals, or merch...",
     askButton: "SEARCH GUIDES",
     browseArchiveCta: "Browse the Knowledge Base Archive →",
     starterPills: [

@@ -8,7 +8,7 @@ Open **`Menu (≡)` → `Merch Warehouse`** to manage your entire tour backroom 
 
 * **`STOCK` (Inventory Valuation & Restock Alerts):** View your total **Stock Value**, **Potential Profit**, **Total Units**, expected **ROI**, **Merch Type & Size Distributions**, and automated **Recommendations** flagging fast-selling SKUs (`Shows until stock alert`). See the full [Merch Warehouse & Inventory Analyzer Guide](./04_Inventory_Analyzer.md).
 * **`ADD STOCK` (Historical Batch Costing):** Because pressing vinyl or screen-printing shirts changes price between print runs, BandMath records the exact **Unit price** and **Retail price** of every batch across **`XS`, `S`, `M`, `L`, `XL`, `XXL`**, and **`N/A`** (for hats, posters, stickers, or vinyl) so your ROI metrics stay 100% historically accurate.
-* **`CATALOG` (Custom Categories & Designs):** Create unlimited Merch Types (**`+ Type`** → **Merch Types** / **Modify Merch Types**), upload square artwork for each design, rename or jump straight to **`+ STOCK`** on any item.
+* **`CATALOG` (Custom Categories & Designs):** Create unlimited Merch Types (**`+ Create Your First Merch Type`** when empty, or **`+ Edit Types`** → **Merch Types** / **Modify Merch Types**), upload square artwork for each design, rename or jump straight to **`+ STOCK`** on any item.
 
 ## 2. The Merch Store (Point-of-Sale System)
 

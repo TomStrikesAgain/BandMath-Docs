@@ -47,7 +47,7 @@ Did someone buy gas for the van?
 
 Before you can sell merchandise at a show, set up your catalog and stock inside **`Menu (≡)` → `Merch Warehouse`**, which is organized into three tabs (`STOCK`, `ADD STOCK`, `CATALOG`):
 
-1. **Create Merch Types (`CATALOG` → `+ Type`):** Define what you print on—from T-Shirts, hoodies, and vinyl to hats or lighters. Merch types are completely customizable and unlimited.
+1. **Create Merch Types (`CATALOG` → `+ Create Your First Merch Type` / `+ Edit Types`):** Define what you print on—from T-Shirts, hoodies, and vinyl to hats or lighters. Merch types are completely customizable and unlimited.
 
 ![Create Merch Types](./assets/create-items-1.png)
 

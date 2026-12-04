@@ -247,7 +247,7 @@ export function MarkdownBlocks({
         >
           <div className={`flex items-center gap-2 text-xs font-bold uppercase tracking-wider mb-2 ${st.badge}`}>
             <IconComp className="w-4 h-4 shrink-0" />
-            <span>{st.label}</span>
+            <span>{renderInlineMarkdown(st.label)}</span>
           </div>
           <div className="text-sm text-zinc-300 leading-relaxed space-y-2">
             <MarkdownBlocks content={admLines.join("\n")} />

@@ -8,7 +8,7 @@ Ouvrez **`Menu (≡)` → `Merch Warehouse`** pour piloter toute votre réserve 
 
 * **`STOCK` (Valorisation du Stock & Alertes de Réassort) :** Consultez votre **`Stock Value`** totale, **`Potential Profit`**, **`Total Units`**, le **`ROI`** attendu, les répartitions par type et par taille (**Merch Type & Size Distributions**), ainsi que des **Recommendations** automatiques signalant les références à forte rotation (`Shows until stock alert`). Consultez le guide complet [Merch Warehouse & Analyseur d'Inventaire](./04_Inventory_Analyzer.md).
 * **`ADD STOCK` (Coût Historique par Lot) :** Parce que le pressage vinyle ou la sérigraphie change de tarif entre deux tirages, BandMath enregistre le **`Unit price`** et le **`Retail price`** exacts de chaque lot pour **`XS`**, **`S`**, **`M`**, **`L`**, **`XL`**, **`XXL`** et **`N/A`** (casquettes, affiches, autocollants ou vinyles), gardant vos statistiques de ROI fiables à 100 %.
-* **`CATALOG` (Catégories & Visuels Personnalisés) :** Créez un nombre illimité de types de produits (**`+ Type`** → **Merch Types** / **Modify Merch Types**), importez un visuel carré pour chaque design, renommez ou sautez directement vers **`+ STOCK`** depuis n'importe quel article.
+* **`CATALOG` (Catégories & Visuels Personnalisés) :** Créez un nombre illimité de types de produits (**`+ Create Your First Merch Type` / `+ Edit Types`** → **Merch Types** / **Modify Merch Types**), importez un visuel carré pour chaque design, renommez ou sautez directement vers **`+ STOCK`** depuis n'importe quel article.
 
 ## 2. Le `Merch Store` (Système Point de Vente)
 

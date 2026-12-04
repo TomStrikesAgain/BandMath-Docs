@@ -2,9 +2,11 @@
 
 Da BandMath für tourende Bands und Veranstalter auf der ganzen Welt entwickelt wurde, formatiert jeder Arbeitsbereich Beträge sauber passend zu deiner Währung und bietet Nutzern mit mehreren Rollen einen blitzschnellen Workspace-Wechsel.
 
-## Deine Heimatwährung festlegen
+## Basiswährung festlegen & ändern (`Base Currency` / `Home Currency`)
 
-Wenn du zum ersten Mal [deinen Band-Arbeitsbereich erstellst](../Getting_Started/01_Creating_a_Band.md) (oder einen Promoter- / Venue- / Tour-Manager-Workspace), wählst du deine **Home Currency** aus den 12 unterstützten Dezimalwährungen von BandMath (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `AUD A$`, `NZD NZ$`, `CHF`, `PLN zł`, `CZK Kč`, `SEK`, `NOK`, `DKK`).
+BandMath unterstützt 12 Dezimalwährungen (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `AUD A$`, `NZD NZ$`, `CHF`, `PLN zł`, `CZK Kč`, `SEK`, `NOK`, `DKK`):
+* **Artist- / Band-Workspaces:** Wähle deine **Home Currency** beim [Erstellen deines Band-Arbeitsbereichs](../Getting_Started/01_Creating_a_Band.md) oder passe sie unter **`Menu (≡)` → `Settings` → `BAND SETTINGS`** an.
+* **Promoter-, Venue- & Tour-Manager-Workspaces:** Neue Promoter-, Venue- und Tour-Manager-Workspaces starten beim Onboarding standardmäßig mit **`EUR (€)`**. Um deine **`Base Currency`** zu ändern, öffne **`Menu (≡)` → `Settings` → `PROMOTER SETTINGS` / `VENUE SETTINGS`** und wähle deine gewünschte Währung, bevor du das erste Event oder die erste Transaktion speicherst.
 
 :::note Dauerhafte Sperre der Heimatwährung (`BASE CURRENCY 🔒 LOCKED`)
 Unmittelbar nach dem Erstellen eines leeren Arbeitsbereichs kannst du deine Währung in den Settings prüfen. **Sobald dein Arbeitsbereich jedoch Transaktionen, Bestellungen oder Events erfasst hat, wird deine Home Currency dauerhaft gesperrt (`LOCKED`)**, damit historische Abrechnungen, Lager-COGS-Bewertungen und Stripe-Auszahlungen niemals durch einen Währungswechsel mitten auf Tour verfälscht werden können.

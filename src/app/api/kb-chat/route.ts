@@ -344,16 +344,21 @@ function isSubscriptionPricingQuery(query: string): boolean {
   );
 }
 
+const BAND_SETTINGS_ROSTER_CONTEXT_RE =
+  /\b(band settings|current roster|roster|checkbox|checkboxes|sole admin|member row|active.*merch cut|merch cut.*band settings|merch cut.*admin|admin.*merch cut)\b/i;
+
 // Musician & Touring Synonym Expansion Dictionary
 const TOURING_SYNONYM_GROUPS: Array<{
   pattern: RegExp;
   exclude?: RegExp;
+  overrideExclude?: RegExp;
   expansion: string[];
 }> = [
   {
     pattern:
       /\b(how much|cost|costs|price|pricing|subscription|subscriptions|subscribe|plan|plans|tier|tiers|upgrade|downgrade|billing|monthly|lifetime|bootstrapper|bootstrappers|free|pro|€15|€20|€99|€249|€100|abonnement|tarif|prix|kosten|preis|abo|suscripci[oó]n|precio|subskrypcj[ai]|cena)\b/i,
     exclude: ITEM_OR_MERCH_PRICE_CONTEXT_RE,
+    overrideExclude: EXPLICIT_SUBSCRIPTION_INTENT_RE,
     expansion: [
       "upgrading",
       "downgrading",
@@ -390,7 +395,12 @@ const TOURING_SYNONYM_GROUPS: Array<{
   {
     pattern:
       /\b(hall fee|merch cut|venue cut|venue split|promoter split|guarantee|door deal|settlement|settle the show|closing room|deal sheet|shared pot|payout envelope)\b/i,
+    exclude: BAND_SETTINGS_ROSTER_CONTEXT_RE,
     expansion: ["closing", "settlement", "deal", "shared", "envelope", "venue"],
+  },
+  {
+    pattern: BAND_SETTINGS_ROSTER_CONTEXT_RE,
+    expansion: ["admins", "members", "roster", "active", "merch", "cut", "admin", "settings", "permissions"],
   },
   {
     pattern:
@@ -409,8 +419,13 @@ const TOURING_SYNONYM_GROUPS: Array<{
   },
   {
     pattern:
-      /\b(foreign currency|abroad|international tour|uk|switzerland|poland|pounds|francs|zloty|pln|gbp|chf|exchange rate|multi-currency|home currency|base currency|change currency|currency locked)\b/i,
+      /\b(foreign currency|abroad|international tour|uk|switzerland|poland|pounds|francs|zloty|pln|gbp|chf|exchange rate|multi-currency)\b/i,
     expansion: ["currency", "foreign", "float", "stripe", "qr", "reconcile", "till", "unlinked", "locked"],
+  },
+  {
+    pattern:
+      /\b(home currency|base currency|change currency|change base currency|default currency|currency locked|supported currencies|localization)\b/i,
+    expansion: ["localization", "currency", "home", "base", "settings", "locked", "currencies", "eur"],
   },
   {
     pattern:
@@ -506,7 +521,12 @@ function expandQueryTokens(query: string): {
   }
 
   for (const group of TOURING_SYNONYM_GROUPS) {
-    if (group.pattern.test(query) && (!group.exclude || !group.exclude.test(query) || EXPLICIT_SUBSCRIPTION_INTENT_RE.test(query))) {
+    if (
+      group.pattern.test(query) &&
+      (!group.exclude ||
+        !group.exclude.test(query) ||
+        (group.overrideExclude && group.overrideExclude.test(query)))
+    ) {
       for (const syn of group.expansion) {
         if (!weightMap.has(syn)) {
           weightMap.set(syn, 0.65);
@@ -850,8 +870,38 @@ function synthesizeOfflineKbAnswer(
     };
   }
 
-  const primary = topArticles[0];
-  const secondary = topArticles.slice(1, 4);
+  // Detect compound two-part questions ("X and how does Y?" / "X? Y?") so BOTH halves are answered inline
+  const rawClauses = query
+    .split(/\?\s+|\s+(?:and|&)\s+(?=(?:how|what|where|when|why|can|do|does|is|are)\b)/i)
+    .map((c) => c.trim())
+    .filter((c) => tokenizeForBm25(c).length >= 2);
+
+  let primary = topArticles[0];
+  let primaryTokens = expandedTokens;
+  let secondary = topArticles.slice(1, 4);
+  let compoundSecondary: { art: DocArticle; tokens: Array<{ term: string; weight: number }> } | null = null;
+
+  if (rawClauses.length >= 2) {
+    const clauseA = rawClauses[0];
+    const clauseB = rawClauses.slice(1).join(" ");
+    const resA = retrieveRelevantArticlesAndFaqs(locale, clauseA, 2);
+    const resB = retrieveRelevantArticlesAndFaqs(locale, clauseB, 2);
+    const artA = resA.topArticles[0];
+    const artB = resB.topArticles[0];
+    if (artA && artB && artA.id !== artB.id) {
+      primary = artA;
+      primaryTokens = expandQueryTokens(clauseA).expandedTokens;
+      compoundSecondary = {
+        art: artB,
+        tokens: expandQueryTokens(clauseB).expandedTokens,
+      };
+      const seenIds = new Set([artA.id, artB.id]);
+      secondary = [
+        artB,
+        ...topArticles.filter((a) => !seenIds.has(a.id)),
+      ].slice(0, 3);
+    }
+  }
 
   // Score individual sections of the primary article using BM25 IDF weights
   const extractCleanSnippet = (content: string, maxLines = 3) =>
@@ -873,12 +923,12 @@ function synthesizeOfflineKbAnswer(
       sec,
       idx,
       score:
-        scoreTextBm25(sec.heading, expandedTokens, idfMap, 6, 1.5, 0.4) * 2.5 +
-        scoreTextBm25(sec.content, expandedTokens, idfMap, 70, 1.5, 0.6),
+        scoreTextBm25(sec.heading, primaryTokens, idfMap, 6, 1.5, 0.4) * 2.5 +
+        scoreTextBm25(sec.content, primaryTokens, idfMap, 70, 1.5, 0.6),
     }))
     .filter((item) => item.sec.heading.toLowerCase() !== primary.title.toLowerCase())
     .sort((a, b) => b.score - a.score)
-    .slice(0, 3)
+    .slice(0, compoundSecondary ? 2 : 3)
     // Preserve natural document order so numbered headings (1., 2., 3.) never render out of order
     .sort((a, b) => a.idx - b.idx);
 
@@ -888,21 +938,27 @@ function synthesizeOfflineKbAnswer(
     .filter((b) => b.length > 20)
     .join("\n");
 
-  // For compound questions spanning two guides, surface the top matching section from secondary[0] as well
+  // For compound questions spanning two guides, surface the top matching section from the second topic as well
   let secondaryBlock = "";
-  if (secondary.length > 0 && rawTokens.length >= 4) {
-    const secArt = secondary[0];
+  const secondaryTarget = compoundSecondary
+    ? compoundSecondary
+    : secondary.length > 0 && rawTokens.length >= 4
+      ? { art: secondary[0], tokens: expandedTokens }
+      : null;
+
+  if (secondaryTarget) {
+    const { art: secArt, tokens: secTokens } = secondaryTarget;
     const bestSec = [...secArt.sections]
       .filter((s) => s.heading.toLowerCase() !== secArt.title.toLowerCase())
       .map((s) => ({
         s,
         score:
-          scoreTextBm25(s.heading, expandedTokens, idfMap, 6, 1.5, 0.4) * 2.5 +
-          scoreTextBm25(s.content, expandedTokens, idfMap, 70, 1.5, 0.6),
+          scoreTextBm25(s.heading, secTokens, idfMap, 6, 1.5, 0.4) * 2.5 +
+          scoreTextBm25(s.content, secTokens, idfMap, 70, 1.5, 0.6),
       }))
       .sort((a, b) => b.score - a.score)[0];
-    if (bestSec && bestSec.score >= 3.5) {
-      const snippet = extractCleanSnippet(bestSec.s.content, 2);
+    if (bestSec && (compoundSecondary || bestSec.score >= 3.5)) {
+      const snippet = extractCleanSnippet(bestSec.s.content, 3);
       if (snippet.length > 20) {
         secondaryBlock = `\n\nFrom **[${secArt.title}](${secArt.url})** *(${secArt.categoryLabel})*:\n\n* **${bestSec.s.heading}:** ${snippet}`;
       }

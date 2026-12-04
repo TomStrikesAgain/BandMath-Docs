@@ -145,7 +145,7 @@ Si un usuario es el único Admin de una banda activa, BandMath muestra primero *
 <summary>¿Dónde gestiono ahora el Inventario y el Stock de Merch?</summary>
 
 
-Abre el **Menú Lateral (`≡`) → `Merch Warehouse`** para acceder a tres pestañas dedicadas: **`STOCK`** (Resumen de inventario, ROI, desglose por tallas y recomendaciones de reposición), **`ADD STOCK`** (lotes con coste/venta por tallas) y **`CATALOG`** (Tipos de Merch personalizados con `+ Type` y gestión de diseños). Pulsa la pestaña **Merch Store** (icono de camiseta) en la barra inferior para vender artículos a los fans.
+Abre el **Menú Lateral (`≡`) → `Merch Warehouse`** para acceder a tres pestañas dedicadas: **`STOCK`** (Resumen de inventario, ROI, desglose por tallas y recomendaciones de reposición), **`ADD STOCK`** (lotes con coste/venta por tallas) y **`CATALOG`** (Tipos de Merch personalizados con `+ Create Your First Merch Type` / `+ Edit Types` y gestión de diseños). Pulsa la pestaña **Merch Store** (icono de camiseta) en la barra inferior para vender artículos a los fans.
 
 </details>
 

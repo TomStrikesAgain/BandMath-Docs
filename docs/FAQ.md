@@ -145,7 +145,7 @@ If a user is the sole Admin of an active band, BandMath shows **`RESOLVE BAND OW
 <summary>Where do I manage Merch Inventory and Stock now?</summary>
 
 
-Open the top-right **Menu Drawer (`≡`) → `Merch Warehouse`** for three dedicated tabs: **`STOCK`** (Inventory Summary, ROI, size breakdowns, and restock recommendations), **`ADD STOCK`** (cost/retail batches across sizes), and **`CATALOG`** (custom Merch Types via `+ Type` and design management). Tap the **Merch Store** tab (T-shirt icon) on the bottom bar to sell items to fans.
+Open the top-right **Menu Drawer (`≡`) → `Merch Warehouse`** for three dedicated tabs: **`STOCK`** (Inventory Summary, ROI, size breakdowns, and restock recommendations), **`ADD STOCK`** (cost/retail batches across sizes), and **`CATALOG`** (custom Merch Types via **`+ Create Your First Merch Type`** / **`+ Edit Types`** and design management). Tap the **Merch Store** tab (T-shirt icon) on the bottom bar to sell items to fans.
 
 </details>
 

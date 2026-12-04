@@ -47,7 +47,7 @@ Hat jemand Benzin für den Tourbus bezahlt?
 
 Bevor du bei einer Show Merchandise verkaufen kannst, richte deinen Katalog und Bestand unter **`Menu (≡)` → `Merch Warehouse`** ein. Dieser Bereich ist in drei Tabs unterteilt (`STOCK`, `ADD STOCK`, `CATALOG`):
 
-1. **Merch-Typen erstellen (`CATALOG` → `+ Type`):** Definiere, worauf ihr druckt – von T-Shirts, Hoodies und Vinyl bis hin zu Caps oder Feuerzeugen. Merch-Typen sind komplett anpassbar und unbegrenzt.
+1. **Merch-Typen erstellen (`CATALOG` → `+ Create Your First Merch Type` / `+ Edit Types`):** Definiere, worauf ihr druckt – von T-Shirts, Hoodies und Vinyl bis hin zu Caps oder Feuerzeugen. Merch-Typen sind komplett anpassbar und unbegrenzt.
 
 ![Create Merch Types](./assets/create-items-1.png)
 

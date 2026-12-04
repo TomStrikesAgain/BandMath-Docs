@@ -201,19 +201,20 @@ export function AskBandMathModal({
             maxLength={600}
             onChange={(e) => setInput(e.target.value)}
             placeholder={ui.askPlaceholder}
-            className="flex-1 bg-transparent px-3.5 py-4 text-sm text-white placeholder:text-zinc-500 focus:outline-none"
+            className="flex-1 min-w-0 bg-transparent px-3 py-4 text-sm text-white placeholder:text-zinc-500 placeholder:truncate focus:outline-none"
           />
           <button
             type="submit"
             disabled={loading || !input.trim()}
-            className="mr-3 px-4 py-2 bg-[#E5FE00] hover:bg-[#d4ec00] disabled:opacity-40 text-black font-display font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 cursor-pointer rounded-none"
+            aria-label={ui.askButton}
+            className="mr-3 px-3 sm:px-4 py-2 bg-[#E5FE00] hover:bg-[#d4ec00] disabled:opacity-40 text-black font-display font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 cursor-pointer rounded-none shrink-0"
           >
             {loading ? (
               <Loader2 className="w-3.5 h-3.5 animate-spin" />
             ) : (
               <Send className="w-3.5 h-3.5" />
             )}
-            <span>{ui.askButton}</span>
+            <span className="hidden sm:inline">{ui.askButton}</span>
           </button>
         </form>
 

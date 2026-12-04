@@ -8,7 +8,7 @@ Abre **`Menu (≡)` → `Merch Warehouse`** para controlar toda la trastienda de
 
 * **`STOCK` (Valoración de Inventario y Alertas de Reposición):** Consulta tu **Stock Value** total, **Potential Profit** (beneficio potencial), **Total Units**, **ROI** esperado, **Distribuciones por Tipo y Talla** y **Recommendations** automáticas que avisan de los artículos con mayor rotación (`Shows until stock alert`). Consulta la guía completa en [Merch Warehouse e Inventory Analyzer](./04_Inventory_Analyzer.md).
 * **`ADD STOCK` (Coste Histórico por Lotes):** Como planchar vinilos o serigrafiar camisetas cambia de precio entre tiradas, BandMath guarda el **Unit price** (coste) y **Retail price** (PVP) exactos de cada lote en **`XS`, `S`, `M`, `L`, `XL`, `XXL`** y **`N/A`** (para gorras, pósters, pegatinas o vinilos) para mantener métricas de ROI 100% reales.
-* **`CATALOG` (Categorías y Diseños Personalizados):** Crea Tipos de Merch ilimitados (**`+ Type`** → **Merch Types** / **Modify Merch Types**), sube diseños cuadrados para cada modelo, renómbralos o salta directo a **`+ STOCK`** desde cualquier artículo.
+* **`CATALOG` (Categorías y Diseños Personalizados):** Crea Tipos de Merch ilimitados (**`+ Create Your First Merch Type` / `+ Edit Types`** → **Merch Types** / **Modify Merch Types**), sube diseños cuadrados para cada modelo, renómbralos o salta directo a **`+ STOCK`** desde cualquier artículo.
 
 ## 2. La Tienda de Merch (`Merch Store` — Sistema POS)
 

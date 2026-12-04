@@ -145,7 +145,7 @@ Wenn ein Nutzer der alleinige Admin einer aktiven Band ist, zeigt BandMath zuers
 <summary>Wo verwalte ich jetzt Merch-Bestände und Lager?</summary>
 
 
-Öffne oben rechts **`Menu Drawer (≡)` → `Merch Warehouse`** für drei dedizierte Tabs: **`STOCK`** (Inventory Summary, ROI, Größenverteilungen und Nachbestell-Empfehlungen), **`ADD STOCK`** (Einkaufs-/Verkaufspreis-Chargen über alle Größen) und **`CATALOG`** (eigene Merch-Typen über `+ Type` und Designverwaltung). Tippe in der unteren Leiste auf den Tab **Merch Store** (T-Shirt-Symbol), um Artikel an Fans zu verkaufen.
+Öffne oben rechts **`Menu Drawer (≡)` → `Merch Warehouse`** für drei dedizierte Tabs: **`STOCK`** (Inventory Summary, ROI, Größenverteilungen und Nachbestell-Empfehlungen), **`ADD STOCK`** (Einkaufs-/Verkaufspreis-Chargen über alle Größen) und **`CATALOG`** (eigene Merch-Typen über `+ Create Your First Merch Type` / `+ Edit Types` und Designverwaltung). Tippe in der unteren Leiste auf den Tab **Merch Store** (T-Shirt-Symbol), um Artikel an Fans zu verkaufen.
 
 </details>
 

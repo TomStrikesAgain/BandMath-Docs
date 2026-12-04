@@ -47,7 +47,7 @@ Ktoś zatankował busa?
 
 Zanim zaczniesz sprzedawać merch na koncercie, skonfiguruj katalog i stany magazynowe w **`Menu (≡)` → `Merch Warehouse`**, podzielonym na trzy zakładki (`STOCK`, `ADD STOCK`, `CATALOG`):
 
-1. **Utwórz typy merchu (`CATALOG` → `+ Type`):** Zdefiniuj rodzaje produktów — od koszulek (T-Shirts), bluz i winyli po czapki czy zapalniczki. Typy merchu są w pełni konfigurowalne i nielimitowane.
+1. **Utwórz typy merchu (`CATALOG` → `+ Create Your First Merch Type` / `+ Edit Types`):** Zdefiniuj rodzaje produktów — od koszulek (T-Shirts), bluz i winyli po czapki czy zapalniczki. Typy merchu są w pełni konfigurowalne i nielimitowane.
 
 ![Create Merch Types](./assets/create-items-1.png)
 

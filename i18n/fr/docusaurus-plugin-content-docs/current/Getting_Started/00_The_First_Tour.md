@@ -47,7 +47,7 @@ Quelqu'un a payé le plein d'essence du van ?
 
 Avant de pouvoir vendre du merch en concert, configurez votre catalogue et votre stock dans **`Menu (≡)` → `Merch Warehouse`**, organisé en trois onglets (`STOCK`, `ADD STOCK`, `CATALOG`) :
 
-1. **Créer des Types d'Articles (`CATALOG` → `+ Type`) :** Définissez vos supports — T-shirts, sweats à capuche, vinyles, casquettes ou briquets. Les types d'articles sont entièrement personnalisables et illimités.
+1. **Créer des Types d'Articles (`CATALOG` → `+ Create Your First Merch Type` / `+ Edit Types`) :** Définissez vos supports — T-shirts, sweats à capuche, vinyles, casquettes ou briquets. Les types d'articles sont entièrement personnalisables et illimités.
 
 ![Create Merch Types](./assets/create-items-1.png)
 

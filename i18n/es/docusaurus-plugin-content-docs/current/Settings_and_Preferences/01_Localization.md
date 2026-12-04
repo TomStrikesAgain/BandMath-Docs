@@ -2,9 +2,11 @@
 
 Como BandMath está creado para bandas y organizadores de gira por todo el mundo, cada espacio de trabajo da formato limpio a tus importes en tu moneda mientras ofrece a usuarios con varios roles cambio instantáneo de espacio de trabajo.
 
-## Configurar tu Moneda Local (`Home Currency`)
+## Configurar y Cambiar tu Moneda Base (`Base Currency` / `Home Currency`)
 
-Al [crear tu espacio de banda](../Getting_Started/01_Creating_a_Band.md) (o tu espacio de `Promoter` / `Venue` / `Tour Manager`), eliges tu **Moneda Local (`Home Currency`)** entre las 12 monedas decimales compatibles de BandMath (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `AUD A$`, `NZD NZ$`, `CHF`, `PLN zł`, `CZK Kč`, `SEK`, `NOK`, `DKK`).
+BandMath admite 12 monedas decimales (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `AUD A$`, `NZD NZ$`, `CHF`, `PLN zł`, `CZK Kč`, `SEK`, `NOK`, `DKK`):
+* **Espacios de Banda (`Artist / Band`):** Elige tu **Moneda Local (`Home Currency`)** al [crear tu espacio de banda](../Getting_Started/01_Creating_a_Band.md) o ajústala en **`Menu (≡)` → `Settings` → `BAND SETTINGS`**.
+* **Espacios de `Promoter`, `Venue` y `Tour Manager`:** Los nuevos espacios de `Promoter`, `Venue` y `Tour Manager` usan **`EUR (€)`** por defecto al registrarse. Para cambiar tu **`Base Currency`**, abre **`Menu (≡)` → `Settings` → `PROMOTER SETTINGS` / `VENUE SETTINGS`** y selecciona tu moneda antes de registrar el primer evento o transacción.
 
 :::note Bloqueo Permanente de Moneda Local (`BASE CURRENCY 🔒 LOCKED`)
 Justo después de crear un espacio vacío, puedes revisar tu moneda en Ajustes. Sin embargo, **en cuanto tu espacio registra cualquier transacción, pedido o evento, tu Moneda Local se bloquea permanentemente (`LOCKED`)** para que liquidaciones históricas, valoraciones de coste de inventario (COGS) y pagos de Stripe nunca se corrompan por un cambio de divisa a mitad de gira.

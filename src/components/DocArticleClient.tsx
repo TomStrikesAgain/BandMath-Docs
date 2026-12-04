@@ -22,7 +22,7 @@ import {
   SUPPORTED_LOCALES,
 } from "@/lib/kb";
 import { KbShell } from "./KbShell";
-import { MarkdownBlocks } from "./MarkdownRenderer";
+import { MarkdownBlocks, renderInlineMarkdown } from "./MarkdownRenderer";
 
 interface DocArticleClientProps {
   locale: SupportedLocale;
@@ -266,7 +266,7 @@ export function DocArticleClient({
                         id={sec.id}
                         className="font-display text-xl font-bold text-white mb-3 flex items-center justify-between gap-2"
                       >
-                        <span>{sec.heading}</span>
+                        <span>{renderInlineMarkdown(sec.heading)}</span>
                         {sec.screenshots.length > 0 && (
                           <span className="hidden lg:inline-flex items-center gap-1 px-2 py-0.5 text-[10px] font-mono bg-[#141414] border border-white/15 text-[#E5FE00] rounded-none shrink-0">
                             <Smartphone className="w-3 h-3" />
@@ -406,7 +406,7 @@ export function DocArticleClient({
                                 : "border-l-white/15 text-zinc-300 hover:text-white"
                             }`}
                           >
-                            {sec.heading}
+                            {renderInlineMarkdown(sec.heading)}
                           </a>
                         ))}
                       </div>

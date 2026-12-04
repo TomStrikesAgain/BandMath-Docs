@@ -8,7 +8,7 @@ BandMath bietet ein komplettes, tourtaugliches Merchandise- und Kassensystem (PO
 
 * **`STOCK` (Lagerbewertung & Nachbestellwarnungen):** Sieh deinen gesamten **Stock Value** (Lagerwert), **Potential Profit** (potenzieller Gewinn), **Total Units** (Gesamtstückzahl), den erwarteten **ROI**, **Merch Type & Size Distributions** sowie automatische **Recommendations**, die schnell abverkaufte Artikel melden (`Shows until stock alert`). Siehe auch den vollständigen [Leitfaden für Merch Warehouse & Inventory Analyzer](./04_Inventory_Analyzer.md).
 * **`ADD STOCK` (Historische Chargen-Kalkulation):** Da sich Produktionspreise beim Pressen von Vinyl oder Nachdrucken von Shirts zwischen Auflagen ändern, speichert BandMath den exakten **Unit price** und **Retail price** jeder Charge über **`XS`, `S`, `M`, `L`, `XL`, `XXL`** und **`N/A`** (für Caps, Poster, Sticker oder Vinyl), sodass deine ROI-Werte dauerhaft exakt bleiben.
-* **`CATALOG` (Eigene Kategorien & Designs):** Erstelle unbegrenzt viele Merch-Typen (**`+ Type`** → **Merch Types** / **Modify Merch Types**), lade quadratische Artworks pro Design hoch, benenne Artikel um oder springe direkt zu **`+ STOCK`**.
+* **`CATALOG` (Eigene Kategorien & Designs):** Erstelle unbegrenzt viele Merch-Typen (**`+ Create Your First Merch Type` / `+ Edit Types`** → **Merch Types** / **Modify Merch Types**), lade quadratische Artworks pro Design hoch, benenne Artikel um oder springe direkt zu **`+ STOCK`**.
 
 ## 2. Der Merch Store (Point-of-Sale-Kassensystem)
 

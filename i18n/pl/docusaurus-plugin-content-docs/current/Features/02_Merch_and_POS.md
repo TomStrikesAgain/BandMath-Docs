@@ -8,7 +8,7 @@ Otwórz **`Menu (≡)` → `Merch Warehouse`**, aby zarządzać całym zapleczem
 
 * **`STOCK` (Wycena magazynu i alerty braków):** Przeglądaj łączną wartość magazynu (**Stock Value**), potencjalny zysk (**Potential Profit**), łączną liczbę sztuk (**Total Units**), spodziewany zwrot z inwestycji (**ROI**), rozkład typów merchu i rozmiarów (**Merch Type & Size Distributions**) oraz automatyczne rekomendacje (**Recommendations**) oznaczające szybko schodzące pozycje (`Shows until stock alert`). Zobacz pełny [Przewodnik po Merch Warehouse i Analizatorze Magazynu](./04_Inventory_Analyzer.md).
 * **`ADD STOCK` (Historyczne wyliczanie kosztu partii):** Ponieważ dotłoczenie winyli lub sitodruk koszulek zmienia cenę między partiami, BandMath zapisuje dokładną cenę jednostkową (**Unit price**) i cenę detaliczną (**Retail price**) każdej dostawy w rozmiarach **`XS`, `S`, `M`, `L`, `XL`, `XXL`** oraz **`N/A`** (dla czapek, plakatów, wlepek czy winyli), dzięki czemu metryki ROI pozostają w 100% historycznie precyzyjne.
-* **`CATALOG` (Własne kategorie i wzory):** Twórz nielimitowane typy merchu (**`+ Type`** → **Merch Types** / **Modify Merch Types**), wgrywaj kwadratowe grafiki dla każdego wzoru, zmieniaj nazwy lub przechodź od razu do **`+ STOCK`** przy wybranym produkcie.
+* **`CATALOG` (Własne kategorie i wzory):** Twórz nielimitowane typy merchu (**`+ Create Your First Merch Type` / `+ Edit Types`** → **Merch Types** / **Modify Merch Types**), wgrywaj kwadratowe grafiki dla każdego wzoru, zmieniaj nazwy lub przechodź od razu do **`+ STOCK`** przy wybranym produkcie.
 
 ## 2. Merch Store (System Point-of-Sale)
 

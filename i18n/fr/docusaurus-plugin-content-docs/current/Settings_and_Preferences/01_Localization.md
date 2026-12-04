@@ -2,9 +2,11 @@
 
 Parce que BandMath est conçu pour les groupes et organisateurs en tournée dans le monde entier, chaque espace de travail formate proprement les saisies dans votre devise tout en offrant aux utilisateurs multi-casquettes un changement instantané d'espace de travail.
 
-## Définir votre Devise de Base (`Home Currency`)
+## Définir & Changer votre Devise de Base (`Base Currency` / `Home Currency`)
 
-Lorsque vous [créez votre premier espace groupe](../Getting_Started/01_Creating_a_Band.md) (ou un espace `Promoter` / `Venue` / `Tour Manager`), vous choisissez votre **Devise de Base (`Home Currency`)** parmi les 12 devises décimales prises en charge par BandMath (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `AUD A$`, `NZD NZ$`, `CHF`, `PLN zł`, `CZK Kč`, `SEK`, `NOK`, `DKK`).
+BandMath prend en charge 12 devises décimales (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `AUD A$`, `NZD NZ$`, `CHF`, `PLN zł`, `CZK Kč`, `SEK`, `NOK`, `DKK`) :
+* **Espaces Artist / Groupe :** Choisissez votre **Devise de Base (`Home Currency`)** lors de la [création de votre espace groupe](../Getting_Started/01_Creating_a_Band.md), ou ajustez-la dans **`Menu (≡)` → `Settings` → `BAND SETTINGS`**.
+* **Espaces `Promoter`, `Venue` & `Tour Manager` :** Les nouveaux espaces `Promoter`, `Venue` et `Tour Manager` démarrent par défaut en **`EUR (€)`** lors de l'inscription initiale. Pour changer votre **`Base Currency`**, ouvrez **`Menu (≡)` → `Settings` → `PROMOTER SETTINGS` / `VENUE SETTINGS`** et sélectionnez votre devise avant d'enregistrer votre premier concert ou transaction.
 
 :::note Verrouillage Définitif de la Devise de Base (`BASE CURRENCY 🔒 LOCKED`)
 Juste après la création d'un espace vide, vous pouvez vérifier votre devise dans les réglages. Toutefois, **dès que votre espace enregistre une transaction, commande ou événement, votre Devise de Base est définitivement verrouillée (`LOCKED`)** afin que les clôtures passées, la valorisation du stock au coût d'achat et les virements Stripe ne puissent jamais être corrompus par un changement de devise en cours de tournée.

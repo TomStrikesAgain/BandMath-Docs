@@ -47,7 +47,7 @@ Abre en cualquier momento el **Menú Lateral (`≡` / Menu Drawer)** en la esqui
 
 Antes de poder vender mercancía en un concierto, configura tu catálogo y existencias dentro de **`Menu (≡)` → `Merch Warehouse`**, organizado en tres pestañas (`STOCK`, `ADD STOCK`, `CATALOG`):
 
-1. **Crea Tipos de Merch (`CATALOG` → `+ Type`):** Define sobre qué imprimes: desde camisetas y sudaderas hasta vinilos, gorras o mecheros. Los tipos de merch son totalmente personalizables e ilimitados.
+1. **Crea Tipos de Merch (`CATALOG` → `+ Create Your First Merch Type` / `+ Edit Types`):** Define sobre qué imprimes: desde camisetas y sudaderas hasta vinilos, gorras o mecheros. Los tipos de merch son totalmente personalizables e ilimitados.
 
 ![Crear Tipos de Merch](./assets/create-items-1.png)
 
