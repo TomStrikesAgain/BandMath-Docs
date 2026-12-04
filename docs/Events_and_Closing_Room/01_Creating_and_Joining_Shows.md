@@ -36,8 +36,8 @@ Forgot to join your slot before doors opened? **No problem.** A band can enter i
 * **Retroactive Merch Pickup:** BandMath automatically links every POS merchandise sale your band rang up during the show's configured **Event Merch Window** straight to your Deal Sheet.
 * **Dynamic Shared-Pot Rebalancing:** Any unsettled equal-split (`1/N`) shared show expenses or incomes rebalance automatically from `1/N` to `1/(N+1)` across the updated lineup without altering already-settled rows.
 
-### Organizer Workspace Ownership (Promoter, Venue, or Tour Manager)
-The **Promoter**, **Venue**, or **Tour Manager** who creates the event owns and manages the organizer hub directly from their workspace (there is no separate Venue invite code—external organizer roles manage the bill, box office tills, attribution, and settlement directly inside the event they create).
+### Connecting a Venue (`VENUE INVITE CODE`) & Organizer Workspaces
+The **Promoter**, **Venue**, or **Tour Manager** who creates the event manages it directly from their workspace. When no Venue workspace is connected yet, tap the **`VENUE`** row on **`BILL & INFO` → `SHOW CALL SHEET`** to reveal the event's **`VENUE INVITE CODE`** so the club can link its BandMath Venue workspace directly to the bill, manage box office tills, track attribution, and settle the show.
 
 :::note International Shows & Same-Currency Linking Rule
 To keep every party's ledger 100% accurate, **all workspaces linked via a Show Code must share the same Home Currency** (e.g., all `€ EUR` or all `£ GBP`). If your band is touring abroad and playing a venue whose Closing Room runs in a different currency (for example, a `€ EUR` band playing a `PLN` venue in Warsaw), **do not link via the Show Code**—instead, have the Organizer keep your band as an **offline/unlinked slot** with your email address so you still receive the official itemized **Event Closing Statement** by email! See **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.

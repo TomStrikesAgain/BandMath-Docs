@@ -53,7 +53,7 @@ Any free **Promoter**, **Venue**, **Tour Manager**, or **Band** workspace can cr
 
 ### Step 1: Create Holds or Shows on Your Calendar
 * **Advancing a Hold:** Tap **`+ ADD`** on any calendar date (`New Schedule Item`) to log a **`DATE HOLD`** or **`OFF DAY`** (`DARK DAY`), set repeat rules (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`), and store venue/agent contact & advancing notes.
-* **Creating a Show & Inviting Bands:** Create the live show directly (setting ticket tiers, tax rate, and bill lineup). BandMath automatically generates a unique **6-Character Band Invite Code** for each band slot on **`BILL & INFO`** so bands can join their slots via **`Events` → `JOIN SHOW`**.
+* **Creating a Show & Inviting Bands / Venues:** Create the live show directly (setting ticket tiers, tax rate, and bill lineup). BandMath generates a unique **6-Character Band Invite Code** for each band slot on **`BILL & INFO`** (bands join via **`Events` → `JOIN SHOW`**), plus a **`VENUE INVITE CODE`** when tapping the **`VENUE`** row on **`BILL & INFO` → `SHOW CALL SHEET`** if no Venue workspace is connected yet.
 
 ![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
 
@@ -66,7 +66,7 @@ Tap **`Claim Online Ticketing`** inside the **Tickets** tab (switchable while `0
 ### Step 4: Configure Deal Sheets, Settle the Room & Email Closing Receipts
 Inside the **`DEAL SHEET`** tab of **Event Details**:
 * Use **`SWITCH`** (`Deal sheet X of Y`) to jump between the House/Promoter master view and every band on the bill.
-* Add **`$ FLAT FEE`** guarantees (and **Venue Merch Cuts / Hall Fees** on Venue band deal sheets), customize the **Merch Window** (`Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.), and record payouts via **Band Bank** or **Cashbox (Tonight's Physical Till)**.
+* Add **`$ FLAT FEE`** guarantees or **Venue Merch Cuts (Hall Fees)** per merch category *(the `MERCH CUTS` sheet unlocks automatically on Promoter, Venue & Tour Manager Deal Sheets once at least one band with merch categories joins the bill)*, customize the **Merch Window** (`Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.), and record payouts via **Band Bank** or **Cashbox (Tonight's Physical Till)**.
 * Tap **`Email Final Closing Receipts`** to dispatch privacy-scoped itemized closing statements to the Venue, Tour Manager, Promoter, and every band on the bill.
 
 For complete multi-band mechanics, continue to [Creating & Joining Multi-Band Shows](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).

@@ -53,7 +53,7 @@ Cualquier espacio gratuito de **Promoter**, **Venue**, **Tour Manager** o **Band
 
 ### Paso 1: Crea Reservas (`Holds`) o Conciertos en tu Calendario
 * **Reservar una Fecha (`Hold`):** Pulsa **`+ ADD`** en cualquier fecha del calendario (`New Schedule Item`) para registrar un **`DATE HOLD`** o **`OFF DAY`** (`DARK DAY`), definir repeticiones (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`) y guardar datos de contacto del agente/sala y notas de producción.
-* **Crear un Concierto e Invitar Bandas:** Crea el evento en directo directamente (configurando tarifas de entradas, tipo impositivo y cartel). BandMath genera automáticamente un **Código de Invitación de Banda de 6 Caracteres (`6-Character Band Invite Code`)** único para cada franja de banda en **`BILL & INFO`** para que las bandas puedan unirse a sus franjas mediante **`Events` → `JOIN SHOW`**.
+* **Crear un Concierto e Invitar Bandas / Salas:** Crea el evento en directo directamente (configurando tarifas de entradas, tipo impositivo y cartel). BandMath genera un **Código de Invitación de Banda de 6 Caracteres (`6-Character Band Invite Code`)** único para cada franja de banda en **`BILL & INFO`** (las bandas se unen mediante **`Events` → `JOIN SHOW`**), además de un **`VENUE INVITE CODE`** al pulsar la fila **`VENUE`** en **`BILL & INFO` → `SHOW CALL SHEET`** si todavía no hay ningún espacio de Sala conectado.
 
 ![Calendario de Shows de Tour Manager](./assets/tm-shows-calendar.png)
 
@@ -66,7 +66,7 @@ Pulsa **`Claim Online Ticketing`** dentro de la pestaña **Tickets** (cambiable 
 ### Paso 4: Configura Hojas de Trato (`Deal Sheets`), Liquida la Sala y Envía Cierres por Email
 Dentro de la pestaña **`DEAL SHEET`** de **Event Details**:
 * Usa **`SWITCH`** (`Deal sheet X of Y`) para alternar entre la vista maestra de la Sala/Promotor y cada banda del cartel.
-* Añade garantías **`$ FLAT FEE`** (y **Comisiones de Merch de la Sala / `Hall Fees`** en las hojas de trato de banda de una Sala), personaliza la ventana de merch (**Merch Window**: `Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.) y registra pagos mediante **Band Bank** o **Cashbox (la caja física de esta noche)**.
+* Añade garantías **`$ FLAT FEE`** o **Comisiones de Merch de la Sala (`Hall Fees`)** por categoría de merch *(la hoja `MERCH CUTS` se desbloquea automáticamente en los Deal Sheets de `Promoter`, `Venue` y `Tour Manager` en cuanto al menos una banda con categorías de merch se une al cartel)*, personaliza la ventana de merch (**Merch Window**: `Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.) y registra pagos mediante **Band Bank** o **Cashbox (la caja física de esta noche)**.
 * Pulsa **`Email Final Closing Receipts`** para enviar liquidaciones desglosadas con privacidad por rol a la Sala, Tour Manager, Promotor y cada banda del cartel.
 
 Para conocer toda la mecánica multibanda, continúa en [Crear y Unirse a Conciertos Multibanda](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).

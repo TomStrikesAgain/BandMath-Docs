@@ -53,7 +53,7 @@ Tout espace **`Promoter`**, **`Venue`**, **`Tour Manager`** ou **`Band`** gratui
 
 ### Étape 1 : Créer des Options (`Holds`) ou Concerts sur votre Calendrier
 * **Poser une Option (`Hold`) :** Appuyez sur **`+ ADD`** sur n'importe quelle date (`New Schedule Item`) pour enregistrer un **`DATE HOLD`** ou **`OFF DAY`** (`DARK DAY`), définir des règles de récurrence (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`) et conserver les coordonnées salle/agent et notes d'avancée.
-* **Créer un Concert & Inviter les Groupes :** Créez directement le concert (`Live Show`) en configurant les tarifs de billets, le taux de taxe et l'affiche. BandMath génère automatiquement un **Code d'Invitation Groupe à 6 Caractères (`6-Character Band Invite Code`)** unique pour chaque créneau de groupe sur **`BILL & INFO`** afin que les groupes puissent rejoindre leur créneau via **`Events` → `JOIN SHOW`**.
+* **Créer un Concert & Inviter Groupes / Salles :** Créez directement le concert (`Live Show`) en configurant les tarifs de billets, le taux de taxe et l'affiche. BandMath génère un **Code d'Invitation Groupe à 6 Caractères (`6-Character Band Invite Code`)** unique pour chaque créneau de groupe sur **`BILL & INFO`** (les groupes rejoignent via **`Events` → `JOIN SHOW`**), ainsi qu'un **`VENUE INVITE CODE`** en appuyant sur la ligne **`VENUE`** dans **`BILL & INFO` → `SHOW CALL SHEET`** si aucun espace `Venue` n'est encore connecté.
 
 ![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
 
@@ -66,7 +66,7 @@ Appuyez sur **`Claim Online Ticketing`** dans l'onglet **`TICKETS`** (modifiable
 ### Étape 4 : Configurer les Feuilles de Deal, Clôturer la Salle & Envoyer les Relevés
 Dans l'onglet **`DEAL SHEET`** d'**Event Details** :
 * Utilisez **`SWITCH`** (`Deal sheet X of Y`) pour passer de la vue maître Salle/Promoteur à chaque groupe à l'affiche.
-* Ajoutez des cachets fixes **`$ FLAT FEE`** (ainsi que des **Pourcentages Merch Salle / Hall Fees** sur les feuilles de deal groupe côté Salle), personnalisez la **Fenêtre Merch (`Merch Window`)** (`Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.) et enregistrez les paiements via **`Band Bank`** ou **`Cashbox`** (la caisse physique du soir).
+* Ajoutez des cachets fixes **`$ FLAT FEE`** ou des **Pourcentages Merch Salle (Hall Fees)** par catégorie de merch *(le panneau `MERCH CUTS` se déverrouille automatiquement sur les Deal Sheets `Promoter`, `Venue` et `Tour Manager` dès qu'au moins un groupe possédant des catégories de merch rejoint l'affiche)*, personnalisez la **Fenêtre Merch (`Merch Window`)** (`Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.) et enregistrez les paiements via **`Band Bank`** ou **`Cashbox`** (la caisse physique du soir).
 * Appuyez sur **`Email Final Closing Receipts`** pour envoyer des relevés de clôture détaillés et cloisonnés par confidentialité à la Salle (`Venue`), au `Tour Manager`, au Promoteur (`Promoter`) et à chaque groupe à l'affiche.
 
 Pour découvrir tous les mécanismes multi-groupes, poursuivez vers [Créer & Rejoindre des Concerts Multi-Groupes](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).

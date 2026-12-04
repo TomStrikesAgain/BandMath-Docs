@@ -53,7 +53,7 @@ Każda darmowa przestrzeń **Promoter**, **Venue**, **Tour Manager** lub **Band*
 
 ### Krok 1: Utwórz rezerwacje (Holds) lub koncerty w kalendarzu
 * **Advance terminu (Hold):** Stuknij **`+ ADD`** w dowolnym dniu kalendarza (`New Schedule Item`), aby dodać **`DATE HOLD`** lub **`OFF DAY`** (`DARK DAY`), ustawić cykliczność (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`) oraz zapisać kontakt do klubu/agenta i notatki produkcyjne.
-* **Tworzenie koncertu i zapraszanie zespołów:** Utwórz Live Show bezpośrednio (ustawiając pule biletowe, stawkę podatku i skład koncertu). BandMath automatycznie generuje unikalny **6-znakowy Band Invite Code** dla każdego slotu zespołu na karcie **`BILL & INFO`**, dzięki czemu zespoły mogą dołączyć do swoich slotów przez **`Events` → `JOIN SHOW`**.
+* **Tworzenie koncertu i zapraszanie zespołów / klubów:** Utwórz Live Show bezpośrednio (ustawiając pule biletowe, stawkę podatku i skład koncertu). BandMath generuje unikalny **6-znakowy Band Invite Code** dla każdego slotu zespołu na karcie **`BILL & INFO`** (zespoły dołączają przez **`Events` → `JOIN SHOW`**), a także **`VENUE INVITE CODE`** po stuknięciu wiersza **`VENUE`** na **`BILL & INFO` → `SHOW CALL SHEET`**, jeśli żadna przestrzeń Venue nie jest jeszcze podpięta.
 
 ![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
 
@@ -66,7 +66,7 @@ Stuknij **`Claim Online Ticketing`** w zakładce **Tickets** (można zmieniać, 
 ### Krok 4: Skonfiguruj arkusze rozliczeń, rozlicz salę i wyślij raporty e-mail
 W zakładce **`DEAL SHEET`** w **Event Details**:
 * Użyj **`SWITCH`** (`Deal sheet X of Y`), aby przełączać się między głównym widokiem Klubu/Promotera a arkuszem każdego zespołu ze składu.
-* Dodaj gwarancje **`$ FLAT FEE`** (oraz **prowizje klubu od merchu — Venue Merch Cuts / Hall Fees** na arkuszach zespołów w klubie `Venue`), dostosuj okno sprzedaży merchu (**Merch Window**: `Evening 3 PM – 4 AM`, `Weekend Festival 48h` itd.) i zapisz wypłaty przez **Band Bank** lub **Cashbox (dzisiejsza fizyczna kasa)**.
+* Dodaj gwarancje **`$ FLAT FEE`** lub **prowizje klubu od merchu (Venue Merch Cuts / Hall Fees)** dla wybranych kategorii merchu *(arkusz `MERCH CUTS` odblokowuje się automatycznie na arkuszach Deal Sheet dla Promotera, Klubu i Tour Managera, gdy tylko do składu dołączy co najmniej jeden zespół z kategoriami merchu)*, dostosuj okno sprzedaży merchu (**Merch Window**: `Evening 3 PM – 4 AM`, `Weekend Festival 48h` itd.) i zapisz wypłaty przez **Band Bank** lub **Cashbox (dzisiejsza fizyczna kasa)**.
 * Stuknij **`Email Final Closing Receipts`**, aby rozesłać szczegółowe zestawienia końcowe z zachowaniem prywatności do Klubu (`Venue`), `Tour Manager`, `Promoter` oraz każdego zespołu ze składu.
 
 Pełny opis mechaniki wielozespołowej znajdziesz w artykule [Tworzenie i dołączanie do wielozespołowych koncertów](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).
