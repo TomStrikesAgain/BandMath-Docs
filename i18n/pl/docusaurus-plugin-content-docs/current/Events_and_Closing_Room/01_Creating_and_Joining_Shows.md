@@ -4,7 +4,7 @@ sidebar_label: Tworzenie i dołączanie do koncertów
 ---
 # Tworzenie i dołączanie do wielozespołowych koncertów
 
-Koncerty na żywo rzadko bywają operacją jednoosobową. Każdego wieczoru wydarzenie łączy **Klub (Venue)**, **Promotera**, **Tour Managera**, **Headlinera** oraz jeden lub kilka zespołów **Support / Opener**. BandMath spina wszystkich uczestników składu w jedno wspólne wydarzenie — widoczne na karcie **Show Call Sheet** — za pomocą **6-znakowego kodu dostępu do koncertu (Show Access Code)**.
+Koncerty na żywo rzadko bywają operacją jednoosobową. Każdego wieczoru wydarzenie łączy **Klub (Venue)**, **Promotera**, **Tour Managera**, **Headlinera** oraz jeden lub kilka zespołów **Support / Opener**. BandMath spina każdy zespół ze składu w jedno wspólne wydarzenie — widoczne na karcie **Show Call Sheet (`BILL & INFO`)** — za pomocą indywidualnych **6-znakowych kodów zaproszeń zespołów (6-Character Band Invite Codes)** dla każdego slotu.
 
 ![Venue Shows Calendar](./assets/venue-settlement-hub.png)
 
@@ -22,22 +22,22 @@ Utworzenie wydarzenia, konfiguracja pul biletowych, przypisanie obsługi bramki,
 
 ---
 
-## 2. 6-znakowy kod dostępu do koncertu (`JOIN SHOW`)
+## 2. 6-znakowe kody zaproszeń zespołów dla każdego slotu (`JOIN SHOW`)
 
-Każde wydarzenie w BandMath generuje unikalny **Show Access Code** oraz ID wydarzenia wyświetlane na **Show Call Sheet (`BILL & INFO`)**.
+Gdy organizator tworzy koncert i dodaje sloty składu na karcie **Show Call Sheet (`BILL & INFO`)**, BandMath generuje osobny **6-znakowy Band Invite Code** dla każdego slotu zespołu (na przykład `SY32QT` dla Headlinera i `2MXRE8` dla Supportu).
 
 ### Dołączanie jako Zespół (`Headliner`, `Co-Headliner`, `Support`, `Opener`)
 Gdy Twój zespół dociera do klubu (lub na etapie advance'owania daty z wielotygodniowym wyprzedzeniem):
-1. Otwórz zakładkę **Events** i wpisz kod koncertu udostępniony przez Promotera, Klub, Tour Managera lub zespół, który założył wydarzenie.
-2. Potwierdź swój slot na liście (`Headliner`, `Support` lub `Opener`) oraz godzinę występu na **Show Call Sheet**.
+1. Otwórz zakładkę **Events** i stuknij **`JOIN SHOW`**, a następnie wpisz **6-znakowy Band Invite Code** przypisany do slotu Waszego zespołu przez Promotera, Klub lub Tour Managera.
+2. Potwierdź swój slot na liście (`Headliner`, `Support` lub `Opener`) oraz godzinę występu na **Show Call Sheet (`BILL & INFO`)**.
 
 ### Dołączenie w trakcie koncertu (wsteczna synchronizacja merchu i podziałów)
-Zapomnieliście dołączyć kodem koncertu przed otwarciem drzwi? **Żaden problem.** Zespół może dołączyć w dowolnym momencie — nawet w trakcie trwania gigu albo tuż przed wejściem do biura na rozliczenie:
+Zapomnieliście wpisać kodu przed otwarciem drzwi? **Żaden problem.** Zespół może użyć swojego Band Invite Code w dowolnym momencie — nawet w trakcie trwania gigu albo tuż przed wejściem do biura na rozliczenie:
 * **Wsteczne przypisanie merchu:** BandMath automatycznie podpina każdą sprzedaż POS merchu nabitą przez Wasz zespół w trakcie skonfigurowanego okna **Event Merch Window** prosto do Waszego arkusza Deal Sheet.
 * **Dynamiczne przeliczanie wspólnej puli:** Wszelkie nierozliczone równe podziały (`1/N`) wspólnych kosztów lub przychodów koncertowych przeliczają się automatycznie z `1/N` na `1/(N+1)` na zaktualizowanym składzie bez naruszania już rozliczonych pozycji.
 
-### Odblokowanie jako Promoter, Venue lub Tour Manager
-Jeśli to zespół utworzył wydarzenie jako pierwszy, Promoter, Klub lub Tour Manager może wpisać dokładnie ten sam kod koncertu w swoim panelu, aby podpiąć swoją organizację, zarządzać kasami bramkowymi, śledzić atrybucję i rozliczyć noc.
+### Własność przestrzeni Organizatora (Promoter, Venue lub Tour Manager)
+**Promoter**, **Venue** lub **Tour Manager**, który zakłada wydarzenie, jest jego właścicielem i zarządza panelem organizatora bezpośrednio ze swojej przestrzeni roboczej (nie ma osobnego kodu zaproszenia dla Klubu — zewnętrzne role organizatorów zarządzają składem, kasami bramkowymi, atrybucją i rozliczeniami bezpośrednio w utworzonym przez siebie wydarzeniu).
 
 :::note Koncerty międzynarodowe i zasada wspólnej waluty przy łączeniu
 Aby księga każdego uczestnika pozostała w 100% dokładna, **wszystkie przestrzenie robocze połączone jednym Show Code muszą mieć tę samą walutę domową (Home Currency)** (np. wszystkie w `€ EUR` lub wszystkie w `£ GBP`). Jeśli Twój zespół koncertuje za granicą i gra w klubie, którego Closing Room działa w innej walucie (na przykład zespół z `€ EUR` grający w warszawskim klubie rozliczającym się w `PLN`), **nie łączcie się przez Show Code** — zamiast tego poproś Organizatora o pozostawienie Waszego zespołu jako **slot offline / niepodpięty (offline/unlinked slot)** z Waszym adresem e-mail, dzięki czemu i tak otrzymacie oficjalne, szczegółowe **Event Closing Statement** na skrzynkę! Zobacz **[Trasy wielowalutowe](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.

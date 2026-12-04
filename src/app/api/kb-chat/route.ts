@@ -389,8 +389,28 @@ const TOURING_SYNONYM_GROUPS: Array<{
   },
   {
     pattern:
+      /\b(link.*merch|merch.*sale.*show|merch.*sale.*event|cash merch|merch window|merch sales time window|attribute.*merch|merch.*custody)\b/i,
+    expansion: [
+      "merch",
+      "store",
+      "window",
+      "cashbox",
+      "custody",
+      "pos",
+      "closing",
+      "show",
+    ],
+  },
+  {
+    pattern:
       /\b(door person|door guy|door staff|security|ticket scanner|scan tickets|will call|check in|guest list|hand my phone|bouncer|passcode|face id|app pinning|pin app|pinning|pin windows|guided access|home swipe|overview|kiosk)\b/i,
+    exclude: /\b(shift|cash drop|gross cash|float|pouch|shift report|end shift|ending a shift)\b/i,
     expansion: ["bouncer", "scanner", "safety", "lock", "guest", "door", "pinning", "guided", "access", "overview"],
+  },
+  {
+    pattern:
+      /\b(shift report|shift reports|gross cash|ending a shift|end shift|cash drop|pouch|starting cash float|terminal shift|door terminal.*cash|cash.*door terminal)\b/i,
+    expansion: ["shift", "reports", "cash", "drop", "float", "pouch", "terminal", "tills", "check"],
   },
   {
     pattern:

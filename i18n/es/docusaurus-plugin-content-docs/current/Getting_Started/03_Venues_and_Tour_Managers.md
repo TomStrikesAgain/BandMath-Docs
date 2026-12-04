@@ -53,12 +53,12 @@ Cualquier espacio gratuito de **Promoter**, **Venue**, **Tour Manager** o **Band
 
 ### Paso 1: Crea Reservas (`Holds`) o Conciertos en tu Calendario
 * **Reservar una Fecha (`Hold`):** Pulsa **`+ ADD`** en cualquier fecha del calendario (`New Schedule Item`) para registrar un **`DATE HOLD`** o **`OFF DAY`** (`DARK DAY`), definir repeticiones (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`) y guardar datos de contacto del agente/sala y notas de producción.
-* **Crear o Desbloquear un Concierto:** Crea el evento en vivo directamente (configurando tipos de entrada, tipo impositivo y cartel) para generar un **Código de Acceso al Show de 6 Caracteres (Show Access Code)**, o introduce un código existente para vincular tu espacio de `Promoter` / `Venue` / `Tour Manager`.
+* **Crear un Concierto e Invitar Bandas:** Crea el evento en directo directamente (configurando tarifas de entradas, tipo impositivo y cartel). BandMath genera automáticamente un **Código de Invitación de Banda de 6 Caracteres (`6-Character Band Invite Code`)** único para cada franja de banda en **`BILL & INFO`** para que las bandas puedan unirse a sus franjas mediante **`Events` → `JOIN SHOW`**.
 
 ![Calendario de Shows de Tour Manager](./assets/tm-shows-calendar.png)
 
 ### Paso 2: Asigna Terminales y Personal de Puerta
-Entrega a cada taquillero un **código de caja de 6 caracteres** (`Staff & Box Office Tills` → `+ ADD TILL`) o empareja un teléfono de la sala con **`QR / RE-PAIR`** (`PAIR AS DOOR / BOUNCER TERMINAL` al iniciar sesión). El fondo inicial de cambio y las ventas en efectivo de cada caja se cuadran limpiamente dentro de **`SHIFT REPORTS`**.
+Empareja un teléfono dedicado para puerta mediante **`Staff & Box Office Tills` → `QR / RE-PAIR`** (en la pantalla de inicio de sesión del teléfono de puerta, pulsa **`PAIR AS DOOR / BOUNCER TERMINAL`** y escanea el código QR o escribe el **Código de Emparejamiento de Terminal de 6 Caracteres (`6-Character Terminal Pairing Code`)**), o asigna personal con cuenta propia mediante **`+ ADD TILL`** (`Settings` → `USER SETTINGS` → `JOIN ORGANIZATION WITH TILL CODE`). Los organizadores auditan el fondo inicial de cambio y las ventas en vivo de efectivo/tarjeta de cada caja dentro de **`Event Details` → `TICKETS` → `SHIFT REPORTS`** o **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`**.
 
 ### Paso 3: Reclama la Venta Online y Rastrea la Atribución
 Pulsa **`Claim Online Ticketing`** dentro de la pestaña **Tickets** (cambiable mientras haya `0` entradas vendidas; bloqueado permanentemente al venderse la entrada n.º 1). Comparte **`Black QR Code`**, **`White QR Code`** o enlaces con seguimiento **`?ref=`** para cada banda, promotor, sala y tour manager directamente desde **`Share Ticket Link`**.
@@ -66,7 +66,7 @@ Pulsa **`Claim Online Ticketing`** dentro de la pestaña **Tickets** (cambiable 
 ### Paso 4: Configura Hojas de Trato (`Deal Sheets`), Liquida la Sala y Envía Cierres por Email
 Dentro de la pestaña **`DEAL SHEET`** de **Event Details**:
 * Usa **`SWITCH`** (`Deal sheet X of Y`) para alternar entre la vista maestra de la Sala/Promotor y cada banda del cartel.
-* Añade garantías **`$ FLAT FEE`** o **Comisiones de Merch de la Sala (`Hall Fees`)** por categoría de merch, personaliza la ventana de merch (**Merch Window**: `Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.) y registra pagos mediante **Band Bank** o **Cashbox**.
+* Añade garantías **`$ FLAT FEE`** (y **Comisiones de Merch de la Sala / `Hall Fees`** en las hojas de trato de banda de una Sala), personaliza la ventana de merch (**Merch Window**: `Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.) y registra pagos mediante **Band Bank** o **Cashbox (la caja física de esta noche)**.
 * Pulsa **`Email Final Closing Receipts`** para enviar liquidaciones desglosadas con privacidad por rol a la Sala, Tour Manager, Promotor y cada banda del cartel.
 
 Para conocer toda la mecánica multibanda, continúa en [Crear y Unirse a Conciertos Multibanda](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).

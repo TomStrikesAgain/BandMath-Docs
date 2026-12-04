@@ -4,7 +4,7 @@ sidebar_label: Créer & Rejoindre des Concerts
 ---
 # Créer & Rejoindre des Concerts Multi-Groupes
 
-Les concerts sont rarement des opérations en solo. Chaque soir, un concert réunit une **Salle (`Venue`)**, un **Promoteur (`Promoter`)**, un **`Tour Manager`**, une **Tête d'Affiche (`Headliner`)** et un ou plusieurs groupes en **Première Partie (`Support` / `Opener`)**. BandMath relie chaque participant à l'affiche dans un seul événement partagé — visible dans votre **Feuille de Route (`Show Call Sheet`)** — grâce à un **Code d'Accès Concert à 6 Caractères (`Show Access Code`)**.
+Les concerts sont rarement des opérations en solo. Chaque soir, un concert réunit une **Salle (`Venue`)**, un **Promoteur (`Promoter`)**, un **`Tour Manager`**, une **Tête d'Affiche (`Headliner`)** et un ou plusieurs groupes en **Première Partie (`Support` / `Opener`)**. BandMath relie chaque groupe à l'affiche dans un seul événement partagé — visible dans votre **Feuille de Route (`Show Call Sheet` (`BILL & INFO`))** — grâce à des **Codes d'Invitation Groupe à 6 Caractères (`6-Character Band Invite Codes`)** dédiés par créneau.
 
 ![Venue Shows Calendar](./assets/venue-settlement-hub.png)
 
@@ -22,22 +22,22 @@ Créer un événement, configurer des tarifs de billets, affecter du personnel d
 
 ---
 
-## 2. Le Code d'Accès Concert à 6 Caractères (`JOIN SHOW`)
+## 2. Codes d'Invitation Groupe à 6 Caractères par Créneau (`JOIN SHOW`)
 
-Chaque événement dans BandMath génère un **Code d'Accès Concert (`Show Access Code`)** unique ainsi qu'un identifiant d'événement affichés sur la feuille de route **`Show Call Sheet` (`BILL & INFO`)**.
+Lorsqu'un organisateur crée un concert et ajoute les créneaux de l'affiche sur la **Feuille de Route (`Show Call Sheet` (`BILL & INFO`))**, BandMath génère un **Code d'Invitation Groupe à 6 Caractères (`6-Character Band Invite Code`)** dédié pour chaque créneau de groupe (par exemple `SY32QT` pour la Tête d'Affiche et `2MXRE8` pour la Première Partie).
 
 ### Rejoindre en tant que Groupe (`Headliner`, `Co-Headliner`, `Support`, `Opener`)
 Lorsque votre groupe arrive au club (ou pendant l'avancée des dates des semaines plus tôt) :
-1. Ouvrez l'onglet **`Events`** et saisissez le code concert transmis par le Promoteur, la Salle, le Tour Manager ou le groupe organisateur.
-2. Confirmez votre place à l'affiche (`Headliner`, `Support` ou `Opener`) et votre horaire de passage sur la **`Show Call Sheet`**.
+1. Ouvrez l'onglet **`Events`** et appuyez sur **`JOIN SHOW`**, puis saisissez le **Code d'Invitation Groupe à 6 caractères** attribué au créneau de votre groupe par le Promoteur, la Salle ou le Tour Manager.
+2. Confirmez votre place à l'affiche (`Headliner`, `Support` ou `Opener`) et votre horaire de passage sur la **`Show Call Sheet` (`BILL & INFO`)**.
 
 ### Rejoindre en Cours de Soirée (Synchro Rétroactive Merch & Partages)
-Vous avez oublié de saisir le code concert avant l'ouverture des portes ? **Aucun problème.** Un groupe peut rejoindre le concert à tout moment — même pendant la soirée ou juste avant d'entrer dans la salle de règlement :
+Vous avez oublié de saisir votre code d'invitation groupe avant l'ouverture des portes ? **Aucun problème.** Un groupe peut saisir son Band Invite Code à tout moment — même pendant la soirée ou juste avant d'entrer dans la salle de règlement :
 * **Rattachement Merch Rétroactif :** BandMath associe automatiquement chaque vente merch POS enregistrée par votre groupe pendant la **Fenêtre Merch (`Event Merch Window`)** configurée directement à votre `Deal Sheet`.
 * **Rééquilibrage Dynamique du Pot Commun :** Toute dépense ou recette partagée non encore clôturée en parts égales (`1/N`) se rééquilibre automatiquement de `1/N` vers `1/(N+1)` sur l'affiche mise à jour sans modifier les lignes déjà clôturées.
 
-### Déverrouiller en tant que Promoteur, Salle ou `Tour Manager`
-Si un groupe a créé l'événement en premier, le **`Promoter`**, la **`Venue`** ou le **`Tour Manager`** peut saisir exactement le même code concert dans son hub pour rattacher son organisation, gérer les caisses au guichet, suivre l'attribution et clôturer le concert.
+### Propriété de l'Espace Organisateur (`Promoter`, `Venue` ou `Tour Manager`)
+Le **`Promoter`**, la **`Venue`** ou le **`Tour Manager`** qui crée l'événement détient et gère le hub organisateur directement depuis son espace de travail (il n'y a pas de code d'invitation Salle séparé — les rôles organisateurs externes gèrent l'affiche, les caisses de billetterie, l'attribution et la clôture directement dans l'événement qu'ils ont créé).
 
 :::note Concerts Internationaux & Règle de Liaison en Devise Identique
 Pour que le grand livre de chaque participant reste fiable à 100 %, **tous les espaces reliés via un Show Code doivent partager la même Devise de Base** (par exemple tous en `€ EUR` ou tous en `£ GBP`). Si votre groupe tourne à l'étranger et joue dans une salle dont la Closing Room fonctionne dans une autre devise (par exemple un groupe en `€ EUR` jouant dans une salle en `PLN` à Varsovie), **ne reliez pas votre espace via le Show Code** — demandez plutôt à l'organisateur de garder votre groupe comme un **créneau hors-ligne / non lié** avec votre adresse e-mail afin de recevoir quand même le **Relevé de Clôture Officiel (`Event Closing Statement`)** détaillé par e-mail ! Consultez **[Tournées Multi-Devises](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.

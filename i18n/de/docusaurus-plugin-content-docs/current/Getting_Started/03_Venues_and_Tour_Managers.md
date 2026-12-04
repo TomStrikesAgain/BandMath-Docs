@@ -53,12 +53,12 @@ Jeder kostenlose **Promoter**-, **Venue**-, **Tour Manager**- oder **Band**-Arbe
 
 ### Schritt 1: Holds oder Shows im Kalender anlegen
 * **Einen Hold vorplanen:** Tippe an einem beliebigen Kalendertag auf **`+ ADD`** (`New Schedule Item`), um einen **`DATE HOLD`** oder **`OFF DAY`** (`DARK DAY`) anzulegen, Wiederholungsregeln (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`) zu setzen sowie Venue-/Agenturkontakte und Advancing-Notizen zu hinterlegen.
-* **Show erstellen oder freischalten:** Lege die Live-Show direkt an (mit Ticketstufen, Steuersatz und Line-up), um einen **6-stelligen Show Access Code** zu erzeugen, oder gib den Code einer bestehenden Show ein, um deinen Promoter- / Venue- / Tour-Manager-Arbeitsbereich anzudocken.
+* **Show erstellen & Bands einladen:** Lege die Live-Show direkt an (mit Ticketstufen, Steuersatz und Line-up). BandMath erzeugt automatisch einen eigenen **6-stelligen Band Invite Code** für jeden Band-Slot unter **`BILL & INFO`**, damit Bands ihrem Slot über **`Events` → `JOIN SHOW`** beitreten können.
 
 ![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
 
 ### Schritt 2: Terminals & Einlasspersonal zuweisen
-Gib jeder Kassenkraft entweder einen **6-stelligen Till Code** (`Staff & Box Office Tills` → `+ ADD TILL`) oder kopple ein Venue-Telefon über **`QR / RE-PAIR`** (`PAIR AS DOOR / BOUNCER TERMINAL` auf dem Login-Screen). Anfangsbestand (Float) und Barverkäufe jeder Kasse werden sauber in **`SHIFT REPORTS`** abgestimmt.
+Kopple ein dediziertes Tür-Smartphone über **`Staff & Box Office Tills` → `QR / RE-PAIR`** (tippe auf dem Login-Screen des Tür-Handys auf **`PAIR AS DOOR / BOUNCER TERMINAL`** und scanne entweder den QR-Code oder gib den **6-stelligen Terminal Pairing Code** ein) oder weise persönliches Personal über **`+ ADD TILL`** (`Settings` → `USER SETTINGS` → `JOIN ORGANIZATION WITH TILL CODE`) zu. Veranstalter prüfen Start-Wechselgeld sowie Live-Bar- und Kartenverkäufe jeder Kasse unter **`Event Details` → `TICKETS` → `SHIFT REPORTS`** oder **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`**.
 
 ### Schritt 3: Online-Ticketing beanspruchen & Attribution verfolgen
 Tippe im Tab **Tickets** auf **`Claim Online Ticketing`** (wechselbar solange `0` Tickets verkauft sind; dauerhaft gesperrt ab Ticket #1). Teile **`Black QR Code`**, **`White QR Code`** oder getrackte **`?ref=`**-Links pro Band, Promoter, Venue und Tour Manager direkt über **`Share Ticket Link`**.
@@ -66,7 +66,7 @@ Tippe im Tab **Tickets** auf **`Claim Online Ticketing`** (wechselbar solange `0
 ### Schritt 4: Deal Sheets konfigurieren, abrechnen & Abschlussbelege mailen
 Im Tab **`DEAL SHEET`** der **Event Details**:
 * Nutze **`SWITCH`** (`Deal sheet X of Y`), um zwischen der Gesamtübersicht für Haus/Promoter und jeder Band im Line-up zu wechseln.
-* Ergänze **`$ FLAT FEE`**-Garantien oder **Venue Merch Cuts (Hall Fees)** pro Merch-Kategorie, passe das **Merch Window** an (`Evening 3 PM – 4 AM`, `Weekend Festival 48h` usw.) und buche Auszahlungen über **Band Bank** oder **Cashbox (Tonight's Physical Till)**.
+* Ergänze **`$ FLAT FEE`**-Garantien (sowie **Venue Merch Cuts / Hall Fees** auf den Band-Deal-Sheets von Venues), passe das **Merch Window** an (`Evening 3 PM – 4 AM`, `Weekend Festival 48h` usw.) und buche Auszahlungen über **Band Bank** oder **Cashbox (Tonight's Physical Till)**.
 * Tippe auf **`Email Final Closing Receipts`**, um datenschutzkonforme, aufgeschlüsselte Abschlussabrechnungen an Venue, Tour Manager, Promoter und jede Band auf dem Billing zu versenden.
 
 Alle Details zum Multi-Band-Ablauf findest du unter [Shows erstellen & beitreten](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).

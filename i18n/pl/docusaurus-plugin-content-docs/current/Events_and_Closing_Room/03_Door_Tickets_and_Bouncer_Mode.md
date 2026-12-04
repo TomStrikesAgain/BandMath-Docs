@@ -33,8 +33,8 @@ Większe sale i festiwale obsługują jednocześnie kilka telefonów na wejściu
 
 ![Staff & Box Office Tills Hub](./assets/promoter-staff-tills.png)
 
-* **Przypisuj personel przez `6-Character Till Code` (`+ ADD TILL`):** Wygeneruj osobisty kod Till Code dla zatrudnionego bramkarza lub kasjera. Na własnym telefonie pracownik otwiera **`Settings` → `USER SETTINGS`** i wpisuje **6-znakowy Till Code** w sekcji **`JOIN ORGANIZATION WITH TILL CODE`**, uzyskując ograniczoną rolę **`DOOR & BOX OFFICE STAFF`**.
-* **Paruj dedykowane urządzenia klubowe (`QR / RE-PAIR`):** Stuknij **`QR / RE-PAIR`** przy wierszu **`HARDWARE TERMINAL`**, aby wyświetlić jednorazowy kod QR do parowania. Na ekranie logowania klubowego telefonu zapasowego stuknij **`PAIR AS DOOR / BOUNCER TERMINAL`** i zeskanuj kod — podpinając telefon natychmiast do Twojego konta sprzedawcy bez wpisywania hasła admina.
+* **Paruj dedykowane urządzenia bramkowe (`PAIR AS DOOR / BOUNCER TERMINAL`):** Stuknij **`QR / RE-PAIR`** przy wierszu **`HARDWARE TERMINAL`**, aby wyświetlić jednorazowy kod QR do parowania oraz **6-znakowy Terminal Pairing Code**. Na ekranie logowania telefonu na bramce stuknij **`PAIR AS DOOR / BOUNCER TERMINAL`** i **zeskanuj kod QR** albo **wpisz ręcznie 6-znakowy Terminal Pairing Code** — podpinając urządzenie natychmiast do Twojego konta sprzedawcy bez wpisywania hasła admina.
+* **Podłącz osobiste konto pracownika (`JOIN ORGANIZATION WITH TILL CODE`):** Zatrudniony personel bramki posiadający własny login BandMath może również otworzyć **`Settings` → `USER SETTINGS`** i wpisać **6-znakowy Till Code** w sekcji **`JOIN ORGANIZATION WITH TILL CODE`**, aby działać w ograniczonej roli **`DOOR & BOX OFFICE STAFF`**.
 
 ![Terminal QR Pairing Sheet](./assets/terminal-qr-pairing-sheet.png)
 
@@ -45,10 +45,9 @@ Większe sale i festiwale obsługują jednocześnie kilka telefonów na wejściu
 Każda zmiana na kasie biletowej śledzi niezależnie swoje pogotowie kasowe (cash float), sprzedaż kartą oraz sprzedaż gotówkową, dzięki czemu wieczory z wieloosobową obsługą rozliczają się co do grosza:
 
 * **Stuknij `CHECK OUT TERMINAL & START SHIFT` na urządzeniu bramkowym:** Zanim zaczniesz skanować lub sprzedawać bilety na wejściu, operator bramki wpisuje swoje imię oraz opcjonalne początkowe pogotowie kasowe na ekranie **`STANDBY / READY FOR SHIFT`**, aby otworzyć rejestrowaną zmianę.
+* **Podgląd bieżących sum zmian i zamykanie zmiany (`SHIFT REPORTS` a Terminal Bramkowy):** Sparowane **Terminale Bramkowe (Door Terminals)** pozostają ograniczone wyłącznie do sprzedaży biletów i skanowania QR (nie wyświetlają przycisku **`SHIFT REPORTS`** przeznaczonego dla organizatora). Organizatorzy kontrolują bieżącą gotówkę brutto, sprzedaż kartą oraz otwarte i zamknięte zmiany w dowolnym momencie w **`Event Details` → `TICKETS` → `SHIFT REPORTS`** lub w **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`** (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` oraz **`Actual Cash Dropped`** z automatycznym statusem **`EXACT MATCH`** lub oznaczeniem rozbieżności).
 
 ![Terminal Shift Check-Out Screen](./assets/terminal-shift-checkout.png)
-
-* Stuknij **`SHIFT REPORTS`** w `Event Details` → **`TICKETS`** (lub **`CHECK IN / CASH DROP`** w **`Staff & Box Office Tills`**), aby skontrolować każdą otwartą i zamkniętą zmianę terminala na tym wydarzeniu (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` oraz **`Actual Cash Dropped`** z automatycznym statusem **`EXACT MATCH`** lub oznaczeniem rozbieżności).
 
 ![Terminal Shift Reports Sheet](./assets/end-shift-cash-drop-modal.png)
 

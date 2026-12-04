@@ -4,7 +4,7 @@ sidebar_label: Crear y Unirse a Conciertos
 ---
 # Crear y Unirse a Conciertos Multibanda
 
-Los conciertos en directo rara vez los organiza una sola persona. En cualquier noche, un show reúne a una **Sala (`Venue`)**, un **Promotor (`Promoter`)**, un **Tour Manager**, un **Cabeza de Cartel (`Headliner`)** y una o más bandas invitadas (**`Support` / `Opener`**). BandMath conecta a todas las partes del cartel en un único evento compartido—visible dentro de tu **Hoja de Ruta del Show (`Show Call Sheet`)**—usando un **Código de Acceso al Show de 6 Caracteres (Show Access Code)**.
+Los conciertos en directo rara vez los organiza una sola persona. En cualquier noche, un show reúne a una **Sala (`Venue`)**, un **Promotor (`Promoter`)**, un **Tour Manager**, un **Cabeza de Cartel (`Headliner`)** y una o más bandas invitadas (**`Support` / `Opener`**). BandMath conecta a cada banda del cartel en un único evento compartido—visible dentro de tu **Hoja de Ruta del Show (`Show Call Sheet` / `BILL & INFO`)**—usando **Códigos de Invitación de Banda de 6 Caracteres (`6-Character Band Invite Codes`)** por cada franja.
 
 ![Calendario de Conciertos de la Sala](./assets/venue-settlement-hub.png)
 
@@ -22,22 +22,22 @@ Crear un evento, configurar tarifas de entradas, asignar personal de puerta, inv
 
 ---
 
-## 2. El Código de Acceso al Show de 6 Caracteres (`JOIN SHOW`)
+## 2. Códigos de Invitación de Banda de 6 Caracteres por Franja (`JOIN SHOW`)
 
-Cada evento en BandMath genera un **Show Access Code** único y un Event ID mostrados en el **Show Call Sheet (`BILL & INFO`)**.
+Cuando un organizador crea un concierto y añade franjas al cartel en la **Hoja de Ruta del Show (`Show Call Sheet` / `BILL & INFO`)**, BandMath genera un **Código de Invitación de Banda de 6 Caracteres (`6-Character Band Invite Code`)** específico para cada franja de banda (por ejemplo, `SY32QT` para el Cabeza de Cartel y `2MXRE8` para el artista invitado).
 
 ### Unirse como Banda (`Headliner`, `Co-Headliner`, `Support`, `Opener`)
 Cuando tu banda llega al club (o mientras organiza la fecha con semanas de antelación):
-1. Abre la pestaña **Events** e introduce el código del concierto compartido por el Promoter, Venue, Tour Manager o la Banda organizadora.
-2. Confirma tu posición en el cartel (`Headliner`, `Support` u `Opener`) y tu hora de actuación en el **Show Call Sheet**.
+1. Abre la pestaña **Events** y pulsa **`JOIN SHOW`**, luego introduce el **Código de Invitación de Banda de 6 caracteres (`6-character Band Invite Code`)** asignado a la franja de tu banda por el Promoter, Venue o Tour Manager.
+2. Confirma tu posición en el cartel (`Headliner`, `Support` u `Opener`) y tu hora de actuación en el **Show Call Sheet (`BILL & INFO`)**.
 
 ### Unirse a Mitad de Concierto (Sincronización Retroactiva de Merch y Repartos)
-¿Se os olvidó introduciros con el código del concierto antes de abrir puertas? **Sin problema.** Una banda puede unirse en cualquier momento—incluso en mitad del concierto o justo antes de pasar por oficina a liquidar:
+¿Se os olvidó introducir vuestro Código de Invitación de Banda antes de abrir puertas? **Sin problema.** Una banda puede introducir su código en cualquier momento—incluso en mitad del concierto o justo antes de pasar por oficina a liquidar:
 * **Captura Retroactiva de Merch:** BandMath vincula automáticamente cada venta de merch en el POS que tu banda haya cobrado durante la **Ventana de Merch del Evento (`Event Merch Window`)** directamente con tu Deal Sheet.
 * **Reequilibrio Dinámico del Bote Común:** Cualquier gasto o ingreso compartido a partes iguales (`1/N`) que siga sin liquidar se recalcula automáticamente de `1/N` a `1/(N+1)` entre el cartel actualizado sin alterar las filas ya liquidadas.
 
-### Desbloquear como `Promoter`, `Venue` o `Tour Manager`
-Si una banda creó primero el evento, el Promoter, Venue o Tour Manager puede introducir exactamente el mismo código del show en su panel para vincular su organización, gestionar cajas de taquilla, rastrear atribución y liquidar la noche.
+### Titularidad del Espacio de Organizador (`Promoter`, `Venue` o `Tour Manager`)
+El **Promoter**, **Venue** o **Tour Manager** que crea el evento posee y gestiona el centro de organizador directamente desde su espacio de trabajo (no existe un código de invitación separado para la sala: los roles de organizador externo gestionan el cartel, las cajas de taquilla, la atribución y la liquidación directamente dentro del evento que crean).
 
 :::note Conciertos Internacionales y Regla de Misma Moneda al Vincular
 Para mantener 100% exacto el libro mayor de cada parte, **todos los espacios vinculados mediante un Show Code deben compartir la misma Moneda Local (`Home Currency`)** (p. ej., todos en `€ EUR` o todos en `£ GBP`). Si tu banda está de gira en el extranjero y toca en una sala cuya sala de liquidación (`Closing Room`) opera en otra moneda (por ejemplo, una banda de `€ EUR` tocando en una sala de `PLN` en Varsovia), **no os vinculéis mediante el Show Code**—en su lugar, pide al Organizador que mantenga a tu banda como una **franja offline/sin vincular** con vuestra dirección de correo para recibir igualmente por email el **Estado de Cierre del Evento (`Event Closing Statement`)** oficial y desglosado. Consulta **[Giras Multidivisa](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.

@@ -4,7 +4,7 @@ sidebar_label: Creating & Joining Shows
 ---
 # Creating & Joining Multi-Band Shows
 
-Live shows are rarely solo operations. On any given night, a show brings together a **Venue**, a **Promoter**, a **Tour Manager**, a **Headliner**, and one or more **Support / Opener** bands. BandMath connects every party on the bill into a single shared event—visible inside your **Show Call Sheet**—using a **6-Character Show Access Code**.
+Live shows are rarely solo operations. On any given night, a show brings together a **Venue**, a **Promoter**, a **Tour Manager**, a **Headliner**, and one or more **Support / Opener** bands. BandMath connects every band on the bill into a single shared event—visible inside your **Show Call Sheet (`BILL & INFO`)**—using per-slot **6-Character Band Invite Codes**.
 
 ![Venue Shows Calendar](./assets/venue-settlement-hub.png)
 
@@ -22,22 +22,22 @@ Creating an event, configuring ticket tiers, assigning door staff, inviting band
 
 ---
 
-## 2. The 6-Character Show Access Code (`JOIN SHOW`)
+## 2. Per-Slot 6-Character Band Invite Codes (`JOIN SHOW`)
 
-Every event in BandMath generates a unique **Show Access Code** and Event ID displayed on the **Show Call Sheet (`BILL & INFO`)**.
+When an organizer creates a show and adds lineup slots on the **Show Call Sheet (`BILL & INFO`)**, BandMath generates a dedicated **6-Character Band Invite Code** for each band slot (for example `SY32QT` for the Headliner and `2MXRE8` for Support).
 
 ### Joining as a Band (`Headliner`, `Co-Headliner`, `Support`, `Opener`)
 When your band arrives at the club (or while advancing the date weeks ahead):
-1. Open the **Events** tab and enter the show code shared by the Promoter, Venue, Tour Manager, or originating Band.
-2. Confirm your billing slot (`Headliner`, `Support`, or `Opener`) and stage time on the **Show Call Sheet**.
+1. Open the **Events** tab and tap **`JOIN SHOW`**, then enter the **6-character Band Invite Code** assigned to your band's slot by the Promoter, Venue, or Tour Manager.
+2. Confirm your billing slot (`Headliner`, `Support`, or `Opener`) and stage time on the **Show Call Sheet (`BILL & INFO`)**.
 
 ### Joining Mid-Show (Retroactive Merch & Split Sync)
-Forgot to join the show code before doors opened? **No problem.** A band can join at any time—even mid-show or right before walking into the settlement office:
+Forgot to join your slot before doors opened? **No problem.** A band can enter its Band Invite Code at any time—even mid-show or right before walking into the settlement office:
 * **Retroactive Merch Pickup:** BandMath automatically links every POS merchandise sale your band rang up during the show's configured **Event Merch Window** straight to your Deal Sheet.
 * **Dynamic Shared-Pot Rebalancing:** Any unsettled equal-split (`1/N`) shared show expenses or incomes rebalance automatically from `1/N` to `1/(N+1)` across the updated lineup without altering already-settled rows.
 
-### Unlocking as a Promoter, Venue, or Tour Manager
-If a band created the event first, the Promoter, Venue, or Tour Manager can enter the exact same show code in their hub to attach their organization, manage box office tills, track attribution, and settle the show.
+### Organizer Workspace Ownership (Promoter, Venue, or Tour Manager)
+The **Promoter**, **Venue**, or **Tour Manager** who creates the event owns and manages the organizer hub directly from their workspace (there is no separate Venue invite code—external organizer roles manage the bill, box office tills, attribution, and settlement directly inside the event they create).
 
 :::note International Shows & Same-Currency Linking Rule
 To keep every party's ledger 100% accurate, **all workspaces linked via a Show Code must share the same Home Currency** (e.g., all `€ EUR` or all `£ GBP`). If your band is touring abroad and playing a venue whose Closing Room runs in a different currency (for example, a `€ EUR` band playing a `PLN` venue in Warsaw), **do not link via the Show Code**—instead, have the Organizer keep your band as an **offline/unlinked slot** with your email address so you still receive the official itemized **Event Closing Statement** by email! See **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.

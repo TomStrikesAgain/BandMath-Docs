@@ -33,8 +33,8 @@ Größere Clubs und Festivals arbeiten parallel mit mehreren Einlassgeräten. Ö
 
 ![Staff & Box Office Tills Hub](./assets/promoter-staff-tills.png)
 
-* **Personal per `6-Character Till Code` zuweisen (`+ ADD TILL`):** Erzeuge einen persönlichen Till Code für eine angestellte Einlass- oder Kassenkraft. Auf dem eigenen Smartphone öffnet diese **`Settings` → `USER SETTINGS`** und gibt den **6-stelligen Till Code** unter **`JOIN ORGANIZATION WITH TILL CODE`** ein, um eingeschränkten Zugriff als **`DOOR & BOX OFFICE STAFF`** zu erhalten.
-* **Dedizierte Venue-Geräte koppeln (`QR / RE-PAIR`):** Tippe in einer **`HARDWARE TERMINAL`**-Zeile auf **`QR / RE-PAIR`**, um einen einmaligen Kopplungs-QR-Code anzuzeigen. Auf dem Login-Bildschirm des Venue-Ersatzhandys tippst du auf **`PAIR AS DOOR / BOUNCER TERMINAL`** und scannst den Code – so bindest du das Gerät sofort ohne Eingabe eines Admin-Passworts an dein Händlerkonto.
+* **Dedizierte Door- / Bouncer-Geräte koppeln (`PAIR AS DOOR / BOUNCER TERMINAL`):** Tippe in einer **`HARDWARE TERMINAL`**-Zeile auf **`QR / RE-PAIR`**, um den einmaligen Kopplungs-QR-Code sowie den **6-stelligen Terminal Pairing Code** anzuzeigen. Auf dem Login-Bildschirm des Einlass-Smartphones tippst du auf **`PAIR AS DOOR / BOUNCER TERMINAL`** und kannst dann entweder **den QR-Code scannen** oder **den 6-stelligen Terminal Pairing Code direkt eintippen** – so bindest du das Gerät sofort ohne Eingabe eines Admin-Passworts an dein Händlerkonto.
+* **Persönliches Mitarbeiterkonto verknüpfen (`JOIN ORGANIZATION WITH TILL CODE`):** Engagierte Türsteher oder Kassenkräfte, die bereits einen eigenen BandMath-Login besitzen, können außerdem unter **`Settings` → `USER SETTINGS`** einen **6-stelligen Till Code** unter **`JOIN ORGANIZATION WITH TILL CODE`** eingeben, um eingeschränkt als **`DOOR & BOX OFFICE STAFF`** zu arbeiten.
 
 ![Terminal QR Pairing Sheet](./assets/terminal-qr-pairing-sheet.png)
 
@@ -45,10 +45,9 @@ Größere Clubs und Festivals arbeiten parallel mit mehreren Einlassgeräten. Ö
 Jede Abendkassenschicht führt ihr eigenes Start-Wechselgeld (Float) sowie Karten- und Barverkäufe unabhängig, damit Abende mit mehreren Mitarbeitern exakt aufgehen:
 
 * **Tippe auf dem Türgerät auf `CHECK OUT TERMINAL & START SHIFT`:** Bevor Tickets gescannt oder an der Abendkasse verkauft werden, gibt die Einlasskraft in **`STANDBY / READY FOR SHIFT`** ihren Namen sowie das optionale Start-Wechselgeld ein, um ihre prüfbare Schicht zu eröffnen.
+* **Live-Schichtsummen prüfen & Schicht beenden (`SHIFT REPORTS` vs. Door Terminal):** Gekoppelte **Door Terminals** bleiben auf Ticketverkauf und QR-Scanning beschränkt (sie zeigen keinen Admin-Button für `SHIFT REPORTS` des Veranstalters an). Veranstalter prüfen laufende Bareinnahmen, Kartenumsätze sowie aktive und geschlossene Schichten jederzeit unter **`Event Details` → `TICKETS` → `SHIFT REPORTS`** oder unter **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`** (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` sowie **`Actual Cash Dropped`** mit automatischer Markierung **`EXACT MATCH`** oder Abweichungshinweis).
 
 ![Terminal Shift Check-Out Screen](./assets/terminal-shift-checkout.png)
-
-* Tippe auf **`SHIFT REPORTS`** unter `Event Details` → **`TICKETS`** (oder **`CHECK IN / CASH DROP`** unter **`Staff & Box Office Tills`**), um jede aktive und geschlossene Terminal-Schicht dieses Events zu prüfen (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` sowie **`Actual Cash Dropped`** mit automatischer Markierung **`EXACT MATCH`** oder Abweichungshinweis).
 
 ![Terminal Shift Reports Sheet](./assets/end-shift-cash-drop-modal.png)
 

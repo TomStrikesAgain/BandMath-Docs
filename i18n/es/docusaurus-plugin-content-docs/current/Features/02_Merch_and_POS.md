@@ -23,6 +23,6 @@ Cuando se encienden las luces de la sala y cincuenta fans se acercan al puesto a
 
 ![Carrito POS Checkout](./assets/pos-checkout-cart.png)
 
-## 3. Ventanas de Merch Personalizables y Sincronización con `The Closing Room`
+## 3. Vincular Ventas de Merch en Efectivo y Tarjeta a un Concierto (`Event Merch Windows`)
 
-Cada venta cobrada en **Merch Store** dentro de la **Ventana de Ventas de Merch (`Merch Sales Time Window`)** del evento (por defecto `Evening (3 PM – 4 AM)`, o configurable con preajustes como `Show Day (12 AM – 4 AM)`, `Full Day (24h)` y `Weekend Festival (48h)`) se atribuye automáticamente a ese concierto en [The Multi-Band Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)—lista para calcular comisiones de sala sobre neto sin impuestos y sin comisiones de Stripe, sin hojas de cálculo manuales.
+No necesitas etiquetar manualmente cada venta de merch a un evento: cada venta en **Efectivo (`Cash`)** o **Tarjeta (`Card`)** cobrada en **Merch Store** (con custodia de efectivo registrada en **`Cashbox`** o en un miembro de la banda) durante la **Ventana de Ventas de Merch (`Merch Sales Time Window`)** del concierto (por defecto `Evening (3 PM – 4 AM)`, o configurable mediante preajustes como `Show Day (12 AM – 4 AM)`, `Full Day (24h)` y `Weekend Festival (48h)`) se vincula y atribuye automáticamente a ese concierto en [The Multi-Band Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)—lista para calcular comisiones de sala sobre neto sin impuestos y sin comisiones de Stripe, sin hojas de cálculo manuales.

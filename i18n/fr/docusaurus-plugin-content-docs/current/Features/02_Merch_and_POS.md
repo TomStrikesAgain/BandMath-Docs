@@ -23,6 +23,6 @@ Quand les lumières de la salle se rallument et que cinquante fans affluent vers
 
 ![POS Checkout Cart](./assets/pos-checkout-cart.png)
 
-## 3. Fenêtres Merch Personnalisables & Synchronisation Closing Room
+## 3. Associer les Ventes Merch Espèces & Carte à un Concert (Fenêtres Merch)
 
-Chaque vente enregistrée dans le **`Merch Store`** pendant la **Fenêtre de Vente Merch (`Merch Sales Time Window`)** d'un concert (par défaut `Evening (3 PM – 4 AM)`, ou personnalisable avec les préréglages `Show Day (12 AM – 4 AM)`, `Full Day (24h)` et `Weekend Festival (48h)`) est automatiquement rattachée à ce concert dans la [Closing Room Multi-Groupes](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) — prête pour le calcul du pourcentage salle hors TVA et hors frais Stripe, sans aucun pointage manuel sur tableur.
+Vous n'avez **pas** besoin d'associer manuellement chaque vente merch à un événement : chaque vente **`Cash`** ou **`Card`** encaissée dans le **`Merch Store`** (avec garde des espèces enregistrée sur **`Cashbox`** ou un membre du groupe) pendant la **Fenêtre de Vente Merch (`Merch Sales Time Window`)** d'un concert (par défaut `Evening (3 PM – 4 AM)`, ou personnalisable avec les préréglages `Show Day (12 AM – 4 AM)`, `Full Day (24h)` et `Weekend Festival (48h)`) est automatiquement reliée et attribuée à ce concert dans la [Closing Room Multi-Groupes](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) — prête pour le calcul du pourcentage salle hors TVA et hors frais Stripe, sans aucun pointage manuel sur tableur.

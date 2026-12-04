@@ -8,7 +8,7 @@ BandMath bietet ein komplettes, tourtaugliches Merchandise- und Kassensystem (PO
 
 * **`STOCK` (Lagerbewertung & Nachbestellwarnungen):** Sieh deinen gesamten **Stock Value** (Lagerwert), **Potential Profit** (potenzieller Gewinn), **Total Units** (Gesamtstückzahl), den erwarteten **ROI**, **Merch Type & Size Distributions** sowie automatische **Recommendations**, die schnell abverkaufte Artikel melden (`Shows until stock alert`). Siehe auch den vollständigen [Leitfaden für Merch Warehouse & Inventory Analyzer](./04_Inventory_Analyzer.md).
 * **`ADD STOCK` (Historische Chargen-Kalkulation):** Da sich Produktionspreise beim Pressen von Vinyl oder Nachdrucken von Shirts zwischen Auflagen ändern, speichert BandMath den exakten **Unit price** und **Retail price** jeder Charge über **`XS`, `S`, `M`, `L`, `XL`, `XXL`** und **`N/A`** (für Caps, Poster, Sticker oder Vinyl), sodass deine ROI-Werte dauerhaft exakt bleiben.
-* **`CATALOG` (Eigene Kategorien & Designs):** Erstelle unbegrenzt viele Merch-Typen (**`+ Create Your First Merch Type` / `+ Edit Types`** → **Merch Types** / **Modify Merch Types**), lade quadratische Artworks pro Design hoch, benenne Artikel um oder springe direkt zu **`+ STOCK`**.
+* **`CATALOG` (Eigene Kategorien & Designs):** Erstelle unbegrenzt viele Merch-Typen (**`+ Create Your First Merch Type`**, solange der Katalog leer ist, oder **`+ Edit Types`** → **Merch Types** / **Modify Merch Types**), lade quadratische Artworks pro Design hoch, benenne Artikel um oder springe direkt zu **`+ STOCK`**.
 
 ## 2. Der Merch Store (Point-of-Sale-Kassensystem)
 
@@ -23,6 +23,6 @@ Wenn das Saallicht angeht und fünfzig Fans gleichzeitig zum Merch-Stand ströme
 
 ![POS Checkout Cart](./assets/pos-checkout-cart.png)
 
-## 3. Anpassbare Event-Merch-Zeitfenster & Closing-Room-Abgleich
+## 3. Bar- & Karten-Merch-Verkäufe einer Show zuordnen (Event Merch Windows)
 
-Jeder im **Merch Store** während des **Merch Sales Time Window** einer Show verbuchte Verkauf (standardmäßig `Evening (3 PM – 4 AM)` oder anpassbar über Vorlagen wie `Show Day (12 AM – 4 AM)`, `Full Day (24h)` und `Weekend Festival (48h)`) wird automatisch dieser Show im [Multi-Band Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) zugeordnet – bereit für die Berechnung von Venue-Merch-Cuts nach Steuern und Stripe-Gebühren ohne manuelles Tabellen-Zählen.
+Du musst Merch-Verkäufe **nicht** manuell einem Event zuordnen: Jeder im **Merch Store** verbuchte **Cash**- oder **Card**-Verkauf (bei Barzahlung mit hinterlegter Verwahrung auf **`Cashbox`** oder einem Bandmitglied) während des **Merch Sales Time Window** einer Show (standardmäßig `Evening (3 PM – 4 AM)` oder anpassbar über Vorlagen wie `Show Day (12 AM – 4 AM)`, `Full Day (24h)` und `Weekend Festival (48h)`) wird automatisch verknüpft und dieser Show im [Multi-Band Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) zugeordnet – bereit für die Berechnung von Venue-Merch-Cuts nach Steuern und Stripe-Gebühren ohne manuelles Tabellen-Zählen.

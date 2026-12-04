@@ -33,8 +33,8 @@ Les grandes salles et festivals utilisent plusieurs téléphones à l'entrée si
 
 ![Staff & Box Office Tills Hub](./assets/promoter-staff-tills.png)
 
-* **Affecter du Personnel via `6-Character Till Code` (`+ ADD TILL`) :** Générez un Till Code personnel pour un agent d'accueil ou caissier embauché. Sur son propre téléphone, il ouvre **`Settings` → `USER SETTINGS`** et saisit le **code Till à 6 caractères** sous **`JOIN ORGANIZATION WITH TILL CODE`** pour obtenir un accès restreint **`DOOR & BOX OFFICE STAFF`**.
-* **Appairer des Terminaux Matériels Dédiés (`QR / RE-PAIR`) :** Appuyez sur **`QR / RE-PAIR`** sur une ligne **`HARDWARE TERMINAL`** pour afficher un QR code d'appairage à usage unique. Sur l'écran de connexion du téléphone de la salle, appuyez sur **`PAIR AS DOOR / BOUNCER TERMINAL`** et scannez — liant immédiatement l'appareil à votre compte marchand sans saisir de mot de passe administrateur.
+* **Appairer des Appareils Dédiés Porte / Bouncer (`PAIR AS DOOR / BOUNCER TERMINAL`) :** Appuyez sur **`QR / RE-PAIR`** sur une ligne **`HARDWARE TERMINAL`** pour afficher son QR code d'appairage à usage unique ainsi que son **Code d'Appairage Terminal à 6 Caractères (`6-Character Terminal Pairing Code`)**. Sur l'écran de connexion du téléphone d'entrée, appuyez sur **`PAIR AS DOOR / BOUNCER TERMINAL`** et soit **scannez le QR code**, soit **saisissez directement le Code d'Appairage Terminal à 6 Caractères** — liant immédiatement l'appareil à votre compte marchand sans saisir de mot de passe administrateur.
+* **Rattacher un Compte Personnel d'Agent (`JOIN ORGANIZATION WITH TILL CODE`) :** Les agents d'accueil embauchés disposant déjà de leur propre connexion BandMath peuvent aussi ouvrir **`Settings` → `USER SETTINGS`** et saisir un **code Till à 6 caractères** sous **`JOIN ORGANIZATION WITH TILL CODE`** pour opérer avec l'accès restreint **`DOOR & BOX OFFICE STAFF`**.
 
 ![Terminal QR Pairing Sheet](./assets/terminal-qr-pairing-sheet.png)
 
@@ -45,10 +45,9 @@ Les grandes salles et festivals utilisent plusieurs téléphones à l'entrée si
 Chaque shift de billetterie suit indépendamment son fond de caisse initial, ses ventes par carte et ses ventes en espèces afin que les soirées multi-opérateurs s'équilibrent sans erreur :
 
 * **Appuyez sur `CHECK OUT TERMINAL & START SHIFT` sur l'appareil d'entrée :** Avant de scanner ou de vendre des billets sur place, l'opérateur à la porte saisit son nom et son fond de caisse initial facultatif dans **`STANDBY / READY FOR SHIFT`** pour ouvrir son shift auditable.
+* **Consulter les Totaux de Shift en Direct & Clôturer un Shift (`SHIFT REPORTS` vs. Terminal Porte) :** Les **Terminaux Porte (`Door Terminals`)** appairés restent limités à la vente de billets et au scan QR (ils n'exposent pas le bouton administrateur `SHIFT REPORTS` de l'organisateur). Les organisateurs auditent à tout moment le total brut espèces, les ventes par carte et les shifts actifs/clôturés depuis **`Event Details` → `TICKETS` → `SHIFT REPORTS`** ou depuis **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`** (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` et **`Actual Cash Dropped`** avec indicateurs automatiques **`EXACT MATCH`** ou d'écart).
 
 ![Terminal Shift Check-Out Screen](./assets/terminal-shift-checkout.png)
-
-* Appuyez sur **`SHIFT REPORTS`** dans `Event Details` → **`TICKETS`** (ou **`CHECK IN / CASH DROP`** depuis **`Staff & Box Office Tills`**) pour auditer chaque shift de terminal actif ou clôturé pour cet événement (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` et **`Actual Cash Dropped`** avec indicateurs automatiques **`EXACT MATCH`** ou d'écart).
 
 ![Terminal Shift Reports Sheet](./assets/end-shift-cash-drop-modal.png)
 

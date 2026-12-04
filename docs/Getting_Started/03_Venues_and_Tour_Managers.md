@@ -53,12 +53,12 @@ Any free **Promoter**, **Venue**, **Tour Manager**, or **Band** workspace can cr
 
 ### Step 1: Create Holds or Shows on Your Calendar
 * **Advancing a Hold:** Tap **`+ ADD`** on any calendar date (`New Schedule Item`) to log a **`DATE HOLD`** or **`OFF DAY`** (`DARK DAY`), set repeat rules (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`), and store venue/agent contact & advancing notes.
-* **Creating or Unlocking a Show:** Create the live show directly (setting ticket tiers, tax rate, and bill lineup) to generate a **6-Character Show Access Code**, or enter an existing show's code to attach your Promoter / Venue / Tour Manager workspace.
+* **Creating a Show & Inviting Bands:** Create the live show directly (setting ticket tiers, tax rate, and bill lineup). BandMath automatically generates a unique **6-Character Band Invite Code** for each band slot on **`BILL & INFO`** so bands can join their slots via **`Events` → `JOIN SHOW`**.
 
 ![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
 
 ### Step 2: Assign Terminals & Door Staff
-Give each box-office worker either a **6-character Till Code** (`Staff & Box Office Tills` → `+ ADD TILL`) or pair a venue phone with **`QR / RE-PAIR`** (`PAIR AS DOOR / BOUNCER TERMINAL` on login). Every till's starting cash float and cash sales reconcile cleanly inside **`SHIFT REPORTS`**.
+Pair a dedicated door phone via **`Staff & Box Office Tills` → `QR / RE-PAIR`** (on the door phone's login screen, tap **`PAIR AS DOOR / BOUNCER TERMINAL`** and either scan the QR code or type the **6-Character Terminal Pairing Code**), or assign personal staff via **`+ ADD TILL`** (`Settings` → `USER SETTINGS` → `JOIN ORGANIZATION WITH TILL CODE`). Organizers audit every till's starting float and live cash/card sales inside **`Event Details` → `TICKETS` → `SHIFT REPORTS`** or **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`**.
 
 ### Step 3: Claim Online Ticketing & Track Attribution
 Tap **`Claim Online Ticketing`** inside the **Tickets** tab (switchable while `0` tickets are sold; permanently locked on Ticket #1). Share **`Black QR Code`**, **`White QR Code`**, or tracked **`?ref=`** links per band, promoter, venue, and tour manager right from **`Share Ticket Link`**.
@@ -66,7 +66,7 @@ Tap **`Claim Online Ticketing`** inside the **Tickets** tab (switchable while `0
 ### Step 4: Configure Deal Sheets, Settle the Room & Email Closing Receipts
 Inside the **`DEAL SHEET`** tab of **Event Details**:
 * Use **`SWITCH`** (`Deal sheet X of Y`) to jump between the House/Promoter master view and every band on the bill.
-* Add **`$ FLAT FEE`** guarantees or **Venue Merch Cuts (Hall Fees)** per merch category, customize the **Merch Window** (`Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.), and record payouts via **Band Bank** or **Cashbox (Tonight's Physical Till)**.
+* Add **`$ FLAT FEE`** guarantees (and **Venue Merch Cuts / Hall Fees** on Venue band deal sheets), customize the **Merch Window** (`Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.), and record payouts via **Band Bank** or **Cashbox (Tonight's Physical Till)**.
 * Tap **`Email Final Closing Receipts`** to dispatch privacy-scoped itemized closing statements to the Venue, Tour Manager, Promoter, and every band on the bill.
 
 For complete multi-band mechanics, continue to [Creating & Joining Multi-Band Shows](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).

@@ -53,12 +53,12 @@ Tout espace **`Promoter`**, **`Venue`**, **`Tour Manager`** ou **`Band`** gratui
 
 ### Étape 1 : Créer des Options (`Holds`) ou Concerts sur votre Calendrier
 * **Poser une Option (`Hold`) :** Appuyez sur **`+ ADD`** sur n'importe quelle date (`New Schedule Item`) pour enregistrer un **`DATE HOLD`** ou **`OFF DAY`** (`DARK DAY`), définir des règles de récurrence (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`) et conserver les coordonnées salle/agent et notes d'avancée.
-* **Créer ou Déverrouiller un Concert :** Créez directement le concert (`Live Show`) en configurant les tarifs de billets, le taux de taxe et l'affiche pour générer un **Code d'Accès Concert à 6 Caractères (`Show Access Code`)**, ou saisissez le code d'un concert existant pour y rattacher votre espace **Promoter** / **Venue** / **Tour Manager**.
+* **Créer un Concert & Inviter les Groupes :** Créez directement le concert (`Live Show`) en configurant les tarifs de billets, le taux de taxe et l'affiche. BandMath génère automatiquement un **Code d'Invitation Groupe à 6 Caractères (`6-Character Band Invite Code`)** unique pour chaque créneau de groupe sur **`BILL & INFO`** afin que les groupes puissent rejoindre leur créneau via **`Events` → `JOIN SHOW`**.
 
 ![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
 
 ### Étape 2 : Assigner les Terminaux & le Personnel d'Entrée
-Donnez à chaque membre de billetterie soit un **`6-character Till Code`** (`Staff & Box Office Tills` → `+ ADD TILL`), soit appairez un téléphone de la salle avec **`QR / RE-PAIR`** (`PAIR AS DOOR / BOUNCER TERMINAL` à la connexion). Le fond de caisse initial et les ventes espèces de chaque caisse se rapprochent proprement dans **`SHIFT REPORTS`**.
+Appairez un téléphone dédié à l'entrée via **`Staff & Box Office Tills` → `QR / RE-PAIR`** (sur l'écran de connexion du téléphone d'entrée, appuyez sur **`PAIR AS DOOR / BOUNCER TERMINAL`** et scannez le QR code ou saisissez le **Code d'Appairage Terminal à 6 Caractères**), ou affectez du personnel avec son propre compte via **`+ ADD TILL`** (`Settings` → `USER SETTINGS` → `JOIN ORGANIZATION WITH TILL CODE`). Les organisateurs auditent le fond de caisse initial et les ventes espèces/carte en direct de chaque caisse dans **`Event Details` → `TICKETS` → `SHIFT REPORTS`** ou **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`**.
 
 ### Étape 3 : Réclamer la Billetterie en Ligne & Suivre l'Attribution
 Appuyez sur **`Claim Online Ticketing`** dans l'onglet **`TICKETS`** (modifiable tant que `0` billet a été vendu ; verrouillé définitivement dès le billet n°1). Partagez les visuels **`Black QR Code`**, **`White QR Code`** ou les liens suivis **`?ref=`** pour chaque groupe, promoteur, salle et tour manager directement depuis **`Share Ticket Link`**.
@@ -66,7 +66,7 @@ Appuyez sur **`Claim Online Ticketing`** dans l'onglet **`TICKETS`** (modifiable
 ### Étape 4 : Configurer les Feuilles de Deal, Clôturer la Salle & Envoyer les Relevés
 Dans l'onglet **`DEAL SHEET`** d'**Event Details** :
 * Utilisez **`SWITCH`** (`Deal sheet X of Y`) pour passer de la vue maître Salle/Promoteur à chaque groupe à l'affiche.
-* Ajoutez des cachets fixes **`$ FLAT FEE`** ou des **Pourcentages Merch Salle (Hall Fees)** par catégorie de merch, personnalisez la **Fenêtre Merch (`Merch Window`)** (`Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.) et enregistrez les paiements via **`Band Bank`** ou **`Cashbox`** (la caisse physique du soir).
+* Ajoutez des cachets fixes **`$ FLAT FEE`** (ainsi que des **Pourcentages Merch Salle / Hall Fees** sur les feuilles de deal groupe côté Salle), personnalisez la **Fenêtre Merch (`Merch Window`)** (`Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.) et enregistrez les paiements via **`Band Bank`** ou **`Cashbox`** (la caisse physique du soir).
 * Appuyez sur **`Email Final Closing Receipts`** pour envoyer des relevés de clôture détaillés et cloisonnés par confidentialité à la Salle (`Venue`), au `Tour Manager`, au Promoteur (`Promoter`) et à chaque groupe à l'affiche.
 
 Pour découvrir tous les mécanismes multi-groupes, poursuivez vers [Créer & Rejoindre des Concerts Multi-Groupes](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).

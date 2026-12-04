@@ -53,12 +53,12 @@ Każda darmowa przestrzeń **Promoter**, **Venue**, **Tour Manager** lub **Band*
 
 ### Krok 1: Utwórz rezerwacje (Holds) lub koncerty w kalendarzu
 * **Advance terminu (Hold):** Stuknij **`+ ADD`** w dowolnym dniu kalendarza (`New Schedule Item`), aby dodać **`DATE HOLD`** lub **`OFF DAY`** (`DARK DAY`), ustawić cykliczność (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`) oraz zapisać kontakt do klubu/agenta i notatki produkcyjne.
-* **Tworzenie lub odblokowanie koncertu:** Utwórz Live Show bezpośrednio (ustawiając pule biletowe, stawkę podatku i skład koncertu), aby wygenerować **6-znakowy Show Access Code**, albo wpisz kod istniejącego koncertu, aby podpiąć do niego swoją przestrzeń Promoter / Venue / Tour Manager.
+* **Tworzenie koncertu i zapraszanie zespołów:** Utwórz Live Show bezpośrednio (ustawiając pule biletowe, stawkę podatku i skład koncertu). BandMath automatycznie generuje unikalny **6-znakowy Band Invite Code** dla każdego slotu zespołu na karcie **`BILL & INFO`**, dzięki czemu zespoły mogą dołączyć do swoich slotów przez **`Events` → `JOIN SHOW`**.
 
 ![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
 
 ### Krok 2: Przydziel terminale i obsługę bramki
-Przekaż każdemu pracownikowi kasy biletowej **6-znakowy Till Code** (`Staff & Box Office Tills` → `+ ADD TILL`) albo sparuj klubowy telefon przyciskiem **`QR / RE-PAIR`** (`PAIR AS DOOR / BOUNCER TERMINAL` na ekranie logowania). Początkowy stan kasy (cash float) i sprzedaż gotówkowa każdej kasy uzgadniają się przejrzyście w **`SHIFT REPORTS`**.
+Sparuj dedykowany telefon bramkowy przez **`Staff & Box Office Tills` → `QR / RE-PAIR`** (na ekranie logowania urządzenia na bramce stuknij **`PAIR AS DOOR / BOUNCER TERMINAL`** i zeskanuj kod QR albo wpisz **6-znakowy Terminal Pairing Code**) lub przypisz stałego pracownika przez **`+ ADD TILL`** (`Settings` → `USER SETTINGS` → `JOIN ORGANIZATION WITH TILL CODE`). Organizatorzy kontrolują początkowe pogotowie kasowe i bieżącą sprzedaż gotówkową/kartową każdej kasy w **`Event Details` → `TICKETS` → `SHIFT REPORTS`** lub **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`**.
 
 ### Krok 3: Przejmij bilety online i śledź źródła sprzedaży
 Stuknij **`Claim Online Ticketing`** w zakładce **Tickets** (można zmieniać, dopóki sprzedano `0` biletów; po sprzedaży Biletu #1 przypisanie blokuje się na stałe). Udostępniaj **`Black QR Code`**, **`White QR Code`** lub śledzone linki **`?ref=`** dla poszczególnych zespołów, promotera, klubu i tour managera bezpośrednio z **`Share Ticket Link`**.
@@ -66,7 +66,7 @@ Stuknij **`Claim Online Ticketing`** w zakładce **Tickets** (można zmieniać, 
 ### Krok 4: Skonfiguruj arkusze rozliczeń, rozlicz salę i wyślij raporty e-mail
 W zakładce **`DEAL SHEET`** w **Event Details**:
 * Użyj **`SWITCH`** (`Deal sheet X of Y`), aby przełączać się między głównym widokiem Klubu/Promotera a arkuszem każdego zespołu ze składu.
-* Dodaj gwarancje **`$ FLAT FEE`** lub **prowizje klubu od merchu (Venue Merch Cuts / Hall Fees)** dla wybranych kategorii merchu, dostosuj okno sprzedaży merchu (**Merch Window**: `Evening 3 PM – 4 AM`, `Weekend Festival 48h` itd.) i zapisz wypłaty przez **Band Bank** lub **Cashbox (dzisiejsza fizyczna kasa)**.
+* Dodaj gwarancje **`$ FLAT FEE`** (oraz **prowizje klubu od merchu — Venue Merch Cuts / Hall Fees** na arkuszach zespołów w klubie `Venue`), dostosuj okno sprzedaży merchu (**Merch Window**: `Evening 3 PM – 4 AM`, `Weekend Festival 48h` itd.) i zapisz wypłaty przez **Band Bank** lub **Cashbox (dzisiejsza fizyczna kasa)**.
 * Stuknij **`Email Final Closing Receipts`**, aby rozesłać szczegółowe zestawienia końcowe z zachowaniem prywatności do Klubu (`Venue`), `Tour Manager`, `Promoter` oraz każdego zespołu ze składu.
 
 Pełny opis mechaniki wielozespołowej znajdziesz w artykule [Tworzenie i dołączanie do wielozespołowych koncertów](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).

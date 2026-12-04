@@ -23,6 +23,6 @@ When the house lights come up and fifty fans rush the merch table at once, speed
 
 ![POS Checkout Cart](./assets/pos-checkout-cart.png)
 
-## 3. Customizable Event Merch Windows & Closing Room Sync
+## 3. Linking Cash & Card Merch Sales to a Show (Event Merch Windows)
 
-Every sale rung up in the **Merch Store** during a show's **Merch Sales Time Window** (defaulting to `Evening (3 PM – 4 AM)`, or customizable via presets like `Show Day (12 AM – 4 AM)`, `Full Day (24h)`, and `Weekend Festival (48h)`) is automatically attributed to that show in the [Multi-Band Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)—ready for net-of-tax, net-of-Stripe venue merch cut calculations without manual spreadsheet tallying.
+You do **not** need to manually tag each merch sale to an event: every **Cash** or **Card** sale rung up in the **Merch Store** (with cash custody logged to **`Cashbox`** or a band member) during a show's **Merch Sales Time Window** (defaulting to `Evening (3 PM – 4 AM)`, or customizable via presets like `Show Day (12 AM – 4 AM)`, `Full Day (24h)`, and `Weekend Festival (48h)`) is automatically linked and attributed to that show in the [Multi-Band Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)—ready for net-of-tax, net-of-Stripe venue merch cut calculations without manual spreadsheet tallying.

@@ -33,8 +33,8 @@ Las salas concurridas y festivales operan varios teléfonos en puerta a la vez. 
 
 ![Centro Staff & Box Office Tills](./assets/promoter-staff-tills.png)
 
-* **Asignar Personal vía `6-Character Till Code` (`+ ADD TILL`):** Genera un código personal de caja para un portero o taquillero contratado. En su propio móvil, abre **`Settings` → `USER SETTINGS`** e introduce el código de 6 caracteres en **`JOIN ORGANIZATION WITH TILL CODE`** para quedar asignado con permisos limitados de **`DOOR & BOX OFFICE STAFF`**.
-* **Emparejar Dispositivos de Hardware de la Sala (`QR / RE-PAIR`):** Pulsa **`QR / RE-PAIR`** en una fila **`HARDWARE TERMINAL`** para mostrar un código QR de emparejamiento único. En la pantalla de inicio de sesión del teléfono de repuesto de la sala, pulsa **`PAIR AS DOOR / BOUNCER TERMINAL`** y escanea—vinculando el terminal al instante con tu cuenta comercial sin escribir contraseñas de administrador.
+* **Emparejar Dispositivos Dedicados de Puerta / Bouncer (`PAIR AS DOOR / BOUNCER TERMINAL`):** Pulsa **`QR / RE-PAIR`** en una fila **`HARDWARE TERMINAL`** para mostrar su código QR de emparejamiento único y su **Código de Emparejamiento de Terminal de 6 Caracteres (`6-Character Terminal Pairing Code`)**. En la pantalla de inicio de sesión del teléfono de puerta, pulsa **`PAIR AS DOOR / BOUNCER TERMINAL`** y **escanea el código QR** o **escribe directamente el Código de Emparejamiento de Terminal de 6 Caracteres**—vinculando el dispositivo al instante con tu cuenta comercial sin introducir contraseñas de administrador.
+* **Vincular una Cuenta Personal de Staff (`JOIN ORGANIZATION WITH TILL CODE`):** El personal de puerta contratado que ya tenga su propio inicio de sesión de BandMath también puede abrir **`Settings` → `USER SETTINGS`** e introducir un **código de caja de 6 caracteres (`6-character Till Code`)** en **`JOIN ORGANIZATION WITH TILL CODE`** para operar con permisos limitados de **`DOOR & BOX OFFICE STAFF`**.
 
 ![Hoja de Emparejamiento QR de Terminal](./assets/terminal-qr-pairing-sheet.png)
 
@@ -45,10 +45,9 @@ Las salas concurridas y festivales operan varios teléfonos en puerta a la vez. 
 Cada turno de taquilla registra su propio fondo inicial en efectivo, ventas con tarjeta y ventas en efectivo por separado para que las noches con varios empleados cuadren sin confusiones:
 
 * **Pulsa `CHECK OUT TERMINAL & START SHIFT` en el Dispositivo de Puerta:** Antes de escanear o vender entradas en taquilla, el operador de puerta introduce su nombre y un fondo inicial de cambio opcional dentro de **`STANDBY / READY FOR SHIFT`** para abrir su turno auditable.
+* **Consultar Totales en Vivo del Turno y Cerrar Turno (`SHIFT REPORTS` vs. Terminal de Puerta):** Los **Terminales de Puerta** emparejados permanecen acotados a la venta de entradas y al escaneo QR (no muestran el botón administrativo `SHIFT REPORTS` del organizador). Los organizadores auditan en cualquier momento el efectivo bruto en vivo, las ventas con tarjeta y los turnos activos y cerrados desde **`Event Details` → `TICKETS` → `SHIFT REPORTS`** o desde **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`** (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` y **`Actual Cash Dropped`** con indicadores automáticos de **`EXACT MATCH`** o descuadre).
 
 ![Pantalla de Apertura de Turno del Terminal](./assets/terminal-shift-checkout.png)
-
-* Pulsa **`SHIFT REPORTS`** dentro de `Event Details` → **`TICKETS`** (o **`CHECK IN / CASH DROP`** desde **`Staff & Box Office Tills`**) para auditar cada turno activo y cerrado de ese evento (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` y **`Actual Cash Dropped`** con indicadores automáticos de **`EXACT MATCH`** o descuadre).
 
 ![Hoja Terminal Shift Reports](./assets/end-shift-cash-drop-modal.png)
 

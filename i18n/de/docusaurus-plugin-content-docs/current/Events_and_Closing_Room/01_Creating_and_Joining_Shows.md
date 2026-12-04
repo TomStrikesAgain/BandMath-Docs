@@ -4,7 +4,7 @@ sidebar_label: Shows erstellen & beitreten
 ---
 # Multi-Band-Shows erstellen & beitreten
 
-Live-Shows sind selten Solo-Projekte. An einem typischen Abend kommen ein **Venue**, ein **Promoter**, ein **Tour Manager**, ein **Headliner** und eine oder mehrere **Support- / Opener**-Bands zusammen. BandMath verbindet alle Beteiligten auf dem Billing über einen **6-stelligen Show Access Code** in einem gemeinsamen Event – sichtbar direkt in deinem **Show Call Sheet**.
+Live-Shows sind selten Solo-Projekte. An einem typischen Abend kommen ein **Venue**, ein **Promoter**, ein **Tour Manager**, ein **Headliner** und eine oder mehrere **Support- / Opener**-Bands zusammen. BandMath verbindet jede Band auf dem Billing über individuelle **6-stellige Band Invite Codes** je Line-up-Slot in einem gemeinsamen Event – sichtbar direkt in deinem **Show Call Sheet (`BILL & INFO`)**.
 
 ![Venue Shows Calendar](./assets/venue-settlement-hub.png)
 
@@ -22,22 +22,22 @@ Das Erstellen eines Events, Einrichten von Ticketstufen, Zuweisen von Einlassper
 
 ---
 
-## 2. Der 6-stellige Show Access Code (`JOIN SHOW`)
+## 2. Individuelle 6-stellige Band Invite Codes pro Slot (`JOIN SHOW`)
 
-Jedes Event in BandMath erzeugt einen eindeutigen **Show Access Code** und eine Event-ID, angezeigt auf dem **Show Call Sheet (`BILL & INFO`)**.
+Wenn ein Veranstalter eine Show anlegt und Line-up-Slots auf dem **Show Call Sheet (`BILL & INFO`)** hinzufügt, erzeugt BandMath für jeden Band-Slot einen eigenen **6-stelligen Band Invite Code** (zum Beispiel `SY32QT` für den Headliner und `2MXRE8` für den Support).
 
 ### Als Band beitreten (`Headliner`, `Co-Headliner`, `Support`, `Opener`)
 Wenn deine Band im Club ankommt (oder schon Wochen vorher beim Advancing):
-1. Öffne den Tab **Events** und gib den Show Code ein, den dir Promoter, Venue, Tour Manager oder die erstellende Band geschickt hat.
-2. Bestätige deinen Billing-Slot (`Headliner`, `Support` oder `Opener`) und deine Bühnenzeit auf dem **Show Call Sheet**.
+1. Öffne den Tab **Events**, tippe auf **`JOIN SHOW`** und gib den **6-stelligen Band Invite Code** ein, den dir Promoter, Venue oder Tour Manager für euren Band-Slot zugewiesen hat.
+2. Bestätige deinen Billing-Slot (`Headliner`, `Support` oder `Opener`) und deine Bühnenzeit auf dem **Show Call Sheet (`BILL & INFO`)**.
 
 ### Mitten in der Show beitreten (rückwirkender Merch- & Split-Abgleich)
-Vergessen, den Show Code vor Einlass einzugeben? **Kein Problem.** Eine Band kann jederzeit beitreten – sogar mitten während der Show oder kurz vor der Abrechnung im Backoffice:
+Vergessen, eurem Slot vor Einlass beizutreten? **Kein Problem.** Eine Band kann ihren Band Invite Code jederzeit eingeben – sogar mitten während der Show oder kurz vor der Abrechnung im Backoffice:
 * **Rückwirkende Merch-Zuordnung:** BandMath verknüpft automatisch jeden POS-Merch-Verkauf, den deine Band innerhalb des konfigurierten **Event Merch Window** erfasst hat, direkt mit eurem Deal Sheet.
 * **Dynamische Shared-Pot-Neuberechnung:** Noch nicht abgerechnete, gleichmäßig geteilte (`1/N`) Show-Ausgaben oder -Einnahmen verteilen sich automatisch von `1/N` auf `1/(N+1)` auf das aktualisierte Line-up, ohne bereits abgerechnete Posten zu verändern.
 
-### Als Promoter, Venue oder Tour Manager freischalten
-Hat zuerst eine Band das Event erstellt, können Promoter, Venue oder Tour Manager denselben Show Code in ihrem Hub eingeben, um ihre Organisation anzudocken, Abendkassen zu steuern, Attribution zu verfolgen und die Show abzurechnen.
+### Eigentümerschaft des Organizer-Workspaces (Promoter, Venue oder Tour Manager)
+Der **Promoter**, das **Venue** oder der **Tour Manager**, der das Event anlegt, besitzt und verwaltet den Organizer-Hub direkt aus seinem eigenen Workspace heraus (es gibt keinen separaten Venue-Einladungscode – externe Organizer-Rollen verwalten Line-up, Abendkassen, Attribution und Abrechnung direkt in dem von ihnen erstellten Event).
 
 :::note Internationale Shows & Regel für gleiche Basiswährung
 Damit das Ledger jedes Beteiligten zu 100 % exakt bleibt, **müssen alle über einen Show Code verknüpften Workspaces dieselbe Home Currency verwenden** (z. B. alle `€ EUR` oder alle `£ GBP`). Wenn deine Band im Ausland tourt und in einem Venue spielt, dessen Closing Room in einer anderen Währung läuft (z. B. eine `€ EUR`-Band in einem `PLN`-Club in Warschau), **verknüpft euch nicht über den Show Code** – lasst den Veranstalter eure Band stattdessen als **Offline-/unverknüpften Slot** mit eurer E-Mail-Adresse führen, damit ihr trotzdem das offizielle, aufgeschlüsselte **Event Closing Statement** per E-Mail erhaltet! Siehe **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
