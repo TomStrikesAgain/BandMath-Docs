@@ -20,15 +20,15 @@ Not every party needs visibility into another band's guarantee:
 
 ---
 
-## 2. Guarantees, Shared Show Pot & Venue Merch Cuts
+## 2. Guarantees, Shared Show Pot, Donations & Venue Merch Cuts
 
-Inside **`DEAL SHEET`**, organizers combine ticket splits, flat fees, shared expenses, and merch commissions cleanly:
+Inside **`DEAL SHEET`**, organizers combine ticket splits, flat fees, shared expenses, fan **Donations**, and merch commissions cleanly:
 
 * **Flat Guarantees & Room Rent (`$ FLAT FEE`):** Set quick presets (`€100`, `€200`, `€300`, `€500`, or `Custom`) and specify whether paid by **Venue** or **Promoter**.
 
 ![Flat Guarantee Term Sheet](./assets/flat-deal-term.png)
 
-* **Shared Show Pot (`1/N`, `%`, Fixed):** Divide shared production expenses (sound engineer, security, catering) or shared incomes across the lineup with automatic **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** cent rounding and live rebalancing if a band joins mid-night.
+* **Shared Show Pot & `Donations` (`1/N`, `%`, Fixed):** Divide shared production expenses (sound engineer, security, catering) or shared incomes—including **`Donations`** (cash/card show tips and pay-what-you-can door collections logged via **`+ INCOME`**)—across the lineup with automatic **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** cent rounding and live rebalancing if a band joins mid-night.
 * **Venue Merch Cuts (Hall Fees) & Breakdowns (`MERCH CUTS`):** Promoters, Venues, and Tour Managers all have full **`MERCH CUTS`** configuration directly inside **`DEAL SHEET`** *(note: the `MERCH CUTS` control automatically unlocks once at least one band with merch categories has joined the bill)*. Configure preset or custom hall percentages (**`10%`**, **`15%`**, **`20%`**, **`25%`**, **`Custom`**), toggle **`Net of Tax`** and **`Less Stripe`**, and select exact participating merch categories per band inside **`VENUE MERCH CUTS (HALL FEES)`**. BandMath aggregates POS merch orders inside the configured **Merch Window** and verifies exact item/COGS/profit totals inside **`MERCH BREAKDOWN`**.
 
 ![Venue Merch Cuts Sheet](./assets/venue-merch-cuts-sheet.png)

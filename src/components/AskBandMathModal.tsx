@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
   Sparkles,
   Search,
@@ -38,8 +39,30 @@ export function AskBandMathModal({
   locale,
   initialQuery = "",
 }: AskBandMathModalProps) {
+  const router = useRouter();
   const ui = UI_STRINGS[locale] || UI_STRINGS.en;
   const bundle = getLocaleBundle(locale);
+
+  const handleModalLinkClick = (e: React.MouseEvent<HTMLElement>) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
+      return;
+    }
+    const anchor = (e.target as HTMLElement | null)?.closest("a");
+    if (!anchor) return;
+    const href = anchor.getAttribute("href");
+    if (
+      !href ||
+      href.startsWith("http://") ||
+      href.startsWith("https://") ||
+      href.startsWith("mailto:") ||
+      href.startsWith("#")
+    ) {
+      return;
+    }
+    e.preventDefault();
+    onClose();
+    router.push(href);
+  };
 
   const [input, setInput] = useState("");
   const [turns, setTurns] = useState<ChatTurn[]>([]);
@@ -164,7 +187,10 @@ export function AskBandMathModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-start justify-center bg-black/80 backdrop-blur-sm p-4 sm:pt-16 overflow-y-auto">
-      <div className="w-full max-w-3xl bg-[#0A0A0A] border border-white/20 shadow-2xl rounded-none overflow-hidden">
+      <div
+        onClick={handleModalLinkClick}
+        className="w-full max-w-3xl bg-[#0A0A0A] border border-white/20 shadow-2xl rounded-none overflow-hidden"
+      >
         {/* Top Header */}
         <div className="flex items-center justify-between px-5 py-3.5 bg-[#141414] border-b border-white/15">
           <div className="flex items-center gap-2.5">
@@ -229,7 +255,6 @@ export function AskBandMathModal({
                 <Link
                   key={g.id}
                   href={g.url}
-                  onClick={onClose}
                   className="flex items-center justify-between px-3 py-2 bg-[#141414] hover:bg-[#1C1C1C] border border-white/10 hover:border-[#E5FE00] text-xs text-white transition-colors rounded-none"
                 >
                   <span className="truncate font-medium">{g.title}</span>
@@ -298,7 +323,6 @@ export function AskBandMathModal({
                                 <Link
                                   key={cIdx}
                                   href={cit.url}
-                                  onClick={onClose}
                                   className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-[#141414] hover:bg-[#1C1C1C] border border-white/15 hover:border-[#E5FE00] text-xs text-[#E5FE00] rounded-none"
                                 >
                                   <BookOpen className="w-3 h-3" />

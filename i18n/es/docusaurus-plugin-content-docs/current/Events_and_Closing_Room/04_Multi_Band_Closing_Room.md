@@ -20,15 +20,15 @@ No todas las partes necesitan ver el caché privado de otra banda:
 
 ---
 
-## 2. Garantías, Bote Común del Show y Comisiones de Merch de la Sala
+## 2. Garantías, Bote Común, Donaciones (`Donations`) y Comisiones de Merch de la Sala
 
-Dentro de **`DEAL SHEET`**, los organizadores combinan porcentajes de taquilla, cachés fijos, gastos compartidos y comisiones de merch con total claridad:
+Dentro de **`DEAL SHEET`**, los organizadores combinan porcentajes de taquilla, cachés fijos, gastos compartidos, **Donaciones (`Donations`)** del público y comisiones de merch con total claridad:
 
 * **Garantías Fijas y Alquiler de Sala (`$ FLAT FEE`):** Elige preajustes rápidos (`€100`, `€200`, `€300`, `€500` o `Custom`) e indica si lo abona la **Venue** o el **Promoter**.
 
 ![Hoja de Garantía Fija](./assets/flat-deal-term.png)
 
-* **Bote Común del Concierto (`1/N`, `%`, Fijo):** Divide gastos comunes de producción (técnico de sonido, seguridad, catering) o ingresos compartidos entre el cartel con redondeo automático al céntimo mediante **[The Penny Catcher](../Features/06_The_Penny_Catcher.md)** y reequilibrio en vivo si una banda se une a mitad de noche.
+* **Bote Común y `Donations` (`1/N`, `%`, Fijo):** Divide gastos comunes de producción (técnico de sonido, seguridad, catering) o ingresos compartidos—incluidas las **`Donations`** (propinas del concierto y taquilla inversa registradas mediante **`+ INCOME`**)—entre el cartel con redondeo automático al céntimo mediante **[The Penny Catcher](../Features/06_The_Penny_Catcher.md)** y reequilibrio en vivo si una banda se une a mitad de noche.
 * **Comisiones de Merch de la Sala (`VENUE MERCH CUTS (HALL FEES)`) y Desgloses (`MERCH CUTS`):** Tanto **Promoters**, como **Venues** y **Tour Managers** disponen de la configuración completa de **`MERCH CUTS`** directamente dentro de **`DEAL SHEET`** *(nota: el control `MERCH CUTS` se desbloquea automáticamente en cuanto al menos una banda con categorías de merch se une al cartel)*. Configura porcentajes de sala predefinidos o personalizados (**`10%`**, **`15%`**, **`20%`**, **`25%`**, **`Custom`**), activa o desactiva **`Net of Tax`** (neto de impuestos) y **`Less Stripe`** (menos comisiones de Stripe), y elige exactamente qué categorías de merch participan para cada banda dentro de **`VENUE MERCH CUTS (HALL FEES)`**. BandMath agrupa automáticamente los pedidos POS dentro de la **Merch Window** configurada y verifica los totales exactos de artículos, coste (COGS) y beneficio dentro de **`MERCH BREAKDOWN`**.
 
 ![Hoja Venue Merch Cuts](./assets/venue-merch-cuts-sheet.png)

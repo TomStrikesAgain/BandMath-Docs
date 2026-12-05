@@ -20,15 +20,15 @@ Tous les participants n'ont pas à voir le cachet d'un autre groupe :
 
 ---
 
-## 2. Garanties, Pot Commun & Pourcentages Merch de Salle
+## 2. Garanties, Pot Commun, Dons (`Donations`) & Pourcentages Merch de Salle
 
-Dans **`DEAL SHEET`**, les organisateurs combinent proprement partages de billetterie, cachets fixes, frais partagés et commissions merch :
+Dans **`DEAL SHEET`**, les organisateurs combinent proprement partages de billetterie, cachets fixes, frais partagés, **Dons (`Donations`)** du public et commissions merch :
 
 * **Cachets Fixes & Location de Salle (`$ FLAT FEE`) :** Définissez des montants rapides (`€100`, `€200`, `€300`, `€500` ou `Custom`) et précisez s'ils sont payés par la **Salle (`Venue`)** ou le **Promoteur (`Promoter`)**.
 
 ![Flat Guarantee Term Sheet](./assets/flat-deal-term.png)
 
-* **Pot Commun du Concert (`1/N`, `%`, Fixe) :** Répartissez les coûts de production partagés (ingénieur du son, sécurité, catering) ou recettes communes sur l'affiche avec arrondi automatique au centime via **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** et rééquilibrage en direct si un groupe rejoint le concert en cours de soirée.
+* **Pot Commun & Dons (`Donations` — `1/N`, `%`, Fixe) :** Répartissez les coûts de production partagés (ingénieur du son, sécurité, catering) ou recettes communes — y compris les **`Donations`** (pourboires de concert et entrées à prix libre enregistrés via **`+ INCOME`**) — sur l'affiche avec arrondi automatique au centime via **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** et rééquilibrage en direct si un groupe rejoint le concert en cours de soirée.
 * **Pourcentages Merch de Salle (`Venue Merch Cuts` / Hall Fees) & Détails (`MERCH CUTS`) :** Les **`Promoters`**, **`Venues`** et **`Tour Managers`** disposent tous de la configuration complète **`MERCH CUTS`** directement dans **`DEAL SHEET`** *(note : le contrôle `MERCH CUTS` se déverrouille automatiquement dès qu'au moins un groupe possédant des catégories de merch a rejoint l'affiche)*. Configurez des pourcentages de salle prédéfinis ou personnalisés (**`10%`**, **`15%`**, **`20%`**, **`25%`**, **`Custom`**), activez/désactivez **`Net of Tax`** et **`Less Stripe`**, et sélectionnez exactement les catégories de merch concernées par groupe dans **`VENUE MERCH CUTS (HALL FEES)`**. BandMath agrège les commandes merch POS enregistrées dans la **Merch Window** configurée et vérifie les totaux exacts article/coût d'achat/bénéfice dans **`MERCH BREAKDOWN`**.
 
 ![Venue Merch Cuts Sheet](./assets/venue-merch-cuts-sheet.png)

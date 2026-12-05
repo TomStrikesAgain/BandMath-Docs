@@ -414,6 +414,11 @@ const TOURING_SYNONYM_GROUPS: Array<{
   },
   {
     pattern:
+      /\b(donation|donations|show tips|tip jar|pass the hat|the hat|hat collection|door donations|crowd tips|pay what you can)\b/i,
+    expansion: ["donations", "tips", "shared", "pot", "closing", "room", "settlement", "deal", "sheet", "income"],
+  },
+  {
+    pattern:
       /\b(hall fee|merch cut|venue cut|venue split|promoter split|guarantee|door deal|settlement|settle the show|closing room|deal sheet|shared pot|payout envelope)\b/i,
     exclude: BAND_SETTINGS_ROSTER_CONTEXT_RE,
     expansion: ["closing", "settlement", "deal", "shared", "envelope", "venue"],
