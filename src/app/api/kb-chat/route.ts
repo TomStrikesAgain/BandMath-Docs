@@ -512,6 +512,11 @@ const TOURING_SYNONYM_GROUPS: Array<{
   },
   {
     pattern:
+      /\b(join by code|join existing band|join another band|second band|multiple bands|multi-band user|rover|claim.*profile|shadow profile.*code|my bands|switch band)\b/i,
+    expansion: ["claiming", "profile", "shadow", "invite", "code", "join", "bands", "switch", "settings"],
+  },
+  {
+    pattern:
       /\b(charter|agreement|spreadsheet|excel|google sheets|consumables|strings|drumsticks|band fund|band pot|pool money|why bandmath|when to settle|autonomy)\b/i,
     expansion: [
       "charter",

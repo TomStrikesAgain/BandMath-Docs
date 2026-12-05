@@ -1,21 +1,28 @@
-# Claiming a Profile
+# Przejęcie Profilu (`Claiming a Profile`)
 
-Users can claim a [Shadow Profile](./02_Shadow_Profiles.md) to view balances and log transactions.
+Członkowie zespołu mogą przejąć [Profil Cień (`Shadow Profile`)](./02_Shadow_Profiles.md) za pomocą **6-znakowego Kodu Zaproszenia**, aby przeglądać salda na żywo, wpisywać wydatki i sprzedawać merch — niezależnie od tego, czy dopiero zaczynasz z BandMath, czy grasz już w innych zespołach.
 
-## The Invite Code
+## Jak zdobyć 6-znakowy Kod Zaproszenia
 
-Every Shadow Profile automatically generates a unique 6-character **Invite Code**. This code acts as a secure key to bind your new user account to the existing financial data your band has been tracking for you.
+Każdy Profil Cień automatycznie generuje unikalny **6-znakowy Kod Zaproszenia** (kod przejęcia profilu), który łączy Twoje konto BandMath z historią finansową prowadzoną dotąd przez zespół.
 
-Admins: Long press on the member name in the roster on the **Manage Members** screen in the Band Settings to copy the invite code.
+* **Dla Adminów Zespołu:** Otwórz **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Current Roster`** i **przytrzymaj** nazwę członka, aby skopiować jego 6-znakowy Kod Zaproszenia.
 
-## How to Claim Your Profile
+## Opcja 1: Nowi Użytkownicy (Pierwsze Logowanie)
 
-1. Open the app and create a new user account using your email address.
-2. On the welcome screen, select **Join Existing Band**.
-3. Enter the 6-character Invite Code provided by your Admin.
+Jeśli zakładasz konto BandMath po raz pierwszy:
+1. Otwórz BandMath i utwórz nowe konto przy użyciu swojego adresu e-mail.
+2. Na ekranie powitalnym wybierz **`Join Existing Band`**.
+3. Wpisz **6-znakowy Kod Zaproszenia** otrzymany od Admina zespołu.
+
+## Opcja 2: Obecni Użytkownicy Wielu Zespołów i Muzycy Sesyjni (`JOIN BY CODE`)
+
+Korzystasz już z BandMath w innym zespole albo dołączasz gościnnie do kolejnego składu? **Nie** potrzebujesz drugiego konta:
+1. Otwórz **`Menu (≡)` → `Settings` → `User Settings`**.
+2. W sekcji **`My Bands`** stuknij **`JOIN BY CODE`**.
+3. Wpisz **6-znakowy Kod Zaproszenia** od Admina zespołu, aby przejąć swój profil w tym zespole.
+4. Przełączaj się między aktywnymi zespołami w dowolnym momencie przez **`Switch Band`** (lub **`Menu (≡)` → `Switch Workspace`**) — księga, salda i magazyn merchu każdego zespołu pozostają całkowicie oddzielone.
 
 :::info
-
-Once you enter the invite code, your new user account is permanently bound to the Shadow Profile. You will instantly inherit all past transactions, debts, and credits associated with that profile, and your Admin will no longer need to track your finances on your behalf.
-
+Po wpisaniu Kodu Zaproszenia Twoje konto BandMath zostaje trwale powiązane z tym Profilem Cieniem. Natychmiast dziedziczysz wszystkie wcześniejsze transakcje, długi i należności przypisane do tego profilu, a Admin nie musi już prowadzić rozliczeń w Twoim imieniu.
 :::

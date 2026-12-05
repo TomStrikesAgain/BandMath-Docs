@@ -1,21 +1,28 @@
-# Claiming a Profile
+# Ein Profil übernehmen (`Claiming a Profile`)
 
-Users can claim a [Shadow Profile](./02_Shadow_Profiles.md) to view balances and log transactions.
+Mitglieder können ein [Shadow Profile](./02_Shadow_Profiles.md) über einen **6-stelligen Invite Code** übernehmen, um Live-Salden einzusehen, Ausgaben zu buchen und Merch zu verkaufen – egal ob du neu bei BandMath bist oder bereits in anderen Bands spielst.
 
-## The Invite Code
+## Den 6-stelligen Invite Code erhalten
 
-Every Shadow Profile automatically generates a unique 6-character **Invite Code**. This code acts as a secure key to bind your new user account to the existing financial data your band has been tracking for you.
+Jedes Shadow Profile erzeugt automatisch einen eindeutigen **6-stelligen Invite Code** (Mitglieder-Claim-Code), der dein BandMath-Konto mit der bereits erfassten Finanzhistorie deiner Band verknüpft.
 
-Admins: Long press on the member name in the roster on the **Manage Members** screen in the Band Settings to copy the invite code.
+* **Für Band-Admins:** Öffne **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Current Roster`** und halte den Namen des Mitglieds **lange gedrückt**, um den 6-stelligen Invite Code zu kopieren.
 
-## How to Claim Your Profile
+## Option 1: Neue Nutzer (Erstes Onboarding)
 
-1. Open the app and create a new user account using your email address.
-2. On the welcome screen, select **Join Existing Band**.
-3. Enter the 6-character Invite Code provided by your Admin.
+Wenn du dein BandMath-Konto zum ersten Mal anlegst:
+1. Öffne BandMath und erstelle ein neues Konto mit deiner E-Mail-Adresse.
+2. Wähle auf dem Willkommensbildschirm **`Join Existing Band`**.
+3. Gib den **6-stelligen Invite Code** ein, den dir dein Band-Admin geschickt hat.
+
+## Option 2: Bestehende Multi-Band-Nutzer & Aushilfen (`JOIN BY CODE`)
+
+Du nutzt BandMath bereits mit einer anderen Band oder springst als Aushilfsmusiker / Rover ein? Du brauchst **kein** zweites Konto:
+1. Öffne **`Menu (≡)` → `Settings` → `User Settings`**.
+2. Tippe unter **`My Bands`** auf **`JOIN BY CODE`**.
+3. Gib den **6-stelligen Invite Code** des Band-Admins ein, um dein Profil in dieser Band zu übernehmen.
+4. Wechsle jederzeit zwischen deinen aktiven Bands über **`Switch Band`** (oder **`Menu (≡)` → `Switch Workspace`**) – Ledger, Standings und Merch-Bestände jeder Band bleiben vollständig getrennt.
 
 :::info
-
-Once you enter the invite code, your new user account is permanently bound to the Shadow Profile. You will instantly inherit all past transactions, debts, and credits associated with that profile, and your Admin will no longer need to track your finances on your behalf.
-
+Sobald du den Invite Code eingibst, wird dein BandMath-Konto dauerhaft mit diesem Shadow Profile verknüpft. Du übernimmst sofort alle bisherigen Transaktionen, Schulden und Guthaben dieses Profils, und dein Admin muss deine Finanzen nicht mehr stellvertretend pflegen.
 :::
