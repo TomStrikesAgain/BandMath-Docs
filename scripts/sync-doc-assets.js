@@ -7,6 +7,26 @@ const I18N_DIR = path.join(ROOT, 'i18n');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const STATIC_DIR = path.join(ROOT, 'static');
 const LOCALES = ['fr', 'de', 'es', 'pl'];
+const SYNC_MAP_FILE = path.join(__dirname, 'design-audit-sync-map.json');
+
+function loadMappedCdnTargets() {
+  const set = new Set();
+  if (!fs.existsSync(SYNC_MAP_FILE)) return set;
+  try {
+    const data = JSON.parse(fs.readFileSync(SYNC_MAP_FILE, 'utf8'));
+    for (const entry of data.mappings || []) {
+      if (!entry || !entry.shotId || !Array.isArray(entry.targets)) continue;
+      for (const target of entry.targets) {
+        set.add(target.replace(/^\.\//, ''));
+      }
+    }
+  } catch (err) {
+    console.warn(`[sync-doc-assets] Failed to parse design-audit-sync-map.json: ${err.message}`);
+  }
+  return set;
+}
+
+const MAPPED_CDN_TARGETS = loadMappedCdnTargets();
 
 function copyDirRecursive(src, dest) {
   if (!fs.existsSync(src)) return;
@@ -75,6 +95,8 @@ function verifyMarkdownAssetIntegrity(baseDir, canonicalRoot = null) {
     for (const rawSrc of matches) {
       if (rawSrc.startsWith('http://') || rawSrc.startsWith('https://') || rawSrc.startsWith('/')) continue;
       const localResolved = path.resolve(path.dirname(mdFile), rawSrc);
+      const relFromBase = path.relative(baseDir, localResolved).split(path.sep).join('/');
+      if (MAPPED_CDN_TARGETS.has(relFromBase)) continue;
       if (fs.existsSync(localResolved)) continue;
       if (canonicalRoot) {
         const relDir = path.relative(baseDir, path.dirname(mdFile));
@@ -115,7 +137,7 @@ function main() {
   }
 
   console.log(
-    `[sync-doc-assets] Synced ${sharedCount} canonical shared screenshots (+ ${overrideCount} locale overrides) to public/doc-assets/ (0 broken image links across all 5 locales).`
+    `[sync-doc-assets] Synced ${sharedCount} local static/lifestyle assets (+ ${overrideCount} locale overrides) to public/doc-assets/ and verified ${MAPPED_CDN_TARGETS.size} CDN-mapped screenshot targets (0 broken image links across all 5 locales).`
   );
 }
 

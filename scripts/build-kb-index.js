@@ -20,6 +20,32 @@ const MARKETING_BOT_CONFIG_FILE = path.join(
   'bandmath_bot_config.json'
 );
 const LOCALES = ['en', 'fr', 'de', 'es', 'pl'];
+const SYNC_MAP_FILE = path.join(__dirname, 'design-audit-sync-map.json');
+const SCREENSHOTS_BASE = (
+  process.env.NEXT_PUBLIC_SCREENSHOTS_BASE_URL ||
+  ((process.env.NODE_ENV === 'production' || process.env.VERCEL)
+    ? 'https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots'
+    : 'http://127.0.0.1:54321/storage/v1/object/public/events/screenshots')
+).replace(/\/+$/, '');
+
+function loadDesignAuditShotMap() {
+  const map = new Map();
+  if (!fs.existsSync(SYNC_MAP_FILE)) return map;
+  try {
+    const data = JSON.parse(fs.readFileSync(SYNC_MAP_FILE, 'utf8'));
+    for (const entry of data.mappings || []) {
+      if (!entry || !entry.shotId || !Array.isArray(entry.targets)) continue;
+      for (const target of entry.targets) {
+        map.set(target.replace(/^\.\//, ''), entry.shotId);
+      }
+    }
+  } catch (err) {
+    console.warn(`[build-kb-index] Failed to parse design-audit-sync-map.json: ${err.message}`);
+  }
+  return map;
+}
+
+const DESIGN_AUDIT_SHOT_MAP = loadDesignAuditShotMap();
 
 function stripNumericPrefix(filenameNoExt) {
   return filenameNoExt.replace(/^\d+_/, '');
@@ -122,8 +148,13 @@ function rewriteImageSrc(src, locale, categoryId) {
     return src;
   }
   const cleanRel = src.replace(/^\.\//, '');
+  const targetKey = categoryId ? `${categoryId}/${cleanRel}` : cleanRel;
+  const mappedShotId = DESIGN_AUDIT_SHOT_MAP.get(targetKey);
+  if (mappedShotId) {
+    return `${SCREENSHOTS_BASE}/audit/${mappedShotId}.png`;
+  }
   // Use locale-specific override only if a localized binary physically exists;
-  // otherwise resolve all 5 locales to the single canonical shared store.
+  // otherwise resolve non-mapped static/lifestyle assets to the shared store.
   if (locale !== 'en') {
     const locOverridePath = categoryId
       ? path.join(I18N_DIR, locale, 'docusaurus-plugin-content-docs', 'current', categoryId, cleanRel)
