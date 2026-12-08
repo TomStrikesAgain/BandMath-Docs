@@ -23,9 +23,7 @@ const LOCALES = ['en', 'fr', 'de', 'es', 'pl'];
 const SYNC_MAP_FILE = path.join(__dirname, 'design-audit-sync-map.json');
 const SCREENSHOTS_BASE = (
   process.env.NEXT_PUBLIC_SCREENSHOTS_BASE_URL ||
-  ((process.env.NODE_ENV === 'production' || process.env.VERCEL)
-    ? 'https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots'
-    : 'http://127.0.0.1:54321/storage/v1/object/public/events/screenshots')
+  'https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots'
 ).replace(/\/+$/, '');
 
 function loadDesignAuditShotMap() {

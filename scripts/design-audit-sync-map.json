@@ -1,7 +1,7 @@
 {
-  "version": 3,
-  "description": "Canonical mapping from BandMathApp mobile design-audit shots (390x844 @2x) to the single canonical BandMath-Docs screenshot store (docs/<Category>/assets/*). All 5 locales (en, de, es, fr, pl) resolve ./assets/* to /doc-assets/shared/<Category>/assets/* with zero i18n binary duplication.",
-  "sourceDir": "/Users/tomhome/Development/BandMath/BandMath-Backend/BandMath-Admin/public/design-audit",
+  "version": 4,
+  "description": "Canonical mapping from BandMathApp mobile design-audit shots (390x844 @2x) hosted on the single Supabase Cloud CDN (events/screenshots/audit/<shotId>.png). All 5 locales (en, de, es, fr, pl) rewrite mapped ./assets/* refs at index build time to https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/<shotId>.png with zero local BandMathApp PNG copies.",
+  "cdnBase": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit",
   "docsRoot": "/Users/tomhome/Development/BandMath/BandMath-Docs",
   "syncLocales": ["en"],
   "desktopUsage": "none (Sticky Phone Viewer renders portrait 9:19.2 mobile mockups; 390x844 @2x fits natively without letterboxing)",
