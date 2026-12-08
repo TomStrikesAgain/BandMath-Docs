@@ -23,6 +23,7 @@ import {
 } from "@/lib/kb";
 import { KbShell } from "./KbShell";
 import { MarkdownBlocks, renderInlineMarkdown } from "./MarkdownRenderer";
+import { resolveDocScreenshotUrl } from "@/lib/screenshotCdn";
 
 interface DocArticleClientProps {
   locale: SupportedLocale;
@@ -372,7 +373,7 @@ export function DocArticleClient({
                       <div className="min-h-full w-full flex items-center justify-center">
                         <img
                           key={activeScreenshot.src}
-                          src={activeScreenshot.src}
+                          src={resolveDocScreenshotUrl(activeScreenshot.src)}
                           alt={activeScreenshot.alt || activeScreenshot.sectionTitle}
                           className="w-full h-auto block transition-opacity duration-300"
                         />
@@ -492,7 +493,7 @@ export function DocArticleClient({
             </div>
             <div className="flex-1 overflow-auto flex items-center justify-center bg-[#0A0A0A] p-2">
               <img
-                src={lightboxScreen.src}
+                src={resolveDocScreenshotUrl(lightboxScreen.src)}
                 alt={lightboxScreen.alt}
                 className="max-h-[75vh] w-auto object-contain"
               />
@@ -528,7 +529,7 @@ export function DocArticleClient({
             </div>
             <div className="flex-1 overflow-auto flex items-center justify-center bg-[#0A0A0A] p-3">
               <img
-                src={mobilePeekScreen.src}
+                src={resolveDocScreenshotUrl(mobilePeekScreen.src)}
                 alt={mobilePeekScreen.alt}
                 className="max-h-[68vh] w-auto object-contain"
               />
