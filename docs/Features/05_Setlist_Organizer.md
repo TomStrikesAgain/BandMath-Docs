@@ -45,6 +45,8 @@ Attach any saved setlist directly to a show and generate a clean, stage-ready PD
    * **`Copy Setlist Link`** *(Web)*: Uploads the generated PDF and copies a direct shareable link ready to paste into email, WhatsApp, or text.
    * **`Send Setlist`** *(iOS & Android)*: Opens your phone's native share sheet with the 1-page PDF attached for AirDrop, Messages, WhatsApp, or email.
 
+![Event Details — Tonight's Setlist & PDF Export](./assets/event-setlist-card.png)
+
 :::tip Stage Times Never Restrict Your Merch Table
 Setting a `45 min` stage slot on a show keeps your Run of Show and Setlist aligned, while your band's **Event Merch Window** (defaulting to `3:00 PM – 4:00 AM` or any custom window set by the organizer) covers the entire show day before and after your set.
 :::

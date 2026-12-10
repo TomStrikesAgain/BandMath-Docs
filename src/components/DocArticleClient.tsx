@@ -90,7 +90,11 @@ export function DocArticleClient({
             setActiveSectionId(secId);
             const matchedSec = article.sections.find((s) => s.id === secId);
             if (matchedSec && matchedSec.screenshots.length > 0) {
-              setActiveScreenshot(matchedSec.screenshots[0]);
+              setActiveScreenshot((prev) =>
+                prev && matchedSec.screenshots.some((s) => s.id === prev.id)
+                  ? prev
+                  : matchedSec.screenshots[0]
+              );
             }
           }
         }

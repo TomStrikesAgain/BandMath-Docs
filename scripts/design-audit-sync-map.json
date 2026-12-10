@@ -66,7 +66,10 @@
     },
     {
       "shotId": "band_event_details_bill",
-      "targets": ["Events_and_Closing_Room/assets/event-call-sheet.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/event-call-sheet.png",
+        "Features/assets/event-setlist-card.png"
+      ]
     },
     {
       "shotId": "band_event_details_tickets",
@@ -173,7 +176,10 @@
     },
     {
       "shotId": "sheet_cart_review",
-      "targets": ["Accept_Payments/assets/pos-checkout-cart.png"]
+      "targets": [
+        "Accept_Payments/assets/pos-checkout-cart.png",
+        "Events_and_Closing_Room/assets/door-pos-cart.png"
+      ]
     },
     {
       "shotId": "sheet_cart_review_merch",
@@ -289,6 +295,10 @@
     {
       "shotId": "onboarding_new_band",
       "targets": ["Getting_Started/assets/onboarding-new-band.png"]
+    },
+    {
+      "shotId": "terminal_event_tickets",
+      "targets": ["Events_and_Closing_Room/assets/terminal-event-tickets.png"]
     }
   ],
   "externalManualAssets": [

@@ -31,10 +31,14 @@ Wear multiple hats in your local music scene—like playing bass in two bands wh
 ## 3. Setting Up Your Band Profile (2-Beat Onboarding & Band Logo)
 
 When creating a new **Band** workspace (via signup or **Create new band**), BandMath walks you through a fast **2-beat onboarding wizard**:
-1. **Band Details & Optional Band Logo:** Enter your band name, your member display name, choose your **Base Currency** (`EUR €`, `USD $`, `GBP £`, etc.), and optionally upload a **Band Logo** (`PNG`, `JPG`, or `WebP`). Your logo appears automatically at the top of your band's 1-page printable **Setlist PDFs**—and you can upload, replace, or remove it anytime later under **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.
-2. **Roster & Band Charter:** Add bandmates right away as [Shadow Profiles](../Team_Management/02_Shadow_Profiles.md) (each with a 6-character invite code) and review your [Band Charter](./00_The_Band_Charter.md) rules—including whether specific members participate in merch cuts.
+
+### Beat 1: Band Details, Home Currency & Band Logo
+Enter your band name, your member display name, choose your **Base Currency** (`EUR €`, `USD $`, `GBP £`, etc.), and optionally tap **`ADD LOGO`** to upload a **Band Logo** (`PNG`, `JPG`, or `WebP`). Your logo appears automatically at the top of your band's 1-page printable **Setlist PDFs**—and you can upload, replace, or remove it anytime later under **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.
 
 ![Band Onboarding & Logo Upload](./assets/onboarding-new-band.png)
+
+### Beat 2: Roster & Band Charter Setup
+Add bandmates right away as [Shadow Profiles](../Team_Management/02_Shadow_Profiles.md) (each with a 6-character invite code) and review your [Band Charter](./00_The_Band_Charter.md) rules—including whether specific members participate in merch cuts.
 
 ![Band Charter Setup](./assets/band-charter-sheet.png)
 

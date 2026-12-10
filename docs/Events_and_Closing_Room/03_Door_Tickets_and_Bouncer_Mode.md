@@ -8,22 +8,31 @@ Once doors open at a club or festival, walk-up fans are buying **Door Tickets** 
 
 ---
 
-## 1. Multi-Custodian Door Ticket POS (`ADD TICKET`)
+## 1. Multi-Custodian Door Ticket POS (`+ SELL` & `ADD TICKET`)
 
 At a live show, the organizer who ran online pre-sales isn't always the person taking cash or cards at the entrance. Any authorized participant on the show can ring up walk-up admissions into their own connected Merchant Account or Cashbox:
 
-1. Tap to sell a ticket tier on the show (opening **`ADD TICKET`**), choose quantity, and pick whether to check the fan right in at the door (**`Check in immediately (Walk-up door entry)`**) or leave the checkbox unchecked for an **advance in-person sale** *(which emails an active, un-scanned QR ticket for show night)*.
+### Step 1: Open the Event `TICKETS` Tab & Tap `+ SELL`
+Open today's show from your paired Door Terminal or organizer phone, switch to the **`TICKETS`** tab, and tap **`+ SELL`** on any ticket tier.
+
+![Door POS Ticket Tiers (+ SELL)](./assets/terminal-event-tickets.png)
+
+### Step 2: Choose Quantity & Walk-Up Check-In (`ADD TICKET`)
+Choose quantity and pick whether to check the fan right in at the door (**`Check in immediately (Walk-up door entry)`**) or leave the checkbox unchecked for an **advance in-person sale** *(which emails an active, un-scanned QR ticket for show night)*.
 
 ![Add Door Ticket Sheet](./assets/door-add-ticket.png)
 
-2. Open **`SHOPPING CART`** and ring the fan up via **`Card`** (**Tap to Pay**), **`Cash`**, or **`Pay by QR Code`**.
-3. If the fan is receiving a QR pass by email, collect their address on **`Sold! Send QR Tickets`** (with optional **`Join Mailing List`** GDPR opt-in)—or for instant walk-up door entries (`Check in immediately`), collect or **`Skip Receipt`** on **`Sold! Email Receipt?`** to keep lines moving at peak door rush!
+### Step 3: Ring Up Payment (`SHOPPING CART`)
+Open **`SHOPPING CART`** and ring the fan up via **`Card`** (**Tap to Pay**), **`Cash`**, or **`Pay by QR Code`**. In [The Closing Room](./04_Multi_Band_Closing_Room.md), BandMath separates `Web Sales Net` from `Door Sales Net` by custodian and nets collected door cash against final payouts automatically.
+
+![Door Ticket Shopping Cart](./assets/door-pos-cart.png)
+
+### Step 4: Send QR Tickets or Email Receipt
+If the fan is receiving a QR pass by email, collect their address on **`Sold! Send QR Tickets`** (with optional **`Join Mailing List`** GDPR opt-in)—or for instant walk-up door entries (`Check in immediately`), collect or **`Skip Receipt`** on **`Sold! Email Receipt?`** to keep lines moving at peak door rush!
 
 ![Sold! Send QR Tickets](./assets/email-qr-tickets.png)
 
 ![Sold! Email Receipt with Skip Option](./assets/email-receipt-skip.png)
-
-4. **Automatic Closing Table Netting:** In [The Closing Room](./04_Multi_Band_Closing_Room.md), BandMath separates `Web Sales Net` from `Door Sales Net` by custodian and nets collected door cash against final payouts automatically.
 
 ---
 
