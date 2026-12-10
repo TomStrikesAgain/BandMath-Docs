@@ -33,7 +33,7 @@ Większe sale i festiwale obsługują jednocześnie kilka telefonów na wejściu
 
 ![Staff & Box Office Tills Hub](./assets/promoter-staff-tills.png)
 
-* **Paruj dedykowane urządzenia bramkowe (`PAIR AS DOOR / BOUNCER TERMINAL`):** Stuknij **`QR / RE-PAIR`** przy wierszu **`HARDWARE TERMINAL`**, aby wyświetlić jednorazowy kod QR do parowania oraz **6-znakowy Terminal Pairing Code**. Na ekranie logowania telefonu na bramce stuknij **`PAIR AS DOOR / BOUNCER TERMINAL`** i **zeskanuj kod QR** albo **wpisz ręcznie 6-znakowy Terminal Pairing Code** — podpinając urządzenie natychmiast do Twojego konta sprzedawcy bez wpisywania hasła admina.
+* **Paruj i nazywaj dedykowane urządzenia bramkowe (`PAIR AS DOOR / BOUNCER TERMINAL`):** Nowe terminale automatycznie otrzymują unikalne, kolejno numerowane nazwy (np. `Door 1`, `Door 2`), a klikając ikonę ołówka **`Rename Terminal`** przy dowolnym wierszu w **`Staff & Box Office Tills`**, możesz nadać im czytelną etykietę (np. `Main Gate Scanner` lub `VIP Door`). Stuknij **`QR / RE-PAIR`** przy wierszu **`HARDWARE TERMINAL`**, aby wyświetlić jednorazowy kod QR do parowania oraz **6-znakowy Terminal Pairing Code**. Na ekranie logowania telefonu na bramce stuknij **`PAIR AS DOOR / BOUNCER TERMINAL`** i **zeskanuj kod QR** albo **wpisz ręcznie 6-znakowy Terminal Pairing Code** — podpinając urządzenie natychmiast do Twojego konta sprzedawcy bez wpisywania hasła admina.
 * **Podłącz osobiste konto pracownika (`JOIN ORGANIZATION WITH TILL CODE`):** Zatrudniony personel bramki posiadający własny login BandMath może również otworzyć **`Settings` → `USER SETTINGS`** i wpisać **6-znakowy Till Code** w sekcji **`JOIN ORGANIZATION WITH TILL CODE`**, aby działać w ograniczonej roli **`DOOR & BOX OFFICE STAFF`**.
 
 ![Terminal QR Pairing Sheet](./assets/terminal-qr-pairing-sheet.png)
@@ -45,7 +45,7 @@ Większe sale i festiwale obsługują jednocześnie kilka telefonów na wejściu
 Każda zmiana na kasie biletowej śledzi niezależnie swoje pogotowie kasowe (cash float), sprzedaż kartą oraz sprzedaż gotówkową, dzięki czemu wieczory z wieloosobową obsługą rozliczają się co do grosza:
 
 * **Stuknij `CHECK OUT TERMINAL & START SHIFT` na urządzeniu bramkowym:** Zanim zaczniesz skanować lub sprzedawać bilety na wejściu, operator bramki wpisuje swoje imię oraz opcjonalne początkowe pogotowie kasowe na ekranie **`STANDBY / READY FOR SHIFT`**, aby otworzyć rejestrowaną zmianę.
-* **Podgląd bieżących sum zmian i zamykanie zmiany (`SHIFT REPORTS` a Terminal Bramkowy):** Sparowane **Terminale Bramkowe (Door Terminals)** pozostają ograniczone wyłącznie do sprzedaży biletów i skanowania QR (nie wyświetlają przycisku **`SHIFT REPORTS`** przeznaczonego dla organizatora). Organizatorzy kontrolują bieżącą gotówkę brutto, sprzedaż kartą oraz otwarte i zamknięte zmiany w dowolnym momencie w **`Event Details` → `TICKETS` → `SHIFT REPORTS`** lub w **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`** (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` oraz **`Actual Cash Dropped`** z automatycznym statusem **`EXACT MATCH`** lub oznaczeniem rozbieżności).
+* **Podgląd bieżących sum zmian, przepustowości i zamykanie zmiany (`SHIFT REPORTS` a Terminal Bramkowy):** Sparowane **Terminale Bramkowe (Door Terminals)** pozostają ograniczone wyłącznie do sprzedaży biletów i skanowania QR (nie wyświetlają przycisku **`SHIFT REPORTS`** przeznaczonego dla organizatora). Organizatorzy kontrolują bieżącą gotówkę brutto, sprzedaż kartą oraz otwarte i zamknięte zmiany w dowolnym momencie w **`Event Details` → `TICKETS` → `SHIFT REPORTS`** lub w **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`**. Raport zawiera podsumowanie **`LIVE DOOR THROUGHPUT (15M)`** pokazujące liczbę skanów z każdego terminala w ciągu ostatnich 15 minut (`scans/min` + łączna liczba skanów) oraz zamówienia i sprzedaż na bramce z ostatnich 15 minut, sortuje terminale **`ACTIVE SHIFT`** nad zmianami **`CLOSED`** oraz śledzi `Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop` oraz **`Actual Cash Dropped`** z automatycznym statusem **`EXACT MATCH`** lub oznaczeniem rozbieżności.
 
 ![Terminal Shift Check-Out Screen](./assets/terminal-shift-checkout.png)
 
@@ -65,8 +65,8 @@ Otwórz **Bouncer Mode** i włącz **Bouncer Safety Lock** przed przekazaniem te
 
 ![Bouncer Wrong Show Date Guard](./assets/bouncer-wrong-show-date.png)
 
-### Lista gości na żywo (`Guest List`)
-W **`Event Details` → `TICKETS`** (przewiń na dół) lub bezpośrednio w trybie bramki otwórz **`Guest List`**, aby śledzić postęp wejść na żywo (`116 / 191 checked in`), sprawdzać adresy e-mail kupujących i liczbę biletów (`1 Ticket`, `Scanned`, `All Scanned`) oraz ręcznie wpuszczać uczestników, którym rozładował się telefon.
+### Lista gości na żywo i anulowania gotówkowe na bramce (`Guest List`)
+W **`Event Details` → `TICKETS`** (przewiń na dół) lub bezpośrednio w trybie bramki otwórz **`Guest List`**, aby śledzić postęp wejść na żywo (`116 / 191 checked in`), sprawdzać adresy e-mail kupujących i liczbę biletów (`1 Ticket`, `Scanned`, `All Scanned`), ręcznie wpuszczać uczestników, którym rozładował się telefon, albo **anulować/zwrócić omyłkowe gotówkowe zamówienia biletów na bramce**, tak aby liczniki wejść i rozliczenie gotówki w kasie zgadzały się co do grosza.
 
 ![Event Guest List Sheet](./assets/guest-list-sheet.png)
 

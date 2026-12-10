@@ -528,6 +528,50 @@ const TOURING_SYNONYM_GROUPS: Array<{
       "settle",
     ],
   },
+  {
+    pattern:
+      /\b(recurring|repeat transaction|recurring schedule|rehearsal rent|van lease|monthly rent|auto[- ]?post|stop repeating|pause schedule|biweekly|quarterly)\b/i,
+    expansion: [
+      "recurring",
+      "repeat",
+      "schedules",
+      "monthly",
+      "weekly",
+      "pause",
+      "resume",
+      "ledger",
+      "transaction",
+    ],
+  },
+  {
+    pattern:
+      /\b(setlist pdf|download setlist|copy setlist link|send setlist|tonight'?s setlist|print setlist|band logo|upload logo)\b/i,
+    expansion: [
+      "setlist",
+      "pdf",
+      "download",
+      "send",
+      "copy",
+      "link",
+      "tonight",
+      "logo",
+      "organizer",
+    ],
+  },
+  {
+    pattern:
+      /\b(rename terminal|terminal rename|door throughput|scans\/min|live door throughput|void cash door|cash door void)\b/i,
+    expansion: [
+      "terminal",
+      "rename",
+      "throughput",
+      "scans",
+      "shift",
+      "reports",
+      "guest",
+      "void",
+    ],
+  },
 ];
 
 function tokenizeForBm25(text: string): string[] {

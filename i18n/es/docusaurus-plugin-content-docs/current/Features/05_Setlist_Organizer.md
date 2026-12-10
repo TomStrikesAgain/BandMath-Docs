@@ -32,6 +32,19 @@ Arma y ajusta el ritmo de tu directo hasta la misma prueba de sonido:
 Las penalizaciones por pasarse de hora (*curfew*) en las salas son muy reales. Conforme marcas, desmarcas o añades canciones, BandMath calcula **`ACTIVE SET LENGTH`** de forma dinámica al segundo exacto (p. ej., **`22m 58s`**):
 * **Comprobación de Franja en Tiempo Real:** Compara **`ACTIVE SET LENGTH`** frente a tu duración asignada en el orden de actuación (`45 min`, `30 min`, etc.) visible en **Event Details → `BILL & INFO`** para no pasarte nunca del horario de cierre.
 
+---
+
+## 4. `TONIGHT'S SETLIST` y Exportación de Setlist en PDF Imprimible de 1 Página {#4-tonights-setlist--1-page-printable-setlist-pdf-export}
+
+Adjunta cualquier setlist guardado directamente a un concierto y genera un PDF limpio y listo para el escenario para el suelo, el técnico de sonido y el técnico de luces—sin necesidad de maquetar en Word ni en Google Docs:
+
+1. Abre tu concierto (**`Events` → Event Details → `BILL & INFO`**) y baja hasta la tarjeta **`TONIGHT'S SETLIST`**.
+2. Pulsa el selector de setlist para elegir cualquier setlist guardado de tu **Setlist Organizer** (cada opción muestra su número de canciones activas y duración total, p. ej., `12 SONGS · 48M 30S`).
+3. Exporta o comparte en un toque:
+   * **`Download Setlist`:** Genera un **PDF imprimible de 1 página** nítido con el **Logo de tu Banda** (si lo subiste durante el alta o en **`Band Settings` → `Band Details`**), el título del concierto, la sala, la fecha, el orden numerado de canciones, tonalidades/notas, duraciones y la barra inferior característica de `BANDMATH`.
+   * **`Copy Setlist Link`** *(Web)*: Sube el PDF generado y copia un enlace directo compartible listo para pegar en un correo, WhatsApp o mensaje de texto.
+   * **`Send Setlist`** *(iOS y Android)*: Abre la hoja nativa de compartir de tu teléfono con el PDF de 1 página adjunto para AirDrop, Mensajes, WhatsApp o correo electrónico.
+
 :::tip Los Horarios de Escenario Nunca Limitan tu Puesto de Merch
 Fijar un turno de escenario de `45 min` en un concierto mantiene alineados tu orden de actuación y tu setlist, mientras que la **Ventana de Merch del Evento (`Event Merch Window`)** de tu banda (por defecto `3:00 PM – 4:00 AM`, o cualquier franja personalizada que fije el organizador) cubre todo el día del concierto antes y después de tu actuación.
 :::

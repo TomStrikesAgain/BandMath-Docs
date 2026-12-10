@@ -32,6 +32,19 @@ Build and tweak your live pacing right up until soundcheck:
 Curfew penalties at venues are real. As you check, uncheck, or add songs, BandMath calculates **`ACTIVE SET LENGTH`** dynamically down to the second (e.g., **`22m 58s`**):
 * **Real-Time Slot Check:** Compare **`ACTIVE SET LENGTH`** against your assigned Run-of-Show duration (`45 min`, `30 min`, etc.) displayed on **Event Details → `BILL & INFO`** so you never run over curfew.
 
+---
+
+## 4. `TONIGHT'S SETLIST` & 1-Page Printable Setlist PDF Export
+
+Attach any saved setlist directly to a show and generate a clean, stage-ready PDF for the floor, sound engineer, and lighting tech—no formatting in Word or Google Docs required:
+
+1. Open your show (**`Events` → Event Details → `BILL & INFO`**) and scroll to the **`TONIGHT'S SETLIST`** card.
+2. Tap the setlist selector to pick any saved setlist from your **Setlist Organizer** (each option displays its active song count and total runtime, e.g., `12 SONGS · 48M 30S`).
+3. Export or share in one tap:
+   * **`Download Setlist`:** Generates a crisp, **1-page printable PDF** featuring your **Band Logo** (if uploaded during onboarding or under **`Band Settings` → `Band Details`**), show title, venue, date, numbered song order, keys/notes, durations, and the signature `BANDMATH` footer bar.
+   * **`Copy Setlist Link`** *(Web)*: Uploads the generated PDF and copies a direct shareable link ready to paste into email, WhatsApp, or text.
+   * **`Send Setlist`** *(iOS & Android)*: Opens your phone's native share sheet with the 1-page PDF attached for AirDrop, Messages, WhatsApp, or email.
+
 :::tip Stage Times Never Restrict Your Merch Table
 Setting a `45 min` stage slot on a show keeps your Run of Show and Setlist aligned, while your band's **Event Merch Window** (defaulting to `3:00 PM – 4:00 AM` or any custom window set by the organizer) covers the entire show day before and after your set.
 :::

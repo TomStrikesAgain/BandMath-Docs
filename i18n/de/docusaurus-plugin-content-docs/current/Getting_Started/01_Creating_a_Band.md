@@ -28,9 +28,11 @@ BandMath unterstützt vier organisatorische Workspace-Rollen – plus eingeschr�
 Du übernimmst mehrere Rollen in deiner Musikszene – zum Beispiel Bassist in zwei Bands und am Wochenende Club-Promoter? Öffne oben rechts das **Menu Drawer (`≡`)** und tippe auf **`Switch Workspace`**, um unter einem einzigen Login nahtlos zwischen deinen **Artist**-, **Promoter**-, **Venue**- und **Tour Manager**-Profilen zu wechseln. Weitere Workflows für externe Organisationen findest du im [Schnellstart für Promoter, Venues & Tour Manager](./03_Venues_and_Tour_Managers.md).
 :::
 
-## 3. Dein Band-Profil einrichten
+## 3. Dein Band-Profil einrichten (2-Schritte-Onboarding & Band-Logo)
 
-Wenn du einen neuen **Band**-Arbeitsbereich erstellst (bei der Registrierung oder über **Create new band**), gib deinen Bandnamen sowie deinen Anzeigenamen als Mitglied ein und wähle deine **Base Currency** (Basiswährung, z. B. `EUR €`, `USD $`, `GBP £` usw.).
+Wenn du einen neuen **Band**-Arbeitsbereich erstellst (bei der Registrierung oder über **Create new band**), führt dich BandMath durch einen schnellen **2-Schritte-Onboarding-Assistenten**:
+1. **Band-Details & optionales Band-Logo:** Gib deinen Bandnamen sowie deinen Anzeigenamen als Mitglied ein, wähle deine **Base Currency** (`EUR €`, `USD $`, `GBP £` usw.) und lade optional ein **Band-Logo** (`PNG`, `JPG` oder `WebP`) hoch. Dein Logo erscheint automatisch oben auf den einseitigen druckfertigen **Setlist-PDFs** deiner Band – und du kannst es jederzeit später unter **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`** hochladen, ersetzen oder entfernen.
+2. **Roster & Band-Charta:** Füge Bandmitglieder direkt als [Shadow Profiles](../Team_Management/02_Shadow_Profiles.md) (jeweils mit einem 6-stelligen Einladungscode) hinzu und prüfe die Regeln eurer [Band-Charta](./00_The_Band_Charter.md) – einschließlich der Frage, ob bestimmte Mitglieder an Merch-Abzügen beteiligt sind.
 
 ![Band Creation Dashboard](./assets/band-creation-dashboard.png)
 

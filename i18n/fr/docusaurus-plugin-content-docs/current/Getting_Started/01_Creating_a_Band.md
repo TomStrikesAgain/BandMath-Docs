@@ -28,9 +28,11 @@ BandMath prend en charge quatre rôles d'espace de travail organisationnels — 
 Vous portez plusieurs casquettes sur votre scène locale — par exemple bassiste dans deux groupes tout en programmant des soirées le week-end ? Ouvrez le **Menu Latéral (`≡`)** en haut à droite et appuyez sur **`Switch Workspace`** pour basculer librement entre vos profils **`Artist`**, **`Promoter`**, **`Venue`** et **`Tour Manager`** sous un seul identifiant. Consultez le [Guide Rapide : Promoteurs, Salles & Tour Managers](./03_Venues_and_Tour_Managers.md) pour les workflows d'organisation externe.
 :::
 
-## 3. Configurer le Profil de votre Groupe
+## 3. Configurer le Profil de votre Groupe (Onboarding en 2 Étapes & Logo du Groupe)
 
-Lors de la création d'un nouvel espace **Band** (à l'inscription ou via **`Create new band`**), saisissez le nom de votre groupe, votre nom d'affichage en tant que membre et sélectionnez votre **Devise de Base** (**`Base Currency`** : `EUR €`, `USD $`, `GBP £`, etc.).
+Lors de la création d'un nouvel espace **Band** (à l'inscription ou via **`Create new band`**), BandMath vous guide via un **assistant d'onboarding rapide en 2 étapes** :
+1. **Détails du Groupe & Logo Facultatif :** Saisissez le nom de votre groupe, votre nom d'affichage en tant que membre, choisissez votre **Devise de Base** (**`Base Currency`** : `EUR €`, `USD $`, `GBP £`, etc.) et importez éventuellement un **Logo du Groupe** (`PNG`, `JPG` ou `WebP`). Votre logo s'affiche automatiquement en haut de vos **PDF de Setlist** imprimables d'une page — et vous pouvez l'importer, le remplacer ou le supprimer à tout moment dans **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.
+2. **Effectif & Charte du Groupe :** Ajoutez immédiatement vos coéquipiers en tant que [Profils Fantômes (`Shadow Profiles`)](../Team_Management/02_Shadow_Profiles.md) (chacun avec un code d'invitation à 6 caractères) et passez en revue les règles de votre [Charte du Groupe (`Band Charter`)](./00_The_Band_Charter.md) — notamment pour définir quels membres participent aux recettes du merch.
 
 ![Band Creation Dashboard](./assets/band-creation-dashboard.png)
 

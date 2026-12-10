@@ -32,6 +32,19 @@ Construisez et ajustez votre rythme scénique jusqu'à la fin des balances :
 Les pénalités de couvre-feu en salle sont bien réelles. À mesure que vous cochez, décochez ou ajoutez des titres, BandMath calcule **`ACTIVE SET LENGTH`** dynamiquement à la seconde près (ex. **`22m 58s`**) :
 * **Vérification du Créneau en Temps Réel :** Comparez **`ACTIVE SET LENGTH`** avec votre durée attribuée au programme (`45 min`, `30 min`, etc.) affichée dans **`Event Details` → `BILL & INFO`** afin de ne jamais dépasser le couvre-feu.
 
+---
+
+## 4. `TONIGHT'S SETLIST` & Export PDF de Setlist Imprimable en 1 Page
+
+Associez directement n'importe quelle setlist enregistrée à un concert et générez un PDF épuré, prêt pour la scène, le plateau, l'ingénieur du son et l'éclairagiste — sans aucune mise en page dans Word ou Google Docs :
+
+1. Ouvrez votre concert (**`Events` → `Event Details` → `BILL & INFO`**) et faites défiler jusqu'à la carte **`TONIGHT'S SETLIST`**.
+2. Appuyez sur le sélecteur de setlist pour choisir n'importe quelle setlist enregistrée depuis votre **Setlist Organizer** (chaque option affiche son nombre de morceaux actifs et sa durée totale, ex. `12 SONGS · 48M 30S`).
+3. Exportez ou partagez en un clic :
+   * **`Download Setlist` :** Génère un **PDF imprimable en 1 page** net et lisible incluant votre **Logo du Groupe** (s'il a été importé lors de l'onboarding ou dans **`Band Settings` → `Band Details`**), le titre du concert, la salle, la date, l'ordre numéroté des morceaux, les tonalités/notes, les durées ainsi que le bandeau de pied de page `BANDMATH`.
+   * **`Copy Setlist Link`** *(Web)* : Met en ligne le PDF généré et copie un lien de partage direct prêt à être collé par e-mail, WhatsApp ou SMS.
+   * **`Send Setlist`** *(iOS & Android)* : Ouvre la feuille de partage native de votre téléphone avec le PDF d'une page en pièce jointe pour AirDrop, Messages, WhatsApp ou e-mail.
+
 :::tip Les Horaires de Scène ne Restreignent Jamais votre Table de Merch
 Définir un créneau scénique de `45 min` sur un concert maintient votre feuille de route et votre setlist alignées, tandis que la **Fenêtre Merch du Concert (`Event Merch Window`)** de votre groupe (par défaut `3:00 PM – 4:00 AM` ou toute plage personnalisée définie par l'organisateur) couvre toute la journée du concert avant et après votre passage.
 :::

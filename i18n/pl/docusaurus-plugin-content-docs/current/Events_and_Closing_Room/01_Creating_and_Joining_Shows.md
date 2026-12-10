@@ -51,7 +51,7 @@ BandMath oddziela **czas występu zespołu na scenie** od **okna czasowego, w kt
 
 | Okno harmonogramu | Jak działa |
 | :--- | :--- |
-| **Slot sceniczny Run-of-Show** (`8:15 PM · 45 min`) | Opcjonalna godzina występu wyświetlana na karcie **`BILL & INFO` Show Call Sheet**, spójna z Twoim [Setlist Organizer](../Features/05_Setlist_Organizer.md). |
+| **Slot sceniczny Run-of-Show** (`8:15 PM · 45 min`) | Opcjonalna godzina występu wyświetlana na karcie **`BILL & INFO` Show Call Sheet**, spójna z Twoim [Setlist Organizer](../Features/05_Setlist_Organizer.md) oraz kartą **`TONIGHT'S SETLIST`** (gdzie zespoły mogą wybrać dzisiejszą setlistę i stuknąć **`Download Setlist`**, **`Copy Setlist Link`** w przeglądarce lub **`Send Setlist`** na telefonie, aby uzyskać 1-stronicowy PDF do druku). |
 | **Okno sprzedaży merchu (`MERCH WINDOW`)** | Określa, które transakcje **Merch Store** i Tap to Pay przypisują się automatycznie do tego koncertu w **`DEAL SHEET`**. Wybierz szybkie presety (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`** lub **`Weekend Festival (48h)`**) albo ustaw dowolną własną datę i godzinę startu oraz końca. |
 
 ![Merch Sales Time Window Sheet](./assets/event-merch-window.png)

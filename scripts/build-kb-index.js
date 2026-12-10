@@ -235,8 +235,15 @@ function extractSectionsAndScreens(body, locale, categoryId, docTitle) {
       const hMatch = line.match(/^(#{2,4})\s+(.+)$/);
       if (hMatch) {
         flushSection();
-        currentHeading = hMatch[2].replace(/\\\./g, '.').trim();
-        currentId = slugifyHeading(currentHeading) || `section-${sections.length + 1}`;
+        let rawHeading = hMatch[2].replace(/\\\./g, '.').trim();
+        let explicitId = null;
+        const idMatch = rawHeading.match(/\s*\{#([a-zA-Z0-9_-]+)\}\s*$/);
+        if (idMatch) {
+          explicitId = idMatch[1];
+          rawHeading = rawHeading.slice(0, idMatch.index).trim();
+        }
+        currentHeading = rawHeading;
+        currentId = explicitId || slugifyHeading(currentHeading) || `section-${sections.length + 1}`;
         currentLines = [];
         continue;
       }

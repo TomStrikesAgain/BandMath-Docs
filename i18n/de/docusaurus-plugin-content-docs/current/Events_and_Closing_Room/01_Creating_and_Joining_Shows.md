@@ -51,7 +51,7 @@ BandMath trennt sauber, **wann eine Band auf der Bühne spielt** und **wann Merc
 
 | Zeitfenster | Funktionsweise |
 | :--- | :--- |
-| **Run-of-Show-Bühnenslot** (`8:15 PM · 45 min`) | Optionale Bühnenzeit, angezeigt auf dem **`BILL & INFO` Show Call Sheet** und sauber verknüpft mit deinem [Setlist Organizer](../Features/05_Setlist_Organizer.md). |
+| **Run-of-Show-Bühnenslot** (`8:15 PM · 45 min`) | Optionale Bühnenzeit, angezeigt auf dem **`BILL & INFO` Show Call Sheet** und sauber verknüpft mit deinem [Setlist Organizer](../Features/05_Setlist_Organizer.md) sowie der Karte **`TONIGHT'S SETLIST`** (auf der Bands die Setlist für den Abend auswählen und für ein einseitiges druckfertiges PDF auf **`Download Setlist`**, im Web auf **`Copy Setlist Link`** oder mobil auf **`Send Setlist`** tippen können). |
 | **Merch-Verkaufszeitfenster** (`MERCH WINDOW`) | Steuert, welche **Merch Store**- und Tap-to-Pay-Verkäufe automatisch dieser Show in **`DEAL SHEET`** zugeordnet werden. Wähle Schnellvorlagen (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`** oder **`Weekend Festival (48h)`**) oder lege beliebige Start-/Enddaten und Uhrzeiten fest. |
 
 ![Merch Sales Time Window Sheet](./assets/event-merch-window.png)

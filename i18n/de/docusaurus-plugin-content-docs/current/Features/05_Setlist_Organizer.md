@@ -32,6 +32,19 @@ Baue und verfeinere euer Live-Pacing bis kurz vor dem Soundcheck:
 Curfew-Strafen in Clubs sind real. Während du Songs anhakst, abwählst oder hinzufügst, berechnet BandMath **`ACTIVE SET LENGTH`** sekundengenau in Echtzeit (z. B. **`22m 58s`**):
 * **Live-Slot-Abgleich:** Vergleiche **`ACTIVE SET LENGTH`** mit deiner zugewiesenen Run-of-Show-Spielzeit (`45 min`, `30 min` usw.) unter **Event Details → `BILL & INFO`**, damit ihr garantiert nicht überzieht.
 
+---
+
+## 4. `TONIGHT'S SETLIST` & einseitiger druckfertiger Setlist-PDF-Export {#4-tonights-setlist--1-page-printable-setlist-pdf-export}
+
+Verknüpfe jede gespeicherte Setlist direkt mit einer Show und erstelle ein sauberes, bühnenfertiges PDF für die Bühne, die Tontechnik und das Licht – ganz ohne Formatierung in Word oder Google Docs:
+
+1. Öffne deine Show (**`Events` → Event Details → `BILL & INFO`**) und scrolle zur Karte **`TONIGHT'S SETLIST`**.
+2. Tippe auf die Setlist-Auswahl, um eine beliebige gespeicherte Setlist aus deinem **Setlist Organizer** auszuwählen (jede Option zeigt die aktive Song-Anzahl und Gesamtlaufzeit, z. B. `12 SONGS · 48M 30S`).
+3. Mit einem Tipp exportieren oder teilen:
+   * **`Download Setlist`:** Erzeugt ein gestochen scharfes, **einseitiges druckfertiges PDF** mit eurem **Band-Logo** (sofern beim Onboarding oder unter **`Band Settings` → `Band Details`** hochgeladen), Show-Titel, Venue, Datum, nummerierter Song-Reihenfolge, Tonarten/Notizen, Songlängen und der charakteristischen `BANDMATH`-Fußzeile.
+   * **`Copy Setlist Link`** *(Web)*: Lädt das erzeugte PDF hoch und kopiert einen direkt teilbaren Link zum Einfügen in E-Mail, WhatsApp oder SMS.
+   * **`Send Setlist`** *(iOS & Android)*: Öffnet das native Teilen-Menü deines Smartphones mit dem angehängten einseitigen PDF für AirDrop, Nachrichten, WhatsApp oder E-Mail.
+
 :::tip Bühnenzeiten schränken deinen Merch-Stand niemals ein
 Ein `45 min`-Bühnenslot bei einer Show hält Run of Show und Setlist synchron, während das **Event Merch Window** deiner Band (standardmäßig `3:00 PM – 4:00 AM` oder ein vom Veranstalter definiertes Zeitfenster) den gesamten Showtag vor und nach eurem Auftritt abdeckt.
 :::

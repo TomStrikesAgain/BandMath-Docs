@@ -51,7 +51,7 @@ BandMath mantiene separado **cuándo toca una banda sobre el escenario** de **cu
 
 | Franja Horaria | Cómo Funciona |
 | :--- | :--- |
-| **Turno de Escenario (`Run-of-Show Stage Slot`)** (`8:15 PM · 45 min`) | Hora opcional de actuación mostrada en el **`BILL & INFO` Show Call Sheet** y emparejada limpiamente con tu [Organizador de Setlists (Setlist Organizer)](../Features/05_Setlist_Organizer.md). |
+| **Turno de Escenario (`Run-of-Show Stage Slot`)** (`8:15 PM · 45 min`) | Hora opcional de actuación mostrada en el **`BILL & INFO` Show Call Sheet** y emparejada limpiamente con tu [Organizador de Setlists (Setlist Organizer)](../Features/05_Setlist_Organizer.md) y con la tarjeta **`TONIGHT'S SETLIST`** (donde las bandas pueden elegir el setlist de esta noche y pulsar **`Download Setlist`**, **`Copy Setlist Link`** en Web o **`Send Setlist`** en móvil para obtener un PDF imprimible de 1 página). |
 | **Ventana Horaria de Ventas de Merch (`MERCH WINDOW`)** | Controla qué ventas de **Merch Store** y Tap to Pay se asignan automáticamente a este concierto en **`DEAL SHEET`**. Elige Preajustes Rápidos (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`** o **`Weekend Festival (48h)`**) o define cualquier fecha y hora de inicio/fin personalizada. |
 
 ![Hoja de Ventana Horaria de Merch](./assets/event-merch-window.png)

@@ -57,7 +57,7 @@ Zamiast pilnować splątanej sieci „kto komu ile wisi” na kartkach, BandMath
 <summary>Jak obsługujemy podatki od sprzedaży merchu i biletów?</summary>
 
 
-Ustaw domyślną stawkę podatku **Default Tax Rate (`%`)** w ustawieniach zespołu (`BAND SETTINGS`), a BandMath automatycznie przeniesie część podatkową każdej sprzedaży na konto **`VAT RES.` (VAT Bank)** w **Standings**, abyście nigdy nie wydali pieniędzy należnych fiskusowi. Podatek od biletów konfiguruje się per wydarzenie i jest on odliczany przed podziałem wpływów między zespoły. Zobacz [VAT Bank](./Team_Management/06_The_VAT_Bank.md) oraz [Podatki w trasie i nocne rozliczenia](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
+Ustaw domyślną stawkę podatku **Default Tax Rate (`%`)** w **`Band Settings` → `Financial Settings`** (dostępne zarówno w planie **Free**, jak i na płatnych kontach Merchant Account), a BandMath automatycznie przeniesie część podatkową każdej sprzedaży na konto **`VAT RES.` (VAT Bank)** w **Standings**, abyście nigdy nie wydali pieniędzy należnych fiskusowi. Podatek od biletów konfiguruje się per wydarzenie i jest on odliczany przed podziałem wpływów między zespoły. Zobacz [VAT Bank](./Team_Management/06_The_VAT_Bank.md) oraz [Podatki w trasie i nocne rozliczenia](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
 
 </details>
 
@@ -187,5 +187,21 @@ Stuknij **`Share`** na koncercie, aby otworzyć **`Share Ticket Link`**, wybierz
 
 
 Tak — włącz **Bouncer Safety Lock** (blokada wyjścia biometrią/kodem + opcjonalne systemowe przypinanie aplikacji App Pinning / Guided Access), zaproś obsługę bramki za pomocą **`6-character Till Code`** (`JOIN ORGANIZATION WITH TILL CODE`) albo zeskanuj kod QR parowania przez **`PAIR AS DOOR / BOUNCER TERMINAL`** na urządzeniu w kasie biletowej. Zobacz [POS biletów bramkowych, terminale i Tryb Bramkarza](./Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md).
+
+</details>
+
+<details name="faq_accordion">
+<summary>Czy BandMath może zautomatyzować cykliczne wydatki zespołu, takie jak czynsz za salę prób czy leasing busa?</summary>
+
+
+Tak! Dodając **`EXPENSE`**, **`INCOME`** lub **`TRANSFER`** w **Add Transaction**, przełącz **`Repeat Transaction`** i wybierz **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`** lub **`Yearly`** (z opcjonalną datą zakończenia End Date oraz inteligentnym dopasowaniem końców miesiąca). Zarządzaj harmonogramami i używaj **`PAUSE`** / **`RESUME`**, **`EDIT`** lub **`DELETE`** w dowolnym momencie z poziomu **`RECURRING SCHEDULES`** w nagłówku **Transaction Feed**. Zobacz [The Ledger](./Features/01_The_Ledger.md#transakcje-cykliczne-i-menedżer-recurring-schedules).
+
+</details>
+
+<details name="faq_accordion">
+<summary>Czy mogę wyeksportować lub wydrukować PDF z dzisiejszą setlistą i logo naszego zespołu?</summary>
+
+
+Tak! Wgraj opcjonalne **Band Logo** podczas onboardingu zespołu lub w dowolnej chwili w **`Band Settings` → `Band Details`**, a następnie otwórz zakładkę **`BILL & INFO`** swojego koncertu i wybierz setlistę w sekcji **`TONIGHT'S SETLIST`**. Stuknij **`Download Setlist`**, aby pobrać wyraźny 1-stronicowy PDF do druku, **`Copy Setlist Link`** w przeglądarce lub **`Send Setlist`** na iOS/Androidzie. Zobacz [Setlist Organizer](./Features/05_Setlist_Organizer.md#4-tonights-setlist-i-eksport-1-stronicowego-pdf-a-do-druku).
 
 </details>

@@ -51,7 +51,7 @@ BandMath keeps **when a band plays on stage** separate from **when merch sales a
 
 | Schedule Window | How It Works |
 | :--- | :--- |
-| **Run-of-Show Stage Slot** (`8:15 PM · 45 min`) | Optional stage time displayed on the **`BILL & INFO` Show Call Sheet** and paired cleanly with your [Setlist Organizer](../Features/05_Setlist_Organizer.md). |
+| **Run-of-Show Stage Slot** (`8:15 PM · 45 min`) | Optional stage time displayed on the **`BILL & INFO` Show Call Sheet** and paired cleanly with your [Setlist Organizer](../Features/05_Setlist_Organizer.md) and the **`TONIGHT'S SETLIST`** card (where bands can pick tonight's setlist and tap **`Download Setlist`**, **`Copy Setlist Link`** on Web, or **`Send Setlist`** on mobile for a 1-page printable PDF). |
 | **Merch Sales Time Window** (`MERCH WINDOW`) | Controls which **Merch Store** & Tap to Pay sales attribute automatically to this show in **`DEAL SHEET`**. Pick Quick Presets (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`**, or **`Weekend Festival (48h)`**) or set any custom start/end date and time. |
 
 ![Merch Sales Time Window Sheet](./assets/event-merch-window.png)

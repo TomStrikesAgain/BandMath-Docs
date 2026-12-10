@@ -24,6 +24,6 @@ BandMath formatea automáticamente tus campos numéricos y métricas usando el s
 
 Abre el **Menú Lateral (`≡`)** arriba a la derecha:
 * **Cambiar de Espacio en Cualquier Momento (`Switch Workspace`):** Salta al instante entre múltiples perfiles de **Artist (Band)**, **Promoter**, **Venue** y **Tour Manager** bajo un único inicio de sesión.
-* **Settings → `BAND SETTINGS` / `VENUE SETTINGS`:** Gestiona datos de la organización, **`Current Roster`**, **`DEFAULT TAX RATE (%)`**, **Stripe Payouts** y exportaciones **`Ledger CSV` / `Fan Emails`**.
+* **Settings → `BAND SETTINGS` / `VENUE SETTINGS`:** Gestiona datos de la organización (incluido tu **Band Logo** opcional para los PDFs de Setlist), **`Current Roster`**, **`Financial Settings`** (**`Base Currency`** y **`DEFAULT TAX RATE (%)`**—disponible para **todas las bandas en el plan Free** además de las Cuentas de Comercio de pago), **Stripe Payouts** *(Merchant Account)* y exportaciones **`Ledger CSV` / `Fan Emails`**.
 * **Settings → `USER SETTINGS`:** Consulta **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`)**, gestiona tu correo electrónico, lee los **Terms of Service** y **Privacy Policy**, vuelve a ver la **App Orientation Guide** o inicia **Delete Account**.
 * **Support:** Envía mensajes y adjunta capturas de pantalla directamente a nuestro equipo desde dentro de la app.

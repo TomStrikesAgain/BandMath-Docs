@@ -24,6 +24,6 @@ BandMath automatycznie formatuje pola finansowe i wskaźniki przy użyciu symbol
 
 Otwórz **Menu Drawer (`≡`)** w prawym górnym rogu:
 * **Przełączaj przestrzenie w dowolnym momencie (`Switch Workspace`):** Przeskakuj błyskawicznie między wieloma profilami **Artist (Band)**, **Promoter**, **Venue** i **Tour Manager** na jednym loginie.
-* **Settings → `BAND SETTINGS` / `VENUE SETTINGS`:** Zarządzaj danymi organizacji, listą **`Current Roster`**, stawką **`DEFAULT TAX RATE (%)`**, kontem **Stripe Payouts** oraz eksportami **`Ledger CSV` / `Fan Emails`**.
+* **Settings → `BAND SETTINGS` / `VENUE SETTINGS`:** Zarządzaj danymi organizacji (w tym opcjonalnym **logo zespołu (`Band Logo`)** dla Setlist PDF), listą **`Current Roster`**, sekcją **`Financial Settings`** (**`Base Currency`** i **`DEFAULT TAX RATE (%)`** — dostępnymi dla **wszystkich zespołów w planie Free**, jak i płatnych kont Merchant Account), kontem **Stripe Payouts** *(Merchant Account)* oraz eksportami **`Ledger CSV` / `Fan Emails`**.
 * **Settings → `USER SETTINGS`:** Sprawdzaj sekcję **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`)**, zarządzaj adresem e-mail, przeczytaj **Terms of Service** i **Privacy Policy**, uruchom ponownie **App Orientation Guide** albo wywołaj **Delete Account**.
 * **Support:** Wysyłaj wiadomości i załączaj zrzuty ekranu bezpośrednio do naszego zespołu prosto z aplikacji.

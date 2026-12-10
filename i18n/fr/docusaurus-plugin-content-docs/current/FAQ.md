@@ -57,7 +57,7 @@ Au lieu de gérer un écheveau complexe de « qui doit à qui » sur papier, Ban
 <summary>Comment gère-t-on les taxes sur les ventes de merch et de billets ?</summary>
 
 
-Définissez votre **Taux de Taxe par Défaut (`DEFAULT TAX RATE (%)`)** dans **`BAND SETTINGS`** et BandMath transfère automatiquement la part de taxe de chaque vente dans **`VAT RES.` (VAT Bank)** sur **`Standings`** afin de ne jamais dépenser l'argent dû à l'État. La taxe billetterie est configurée par événement et déduite avant les répartitions multi-groupes. Consultez [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) et [Fiscalité de Tournée & Clôtures Nocturnes](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
+Définissez votre **Taux de Taxe par Défaut (`DEFAULT TAX RATE (%)`)** dans **`Band Settings` → `Financial Settings`** (disponible sur le forfait **Free** ainsi que sur les Comptes Marchands payants) et BandMath transfère automatiquement la part de taxe de chaque vente dans **`VAT RES.` (VAT Bank)** sur **`Standings`** afin de ne jamais dépenser l'argent dû à l'État. La taxe billetterie est configurée par événement et déduite avant les répartitions multi-groupes. Consultez [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) et [Fiscalité de Tournée & Clôtures Nocturnes](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
 
 </details>
 
@@ -187,5 +187,21 @@ Appuyez sur **`Share`** sur le concert pour ouvrir **`Share Ticket Link`**, sél
 
 
 Oui — activez le **Bouncer Safety Lock** (verrouillage de sortie par biométrie/code + épinglage d'app OS ou Accès Guidé en option), invitez le personnel de porte via un **`6-character Till Code`** (`JOIN ORGANIZATION WITH TILL CODE`), ou scannez un QR d'appairage avec **`PAIR AS DOOR / BOUNCER TERMINAL`** sur un appareil dédié à la porte. Consultez [Billets Porte, Terminaux & Mode Bouncer](./Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md).
+
+</details>
+
+<details name="faq_accordion">
+<summary>BandMath peut-il automatiser les dépenses récurrentes du groupe comme le loyer du local de répétition ou le leasing du van ?</summary>
+
+
+Oui ! Lors de l'ajout d'une **`EXPENSE`**, d'un **`INCOME`** ou d'un **`TRANSFER`** dans **Add Transaction**, activez **`Repeat Transaction`** et choisissez **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`** ou **`Yearly`** (avec une Date de fin facultative et ajustement intelligent de fin de mois). Gérez, mettez en pause / reprenez (**`PAUSE`** / **`RESUME`**), modifiez (**`EDIT`**) ou supprimez (**`DELETE`**) vos échéanciers à tout moment depuis **`RECURRING SCHEDULES`** dans l'en-tête du **Transaction Feed**. Consultez [Le Grand Livre](./Features/01_The_Ledger.md#recurring-transactions--recurring-schedules-manager).
+
+</details>
+
+<details name="faq_accordion">
+<summary>Puis-je exporter ou imprimer un PDF de la setlist du soir avec le logo de notre groupe ?</summary>
+
+
+Oui ! Importez votre **Logo du Groupe** facultatif lors de l'onboarding du groupe ou à tout moment dans **`Band Settings` → `Band Details`**, puis ouvrez l'onglet **`BILL & INFO`** de votre concert et sélectionnez une setlist sous **`TONIGHT'S SETLIST`**. Appuyez sur **`Download Setlist`** pour générer un PDF imprimable net en 1 page, **`Copy Setlist Link`** sur le Web ou **`Send Setlist`** sur iOS/Android. Consultez [L'Organisateur de Setlists](./Features/05_Setlist_Organizer.md#4-tonights-setlist--1-page-printable-setlist-pdf-export).
 
 </details>

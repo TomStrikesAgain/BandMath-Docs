@@ -28,9 +28,11 @@ BandMath admite cuatro roles organizativos de espacio de trabajo, además de acc
 ¿Desempeñas varios papeles en tu escena musical local, como tocar el bajo en dos bandas y promocionar noches en salas los fines de semana? Abre el **Menú Lateral (`≡`)** arriba a la derecha y pulsa **`Switch Workspace`** para alternar al instante entre tus perfiles de **Artist**, **Promoter**, **Venue** y **Tour Manager** bajo una sola cuenta. Consulta la [Guía Rápida para Promotores, Salas y Tour Managers](./03_Venues_and_Tour_Managers.md) para flujos de organizaciones externas.
 :::
 
-## 3. Configurar el Perfil de tu Banda
+## 3. Configurar el Perfil de tu Banda (Alta en 2 Pasos y Logo de la Banda)
 
-Al crear un nuevo espacio de **Banda** (durante el registro o mediante **Create new band**), introduce el nombre de la banda, tu nombre visible como miembro y selecciona tu **Moneda Base (Base Currency)** (`EUR €`, `USD $`, `GBP £`, etc.).
+Al crear un nuevo espacio de **Banda** (durante el registro o mediante **Create new band**), BandMath te guía por un rápido **asistente de alta en 2 pasos**:
+1. **Datos de la Banda y Logo Opcional (`Band Details`):** Introduce el nombre de la banda, tu nombre visible como miembro, elige tu **Moneda Base (`Base Currency`)** (`EUR €`, `USD $`, `GBP £`, etc.) y, opcionalmente, sube un **Logo de la Banda** (`PNG`, `JPG` o `WebP`). Tu logo aparece automáticamente en la parte superior de los **PDFs de Setlist** imprimibles de 1 página de tu banda—y puedes subirlo, cambiarlo o eliminarlo en cualquier momento después desde **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.
+2. **Plantilla y Estatuto de la Banda:** Añade de inmediato a tus compañeros de banda como [Perfiles Sombra](../Team_Management/02_Shadow_Profiles.md) (cada uno con un código de invitación de 6 caracteres) y revisa las reglas de tu [Band Charter](./00_The_Band_Charter.md)—incluido si determinados miembros participan en el reparto de merch.
 
 ![Panel de Creación de Banda](./assets/band-creation-dashboard.png)
 

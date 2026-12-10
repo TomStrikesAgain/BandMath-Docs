@@ -51,7 +51,7 @@ BandMath dissocie **l'heure à laquelle un groupe joue sur scène** de **la plag
 
 | Fenêtre Horaire | Fonctionnement |
 | :--- | :--- |
-| **Créneau Scène (`Run-of-Show Stage Slot`)** (`8:15 PM · 45 min`) | Horaire de passage facultatif affiché sur la **`Show Call Sheet` (`BILL & INFO`)** et couplé proprement avec votre [`Setlist Organizer`](../Features/05_Setlist_Organizer.md). |
+| **Créneau Scène (`Run-of-Show Stage Slot`)** (`8:15 PM · 45 min`) | Horaire de passage facultatif affiché sur la **`Show Call Sheet` (`BILL & INFO`)** et couplé proprement avec votre [`Setlist Organizer`](../Features/05_Setlist_Organizer.md) et la carte **`TONIGHT'S SETLIST`** (où les groupes peuvent choisir la setlist du soir et appuyer sur **`Download Setlist`**, **`Copy Setlist Link`** sur le Web ou **`Send Setlist`** sur mobile pour obtenir un PDF imprimable en 1 page). |
 | **Fenêtre de Vente Merch (`MERCH WINDOW`)** | Détermine quelles ventes **`Merch Store`** & Tap to Pay sont attribuées automatiquement à ce concert dans **`DEAL SHEET`**. Choisissez les préréglages rapides (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`** ou **`Weekend Festival (48h)`**) ou définissez n'importe quelle date et heure de début/fin personnalisée. |
 
 ![Merch Sales Time Window Sheet](./assets/event-merch-window.png)

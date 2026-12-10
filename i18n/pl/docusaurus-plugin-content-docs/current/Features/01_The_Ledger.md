@@ -30,6 +30,12 @@ Każdy standardowy wpis w księdze posiada pełną kontrolę podglądu i edycji 
 
 ![Modify Transaction](./assets/shared-expenses-credits_01.png)
 
+### Transakcje cykliczne i menedżer `RECURRING SCHEDULES`
+Koniec z ręcznym wpisywaniem co miesiąc czynszu za salę prób, leasingu busa, magazynu, ubezpieczenia czy stałych subskrypcji zespołu:
+* **Włącz `Repeat Transaction`:** Dodając **`EXPENSE`**, **`INCOME`** lub **`TRANSFER`** w **Add Transaction**, przełącz opcję **`Repeat Transaction`** i wybierz częstotliwość: **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`** lub **`Yearly`** (z automatycznym dopasowaniem końców miesiąca — np. 31 sty → 28/29 lut → 31 mar — oraz opcjonalną datą zakończenia **End Date**). BandMath automatycznie zaksięguje każde zaplanowane wystąpienie w Twojej księdze w dniu jego wymagalności.
+* **Zarządzaj harmonogramami (`RECURRING SCHEDULES`):** Stuknij **`RECURRING SCHEDULES`** w nagłówku **Transaction Feed**, aby zobaczyć wszystkie aktywne i wstrzymane harmonogramy wraz z datą następnego wykonania. Z poziomu jednego arkusza możesz użyć **`PAUSE`** / **`RESUME`**, **`EDIT`** (zmiana częstotliwości lub daty końcowej) albo **`DELETE`** (zatrzymanie powtarzania, zabezpieczone dedykowanym oknem potwierdzenia).
+* **Odznaka cykliczności przy wpisach w księdze:** Automatycznie zaksięgowane transakcje mają w **Transaction Detail** oznaczenie transakcji cyklicznej i można je edytować lub zatrzymać bez usuwania historycznych wpisów z księgi.
+
 ## Wspólne wydatki i uznania
 
 Trasa to gra zespołowa. Każda osoba w zespole może opłacić wydatek i rozdzielić go między dowolną kombinację aktywnych członków (`Split by`). Podobnie każdy może odebrać gotówkową wypłatę od klubu i uznać udział całego zespołu, podczas gdy BandMath precyzyjnie zapisuje, kto fizycznie trzyma pieniądze w **Transaction Detail**.

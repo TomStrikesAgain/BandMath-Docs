@@ -32,6 +32,19 @@ Układaj i szlifuj dynamikę koncertu aż do samego soundchecku:
 Kary za przekroczenie curfew w klubach potrafią boleć. Gdy zaznaczasz, odznaczasz lub dodajesz utwory, BandMath wylicza **`ACTIVE SET LENGTH`** dynamicznie co do sekundy (np. **`22m 58s`**):
 * **Kontrola slotu w czasie rzeczywistym:** Porównuj **`ACTIVE SET LENGTH`** z przydzielonym czasem w harmonogramie Run-of-Show (`45 min`, `30 min` itd.) widocznym w **Event Details → `BILL & INFO`**, aby nigdy nie przekroczyć ustalonej godziny zejścia ze sceny.
 
+---
+
+## 4. `TONIGHT'S SETLIST` i eksport 1-stronicowego PDF-a do druku
+
+Podepnij dowolną zapisaną setlistę bezpośrednio do koncertu i wygeneruj przejrzysty, gotowy na scenę PDF na podłogę, dla realizatora dźwięku i oświetleniowca — bez mozolnego formatowania w Wordzie czy Dokumentach Google:
+
+1. Otwórz swój koncert (**`Events` → Event Details → `BILL & INFO`**) i przewiń do karty **`TONIGHT'S SETLIST`**.
+2. Stuknij selektor setlisty, aby wybrać dowolną zapisaną setlistę z **Setlist Organizer** (każda pozycja pokazuje liczbę aktywnych utworów i łączny czas trwania, np. `12 SONGS · 48M 30S`).
+3. Wyeksportuj lub udostępnij jednym stuknięciem:
+   * **`Download Setlist`:** Generuje wyraźny, **1-stronicowy PDF do druku** z Waszym **logo zespołu (Band Logo)** (jeśli zostało wgrane podczas onboardingu lub w **`Band Settings` → `Band Details`**), nazwą koncertu, klubem, datą, numerowaną kolejnością utworów, tonacjami/notatkami, czasami trwania oraz charakterystycznym paskiem stopki `BANDMATH`.
+   * **`Copy Setlist Link`** *(Web)*: Wysyła wygenerowany PDF i kopiuje bezpośredni link do udostępnienia — gotowy do wklejenia w e-mailu, na WhatsAppie lub w SMS-ie.
+   * **`Send Setlist`** *(iOS i Android)*: Otwiera systemowy arkusz udostępniania w telefonie z załączonym 1-stronicowym PDF-em dla AirDrop, Wiadomości, WhatsAppa lub poczty e-mail.
+
 :::tip Czasy sceniczne nigdy nie ograniczają stoiska z merchem
 Ustawienie 45-minutowego slotu scenicznego na koncercie porządkuje Run of Show i setlistę, natomiast **Event Merch Window** Twojego zespołu (domyślnie `3:00 PM – 4:00 AM` lub dowolne okno ustawione przez organizatora) obejmuje cały dzień koncertowy przed i po Waszym występie.
 :::

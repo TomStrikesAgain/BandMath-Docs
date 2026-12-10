@@ -30,6 +30,12 @@ Cada asiento estándar del libro incluye controles completos de inspección y ed
 
 ![Modificar Transacción](./assets/shared-expenses-credits_01.png)
 
+### Transacciones Recurrentes y Gestor de `RECURRING SCHEDULES` {#recurring-transactions--recurring-schedules-manager}
+Deja de volver a introducir cada mes el alquiler del local de ensayo, el renting de la furgoneta, el trastero, el seguro o las suscripciones recurrentes de la banda:
+* **Activa `Repeat Transaction`:** Al registrar un **`EXPENSE`**, **`INCOME`** o **`TRANSFER`** en **Add Transaction**, activa **`Repeat Transaction`** y elige una periodicidad: **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`** o **`Yearly`** (con ajuste automático de fin de mes—p. ej., 31 de ene → 28/29 de feb → 31 de mar—y una **Fecha de Fin (`End Date`)** opcional). BandMath registra automáticamente cada movimiento programado en tu Libro Mayor en su fecha de vencimiento.
+* **Gestiona Programaciones (`RECURRING SCHEDULES`):** Pulsa **`RECURRING SCHEDULES`** en la cabecera del **Transaction Feed** para ver cada programación activa o pausada junto con su próxima fecha de ejecución. Desde una misma hoja puedes usar **`PAUSE`** / **`RESUME`**, **`EDIT`** para cambiar la frecuencia o fecha de fin, o **`DELETE`** (dejar de repetir, protegido por un diálogo de confirmación específico).
+* **Insignia de Recurrencia en los Asientos del Libro:** Las transacciones registradas automáticamente muestran una insignia de recurrencia en **Transaction Detail** y pueden editarse o detenerse sin borrar los asientos históricos del libro mayor.
+
 ## Gastos y Créditos Compartidos
 
 Salir de gira es un trabajo en equipo. Cualquier miembro de la banda puede pagar un gasto y dividirlo entre cualquier combinación de miembros activos (**`Split by`**). Del mismo modo, cualquiera puede aceptar un pago en efectivo de una sala y abonar a toda la banda su parte correspondiente mientras BandMath rastrea con precisión quién tiene la custodia en **Transaction Detail**.

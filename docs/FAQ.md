@@ -57,7 +57,7 @@ Instead of managing a messy web of "who owes who" on paper, BandMath calculates 
 <summary>How do we handle taxes on merch and ticket sales?</summary>
 
 
-Set your **Default Tax Rate (`%`)** in Band Settings (`BAND SETTINGS`) and BandMath automatically moves the tax portion of every sale into **`VAT RES.` (VAT Bank)** on **Standings** so you never spend government tax money. Ticket tax is configured per event and backed out before multi-band splits. See [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) and [Touring Tax & Nightly Settlements](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
+Set your **Default Tax Rate (`%`)** in **`Band Settings` → `Financial Settings`** (available on the **Free** plan as well as paid Merchant Accounts) and BandMath automatically moves the tax portion of every sale into **`VAT RES.` (VAT Bank)** on **Standings** so you never spend government tax money. Ticket tax is configured per event and backed out before multi-band splits. See [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) and [Touring Tax & Nightly Settlements](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
 
 </details>
 
@@ -187,5 +187,21 @@ Tap **`Share`** on the show to open **`Share Ticket Link`**, select your **`ATTR
 
 
 Yes—either enable **Bouncer Safety Lock** (biometric/passcode exit lock + optional OS App Pinning / Guided Access), invite door staff via a **`6-character Till Code`** (`JOIN ORGANIZATION WITH TILL CODE`), or scan a pairing QR with **`PAIR AS DOOR / BOUNCER TERMINAL`** on a box-office device. See [Door Tickets, Terminals & Bouncer Mode](./Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md).
+
+</details>
+
+<details name="faq_accordion">
+<summary>Can BandMath automate recurring band expenses like rehearsal room rent or van leases?</summary>
+
+
+Yes! When adding an **`EXPENSE`**, **`INCOME`**, or **`TRANSFER`** in **Add Transaction**, toggle **`Repeat Transaction`** and choose **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`**, or **`Yearly`** (with optional End Date and smart month-end clamping). Manage, **`PAUSE`** / **`RESUME`**, **`EDIT`**, or **`DELETE`** schedules anytime from **`RECURRING SCHEDULES`** in the **Transaction Feed** header. See [The Ledger](./Features/01_The_Ledger.md#recurring-transactions--recurring-schedules-manager).
+
+</details>
+
+<details name="faq_accordion">
+<summary>Can I export or print a PDF of tonight's setlist with our band logo?</summary>
+
+
+Yes! Upload your optional **Band Logo** during Band Onboarding or anytime in **`Band Settings` → `Band Details`**, then open your show's **`BILL & INFO`** tab and pick a setlist under **`TONIGHT'S SETLIST`**. Tap **`Download Setlist`** for a crisp 1-page printable PDF, **`Copy Setlist Link`** on Web, or **`Send Setlist`** on iOS/Android. See [The Setlist Organizer](./Features/05_Setlist_Organizer.md#4-tonights-setlist--1-page-printable-setlist-pdf-export).
 
 </details>

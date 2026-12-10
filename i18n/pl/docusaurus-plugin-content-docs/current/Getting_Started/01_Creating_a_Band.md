@@ -28,9 +28,11 @@ BandMath obsługuje cztery organizacyjne role przestrzeni roboczej — oraz wydz
 Łączysz kilka ról na lokalnej scenie — na przykład grasz na basie w dwóch zespołach, a w weekendy organizujesz koncerty klubowe? Otwórz **Menu Drawer (`≡`)** w prawym górnym rogu i stuknij **`Switch Workspace`**, aby płynnie przeskakiwać między profilami **Artist**, **Promoter**, **Venue** i **Tour Manager** na jednym koncie. Zobacz [Szybki start dla Promoterów, Klubów i Tour Managerów](./03_Venues_and_Tour_Managers.md), aby poznać scenariusze pracy organizacji zewnętrznych.
 :::
 
-## 3. Konfiguracja profilu zespołu
+## 3. Konfiguracja profilu zespołu (2-etapowy onboarding i logo zespołu)
 
-Podczas tworzenia nowej przestrzeni **Band** (podczas rejestracji lub przez **Create new band**) wpisz nazwę zespołu, swoją nazwę członka w zespole oraz wybierz **Walutę bazową (Base Currency)** (`EUR €`, `USD $`, `GBP £` itd.).
+Podczas tworzenia nowej przestrzeni **Band** (podczas rejestracji lub przez **Create new band**) BandMath prowadzi Cię przez szybki **2-etapowy kreator wdrożenia**:
+1. **Dane zespołu i opcjonalne logo zespołu (Band Logo):** Wpisz nazwę zespołu, swoją nazwę członka w zespole, wybierz **Walutę bazową (`Base Currency`)** (`EUR €`, `USD $`, `GBP £` itd.) i opcjonalnie wgraj **Band Logo** (`PNG`, `JPG` lub `WebP`). Twoje logo pojawi się automatycznie na górze 1-stronicowych plików **Setlist PDF** do druku — a później w każdej chwili możesz je wgrać, podmienić lub usunąć w **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.
+2. **Skład i Karta Zespołu (Roster & Band Charter):** Od razu dodaj kolegów i koleżanki z zespołu jako [Shadow Profiles](../Team_Management/02_Shadow_Profiles.md) (każda osoba z 6-znakowym kodem zaproszenia) i przejrzyj zasady swojej [Karty Zespołu](./00_The_Band_Charter.md) — w tym to, czy poszczególni członkowie uczestniczą w podziale przychodów z merchu.
 
 ![Band Creation Dashboard](./assets/band-creation-dashboard.png)
 

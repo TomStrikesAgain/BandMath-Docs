@@ -33,7 +33,7 @@ Busy rooms and festivals run multiple door phones at once. Inside your Promoter,
 
 ![Staff & Box Office Tills Hub](./assets/promoter-staff-tills.png)
 
-* **Pair Dedicated Door / Bouncer Devices (`PAIR AS DOOR / BOUNCER TERMINAL`):** Tap **`QR / RE-PAIR`** on a **`HARDWARE TERMINAL`** row to display its one-time pairing QR code and **6-Character Terminal Pairing Code**. On the door phone's login screen, tap **`PAIR AS DOOR / BOUNCER TERMINAL`** and either **scan the QR code** or **type the 6-Character Terminal Pairing Code** directly—binding the device immediately to your merchant account with zero admin password entry.
+* **Pair & Rename Dedicated Door / Bouncer Devices (`PAIR AS DOOR / BOUNCER TERMINAL`):** New terminals automatically receive unique auto-incremented names (e.g., `Door 1`, `Door 2`), and you can tap the **`Rename Terminal`** pencil icon on any row in **`Staff & Box Office Tills`** to label it clearly (e.g., `Main Gate Scanner` or `VIP Door`). Tap **`QR / RE-PAIR`** on a **`HARDWARE TERMINAL`** row to display its one-time pairing QR code and **6-Character Terminal Pairing Code**. On the door phone's login screen, tap **`PAIR AS DOOR / BOUNCER TERMINAL`** and either **scan the QR code** or **type the 6-Character Terminal Pairing Code** directly—binding the device immediately to your merchant account with zero admin password entry.
 * **Attach a Personal Staff Account (`JOIN ORGANIZATION WITH TILL CODE`):** Hired door staff who already have their own BandMath login can also open **`Settings` → `USER SETTINGS`** and enter a **6-character Till Code** under **`JOIN ORGANIZATION WITH TILL CODE`** to operate as scoped **`DOOR & BOX OFFICE STAFF`**.
 
 ![Terminal QR Pairing Sheet](./assets/terminal-qr-pairing-sheet.png)
@@ -45,7 +45,7 @@ Busy rooms and festivals run multiple door phones at once. Inside your Promoter,
 Every box-office shift tracks its own starting cash float, card sales, and cash sales independently so multi-staff nights balance cleanly:
 
 * **Tap `CHECK OUT TERMINAL & START SHIFT` on the Door Device:** Before scanning or selling walk-up tickets, the door operator enters their name and optional starting change float inside **`STANDBY / READY FOR SHIFT`** to open their auditable shift.
-* **Viewing Live Shift Totals & Ending a Shift (`SHIFT REPORTS` vs. Door Terminal):** Paired **Door Terminals** stay scoped to ticket sales and QR scanning (they do not expose the organizer's `SHIFT REPORTS` admin button). Organizers audit live gross cash, card sales, and active/closed shifts at any time from **`Event Details` → `TICKETS` → `SHIFT REPORTS`** or from **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`** (`Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop`, and **`Actual Cash Dropped`** with automatic **`EXACT MATCH`** or discrepancy flags).
+* **Viewing Live Shift Totals, Throughput & Ending a Shift (`SHIFT REPORTS` vs. Door Terminal):** Paired **Door Terminals** stay scoped to ticket sales and QR scanning (they do not expose the organizer's `SHIFT REPORTS` admin button). Organizers audit live gross cash, card sales, and active/closed shifts at any time from **`Event Details` → `TICKETS` → `SHIFT REPORTS`** or from **`Staff & Box Office Tills` → `CHECK IN / CASH DROP`**. The report includes a **`LIVE DOOR THROUGHPUT (15M)`** summary showing each terminal's scans in the last 15 minutes (`scans/min` + total scans) and 15-minute door orders/sales, sorts **`ACTIVE SHIFT`** terminals above **`CLOSED`** shifts, and tracks `Tickets Scanned`, `Card / Tap to Pay Sales`, `Starting Cash Float`, `Cash Tickets / Orders Sold`, `Expected Total in Pouch`, `Expected Net Cash Drop`, and **`Actual Cash Dropped`** with automatic **`EXACT MATCH`** or discrepancy flags.
 
 ![Terminal Shift Check-Out Screen](./assets/terminal-shift-checkout.png)
 
@@ -65,8 +65,8 @@ Open **Bouncer Mode** and enable the **Bouncer Safety Lock** before handing your
 
 ![Bouncer Wrong Show Date Guard](./assets/bouncer-wrong-show-date.png)
 
-### Live Guest List Check-In (`Guest List`)
-From **`Event Details` → `TICKETS`** (scroll to bottom) or inside door mode, open **`Guest List`** to view live check-in progress (`116 / 191 checked in`), inspect buyer emails and ticket counts (`1 Ticket`, `Scanned`, `All Scanned`), and manually admit attendees whose phone battery died.
+### Live Guest List Check-In & Cash Door Voids (`Guest List`)
+From **`Event Details` → `TICKETS`** (scroll to bottom) or inside door mode, open **`Guest List`** to view live check-in progress (`116 / 191 checked in`), inspect buyer emails and ticket counts (`1 Ticket`, `Scanned`, `All Scanned`), manually admit attendees whose phone battery died, or **void/refund mistaken cash door ticket orders** cleanly so door counts and till cash drop math stay exact.
 
 ![Event Guest List Sheet](./assets/guest-list-sheet.png)
 

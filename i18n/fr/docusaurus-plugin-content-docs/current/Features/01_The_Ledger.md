@@ -30,6 +30,12 @@ Chaque écriture standard du grand livre dispose de contrôles complets d'inspec
 
 ![Modify Transaction](./assets/shared-expenses-credits_01.png)
 
+### Transactions Récurrentes & Gestionnaire `RECURRING SCHEDULES`
+Ne ressaisissez plus chaque mois le loyer du local de répétition, le leasing du van, le box de stockage, l'assurance ou les abonnements récurrents du groupe :
+* **Activer `Repeat Transaction` :** Lors de la saisie d'une **`EXPENSE`**, d'un **`INCOME`** ou d'un **`TRANSFER`** dans **Add Transaction**, activez **`Repeat Transaction`** et choisissez une fréquence : **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`** ou **`Yearly`** (avec ajustement automatique de fin de mois — ex. 31 janv. → 28/29 févr. → 31 mars — et une **Date de fin** facultative). BandMath enregistre automatiquement chaque échéance programmée dans votre Grand Livre à sa date d'échéance.
+* **Gérer les Échéanciers (`RECURRING SCHEDULES`) :** Appuyez sur **`RECURRING SCHEDULES`** depuis l'en-tête du **Transaction Feed** pour consulter chaque échéancier actif ou en pause avec sa prochaine date d'exécution. Depuis une seule fenêtre, vous pouvez mettre en pause / reprendre (**`PAUSE`** / **`RESUME`**), modifier la fréquence ou la date de fin (**`EDIT`**), ou supprimer l'échéancier (**`DELETE`** pour arrêter la répétition, protégé par une boîte de confirmation dédiée).
+* **Badge Récurrent sur les Écritures :** Les transactions générées automatiquement affichent un badge de récurrence dans **Transaction Detail** et peuvent être modifiées ou arrêtées sans effacer l'historique des écritures passées.
+
 ## Dépenses & Crédits Partagés
 
 Une tournée est un effort d'équipe. N'importe quel membre du groupe peut avancer une dépense et la diviser entre n'importe quelle combinaison de membres actifs (`Split by`). De même, n'importe qui peut recevoir un paiement en espèces d'une salle et créditer tout le groupe de sa part pendant que BandMath suit proprement la garde des fonds dans **Transaction Detail**.
