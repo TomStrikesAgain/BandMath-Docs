@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:26:18.618Z",
+  "generatedAt": "2026-12-10T16:58:43.735Z",
   "locales": {
     "en": {
       "categories": [
@@ -26,7 +26,7 @@
               "title": "The First Tour: A Quick Walkthrough",
               "sidebarLabel": "The First Tour: A Quick Walkthrough",
               "position": 1,
-              "screenshotCount": 9
+              "screenshotCount": 10
             },
             {
               "id": "en:Getting_Started/Creating_a_Band",
@@ -2824,8 +2824,8 @@
           "title": "The First Tour: A Quick Walkthrough",
           "sidebarLabel": "The First Tour: A Quick Walkthrough",
           "position": 1,
-          "body": "\nReady to hit the road? Here is a quick 5-minute walkthrough of the core BandMath loop to get you started on your first tour.\n\n:::note Just Forming Your Band? Start with a Band Charter\nBefore logging your first expense, take 20 minutes to align on what counts as a shared expense, spending autonomy limits, and when to settle up: **[Before You Hit the Road: The Band Charter](/docs/Getting_Started/The_Band_Charter)**.\n:::\n\n:::tip Playing as a Promoter, Venue, or Tour Manager?\nIf you promote shows, manage a venue, or tour-manage multiple artists, BandMath has a dedicated 3-tab settlement & box office workspace built specifically for your calendar, multi-show ledger, staff box-office tills, QR door terminals, and nightly multi-band settlements. Jump straight to the [Promoters, Venues & Tour Managers Quickstart](/docs/Getting_Started/Venues_and_Tour_Managers).\n:::\n\n## 1. Navigate the 5-Tab Band Workspace & Menu Drawer\n\nWhen you log in as a **Band** (`Artist`), your bottom navigation bar gives you instant 1-tap access to every core workflow:\n* **Standings:** Your real-time balance (`YOUR STANDING`), **Band Treasury** (**Band Bank**, **VAT Reserve (`VAT RES.`)**, and **Cashbox** with a 1-tap **`RECONCILE`** till button), plus individual **Band Member Balances**.\n* **Transaction Feed:** Your searchable, filterable history (`ALL`, `INFLOW`, `EXPENSE`, `MERCH`, `TRANSFER`) with a **`Group Daily Sales`** toggle.\n* **Add Transaction (`+`):** Log any **`EXPENSE`**, **`INCOME`**, or **`TRANSFER`** in seconds, attach receipt photos, and customize who owes.\n* **Merch Store (Merch Stand):** Your live Point-of-Sale (POS) grid by merch category, with a floating **Cart** button in the bottom-right corner.\n* **Events:** Your interactive **Band Calendar** (`Month` / `2 WEEKS`), **Today** schedule (`+ ADD`), **Upcoming Events**, **Past Events**, online ticketing links, and nightly **Closing Room** settlements.\n\n![Menu Drawer](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/shared_menu_drawer.png)\n\nOpen the top-right **Menu Drawer (`≡`)** anytime to jump to your backroom & account tools:\n* **Merch Warehouse** (inventory valuation, restock recommendations, adding stock, and managing designs/types)\n* **Setlist Organizer** (set blocks, live set duration, song ordering)\n* **Settings** (`BAND SETTINGS` & `USER SETTINGS`)\n* **Support** (in-app Support & Feedback modal)\n* **Switch Workspace** (flip instantly between multiple Bands, Promoters, Venues, or Tour Manager profiles)\n\n## 2. Log an Expense\n\nDid someone buy gas for the van?\n1. Tap the center **`+` (`Add Transaction`)** tab on the bottom navigation bar.\n2. Stay on the **`EXPENSE`** tab (or switch to **`INCOME`** / **`TRANSFER`**).\n3. Set the **Date**, choose **Paid by** (a band member, **Band Bank**, or **Cashbox**), enter a **Title** (e.g., `Gas`) and **Amount**, and select which band members owe under **`WHO OWES?`**.\n4. Tap **`+ Add Receipt (optional)`** → **`ATTACH`** to save a photo of the paper receipt.\n5. Tap **`SAVE EXPENSE`**. BandMath automatically splits the expense (catching uneven pennies via [The Penny Catcher](/docs/Features/The_Penny_Catcher)) and updates everyone's standings.\n6. Verify the entry in the **Transaction Feed** tab and on **Standings**.\n\n![Log Expense](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction.png)\n\n## 3. Stock Your Merch Warehouse\n\nBefore you can sell merchandise at a show, set up your catalog and stock inside **`Menu (≡)` → `Merch Warehouse`**, which is organized into three tabs (`STOCK`, `ADD STOCK`, `CATALOG`):\n\n1. **Create Merch Types (`CATALOG` → `+ Create Your First Merch Type` / `+ Edit Types`):** Define what you print on—from T-Shirts, hoodies, and vinyl to hats or lighters. Merch types are completely customizable and unlimited.\n\n![Create Merch Types](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_add_category.png)\n\n2. **Add Designs (`CATALOG` → `+ ADD <TYPE> DESIGN`):** Attach designs to your merch types. Name the design and upload artwork—or save right away to use a Groovatar placeholder.\n\n![Add Designs](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_warehouse_catalog.png)\n\n3. **Add Inventory (`ADD STOCK`):** Pick your Merch Type and Design, enter the **Unit price** (cost) and **Retail price**, and fill in quantities for each size (`XS`, `S`, `M`, `L`, `XL`, `XXL`, or `N/A` for non-sized items like vinyl or hats), then tap **`ADD TO STOCK`**.\n\n![Add Inventory Flow](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_warehouse_add_stock.png)\n\n## 4. Ring Up a Sale in the Merch Store\n\nWhen you are at the merch table after a set:\n1. Open the **Merch Store** tab (T-shirt icon) and filter by category (`T-SHIRT`, `HAT`, etc.) or search by design name.\n2. Tap any size's price button (e.g., `€20`) to drop it into your floating **Cart** (or press and hold any row to edit stock quickly).\n\n![POS Add to Cart](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_dashboard.png)\n\n3. Tap the floating **Cart** button at the bottom right to review quantities, adjust **Tip** or **Discount**, pick **`Card`** (**Tap to Pay**), **`Cash`** (with explicit custody via `Who received it?`), or **`Pay by QR Code`**, and complete checkout.\n\n![POS Checkout](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_cart_review_merch.png)\n\nBandMath atomically deducts the items from your inventory, sets aside any configured tax into **`VAT RES.` (VAT Bank)**, and opens your itemized **Transaction Detail** receipt (`Resend Customer Receipt` anytime).\n\n![POS Log Sale](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transaction_detail_merch.png)\n\n## 5. Settle the Show & Check Standings\n\nAt the end of the night:\n* Head to the **Events** tab and open your show to settle door tickets, shared show expenses, and venue merch cuts in [The Closing Room](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room).\n* Open the **Standings** tab to reconcile physical cash (`RECONCILE` on the Cashbox card) or tap any member/bank row for **`Settle Up`** and **`Make a payment`**—Powered by [Automated Debt Settlement](/docs/Features/The_Ledger#automated-debt-settlement) so everyone gets square in the fewest possible transfers.\n\n![Standings Summary](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings.png)\n",
-          "plainText": "The First Tour: A Quick Walkthrough\n\nReady to hit the road? Here is a quick 5-minute walkthrough of the core BandMath loop to get you started on your first tour.\n\n Just Forming Your Band? Start with a Band Charter\nBefore logging your first expense, take 20 minutes to align on what counts as a shared expense, spending autonomy limits, and when to settle up: Before You Hit the Road: The Band Charter.\n\n Playing as a Promoter, Venue, or Tour Manager?\nIf you promote shows, manage a venue, or tour-manage multiple artists, BandMath has a dedicated 3-tab settlement & box office workspace built specifically for your calendar, multi-show ledger, staff box-office tills, QR door terminals, and nightly multi-band settlements. Jump straight to the Promoters, Venues & Tour Managers Quickstart.\n\n 1. Navigate the 5-Tab Band Workspace & Menu Drawer\n\nWhen you log in as a Band (Artist), your bottom navigation bar gives you instant 1-tap access to every core workflow:\n Standings: Your real-time balance (YOUR STANDING), Band Treasury (Band Bank, VAT Reserve (VAT RES.), and Cashbox with a 1-tap RECONCILE till button), plus individual Band Member Balances.\n Transaction Feed: Your searchable, filterable history (ALL, INFLOW, EXPENSE, MERCH, TRANSFER) with a Group Daily Sales toggle.\n Add Transaction (+): Log any EXPENSE, INCOME, or TRANSFER in seconds, attach receipt photos, and customize who owes.\n Merch Store (Merch Stand): Your live Point-of-Sale (POS) grid by merch category, with a floating Cart button in the bottom-right corner.\n Events: Your interactive Band Calendar (Month / 2 WEEKS), Today schedule (+ ADD), Upcoming Events, Past Events, online ticketing links, and nightly Closing Room settlements.\n\nOpen the top-right Menu Drawer (≡) anytime to jump to your backroom & account tools:\n Merch Warehouse (inventory valuation, restock recommendations, adding stock, and managing designs/types)\n Setlist Organizer (set blocks, live set duration, song ordering)\n Settings (BAND SETTINGS & USER SETTINGS)\n Support (in-app Support & Feedback modal)\n Switch Workspace (flip instantly between multiple Bands, Promoters, Venues, or Tour Manager profiles)\n\n 2. Log an Expense\n\nDid someone buy gas for the van?\n1. Tap the center + (Add Transaction) tab on the bottom navigation bar.\n2. Stay on the EXPENSE tab (or switch to INCOME / TRANSFER).\n3. Set the Date, choose Paid by (a band member, Band Bank, or Cashbox), enter a Title (e.g., Gas) and Amount, and select which band members owe under WHO OWES?.\n4. Tap + Add Receipt (optional) → ATTACH to save a photo of the paper receipt.\n5. Tap SAVE EXPENSE. BandMath automatically splits the expense (catching uneven pennies via The Penny Catcher) and updates everyone's standings.\n6. Verify the entry in the Transaction Feed tab and on Standings.\n\n 3. Stock Your Merch Warehouse\n\nBefore you can sell merchandise at a show, set up your catalog and stock inside Menu (≡) → Merch Warehouse, which is organized into three tabs (STOCK, ADD STOCK, CATALOG):\n\n1. Create Merch Types (CATALOG → + Create Your First Merch Type / + Edit Types): Define what you print on—from T-Shirts, hoodies, and vinyl to hats or lighters. Merch types are completely customizable and unlimited.\n\n2. Add Designs (CATALOG → + ADD <TYPE DESIGN): Attach designs to your merch types. Name the design and upload artwork—or save right away to use a Groovatar placeholder.\n\n3. Add Inventory (ADD STOCK): Pick your Merch Type and Design, enter the Unit price (cost) and Retail price, and fill in quantities for each size (XS, S, M, L, XL, XXL, or N/A for non-sized items like vinyl or hats), then tap ADD TO STOCK.\n\n 4. Ring Up a Sale in the Merch Store\n\nWhen you are at the merch table after a set:\n1. Open the Merch Store tab (T-shirt icon) and filter by category (T-SHIRT, HAT, etc.) or search by design name.\n2. Tap any size's price button (e.g., €20) to drop it into your floating Cart (or press and hold any row to edit stock quickly).\n\n3. Tap the floating Cart button at the bottom right to review quantities, adjust Tip or Discount, pick Card (Tap to Pay), Cash (with explicit custody via Who received it?), or Pay by QR Code, and complete checkout.\n\nBandMath atomically deducts the items from your inventory, sets aside any configured tax into VAT RES. (VAT Bank), and opens your itemized Transaction Detail receipt (Resend Customer Receipt anytime).\n\n 5. Settle the Show & Check Standings\n\nAt the end of the night:\n Head to the Events tab and open your show to settle door tickets, shared show expenses, and venue merch cuts in The Closing Room.\n Open the Standings tab to reconcile physical cash (RECONCILE on the Cashbox card) or tap any member/bank row for Settle Up and Make a payment—Powered by Automated Debt Settlement so everyone gets square in the fewest possible transfers.",
+          "body": "\nReady to hit the road? Here is a quick 5-minute walkthrough of the core BandMath loop to get you started on your first tour.\n\n:::note Just Forming Your Band? Start with a Band Charter\nBefore logging your first expense, take 20 minutes to align on what counts as a shared expense, spending autonomy limits, and when to settle up: **[Before You Hit the Road: The Band Charter](/docs/Getting_Started/The_Band_Charter)**.\n:::\n\n:::tip Playing as a Promoter, Venue, or Tour Manager?\nIf you promote shows, manage a venue, or tour-manage multiple artists, BandMath has a dedicated 3-tab settlement & box office workspace built specifically for your calendar, multi-show ledger, staff box-office tills, QR door terminals, and nightly multi-band settlements. Jump straight to the [Promoters, Venues & Tour Managers Quickstart](/docs/Getting_Started/Venues_and_Tour_Managers).\n:::\n\n## 1. Navigate the 5-Tab Band Workspace & Menu Drawer\n\n### The 5-Tab Bottom Navigation Bar\nWhen you log in as a **Band** (`Artist`), your bottom navigation bar gives you instant 1-tap access to every core workflow:\n* **Standings:** Your real-time balance (`YOUR STANDING`), **Band Treasury** (**Band Bank**, **VAT Reserve (`VAT RES.`)**, and **Cashbox** with a 1-tap **`RECONCILE`** till button), plus individual **Band Member Balances**.\n* **Transaction Feed:** Your searchable, filterable history (`ALL`, `INFLOW`, `EXPENSE`, `MERCH`, `TRANSFER`) with a **`Group Daily Sales`** toggle.\n* **Add Transaction (`+`):** Log any **`EXPENSE`**, **`INCOME`**, or **`TRANSFER`** in seconds, attach receipt photos, and customize who owes.\n* **Merch Store (Merch Stand):** Your live Point-of-Sale (POS) grid by merch category, with a floating **Cart** button in the bottom-right corner.\n* **Events:** Your interactive **Band Calendar** (`Month` / `2 WEEKS`), **Today** schedule (`+ ADD`), **Upcoming Events**, **Past Events**, online ticketing links, and nightly **Closing Room** settlements.\n\n![5-Tab Band Workspace & Standings](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings.png)\n\n### The Menu Drawer (`≡`)\nOpen the top-right **Menu Drawer (`≡`)** anytime to jump to your backroom & account tools:\n* **Merch Warehouse** (inventory valuation, restock recommendations, adding stock, and managing designs/types)\n* **Setlist Organizer** (set blocks, live set duration, song ordering)\n* **Settings** (`BAND SETTINGS` & `USER SETTINGS`)\n* **Support** (in-app Support & Feedback modal)\n* **Switch Workspace** (flip instantly between multiple Bands, Promoters, Venues, or Tour Manager profiles)\n\n![Menu Drawer](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/shared_menu_drawer.png)\n\n## 2. Log an Expense\n\nDid someone buy gas for the van?\n1. Tap the center **`+` (`Add Transaction`)** tab on the bottom navigation bar.\n2. Stay on the **`EXPENSE`** tab (or switch to **`INCOME`** / **`TRANSFER`**).\n3. Set the **Date**, choose **Paid by** (a band member, **Band Bank**, or **Cashbox**), enter a **Title** (e.g., `Gas`) and **Amount**, and select which band members owe under **`WHO OWES?`**.\n4. Tap **`+ Add Receipt (optional)`** → **`ATTACH`** to save a photo of the paper receipt.\n5. Tap **`SAVE EXPENSE`**. BandMath automatically splits the expense (catching uneven pennies via [The Penny Catcher](/docs/Features/The_Penny_Catcher)) and updates everyone's standings.\n6. Verify the entry in the **Transaction Feed** tab and on **Standings**.\n\n![Log Expense](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction.png)\n\n## 3. Stock Your Merch Warehouse\n\nBefore you can sell merchandise at a show, set up your catalog and stock inside **`Menu (≡)` → `Merch Warehouse`**, which is organized into three tabs (`STOCK`, `ADD STOCK`, `CATALOG`):\n\n1. **Create Merch Types (`CATALOG` → `+ Create Your First Merch Type` / `+ Edit Types`):** Define what you print on—from T-Shirts, hoodies, and vinyl to hats or lighters. Merch types are completely customizable and unlimited.\n\n![Create Merch Types](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_add_category.png)\n\n2. **Add Designs (`CATALOG` → `+ ADD <TYPE> DESIGN`):** Attach designs to your merch types. Name the design and upload artwork—or save right away to use a Groovatar placeholder.\n\n![Add Designs](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_warehouse_catalog.png)\n\n3. **Add Inventory (`ADD STOCK`):** Pick your Merch Type and Design, enter the **Unit price** (cost) and **Retail price**, and fill in quantities for each size (`XS`, `S`, `M`, `L`, `XL`, `XXL`, or `N/A` for non-sized items like vinyl or hats), then tap **`ADD TO STOCK`**.\n\n![Add Inventory Flow](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_warehouse_add_stock.png)\n\n## 4. Ring Up a Sale in the Merch Store\n\nWhen you are at the merch table after a set:\n1. Open the **Merch Store** tab (T-shirt icon) and filter by category (`T-SHIRT`, `HAT`, etc.) or search by design name.\n2. Tap any size's price button (e.g., `€20`) to drop it into your floating **Cart** (or press and hold any row to edit stock quickly).\n\n![POS Add to Cart](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_dashboard.png)\n\n3. Tap the floating **Cart** button at the bottom right to review quantities, adjust **Tip** or **Discount**, pick **`Card`** (**Tap to Pay**), **`Cash`** (with explicit custody via `Who received it?`), or **`Pay by QR Code`**, and complete checkout.\n\n![POS Checkout](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_cart_review_merch.png)\n\nBandMath atomically deducts the items from your inventory, sets aside any configured tax into **`VAT RES.` (VAT Bank)**, and opens your itemized **Transaction Detail** receipt (`Resend Customer Receipt` anytime).\n\n![POS Log Sale](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transaction_detail_merch.png)\n\n## 5. Settle the Show & Check Standings\n\nAt the end of the night:\n* Head to the **Events** tab and open your show to settle door tickets, shared show expenses, and venue merch cuts in [The Closing Room](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room).\n* Open the **Standings** tab to reconcile physical cash (`RECONCILE` on the Cashbox card) or tap any member/bank row for **`Settle Up`** and **`Make a payment`**—Powered by [Automated Debt Settlement](/docs/Features/The_Ledger#automated-debt-settlement) so everyone gets square in the fewest possible transfers.\n\n![Standings Summary](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings.png)\n",
+          "plainText": "The First Tour: A Quick Walkthrough\n\nReady to hit the road? Here is a quick 5-minute walkthrough of the core BandMath loop to get you started on your first tour.\n\n Just Forming Your Band? Start with a Band Charter\nBefore logging your first expense, take 20 minutes to align on what counts as a shared expense, spending autonomy limits, and when to settle up: Before You Hit the Road: The Band Charter.\n\n Playing as a Promoter, Venue, or Tour Manager?\nIf you promote shows, manage a venue, or tour-manage multiple artists, BandMath has a dedicated 3-tab settlement & box office workspace built specifically for your calendar, multi-show ledger, staff box-office tills, QR door terminals, and nightly multi-band settlements. Jump straight to the Promoters, Venues & Tour Managers Quickstart.\n\n 1. Navigate the 5-Tab Band Workspace & Menu Drawer\n\n The 5-Tab Bottom Navigation Bar\nWhen you log in as a Band (Artist), your bottom navigation bar gives you instant 1-tap access to every core workflow:\n Standings: Your real-time balance (YOUR STANDING), Band Treasury (Band Bank, VAT Reserve (VAT RES.), and Cashbox with a 1-tap RECONCILE till button), plus individual Band Member Balances.\n Transaction Feed: Your searchable, filterable history (ALL, INFLOW, EXPENSE, MERCH, TRANSFER) with a Group Daily Sales toggle.\n Add Transaction (+): Log any EXPENSE, INCOME, or TRANSFER in seconds, attach receipt photos, and customize who owes.\n Merch Store (Merch Stand): Your live Point-of-Sale (POS) grid by merch category, with a floating Cart button in the bottom-right corner.\n Events: Your interactive Band Calendar (Month / 2 WEEKS), Today schedule (+ ADD), Upcoming Events, Past Events, online ticketing links, and nightly Closing Room settlements.\n\n The Menu Drawer (≡)\nOpen the top-right Menu Drawer (≡) anytime to jump to your backroom & account tools:\n Merch Warehouse (inventory valuation, restock recommendations, adding stock, and managing designs/types)\n Setlist Organizer (set blocks, live set duration, song ordering)\n Settings (BAND SETTINGS & USER SETTINGS)\n Support (in-app Support & Feedback modal)\n Switch Workspace (flip instantly between multiple Bands, Promoters, Venues, or Tour Manager profiles)\n\n 2. Log an Expense\n\nDid someone buy gas for the van?\n1. Tap the center + (Add Transaction) tab on the bottom navigation bar.\n2. Stay on the EXPENSE tab (or switch to INCOME / TRANSFER).\n3. Set the Date, choose Paid by (a band member, Band Bank, or Cashbox), enter a Title (e.g., Gas) and Amount, and select which band members owe under WHO OWES?.\n4. Tap + Add Receipt (optional) → ATTACH to save a photo of the paper receipt.\n5. Tap SAVE EXPENSE. BandMath automatically splits the expense (catching uneven pennies via The Penny Catcher) and updates everyone's standings.\n6. Verify the entry in the Transaction Feed tab and on Standings.\n\n 3. Stock Your Merch Warehouse\n\nBefore you can sell merchandise at a show, set up your catalog and stock inside Menu (≡) → Merch Warehouse, which is organized into three tabs (STOCK, ADD STOCK, CATALOG):\n\n1. Create Merch Types (CATALOG → + Create Your First Merch Type / + Edit Types): Define what you print on—from T-Shirts, hoodies, and vinyl to hats or lighters. Merch types are completely customizable and unlimited.\n\n2. Add Designs (CATALOG → + ADD <TYPE DESIGN): Attach designs to your merch types. Name the design and upload artwork—or save right away to use a Groovatar placeholder.\n\n3. Add Inventory (ADD STOCK): Pick your Merch Type and Design, enter the Unit price (cost) and Retail price, and fill in quantities for each size (XS, S, M, L, XL, XXL, or N/A for non-sized items like vinyl or hats), then tap ADD TO STOCK.\n\n 4. Ring Up a Sale in the Merch Store\n\nWhen you are at the merch table after a set:\n1. Open the Merch Store tab (T-shirt icon) and filter by category (T-SHIRT, HAT, etc.) or search by design name.\n2. Tap any size's price button (e.g., €20) to drop it into your floating Cart (or press and hold any row to edit stock quickly).\n\n3. Tap the floating Cart button at the bottom right to review quantities, adjust Tip or Discount, pick Card (Tap to Pay), Cash (with explicit custody via Who received it?), or Pay by QR Code, and complete checkout.\n\nBandMath atomically deducts the items from your inventory, sets aside any configured tax into VAT RES. (VAT Bank), and opens your itemized Transaction Detail receipt (Resend Customer Receipt anytime).\n\n 5. Settle the Show & Check Standings\n\nAt the end of the night:\n Head to the Events tab and open your show to settle door tickets, shared show expenses, and venue merch cuts in The Closing Room.\n Open the Standings tab to reconcile physical cash (RECONCILE on the Cashbox card) or tap any member/bank row for Settle Up and Make a payment—Powered by Automated Debt Settlement so everyone gets square in the fewest possible transfers.",
           "sections": [
             {
               "id": "overview",
@@ -2836,12 +2836,32 @@
             {
               "id": "1-navigate-the-5-tab-band-workspace-menu-drawer",
               "heading": "1. Navigate the 5-Tab Band Workspace & Menu Drawer",
-              "content": "When you log in as a **Band** (`Artist`), your bottom navigation bar gives you instant 1-tap access to every core workflow:\n* **Standings:** Your real-time balance (`YOUR STANDING`), **Band Treasury** (**Band Bank**, **VAT Reserve (`VAT RES.`)**, and **Cashbox** with a 1-tap **`RECONCILE`** till button), plus individual **Band Member Balances**.\n* **Transaction Feed:** Your searchable, filterable history (`ALL`, `INFLOW`, `EXPENSE`, `MERCH`, `TRANSFER`) with a **`Group Daily Sales`** toggle.\n* **Add Transaction (`+`):** Log any **`EXPENSE`**, **`INCOME`**, or **`TRANSFER`** in seconds, attach receipt photos, and customize who owes.\n* **Merch Store (Merch Stand):** Your live Point-of-Sale (POS) grid by merch category, with a floating **Cart** button in the bottom-right corner.\n* **Events:** Your interactive **Band Calendar** (`Month` / `2 WEEKS`), **Today** schedule (`+ ADD`), **Upcoming Events**, **Past Events**, online ticketing links, and nightly **Closing Room** settlements.\n\n![Menu Drawer](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/shared_menu_drawer.png)\n\nOpen the top-right **Menu Drawer (`≡`)** anytime to jump to your backroom & account tools:\n* **Merch Warehouse** (inventory valuation, restock recommendations, adding stock, and managing designs/types)\n* **Setlist Organizer** (set blocks, live set duration, song ordering)\n* **Settings** (`BAND SETTINGS` & `USER SETTINGS`)\n* **Support** (in-app Support & Feedback modal)\n* **Switch Workspace** (flip instantly between multiple Bands, Promoters, Venues, or Tour Manager profiles)",
+              "content": "",
+              "screenshots": []
+            },
+            {
+              "id": "the-5-tab-bottom-navigation-bar",
+              "heading": "The 5-Tab Bottom Navigation Bar",
+              "content": "When you log in as a **Band** (`Artist`), your bottom navigation bar gives you instant 1-tap access to every core workflow:\n* **Standings:** Your real-time balance (`YOUR STANDING`), **Band Treasury** (**Band Bank**, **VAT Reserve (`VAT RES.`)**, and **Cashbox** with a 1-tap **`RECONCILE`** till button), plus individual **Band Member Balances**.\n* **Transaction Feed:** Your searchable, filterable history (`ALL`, `INFLOW`, `EXPENSE`, `MERCH`, `TRANSFER`) with a **`Group Daily Sales`** toggle.\n* **Add Transaction (`+`):** Log any **`EXPENSE`**, **`INCOME`**, or **`TRANSFER`** in seconds, attach receipt photos, and customize who owes.\n* **Merch Store (Merch Stand):** Your live Point-of-Sale (POS) grid by merch category, with a floating **Cart** button in the bottom-right corner.\n* **Events:** Your interactive **Band Calendar** (`Month` / `2 WEEKS`), **Today** schedule (`+ ADD`), **Upcoming Events**, **Past Events**, online ticketing links, and nightly **Closing Room** settlements.\n\n![5-Tab Band Workspace & Standings](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings.png)",
               "screenshots": [
                 {
                   "id": "screen-1",
-                  "sectionId": "1-navigate-the-5-tab-band-workspace-menu-drawer",
-                  "sectionTitle": "1. Navigate the 5-Tab Band Workspace & Menu Drawer",
+                  "sectionId": "the-5-tab-bottom-navigation-bar",
+                  "sectionTitle": "The 5-Tab Bottom Navigation Bar",
+                  "alt": "5-Tab Band Workspace & Standings",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings.png"
+                }
+              ]
+            },
+            {
+              "id": "the-menu-drawer",
+              "heading": "The Menu Drawer (`≡`)",
+              "content": "Open the top-right **Menu Drawer (`≡`)** anytime to jump to your backroom & account tools:\n* **Merch Warehouse** (inventory valuation, restock recommendations, adding stock, and managing designs/types)\n* **Setlist Organizer** (set blocks, live set duration, song ordering)\n* **Settings** (`BAND SETTINGS` & `USER SETTINGS`)\n* **Support** (in-app Support & Feedback modal)\n* **Switch Workspace** (flip instantly between multiple Bands, Promoters, Venues, or Tour Manager profiles)\n\n![Menu Drawer](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/shared_menu_drawer.png)",
+              "screenshots": [
+                {
+                  "id": "screen-2",
+                  "sectionId": "the-menu-drawer",
+                  "sectionTitle": "The Menu Drawer (`≡`)",
                   "alt": "Menu Drawer",
                   "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/shared_menu_drawer.png"
                 }
@@ -2853,7 +2873,7 @@
               "content": "Did someone buy gas for the van?\n1. Tap the center **`+` (`Add Transaction`)** tab on the bottom navigation bar.\n2. Stay on the **`EXPENSE`** tab (or switch to **`INCOME`** / **`TRANSFER`**).\n3. Set the **Date**, choose **Paid by** (a band member, **Band Bank**, or **Cashbox**), enter a **Title** (e.g., `Gas`) and **Amount**, and select which band members owe under **`WHO OWES?`**.\n4. Tap **`+ Add Receipt (optional)`** → **`ATTACH`** to save a photo of the paper receipt.\n5. Tap **`SAVE EXPENSE`**. BandMath automatically splits the expense (catching uneven pennies via [The Penny Catcher](/docs/Features/The_Penny_Catcher)) and updates everyone's standings.\n6. Verify the entry in the **Transaction Feed** tab and on **Standings**.\n\n![Log Expense](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction.png)",
               "screenshots": [
                 {
-                  "id": "screen-2",
+                  "id": "screen-3",
                   "sectionId": "2-log-an-expense",
                   "sectionTitle": "2. Log an Expense",
                   "alt": "Log Expense",
@@ -2867,21 +2887,21 @@
               "content": "Before you can sell merchandise at a show, set up your catalog and stock inside **`Menu (≡)` → `Merch Warehouse`**, which is organized into three tabs (`STOCK`, `ADD STOCK`, `CATALOG`):\n\n1. **Create Merch Types (`CATALOG` → `+ Create Your First Merch Type` / `+ Edit Types`):** Define what you print on—from T-Shirts, hoodies, and vinyl to hats or lighters. Merch types are completely customizable and unlimited.\n\n![Create Merch Types](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_add_category.png)\n\n2. **Add Designs (`CATALOG` → `+ ADD <TYPE> DESIGN`):** Attach designs to your merch types. Name the design and upload artwork—or save right away to use a Groovatar placeholder.\n\n![Add Designs](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_warehouse_catalog.png)\n\n3. **Add Inventory (`ADD STOCK`):** Pick your Merch Type and Design, enter the **Unit price** (cost) and **Retail price**, and fill in quantities for each size (`XS`, `S`, `M`, `L`, `XL`, `XXL`, or `N/A` for non-sized items like vinyl or hats), then tap **`ADD TO STOCK`**.\n\n![Add Inventory Flow](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_warehouse_add_stock.png)",
               "screenshots": [
                 {
-                  "id": "screen-3",
+                  "id": "screen-4",
                   "sectionId": "3-stock-your-merch-warehouse",
                   "sectionTitle": "3. Stock Your Merch Warehouse",
                   "alt": "Create Merch Types",
                   "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_add_category.png"
                 },
                 {
-                  "id": "screen-4",
+                  "id": "screen-5",
                   "sectionId": "3-stock-your-merch-warehouse",
                   "sectionTitle": "3. Stock Your Merch Warehouse",
                   "alt": "Add Designs",
                   "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_warehouse_catalog.png"
                 },
                 {
-                  "id": "screen-5",
+                  "id": "screen-6",
                   "sectionId": "3-stock-your-merch-warehouse",
                   "sectionTitle": "3. Stock Your Merch Warehouse",
                   "alt": "Add Inventory Flow",
@@ -2895,21 +2915,21 @@
               "content": "When you are at the merch table after a set:\n1. Open the **Merch Store** tab (T-shirt icon) and filter by category (`T-SHIRT`, `HAT`, etc.) or search by design name.\n2. Tap any size's price button (e.g., `€20`) to drop it into your floating **Cart** (or press and hold any row to edit stock quickly).\n\n![POS Add to Cart](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_dashboard.png)\n\n3. Tap the floating **Cart** button at the bottom right to review quantities, adjust **Tip** or **Discount**, pick **`Card`** (**Tap to Pay**), **`Cash`** (with explicit custody via `Who received it?`), or **`Pay by QR Code`**, and complete checkout.\n\n![POS Checkout](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_cart_review_merch.png)\n\nBandMath atomically deducts the items from your inventory, sets aside any configured tax into **`VAT RES.` (VAT Bank)**, and opens your itemized **Transaction Detail** receipt (`Resend Customer Receipt` anytime).\n\n![POS Log Sale](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transaction_detail_merch.png)",
               "screenshots": [
                 {
-                  "id": "screen-6",
+                  "id": "screen-7",
                   "sectionId": "4-ring-up-a-sale-in-the-merch-store",
                   "sectionTitle": "4. Ring Up a Sale in the Merch Store",
                   "alt": "POS Add to Cart",
                   "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_dashboard.png"
                 },
                 {
-                  "id": "screen-7",
+                  "id": "screen-8",
                   "sectionId": "4-ring-up-a-sale-in-the-merch-store",
                   "sectionTitle": "4. Ring Up a Sale in the Merch Store",
                   "alt": "POS Checkout",
                   "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_cart_review_merch.png"
                 },
                 {
-                  "id": "screen-8",
+                  "id": "screen-9",
                   "sectionId": "4-ring-up-a-sale-in-the-merch-store",
                   "sectionTitle": "4. Ring Up a Sale in the Merch Store",
                   "alt": "POS Log Sale",
@@ -2923,7 +2943,7 @@
               "content": "At the end of the night:\n* Head to the **Events** tab and open your show to settle door tickets, shared show expenses, and venue merch cuts in [The Closing Room](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room).\n* Open the **Standings** tab to reconcile physical cash (`RECONCILE` on the Cashbox card) or tap any member/bank row for **`Settle Up`** and **`Make a payment`**—Powered by [Automated Debt Settlement](/docs/Features/The_Ledger#automated-debt-settlement) so everyone gets square in the fewest possible transfers.\n\n![Standings Summary](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings.png)",
               "screenshots": [
                 {
-                  "id": "screen-9",
+                  "id": "screen-10",
                   "sectionId": "5-settle-the-show-check-standings",
                   "sectionTitle": "5. Settle the Show & Check Standings",
                   "alt": "Standings Summary",
@@ -2935,62 +2955,69 @@
           "screenshots": [
             {
               "id": "screen-1",
-              "sectionId": "1-navigate-the-5-tab-band-workspace-menu-drawer",
-              "sectionTitle": "1. Navigate the 5-Tab Band Workspace & Menu Drawer",
+              "sectionId": "the-5-tab-bottom-navigation-bar",
+              "sectionTitle": "The 5-Tab Bottom Navigation Bar",
+              "alt": "5-Tab Band Workspace & Standings",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings.png"
+            },
+            {
+              "id": "screen-2",
+              "sectionId": "the-menu-drawer",
+              "sectionTitle": "The Menu Drawer (`≡`)",
               "alt": "Menu Drawer",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/shared_menu_drawer.png"
             },
             {
-              "id": "screen-2",
+              "id": "screen-3",
               "sectionId": "2-log-an-expense",
               "sectionTitle": "2. Log an Expense",
               "alt": "Log Expense",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction.png"
             },
             {
-              "id": "screen-3",
+              "id": "screen-4",
               "sectionId": "3-stock-your-merch-warehouse",
               "sectionTitle": "3. Stock Your Merch Warehouse",
               "alt": "Create Merch Types",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_add_category.png"
             },
             {
-              "id": "screen-4",
+              "id": "screen-5",
               "sectionId": "3-stock-your-merch-warehouse",
               "sectionTitle": "3. Stock Your Merch Warehouse",
               "alt": "Add Designs",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_warehouse_catalog.png"
             },
             {
-              "id": "screen-5",
+              "id": "screen-6",
               "sectionId": "3-stock-your-merch-warehouse",
               "sectionTitle": "3. Stock Your Merch Warehouse",
               "alt": "Add Inventory Flow",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_warehouse_add_stock.png"
             },
             {
-              "id": "screen-6",
+              "id": "screen-7",
               "sectionId": "4-ring-up-a-sale-in-the-merch-store",
               "sectionTitle": "4. Ring Up a Sale in the Merch Store",
               "alt": "POS Add to Cart",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_merch_dashboard.png"
             },
             {
-              "id": "screen-7",
+              "id": "screen-8",
               "sectionId": "4-ring-up-a-sale-in-the-merch-store",
               "sectionTitle": "4. Ring Up a Sale in the Merch Store",
               "alt": "POS Checkout",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_cart_review_merch.png"
             },
             {
-              "id": "screen-8",
+              "id": "screen-9",
               "sectionId": "4-ring-up-a-sale-in-the-merch-store",
               "sectionTitle": "4. Ring Up a Sale in the Merch Store",
               "alt": "POS Log Sale",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transaction_detail_merch.png"
             },
             {
-              "id": "screen-9",
+              "id": "screen-10",
               "sectionId": "5-settle-the-show-check-standings",
               "sectionTitle": "5. Settle the Show & Check Standings",
               "alt": "Standings Summary",

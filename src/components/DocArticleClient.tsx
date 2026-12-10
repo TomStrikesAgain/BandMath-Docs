@@ -10,6 +10,12 @@ import {
   X,
   BookOpen,
   Layers,
+  BarChart3,
+  List,
+  Plus,
+  Shirt,
+  Calendar,
+  Users,
 } from "lucide-react";
 import {
   DocArticle,
@@ -24,6 +30,57 @@ import {
 import { KbShell } from "./KbShell";
 import { MarkdownBlocks, renderInlineMarkdown } from "./MarkdownRenderer";
 import { resolveDocScreenshotUrl } from "@/lib/screenshotCdn";
+
+type PhoneBottomNavConfig = {
+  mode: "band" | "external";
+  activeIndex: number;
+};
+
+const BAND_NAV_TAB_BY_SHOT: Record<string, number> = {
+  band_standings: 0,
+  band_standings_history: 0,
+  band_settle_up: 0,
+  band_transactions: 1,
+  band_transaction_detail_standard: 1,
+  band_transaction_detail_merch: 1,
+  band_transaction_modify: 1,
+  band_merch_transaction_modify: 1,
+  band_add_transaction: 2,
+  band_add_transaction_income: 2,
+  band_add_transaction_transfer: 2,
+  band_add_transaction_recurring: 2,
+  band_merch_dashboard: 3,
+  band_events_calendar: 4,
+  band_event_details_bill: 4,
+  band_event_details_tickets: 4,
+  band_event_details_deal: 4,
+};
+
+const EXTERNAL_NAV_TAB_BY_SHOT: Record<string, number> = {
+  promoter_ledger_hub: 0,
+  venue_ledger_hub: 0,
+  tm_ledger_hub: 0,
+  promoter_shows_calendar: 1,
+  promoter_event_details_bill: 1,
+  promoter_event_details_tickets: 1,
+  promoter_event_details_deal: 1,
+  venue_shows_calendar: 1,
+  tm_shows_calendar: 1,
+  promoter_staff_tills: 2,
+};
+
+function getPhoneBottomNavConfig(src: string): PhoneBottomNavConfig | null {
+  const match = src.match(/\/audit\/([a-z0-9_]+)\.png/i);
+  if (!match) return null;
+  const shotId = match[1];
+  if (shotId in BAND_NAV_TAB_BY_SHOT) {
+    return { mode: "band", activeIndex: BAND_NAV_TAB_BY_SHOT[shotId] };
+  }
+  if (shotId in EXTERNAL_NAV_TAB_BY_SHOT) {
+    return { mode: "external", activeIndex: EXTERNAL_NAV_TAB_BY_SHOT[shotId] };
+  }
+  return null;
+}
 
 interface DocArticleClientProps {
   locale: SupportedLocale;
@@ -64,7 +121,7 @@ export function DocArticleClient({
     setMobilePeekScreen(null);
   }, [article.id, article.sections, article.screenshots]);
 
-  // IntersectionObserver to sync active step & right-rail phone screen on scroll
+  // Center-of-viewport scroll pinning to sync active step & right-rail phone screen
   useEffect(() => {
     if (typeof window === "undefined" || article.sections.length === 0) return;
 
@@ -74,39 +131,72 @@ export function DocArticleClient({
 
     if (sectionElements.length === 0) return;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort(
-            (a, b) =>
-              Math.abs(a.boundingClientRect.top - 120) -
-              Math.abs(b.boundingClientRect.top - 120)
-          );
+    let rafId: number | null = null;
 
-        if (visible.length > 0) {
-          const secId = visible[0].target.getAttribute("data-section-id");
-          if (secId) {
-            setActiveSectionId(secId);
-            const matchedSec = article.sections.find((s) => s.id === secId);
-            if (matchedSec && matchedSec.screenshots.length > 0) {
-              setActiveScreenshot((prev) =>
-                prev && matchedSec.screenshots.some((s) => s.id === prev.id)
-                  ? prev
-                  : matchedSec.screenshots[0]
-              );
+    const updateActiveFromScroll = () => {
+      rafId = null;
+      const focalY = window.innerHeight * 0.45;
+      let chosenEl: HTMLElement | null = null;
+
+      if (window.scrollY <= 24) {
+        chosenEl = sectionElements[0];
+      } else if (
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 24
+      ) {
+        chosenEl = sectionElements[sectionElements.length - 1];
+      } else {
+        for (const el of sectionElements) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= focalY && rect.bottom >= focalY) {
+            chosenEl = el;
+            break;
+          }
+        }
+        if (!chosenEl) {
+          let bestDist = Infinity;
+          for (const el of sectionElements) {
+            const rect = el.getBoundingClientRect();
+            const center = (rect.top + rect.bottom) / 2;
+            const dist = Math.abs(center - focalY);
+            if (dist < bestDist) {
+              bestDist = dist;
+              chosenEl = el;
             }
           }
         }
-      },
-      {
-        rootMargin: "-15% 0px -55% 0px",
-        threshold: [0, 0.2, 0.5],
       }
-    );
 
-    sectionElements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+      const secId = chosenEl?.getAttribute("data-section-id");
+      if (secId) {
+        setActiveSectionId(secId);
+        const matchedSec = article.sections.find((s) => s.id === secId);
+        if (matchedSec && matchedSec.screenshots.length > 0) {
+          setActiveScreenshot((prev) =>
+            prev && matchedSec.screenshots.some((s) => s.id === prev.id)
+              ? prev
+              : matchedSec.screenshots[0]
+          );
+        }
+      }
+    };
+
+    const handleScrollOrResize = () => {
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(updateActiveFromScroll);
+      }
+    };
+
+    updateActiveFromScroll();
+    window.addEventListener("scroll", handleScrollOrResize, { passive: true });
+    window.addEventListener("resize", handleScrollOrResize, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", handleScrollOrResize);
+      window.removeEventListener("resize", handleScrollOrResize);
+      if (rafId !== null) {
+        window.cancelAnimationFrame(rafId);
+      }
+    };
   }, [article.id, article.sections]);
 
   const SidebarContent = (
@@ -254,12 +344,6 @@ export function DocArticleClient({
                     key={`${sec.id}-${idx}`}
                     id={`doc-sec-${sec.id}`}
                     data-section-id={sec.id}
-                    onMouseEnter={() => {
-                      setActiveSectionId(sec.id);
-                      if (sec.screenshots.length > 0) {
-                        setActiveScreenshot(sec.screenshots[0]);
-                      }
-                    }}
                     className={`scroll-mt-24 transition-colors p-4 -mx-4 border-l-2 ${
                       isActiveSec
                         ? "border-l-[#E5FE00] bg-[#141414]/40"
@@ -364,30 +448,82 @@ export function DocArticleClient({
               {/* Center Phone Mockup Frame (Device frame exception allowed per blueprint) */}
               <div className="flex-1 min-h-0 flex flex-col items-center justify-center relative py-2">
                 {activeScreenshot ? (
-                  <div className="relative h-full max-h-[540px] aspect-[9/19.2] bg-[#050505] rounded-[34px] border-[6px] border-zinc-800 shadow-[0_0_40px_rgba(0,0,0,0.85)] overflow-hidden flex flex-col">
-                    {/* Subtle Dynamic Island / Speaker Notch */}
-                    <div className="h-5 bg-black flex items-center justify-center shrink-0">
-                      <div className="w-16 h-1.5 bg-zinc-800 rounded-full" />
-                    </div>
-                    {/* Active Screenshot Viewport (scrolls vertically for full-page captures) */}
-                    <div
-                      onClick={() => setLightboxScreen(activeScreenshot)}
-                      className="flex-1 bg-[#0A0A0A] overflow-y-auto overflow-x-hidden cursor-zoom-in relative"
-                    >
-                      <div className="min-h-full w-full flex items-center justify-center">
-                        <img
-                          key={activeScreenshot.src}
-                          src={resolveDocScreenshotUrl(activeScreenshot.src)}
-                          alt={activeScreenshot.alt || activeScreenshot.sectionTitle}
-                          className="w-full h-auto block transition-opacity duration-300"
-                        />
+                  (() => {
+                    const phoneNavConfig = getPhoneBottomNavConfig(
+                      activeScreenshot.src
+                    );
+                    return (
+                      <div className="relative h-full max-h-[540px] aspect-[9/19.2] bg-[#050505] rounded-[34px] border-[6px] border-zinc-800 shadow-[0_0_40px_rgba(0,0,0,0.85)] overflow-hidden flex flex-col">
+                        {/* Subtle Dynamic Island / Speaker Notch */}
+                        <div className="h-5 bg-black flex items-center justify-center shrink-0">
+                          <div className="w-16 h-1.5 bg-zinc-800 rounded-full" />
+                        </div>
+                        {/* Active Screenshot Viewport (scrolls vertically for full-page captures) */}
+                        <div
+                          onClick={() => setLightboxScreen(activeScreenshot)}
+                          className="flex-1 bg-[#0A0A0A] overflow-y-auto overflow-x-hidden cursor-zoom-in relative"
+                        >
+                          <div
+                            className={`min-h-full w-full flex items-center justify-center ${
+                              phoneNavConfig ? "overflow-hidden" : ""
+                            }`}
+                          >
+                            <img
+                              key={activeScreenshot.src}
+                              src={resolveDocScreenshotUrl(activeScreenshot.src)}
+                              alt={
+                                activeScreenshot.alt ||
+                                activeScreenshot.sectionTitle
+                              }
+                              className={`w-full h-auto block transition-opacity duration-300 ${
+                                phoneNavConfig ? "-mb-[14.5%]" : ""
+                              }`}
+                            />
+                          </div>
+                        </div>
+                        {/* Fixed App Bottom Navigation Bar for full-page Band / External screens */}
+                        {phoneNavConfig && (
+                          <div className="h-9 bg-[#0B0B0B] border-t border-white/12 flex items-center justify-around px-2 shrink-0">
+                            {phoneNavConfig.mode === "band" ? (
+                              <>
+                                {[BarChart3, List, Plus, Shirt, Calendar].map(
+                                  (Icon, idx) => (
+                                    <Icon
+                                      key={idx}
+                                      className={`${
+                                        idx === 2 ? "w-4 h-4" : "w-3.5 h-3.5"
+                                      } ${
+                                        phoneNavConfig.activeIndex === idx
+                                          ? "text-[#E5FE00]"
+                                          : "text-zinc-500"
+                                      }`}
+                                    />
+                                  )
+                                )}
+                              </>
+                            ) : (
+                              <>
+                                {[List, Calendar, Users].map((Icon, idx) => (
+                                  <Icon
+                                    key={idx}
+                                    className={`w-3.5 h-3.5 ${
+                                      phoneNavConfig.activeIndex === idx
+                                        ? "text-[#E5FE00]"
+                                        : "text-zinc-500"
+                                    }`}
+                                  />
+                                ))}
+                              </>
+                            )}
+                          </div>
+                        )}
+                        {/* Bottom Home Bar */}
+                        <div className="h-4 bg-black flex items-center justify-center shrink-0">
+                          <div className="w-24 h-1 bg-zinc-700 rounded-full" />
+                        </div>
                       </div>
-                    </div>
-                    {/* Bottom Home Bar */}
-                    <div className="h-4 bg-black flex items-center justify-center shrink-0">
-                      <div className="w-24 h-1 bg-zinc-700 rounded-full" />
-                    </div>
-                  </div>
+                    );
+                  })()
                 ) : (
                   /* Conceptual / Legal Article Fallback Outline Viewer */
                   <div className="w-full h-full flex flex-col justify-between p-5 bg-[#0A0A0A] border border-white/12 rounded-none">

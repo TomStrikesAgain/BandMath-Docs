@@ -560,12 +560,14 @@ const TOURING_SYNONYM_GROUPS: Array<{
   },
   {
     pattern:
-      /\b(rename terminal|terminal rename|door throughput|scans\/min|live door throughput|void cash door|cash door void)\b/i,
+      /\b(rename terminal|terminal rename|rename.*(?:door|scanner|phone)|door throughput|scans?\/min|live door throughput|how fast.*scan|scan(?:ning)?\s+(?:speed|rate)|tickets?\s+per\s+min(?:ute)?|void cash door|cash door void)\b/i,
     expansion: [
       "terminal",
       "rename",
       "throughput",
       "scans",
+      "15m",
+      "active",
       "shift",
       "reports",
       "guest",
@@ -887,16 +889,19 @@ function synthesizeOfflineKbAnswer(
     };
   }
 
-  // Cross-domain founder / engineering story check
+  // Cross-domain founder / engineering story check (guarded against product words like "resume" schedule or "hire" seller)
+  const hasProductResumeOrHireContext =
+    /\b(pause|recurring|schedule|subscription|merch seller|door staff|sound guy|crew|bandmate)\b/i.test(
+      q
+    );
   if (
-    q.includes("tom mares") ||
-    q.includes("founder") ||
-    q.includes("who built") ||
-    q.includes("architecture") ||
-    q.includes("chronicle") ||
-    q.includes("cv") ||
-    q.includes("resume") ||
-    q.includes("hire")
+    /\b(tom mares|who built|who made|who created|founder|studio chronicle|ai studio architecture|portfolio)\b/i.test(
+      q
+    ) ||
+    (!hasProductResumeOrHireContext &&
+      /\b(cv|r[eé]sum[eé]|hire tom|hiring tom|tom'?s (?:cv|resume|career|background))\b/i.test(
+        q
+      ))
   ) {
     const reply =
       locale === "fr"
@@ -1304,10 +1309,9 @@ ${ragContext}`;
 
     // Cascade across active 2026 Gemini models (matching tommares-portfolio)
     const candidateModels = [
-      "gemini-3.1-flash-lite",
       "gemini-3.5-flash-lite",
       "gemini-3.8-flash",
-      "gemini-2.5-flash-lite",
+      "gemini-3.1-flash-lite",
     ];
 
     let candidateText = "";
@@ -1327,7 +1331,7 @@ ${ragContext}`;
       if (i > 0 && !checkGlobalDailyCircuitBreaker()) break;
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
       const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 14000);
+      const timeout = setTimeout(() => controller.abort(), 9000);
 
       try {
         const res = await fetch(url, {

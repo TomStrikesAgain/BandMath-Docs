@@ -185,24 +185,6 @@ export function KbShell({
                 <span>{ui.MarketingSiteLink}</span>
                 <ExternalLink className="w-3 h-3 opacity-70" />
               </a>
-              <a
-                href="https://blog.itsbandmath.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-3 py-1.5 text-zinc-300 hover:text-[#E5FE00] inline-flex items-center gap-1 transition-colors"
-              >
-                <span>{ui.FounderBlogLink}</span>
-                <ExternalLink className="w-3 h-3 opacity-70" />
-              </a>
-              <a
-                href="https://account.itsbandmath.com/joinbootstrappers"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-3 py-1.5 text-zinc-300 hover:text-[#E5FE00] inline-flex items-center gap-1 transition-colors"
-              >
-                <span>{ui.BootstrappersLink}</span>
-                <ExternalLink className="w-3 h-3 opacity-70" />
-              </a>
             </nav>
           </div>
 

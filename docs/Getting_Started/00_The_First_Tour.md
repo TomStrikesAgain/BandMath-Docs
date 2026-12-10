@@ -15,6 +15,7 @@ If you promote shows, manage a venue, or tour-manage multiple artists, BandMath 
 
 ## 1. Navigate the 5-Tab Band Workspace & Menu Drawer
 
+### The 5-Tab Bottom Navigation Bar
 When you log in as a **Band** (`Artist`), your bottom navigation bar gives you instant 1-tap access to every core workflow:
 * **Standings:** Your real-time balance (`YOUR STANDING`), **Band Treasury** (**Band Bank**, **VAT Reserve (`VAT RES.`)**, and **Cashbox** with a 1-tap **`RECONCILE`** till button), plus individual **Band Member Balances**.
 * **Transaction Feed:** Your searchable, filterable history (`ALL`, `INFLOW`, `EXPENSE`, `MERCH`, `TRANSFER`) with a **`Group Daily Sales`** toggle.
@@ -22,14 +23,17 @@ When you log in as a **Band** (`Artist`), your bottom navigation bar gives you i
 * **Merch Store (Merch Stand):** Your live Point-of-Sale (POS) grid by merch category, with a floating **Cart** button in the bottom-right corner.
 * **Events:** Your interactive **Band Calendar** (`Month` / `2 WEEKS`), **Today** schedule (`+ ADD`), **Upcoming Events**, **Past Events**, online ticketing links, and nightly **Closing Room** settlements.
 
-![Menu Drawer](./assets/menu-drawer.png)
+![5-Tab Band Workspace & Standings](./assets/standings-summary.png)
 
+### The Menu Drawer (`≡`)
 Open the top-right **Menu Drawer (`≡`)** anytime to jump to your backroom & account tools:
 * **Merch Warehouse** (inventory valuation, restock recommendations, adding stock, and managing designs/types)
 * **Setlist Organizer** (set blocks, live set duration, song ordering)
 * **Settings** (`BAND SETTINGS` & `USER SETTINGS`)
 * **Support** (in-app Support & Feedback modal)
 * **Switch Workspace** (flip instantly between multiple Bands, Promoters, Venues, or Tour Manager profiles)
+
+![Menu Drawer](./assets/menu-drawer.png)
 
 ## 2. Log an Expense
 
