@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:22:35.664Z",
+  "generatedAt": "2026-12-10T16:26:18.618Z",
   "locales": {
     "en": {
       "categories": [
@@ -36,7 +36,7 @@
               "title": "Choosing Your Account Type & Creating a Band",
               "sidebarLabel": "Account Types & Creating a Band",
               "position": 2,
-              "screenshotCount": 4
+              "screenshotCount": 7
             },
             {
               "id": "en:Getting_Started/Inviting_the_Band",
@@ -73,7 +73,7 @@
               "title": "The Ledger",
               "sidebarLabel": "The Ledger",
               "position": 1,
-              "screenshotCount": 10
+              "screenshotCount": 12
             },
             {
               "id": "en:Features/Merch_and_POS",
@@ -113,7 +113,7 @@
               "title": "The Setlist Organizer",
               "sidebarLabel": "Setlist Organizer",
               "position": 5,
-              "screenshotCount": 2
+              "screenshotCount": 3
             },
             {
               "id": "en:Features/The_Penny_Catcher",
@@ -1988,8 +1988,8 @@
           "title": "The Ledger",
           "sidebarLabel": "The Ledger",
           "position": 1,
-          "body": "\nThe Ledger is the core of BandMath. It is a double-entry accounting system tailored specifically for the complexities of touring bands.\n\n## The Transaction Feed & Recording Transactions\n\nAll financial activity lives in your **Transaction Feed** (second tab on the Band bottom bar). You can search transactions by title or filter by **`ALL`**, **`INFLOW`**, **`EXPENSE`**, **`MERCH`**, or **`TRANSFER`**, and toggle **`Group Daily Sales`** to roll up individual merch table orders into clean daily totals.\n\n![Transaction Feed](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transactions.png)\n\nTap the center **`+` (`Add Transaction`)** tab on the bottom navigation bar to switch between **`EXPENSE`**, **`INCOME`**, and **`TRANSFER`**:\n\n### Income\nAnything from nightly venue payouts, to bar pay, to show guarantees—assigned cleanly to **Band Bank**, **Cashbox**, or a band member.\n\n![Add Income](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction_income.png)\n\n### Expenses\nGas for the van, hotels, sound crew, gear repairs, or meals on the road—complete with optional **`+ Add Receipt`** photo attachments and instant per-person split previews (`WHO OWES?`).\n\n![Add Expense](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction.png)\n\n### Transfers\nMoving money between the **Band Bank**, **Cashbox**, **VAT Bank (`VAT RES.`)**, or individual band members (such as seeding your starting Merch Float or handing cash over after a gig).\n\n![Add Transfer](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction_transfer.png)\n\n### Modifying & Deleting\nEvery standard ledger entry includes full inspection and editing controls via **Modify / Delete** (`SAVE CHANGES` or `DELETE`), so your books always reflect reality.\n\n![Modify Transaction](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transaction_modify.png)\n\n### Recurring Transactions & `RECURRING SCHEDULES` Manager\nStop re-entering rehearsal room rent, van leases, storage units, insurance, or recurring band subscriptions every month:\n* **Enable `Repeat Transaction`:** When logging an **`EXPENSE`**, **`INCOME`**, or **`TRANSFER`** in **Add Transaction**, toggle **`Repeat Transaction`** and choose a cadence: **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`**, or **`Yearly`** (with automatic month-end date clamping—e.g., Jan 31 → Feb 28/29 → Mar 31—and an optional **End Date**). BandMath automatically posts each scheduled occurrence into your Ledger on its due date.\n* **Manage Schedules (`RECURRING SCHEDULES`):** Tap **`RECURRING SCHEDULES`** from the **Transaction Feed** header to view every active or paused schedule alongside its next run date. From one sheet you can **`PAUSE`** / **`RESUME`**, **`EDIT`** frequency or end date, or **`DELETE`** (stop repeating, guarded by a dedicated confirmation dialog).\n* **Recurring Badge on Ledger Entries:** Auto-posted transactions carry a recurring badge in **Transaction Detail** and can be edited or stopped without erasing historical ledger entries.\n\n![Recurring Schedules Manager](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_recurring_transactions.png)\n\n## Shared Expenses & Credits\n\nTouring is a team effort. Anyone in the band can pay for an expense and split it across any combination of active members (`Split by`). Similarly, anyone can accept a cash payout from a venue and credit the entire band for their share while BandMath tracks custody cleanly in **Transaction Detail**.\n\n![Transaction Detail](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transaction_detail_standard.png)\n\n## Automated Debt Settlement (`Standings` → `Settle Up`)\n\nThis is the magic of BandMath. Instead of creating a tangled web of \"who owes who\" (e.g., the drummer owes the singer for gas, while the singer owes the guitarist for hotel deposits), BandMath analyzes everyone's net balances across every account on **Standings**.\n\nTap any member row or your personal standing banner to open **`Settle Up`**:\n* **Optimized Settlement Payout:** Shows the exact single minimum-transfer payout needed (`e.g. Kika OWES Band Bank €25`) alongside all **Direct Balances** (`Band Bank`, `Cashbox`, `VAT Bank`, and individual bandmates) plus collapsible group balances.\n\n![Settle Up Overview](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings_history.png)\n\n* **Record a Payment (`Make a payment`):** Tap **`RECORD PAYMENT`** to log the date, **`Payment From`**, **`Pay to`**, **`Amount`**, and **`Payment Method`** (**`Cash`**, **`Card`**, or **`Bank Transfer`**) in one tap.\n\n![Make a Payment](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_settle_up.png)\n\n## Advanced Profit Splitting (The Penny Catcher)\n\nWhen an expense or income is split among multiple members, division rarely works out to clean integers (`€10.00` split 3 ways is `€3.33333...`). Our proprietary **[Penny Catcher Algorithm](/docs/Features/The_Penny_Catcher)** ensures fractions of a cent are never lost or rounded away, guaranteeing the ledger balances perfectly to the exact penny.\n\n## Event Settlement & VAT Integration\n\nNeed to settle a multi-band show, calculate a venue merch cut, or split door tickets and shared show expenses? BandMath's [Closing Room](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room) handles the entire nightly settlement inside **`DEAL SHEET`** and commits your band's exact payout or expense share directly into the Ledger—letting you specify **`Cash`**, **`Bank Transfer`**, or split-tender custody between **Cashbox**, **Band Bank**, or a specific member.\n\nWhen you sell merch or tickets, the configured tax portion is automatically set aside into the **[VAT Bank](/docs/Team_Management/The_VAT_Bank)** (`VAT RES.`) so you never accidentally spend tax money owed to the government.\n\n![Event Settlement & Ledger Sync](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_deal.png)\n",
-          "plainText": "The Ledger\n\nThe Ledger is the core of BandMath. It is a double-entry accounting system tailored specifically for the complexities of touring bands.\n\n The Transaction Feed & Recording Transactions\n\nAll financial activity lives in your Transaction Feed (second tab on the Band bottom bar). You can search transactions by title or filter by ALL, INFLOW, EXPENSE, MERCH, or TRANSFER, and toggle Group Daily Sales to roll up individual merch table orders into clean daily totals.\n\nTap the center + (Add Transaction) tab on the bottom navigation bar to switch between EXPENSE, INCOME, and TRANSFER:\n\n Income\nAnything from nightly venue payouts, to bar pay, to show guarantees—assigned cleanly to Band Bank, Cashbox, or a band member.\n\n Expenses\nGas for the van, hotels, sound crew, gear repairs, or meals on the road—complete with optional + Add Receipt photo attachments and instant per-person split previews (WHO OWES?).\n\n Transfers\nMoving money between the Band Bank, Cashbox, VAT Bank (VAT RES.), or individual band members (such as seeding your starting Merch Float or handing cash over after a gig).\n\n Modifying & Deleting\nEvery standard ledger entry includes full inspection and editing controls via Modify / Delete (SAVE CHANGES or DELETE), so your books always reflect reality.\n\n Recurring Transactions & RECURRING SCHEDULES Manager\nStop re-entering rehearsal room rent, van leases, storage units, insurance, or recurring band subscriptions every month:\n Enable Repeat Transaction: When logging an EXPENSE, INCOME, or TRANSFER in Add Transaction, toggle Repeat Transaction and choose a cadence: Daily, Weekly, Every 2 Weeks, Monthly, Quarterly, or Yearly (with automatic month-end date clamping—e.g., Jan 31 → Feb 28/29 → Mar 31—and an optional End Date). BandMath automatically posts each scheduled occurrence into your Ledger on its due date.\n Manage Schedules (RECURRING SCHEDULES): Tap RECURRING SCHEDULES from the Transaction Feed header to view every active or paused schedule alongside its next run date. From one sheet you can PAUSE / RESUME, EDIT frequency or end date, or DELETE (stop repeating, guarded by a dedicated confirmation dialog).\n Recurring Badge on Ledger Entries: Auto-posted transactions carry a recurring badge in Transaction Detail and can be edited or stopped without erasing historical ledger entries.\n\n Shared Expenses & Credits\n\nTouring is a team effort. Anyone in the band can pay for an expense and split it across any combination of active members (Split by). Similarly, anyone can accept a cash payout from a venue and credit the entire band for their share while BandMath tracks custody cleanly in Transaction Detail.\n\n Automated Debt Settlement (Standings → Settle Up)\n\nThis is the magic of BandMath. Instead of creating a tangled web of \"who owes who\" (e.g., the drummer owes the singer for gas, while the singer owes the guitarist for hotel deposits), BandMath analyzes everyone's net balances across every account on Standings.\n\nTap any member row or your personal standing banner to open Settle Up:\n Optimized Settlement Payout: Shows the exact single minimum-transfer payout needed (e.g. Kika OWES Band Bank €25) alongside all Direct Balances (Band Bank, Cashbox, VAT Bank, and individual bandmates) plus collapsible group balances.\n\n Record a Payment (Make a payment): Tap RECORD PAYMENT to log the date, Payment From, Pay to, Amount, and Payment Method (Cash, Card, or Bank Transfer) in one tap.\n\n Advanced Profit Splitting (The Penny Catcher)\n\nWhen an expense or income is split among multiple members, division rarely works out to clean integers (€10.00 split 3 ways is €3.33333...). Our proprietary Penny Catcher Algorithm ensures fractions of a cent are never lost or rounded away, guaranteeing the ledger balances perfectly to the exact penny.\n\n Event Settlement & VAT Integration\n\nNeed to settle a multi-band show, calculate a venue merch cut, or split door tickets and shared show expenses? BandMath's Closing Room handles the entire nightly settlement inside DEAL SHEET and commits your band's exact payout or expense share directly into the Ledger—letting you specify Cash, Bank Transfer, or split-tender custody between Cashbox, Band Bank, or a specific member.\n\nWhen you sell merch or tickets, the configured tax portion is automatically set aside into the VAT Bank (VAT RES.) so you never accidentally spend tax money owed to the government.",
+          "body": "\nThe Ledger is the core of BandMath. It is a double-entry accounting system tailored specifically for the complexities of touring bands.\n\n## The Transaction Feed & Recording Transactions\n\nAll financial activity lives in your **Transaction Feed** (second tab on the Band bottom bar). You can search transactions by title or filter by **`ALL`**, **`INFLOW`**, **`EXPENSE`**, **`MERCH`**, or **`TRANSFER`**, and toggle **`Group Daily Sales`** to roll up individual merch table orders into clean daily totals.\n\n![Transaction Feed](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transactions.png)\n\nTap the center **`+` (`Add Transaction`)** tab on the bottom navigation bar to switch between **`EXPENSE`**, **`INCOME`**, and **`TRANSFER`**:\n\n### Income\nAnything from nightly venue payouts, to bar pay, to show guarantees—assigned cleanly to **Band Bank**, **Cashbox**, or a band member.\n\n![Add Income](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction_income.png)\n\n### Expenses\nGas for the van, hotels, sound crew, gear repairs, or meals on the road—complete with optional **`+ Add Receipt`** photo attachments and instant per-person split previews (`WHO OWES?`).\n\n![Add Expense](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction.png)\n\n### Transfers\nMoving money between the **Band Bank**, **Cashbox**, **VAT Bank (`VAT RES.`)**, or individual band members (such as seeding your starting Merch Float or handing cash over after a gig).\n\n![Add Transfer](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction_transfer.png)\n\n### Modifying & Deleting\nEvery standard ledger entry includes full inspection and editing controls via **Modify / Delete** (`SAVE CHANGES` or `DELETE`), so your books always reflect reality.\n\n![Modify Transaction](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transaction_modify.png)\n\n### Recurring Transactions (`Repeat Transaction`)\nStop re-entering rehearsal room rent, van leases, storage units, insurance, or recurring band subscriptions every month:\n* **Enable `Repeat Transaction`:** When logging an **`EXPENSE`**, **`INCOME`**, or **`TRANSFER`** in **Add Transaction**, toggle **`Repeat Transaction`** on to reveal the cadence picker (**`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`**, or **`Yearly`**), automatic month-end date clamping (e.g., Jan 31 → Feb 28/29 → Mar 31), next-run preview, and an optional **End Date**. BandMath automatically posts each scheduled occurrence into your Ledger on its due date.\n\n![Add Transaction with Repeat Transaction Enabled](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction_recurring.png)\n\n### Managing `RECURRING SCHEDULES`\n* **Manage Schedules (`RECURRING SCHEDULES`):** Tap **`RECURRING SCHEDULES`** from the **Transaction Feed** header to view every active or paused schedule alongside its next run date. From one sheet you can **`PAUSE`** / **`RESUME`**, **`EDIT`** frequency or end date, or **`DELETE`** schedules.\n\n![Recurring Schedules Manager](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_recurring_transactions.png)\n\n### Stopping or Deleting Future Occurrences\n* **Recurring Badge & Stop Repeating:** Auto-posted transactions carry a recurring badge in **Transaction Detail**. When editing a recurring entry in **Modify Transaction**, you can stop the series cleanly—deleting this and all future scheduled occurrences via a dedicated confirmation prompt without erasing historical ledger entries.\n\n![Stop Repeating / Delete Future Transactions Dialog](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_stop_repeating_transaction.png)\n\n## Shared Expenses & Credits\n\nTouring is a team effort. Anyone in the band can pay for an expense and split it across any combination of active members (`Split by`). Similarly, anyone can accept a cash payout from a venue and credit the entire band for their share while BandMath tracks custody cleanly in **Transaction Detail**.\n\n![Transaction Detail](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transaction_detail_standard.png)\n\n## Automated Debt Settlement (`Standings` → `Settle Up`)\n\nThis is the magic of BandMath. Instead of creating a tangled web of \"who owes who\" (e.g., the drummer owes the singer for gas, while the singer owes the guitarist for hotel deposits), BandMath analyzes everyone's net balances across every account on **Standings**.\n\nTap any member row or your personal standing banner to open **`Settle Up`**:\n* **Optimized Settlement Payout:** Shows the exact single minimum-transfer payout needed (`e.g. Kika OWES Band Bank €25`) alongside all **Direct Balances** (`Band Bank`, `Cashbox`, `VAT Bank`, and individual bandmates) plus collapsible group balances.\n\n![Settle Up Overview](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings_history.png)\n\n* **Record a Payment (`Make a payment`):** Tap **`RECORD PAYMENT`** to log the date, **`Payment From`**, **`Pay to`**, **`Amount`**, and **`Payment Method`** (**`Cash`**, **`Card`**, or **`Bank Transfer`**) in one tap.\n\n![Make a Payment](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_settle_up.png)\n\n## Advanced Profit Splitting (The Penny Catcher)\n\nWhen an expense or income is split among multiple members, division rarely works out to clean integers (`€10.00` split 3 ways is `€3.33333...`). Our proprietary **[Penny Catcher Algorithm](/docs/Features/The_Penny_Catcher)** ensures fractions of a cent are never lost or rounded away, guaranteeing the ledger balances perfectly to the exact penny.\n\n## Event Settlement & VAT Integration\n\nNeed to settle a multi-band show, calculate a venue merch cut, or split door tickets and shared show expenses? BandMath's [Closing Room](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room) handles the entire nightly settlement inside **`DEAL SHEET`** and commits your band's exact payout or expense share directly into the Ledger—letting you specify **`Cash`**, **`Bank Transfer`**, or split-tender custody between **Cashbox**, **Band Bank**, or a specific member.\n\nWhen you sell merch or tickets, the configured tax portion is automatically set aside into the **[VAT Bank](/docs/Team_Management/The_VAT_Bank)** (`VAT RES.`) so you never accidentally spend tax money owed to the government.\n\n![Event Settlement & Ledger Sync](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_deal.png)\n",
+          "plainText": "The Ledger\n\nThe Ledger is the core of BandMath. It is a double-entry accounting system tailored specifically for the complexities of touring bands.\n\n The Transaction Feed & Recording Transactions\n\nAll financial activity lives in your Transaction Feed (second tab on the Band bottom bar). You can search transactions by title or filter by ALL, INFLOW, EXPENSE, MERCH, or TRANSFER, and toggle Group Daily Sales to roll up individual merch table orders into clean daily totals.\n\nTap the center + (Add Transaction) tab on the bottom navigation bar to switch between EXPENSE, INCOME, and TRANSFER:\n\n Income\nAnything from nightly venue payouts, to bar pay, to show guarantees—assigned cleanly to Band Bank, Cashbox, or a band member.\n\n Expenses\nGas for the van, hotels, sound crew, gear repairs, or meals on the road—complete with optional + Add Receipt photo attachments and instant per-person split previews (WHO OWES?).\n\n Transfers\nMoving money between the Band Bank, Cashbox, VAT Bank (VAT RES.), or individual band members (such as seeding your starting Merch Float or handing cash over after a gig).\n\n Modifying & Deleting\nEvery standard ledger entry includes full inspection and editing controls via Modify / Delete (SAVE CHANGES or DELETE), so your books always reflect reality.\n\n Recurring Transactions (Repeat Transaction)\nStop re-entering rehearsal room rent, van leases, storage units, insurance, or recurring band subscriptions every month:\n Enable Repeat Transaction: When logging an EXPENSE, INCOME, or TRANSFER in Add Transaction, toggle Repeat Transaction on to reveal the cadence picker (Daily, Weekly, Every 2 Weeks, Monthly, Quarterly, or Yearly), automatic month-end date clamping (e.g., Jan 31 → Feb 28/29 → Mar 31), next-run preview, and an optional End Date. BandMath automatically posts each scheduled occurrence into your Ledger on its due date.\n\n Managing RECURRING SCHEDULES\n Manage Schedules (RECURRING SCHEDULES): Tap RECURRING SCHEDULES from the Transaction Feed header to view every active or paused schedule alongside its next run date. From one sheet you can PAUSE / RESUME, EDIT frequency or end date, or DELETE schedules.\n\n Stopping or Deleting Future Occurrences\n Recurring Badge & Stop Repeating: Auto-posted transactions carry a recurring badge in Transaction Detail. When editing a recurring entry in Modify Transaction, you can stop the series cleanly—deleting this and all future scheduled occurrences via a dedicated confirmation prompt without erasing historical ledger entries.\n\n Shared Expenses & Credits\n\nTouring is a team effort. Anyone in the band can pay for an expense and split it across any combination of active members (Split by). Similarly, anyone can accept a cash payout from a venue and credit the entire band for their share while BandMath tracks custody cleanly in Transaction Detail.\n\n Automated Debt Settlement (Standings → Settle Up)\n\nThis is the magic of BandMath. Instead of creating a tangled web of \"who owes who\" (e.g., the drummer owes the singer for gas, while the singer owes the guitarist for hotel deposits), BandMath analyzes everyone's net balances across every account on Standings.\n\nTap any member row or your personal standing banner to open Settle Up:\n Optimized Settlement Payout: Shows the exact single minimum-transfer payout needed (e.g. Kika OWES Band Bank €25) alongside all Direct Balances (Band Bank, Cashbox, VAT Bank, and individual bandmates) plus collapsible group balances.\n\n Record a Payment (Make a payment): Tap RECORD PAYMENT to log the date, Payment From, Pay to, Amount, and Payment Method (Cash, Card, or Bank Transfer) in one tap.\n\n Advanced Profit Splitting (The Penny Catcher)\n\nWhen an expense or income is split among multiple members, division rarely works out to clean integers (€10.00 split 3 ways is €3.33333...). Our proprietary Penny Catcher Algorithm ensures fractions of a cent are never lost or rounded away, guaranteeing the ledger balances perfectly to the exact penny.\n\n Event Settlement & VAT Integration\n\nNeed to settle a multi-band show, calculate a venue merch cut, or split door tickets and shared show expenses? BandMath's Closing Room handles the entire nightly settlement inside DEAL SHEET and commits your band's exact payout or expense share directly into the Ledger—letting you specify Cash, Bank Transfer, or split-tender custody between Cashbox, Band Bank, or a specific member.\n\nWhen you sell merch or tickets, the configured tax portion is automatically set aside into the VAT Bank (VAT RES.) so you never accidentally spend tax money owed to the government.",
           "sections": [
             {
               "id": "overview",
@@ -2068,16 +2068,44 @@
               ]
             },
             {
-              "id": "recurring-transactions-recurring-schedules-manager",
-              "heading": "Recurring Transactions & `RECURRING SCHEDULES` Manager",
-              "content": "Stop re-entering rehearsal room rent, van leases, storage units, insurance, or recurring band subscriptions every month:\n* **Enable `Repeat Transaction`:** When logging an **`EXPENSE`**, **`INCOME`**, or **`TRANSFER`** in **Add Transaction**, toggle **`Repeat Transaction`** and choose a cadence: **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`**, or **`Yearly`** (with automatic month-end date clamping—e.g., Jan 31 → Feb 28/29 → Mar 31—and an optional **End Date**). BandMath automatically posts each scheduled occurrence into your Ledger on its due date.\n* **Manage Schedules (`RECURRING SCHEDULES`):** Tap **`RECURRING SCHEDULES`** from the **Transaction Feed** header to view every active or paused schedule alongside its next run date. From one sheet you can **`PAUSE`** / **`RESUME`**, **`EDIT`** frequency or end date, or **`DELETE`** (stop repeating, guarded by a dedicated confirmation dialog).\n* **Recurring Badge on Ledger Entries:** Auto-posted transactions carry a recurring badge in **Transaction Detail** and can be edited or stopped without erasing historical ledger entries.\n\n![Recurring Schedules Manager](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_recurring_transactions.png)",
+              "id": "recurring-transactions-repeat-transaction",
+              "heading": "Recurring Transactions (`Repeat Transaction`)",
+              "content": "Stop re-entering rehearsal room rent, van leases, storage units, insurance, or recurring band subscriptions every month:\n* **Enable `Repeat Transaction`:** When logging an **`EXPENSE`**, **`INCOME`**, or **`TRANSFER`** in **Add Transaction**, toggle **`Repeat Transaction`** on to reveal the cadence picker (**`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`**, or **`Yearly`**), automatic month-end date clamping (e.g., Jan 31 → Feb 28/29 → Mar 31), next-run preview, and an optional **End Date**. BandMath automatically posts each scheduled occurrence into your Ledger on its due date.\n\n![Add Transaction with Repeat Transaction Enabled](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction_recurring.png)",
               "screenshots": [
                 {
                   "id": "screen-6",
-                  "sectionId": "recurring-transactions-recurring-schedules-manager",
-                  "sectionTitle": "Recurring Transactions & `RECURRING SCHEDULES` Manager",
+                  "sectionId": "recurring-transactions-repeat-transaction",
+                  "sectionTitle": "Recurring Transactions (`Repeat Transaction`)",
+                  "alt": "Add Transaction with Repeat Transaction Enabled",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction_recurring.png"
+                }
+              ]
+            },
+            {
+              "id": "managing-recurring-schedules",
+              "heading": "Managing `RECURRING SCHEDULES`",
+              "content": "* **Manage Schedules (`RECURRING SCHEDULES`):** Tap **`RECURRING SCHEDULES`** from the **Transaction Feed** header to view every active or paused schedule alongside its next run date. From one sheet you can **`PAUSE`** / **`RESUME`**, **`EDIT`** frequency or end date, or **`DELETE`** schedules.\n\n![Recurring Schedules Manager](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_recurring_transactions.png)",
+              "screenshots": [
+                {
+                  "id": "screen-7",
+                  "sectionId": "managing-recurring-schedules",
+                  "sectionTitle": "Managing `RECURRING SCHEDULES`",
                   "alt": "Recurring Schedules Manager",
                   "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_recurring_transactions.png"
+                }
+              ]
+            },
+            {
+              "id": "stopping-or-deleting-future-occurrences",
+              "heading": "Stopping or Deleting Future Occurrences",
+              "content": "* **Recurring Badge & Stop Repeating:** Auto-posted transactions carry a recurring badge in **Transaction Detail**. When editing a recurring entry in **Modify Transaction**, you can stop the series cleanly—deleting this and all future scheduled occurrences via a dedicated confirmation prompt without erasing historical ledger entries.\n\n![Stop Repeating / Delete Future Transactions Dialog](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_stop_repeating_transaction.png)",
+              "screenshots": [
+                {
+                  "id": "screen-8",
+                  "sectionId": "stopping-or-deleting-future-occurrences",
+                  "sectionTitle": "Stopping or Deleting Future Occurrences",
+                  "alt": "Stop Repeating / Delete Future Transactions Dialog",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_stop_repeating_transaction.png"
                 }
               ]
             },
@@ -2087,7 +2115,7 @@
               "content": "Touring is a team effort. Anyone in the band can pay for an expense and split it across any combination of active members (`Split by`). Similarly, anyone can accept a cash payout from a venue and credit the entire band for their share while BandMath tracks custody cleanly in **Transaction Detail**.\n\n![Transaction Detail](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transaction_detail_standard.png)",
               "screenshots": [
                 {
-                  "id": "screen-7",
+                  "id": "screen-9",
                   "sectionId": "shared-expenses-credits",
                   "sectionTitle": "Shared Expenses & Credits",
                   "alt": "Transaction Detail",
@@ -2101,14 +2129,14 @@
               "content": "This is the magic of BandMath. Instead of creating a tangled web of \"who owes who\" (e.g., the drummer owes the singer for gas, while the singer owes the guitarist for hotel deposits), BandMath analyzes everyone's net balances across every account on **Standings**.\n\nTap any member row or your personal standing banner to open **`Settle Up`**:\n* **Optimized Settlement Payout:** Shows the exact single minimum-transfer payout needed (`e.g. Kika OWES Band Bank €25`) alongside all **Direct Balances** (`Band Bank`, `Cashbox`, `VAT Bank`, and individual bandmates) plus collapsible group balances.\n\n![Settle Up Overview](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings_history.png)\n\n* **Record a Payment (`Make a payment`):** Tap **`RECORD PAYMENT`** to log the date, **`Payment From`**, **`Pay to`**, **`Amount`**, and **`Payment Method`** (**`Cash`**, **`Card`**, or **`Bank Transfer`**) in one tap.\n\n![Make a Payment](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_settle_up.png)",
               "screenshots": [
                 {
-                  "id": "screen-8",
+                  "id": "screen-10",
                   "sectionId": "automated-debt-settlement-standings-settle-up",
                   "sectionTitle": "Automated Debt Settlement (`Standings` → `Settle Up`)",
                   "alt": "Settle Up Overview",
                   "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings_history.png"
                 },
                 {
-                  "id": "screen-9",
+                  "id": "screen-11",
                   "sectionId": "automated-debt-settlement-standings-settle-up",
                   "sectionTitle": "Automated Debt Settlement (`Standings` → `Settle Up`)",
                   "alt": "Make a Payment",
@@ -2128,7 +2156,7 @@
               "content": "Need to settle a multi-band show, calculate a venue merch cut, or split door tickets and shared show expenses? BandMath's [Closing Room](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room) handles the entire nightly settlement inside **`DEAL SHEET`** and commits your band's exact payout or expense share directly into the Ledger—letting you specify **`Cash`**, **`Bank Transfer`**, or split-tender custody between **Cashbox**, **Band Bank**, or a specific member.\n\nWhen you sell merch or tickets, the configured tax portion is automatically set aside into the **[VAT Bank](/docs/Team_Management/The_VAT_Bank)** (`VAT RES.`) so you never accidentally spend tax money owed to the government.\n\n![Event Settlement & Ledger Sync](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_deal.png)",
               "screenshots": [
                 {
-                  "id": "screen-10",
+                  "id": "screen-12",
                   "sectionId": "event-settlement-vat-integration",
                   "sectionTitle": "Event Settlement & VAT Integration",
                   "alt": "Event Settlement & Ledger Sync",
@@ -2175,34 +2203,48 @@
             },
             {
               "id": "screen-6",
-              "sectionId": "recurring-transactions-recurring-schedules-manager",
-              "sectionTitle": "Recurring Transactions & `RECURRING SCHEDULES` Manager",
+              "sectionId": "recurring-transactions-repeat-transaction",
+              "sectionTitle": "Recurring Transactions (`Repeat Transaction`)",
+              "alt": "Add Transaction with Repeat Transaction Enabled",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_add_transaction_recurring.png"
+            },
+            {
+              "id": "screen-7",
+              "sectionId": "managing-recurring-schedules",
+              "sectionTitle": "Managing `RECURRING SCHEDULES`",
               "alt": "Recurring Schedules Manager",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_recurring_transactions.png"
             },
             {
-              "id": "screen-7",
+              "id": "screen-8",
+              "sectionId": "stopping-or-deleting-future-occurrences",
+              "sectionTitle": "Stopping or Deleting Future Occurrences",
+              "alt": "Stop Repeating / Delete Future Transactions Dialog",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_stop_repeating_transaction.png"
+            },
+            {
+              "id": "screen-9",
               "sectionId": "shared-expenses-credits",
               "sectionTitle": "Shared Expenses & Credits",
               "alt": "Transaction Detail",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_transaction_detail_standard.png"
             },
             {
-              "id": "screen-8",
+              "id": "screen-10",
               "sectionId": "automated-debt-settlement-standings-settle-up",
               "sectionTitle": "Automated Debt Settlement (`Standings` → `Settle Up`)",
               "alt": "Settle Up Overview",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings_history.png"
             },
             {
-              "id": "screen-9",
+              "id": "screen-11",
               "sectionId": "automated-debt-settlement-standings-settle-up",
               "sectionTitle": "Automated Debt Settlement (`Standings` → `Settle Up`)",
               "alt": "Make a Payment",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_settle_up.png"
             },
             {
-              "id": "screen-10",
+              "id": "screen-12",
               "sectionId": "event-settlement-vat-integration",
               "sectionTitle": "Event Settlement & VAT Integration",
               "alt": "Event Settlement & Ledger Sync",
@@ -2442,8 +2484,8 @@
           "title": "The Setlist Organizer",
           "sidebarLabel": "Setlist Organizer",
           "position": 5,
-          "body": "\nGreat tours run on tight sets. Built directly inside your **Menu Drawer (`≡`) → `Setlist Organizer`** (and linked straight from **Event Details → `Setlist Organizer`**), BandMath helps your band manage multi-set lists, time breaks, and verify your live runtime before doors open.\n\n![Setlist Organizer](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_setlist_organizer.png)\n\n---\n\n## 1. Organizing Multiple Sets (`Set 1`, `Set 2`, `+`)\n\nWhether you are playing one tight 35-minute festival support slot or two full sets plus an encore at a club residency:\n* Switch between **`Set 1`**, **`Set 2`**, or tap **`+`** to create additional set tabs for different room lengths or tour runs.\n* Every bandmate with app access sees the same synced setlist order right from their phone.\n\n---\n\n## 2. Adding Songs, Stage Breaks & Reordering\n\nBuild and tweak your live pacing right up until soundcheck:\n1. **Add Songs & Breaks (`+ ADD SONG`):** Add songs with exact `mm:ss` durations, or insert explicit timed breaks (e.g., **`BREAK` `01:00`** for tuning, banter, or guitar swaps).\n2. **Toggle Songs In/Out with Checkboxes:** Check or uncheck songs for tonight's run (`6 of 6 songs checked`), or tap **`[ CLEAR ]`** to deselect tracks cleanly without deleting them from your setlist.\n3. **Drag-and-Drop Reordering (`=`):** Grab the handle on the right of any song card to reorder your openers, transition flow, and closer on the fly.\n\n---\n\n## 3. Live Runtime Tally (`ACTIVE SET LENGTH`)\n\nCurfew penalties at venues are real. As you check, uncheck, or add songs, BandMath calculates **`ACTIVE SET LENGTH`** dynamically down to the second (e.g., **`22m 58s`**):\n* **Real-Time Slot Check:** Compare **`ACTIVE SET LENGTH`** against your assigned Run-of-Show duration (`45 min`, `30 min`, etc.) displayed on **Event Details → `BILL & INFO`** so you never run over curfew.\n\n---\n\n## 4. `TONIGHT'S SETLIST` & 1-Page Printable Setlist PDF Export\n\nAttach any saved setlist directly to a show and generate a clean, stage-ready PDF for the floor, sound engineer, and lighting tech—no formatting in Word or Google Docs required:\n\n1. Open your show (**`Events` → Event Details → `BILL & INFO`**) and scroll to the **`TONIGHT'S SETLIST`** card.\n2. Tap the setlist selector to pick any saved setlist from your **Setlist Organizer** (each option displays its active song count and total runtime, e.g., `12 SONGS · 48M 30S`).\n3. Export or share in one tap:\n   * **`Download Setlist`:** Generates a crisp, **1-page printable PDF** featuring your **Band Logo** (if uploaded during onboarding or under **`Band Settings` → `Band Details`**), show title, venue, date, numbered song order, keys/notes, durations, and the signature `BANDMATH` footer bar.\n   * **`Copy Setlist Link`** *(Web)*: Uploads the generated PDF and copies a direct shareable link ready to paste into email, WhatsApp, or text.\n   * **`Send Setlist`** *(iOS & Android)*: Opens your phone's native share sheet with the 1-page PDF attached for AirDrop, Messages, WhatsApp, or email.\n\n![Event Details — Tonight's Setlist & PDF Export](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_bill.png)\n\n:::tip Stage Times Never Restrict Your Merch Table\nSetting a `45 min` stage slot on a show keeps your Run of Show and Setlist aligned, while your band's **Event Merch Window** (defaulting to `3:00 PM – 4:00 AM` or any custom window set by the organizer) covers the entire show day before and after your set.\n:::\n",
-          "plainText": "The Setlist Organizer\n\nGreat tours run on tight sets. Built directly inside your Menu Drawer (≡) → Setlist Organizer (and linked straight from Event Details → Setlist Organizer), BandMath helps your band manage multi-set lists, time breaks, and verify your live runtime before doors open.\n\n---\n\n 1. Organizing Multiple Sets (Set 1, Set 2, +)\n\nWhether you are playing one tight 35-minute festival support slot or two full sets plus an encore at a club residency:\n Switch between Set 1, Set 2, or tap + to create additional set tabs for different room lengths or tour runs.\n Every bandmate with app access sees the same synced setlist order right from their phone.\n\n---\n\n 2. Adding Songs, Stage Breaks & Reordering\n\nBuild and tweak your live pacing right up until soundcheck:\n1. Add Songs & Breaks (+ ADD SONG): Add songs with exact mm:ss durations, or insert explicit timed breaks (e.g., BREAK 01:00 for tuning, banter, or guitar swaps).\n2. Toggle Songs In/Out with Checkboxes: Check or uncheck songs for tonight's run (6 of 6 songs checked), or tap [ CLEAR ] to deselect tracks cleanly without deleting them from your setlist.\n3. Drag-and-Drop Reordering (=): Grab the handle on the right of any song card to reorder your openers, transition flow, and closer on the fly.\n\n---\n\n 3. Live Runtime Tally (ACTIVE SET LENGTH)\n\nCurfew penalties at venues are real. As you check, uncheck, or add songs, BandMath calculates ACTIVE SET LENGTH dynamically down to the second (e.g., 22m 58s):\n Real-Time Slot Check: Compare ACTIVE SET LENGTH against your assigned Run-of-Show duration (45 min, 30 min, etc.) displayed on Event Details → BILL & INFO so you never run over curfew.\n\n---\n\n 4. TONIGHT'S SETLIST & 1-Page Printable Setlist PDF Export\n\nAttach any saved setlist directly to a show and generate a clean, stage-ready PDF for the floor, sound engineer, and lighting tech—no formatting in Word or Google Docs required:\n\n1. Open your show (Events → Event Details → BILL & INFO) and scroll to the TONIGHT'S SETLIST card.\n2. Tap the setlist selector to pick any saved setlist from your Setlist Organizer (each option displays its active song count and total runtime, e.g., 12 SONGS · 48M 30S).\n3. Export or share in one tap:\n    Download Setlist: Generates a crisp, 1-page printable PDF featuring your Band Logo (if uploaded during onboarding or under Band Settings → Band Details), show title, venue, date, numbered song order, keys/notes, durations, and the signature BANDMATH footer bar.\n    Copy Setlist Link (Web): Uploads the generated PDF and copies a direct shareable link ready to paste into email, WhatsApp, or text.\n    Send Setlist (iOS & Android): Opens your phone's native share sheet with the 1-page PDF attached for AirDrop, Messages, WhatsApp, or email.\n\n Stage Times Never Restrict Your Merch Table\nSetting a 45 min stage slot on a show keeps your Run of Show and Setlist aligned, while your band's Event Merch Window (defaulting to 3:00 PM – 4:00 AM or any custom window set by the organizer) covers the entire show day before and after your set.",
+          "body": "\nGreat tours run on tight sets. Built directly inside your **Menu Drawer (`≡`) → `Setlist Organizer`** (and linked straight from **Event Details → `Setlist Organizer`**), BandMath helps your band manage multi-set lists, time breaks, and verify your live runtime before doors open.\n\n![Setlist Organizer](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_setlist_organizer.png)\n\n---\n\n## 1. Organizing Multiple Sets (`Set 1`, `Set 2`, `+`)\n\nWhether you are playing one tight 35-minute festival support slot or two full sets plus an encore at a club residency:\n* Switch between **`Set 1`**, **`Set 2`**, or tap **`+`** to create additional set tabs for different room lengths or tour runs.\n* Every bandmate with app access sees the same synced setlist order right from their phone.\n\n---\n\n## 2. Adding Songs, Stage Breaks & Reordering\n\nBuild and tweak your live pacing right up until soundcheck:\n1. **Add Songs & Breaks (`+ ADD SONG`):** Add songs with exact `mm:ss` durations, or insert explicit timed breaks (e.g., **`BREAK` `01:00`** for tuning, banter, or guitar swaps).\n2. **Toggle Songs In/Out with Checkboxes:** Check or uncheck songs for tonight's run (`6 of 6 songs checked`), or tap **`[ CLEAR ]`** to deselect tracks cleanly without deleting them from your setlist.\n3. **Drag-and-Drop Reordering (`=`):** Grab the handle on the right of any song card to reorder your openers, transition flow, and closer on the fly.\n\n---\n\n## 3. Live Runtime Tally (`ACTIVE SET LENGTH`)\n\nCurfew penalties at venues are real. As you check, uncheck, or add songs, BandMath calculates **`ACTIVE SET LENGTH`** dynamically down to the second (e.g., **`22m 58s`**):\n* **Real-Time Slot Check:** Compare **`ACTIVE SET LENGTH`** against your assigned Run-of-Show duration (`45 min`, `30 min`, etc.) displayed on **Event Details → `BILL & INFO`** so you never run over curfew.\n\n---\n\n## 4. `TONIGHT'S SETLIST` & 1-Page Printable Setlist PDF Export\n\nAttach any saved setlist directly to a show and generate a clean, stage-ready PDF for the floor, sound engineer, and lighting tech—no formatting in Word or Google Docs required:\n\n1. Open your show (**`Events` → Event Details → `BILL & INFO`**) and scroll to the **`TONIGHT'S SETLIST`** card.\n2. Tap the setlist selector to pick any saved setlist from your **Setlist Organizer** (each option displays its active song count and total runtime, e.g., `12 SONGS · 48M 30S`).\n\n![Tonight's Setlist Selector Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_tonights_setlist_picker.png)\n\n3. Export or share in one tap:\n   * **`Download Setlist`:** Generates a crisp, **1-page printable PDF** featuring your **Band Logo** (if uploaded during onboarding or under **`Band Settings` → `Band Details`**), show title, venue, date, numbered song order, keys/notes, durations, and the signature `BANDMATH` footer bar.\n   * **`Copy Setlist Link`** *(Web)*: Uploads the generated PDF and copies a direct shareable link ready to paste into email, WhatsApp, or text.\n   * **`Send Setlist`** *(iOS & Android)*: Opens your phone's native share sheet with the 1-page PDF attached for AirDrop, Messages, WhatsApp, or email.\n\n![Event Details — Tonight's Setlist & PDF Export](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_bill.png)\n\n:::tip Stage Times Never Restrict Your Merch Table\nSetting a `45 min` stage slot on a show keeps your Run of Show and Setlist aligned, while your band's **Event Merch Window** (defaulting to `3:00 PM – 4:00 AM` or any custom window set by the organizer) covers the entire show day before and after your set.\n:::\n",
+          "plainText": "The Setlist Organizer\n\nGreat tours run on tight sets. Built directly inside your Menu Drawer (≡) → Setlist Organizer (and linked straight from Event Details → Setlist Organizer), BandMath helps your band manage multi-set lists, time breaks, and verify your live runtime before doors open.\n\n---\n\n 1. Organizing Multiple Sets (Set 1, Set 2, +)\n\nWhether you are playing one tight 35-minute festival support slot or two full sets plus an encore at a club residency:\n Switch between Set 1, Set 2, or tap + to create additional set tabs for different room lengths or tour runs.\n Every bandmate with app access sees the same synced setlist order right from their phone.\n\n---\n\n 2. Adding Songs, Stage Breaks & Reordering\n\nBuild and tweak your live pacing right up until soundcheck:\n1. Add Songs & Breaks (+ ADD SONG): Add songs with exact mm:ss durations, or insert explicit timed breaks (e.g., BREAK 01:00 for tuning, banter, or guitar swaps).\n2. Toggle Songs In/Out with Checkboxes: Check or uncheck songs for tonight's run (6 of 6 songs checked), or tap [ CLEAR ] to deselect tracks cleanly without deleting them from your setlist.\n3. Drag-and-Drop Reordering (=): Grab the handle on the right of any song card to reorder your openers, transition flow, and closer on the fly.\n\n---\n\n 3. Live Runtime Tally (ACTIVE SET LENGTH)\n\nCurfew penalties at venues are real. As you check, uncheck, or add songs, BandMath calculates ACTIVE SET LENGTH dynamically down to the second (e.g., 22m 58s):\n Real-Time Slot Check: Compare ACTIVE SET LENGTH against your assigned Run-of-Show duration (45 min, 30 min, etc.) displayed on Event Details → BILL & INFO so you never run over curfew.\n\n---\n\n 4. TONIGHT'S SETLIST & 1-Page Printable Setlist PDF Export\n\nAttach any saved setlist directly to a show and generate a clean, stage-ready PDF for the floor, sound engineer, and lighting tech—no formatting in Word or Google Docs required:\n\n1. Open your show (Events → Event Details → BILL & INFO) and scroll to the TONIGHT'S SETLIST card.\n2. Tap the setlist selector to pick any saved setlist from your Setlist Organizer (each option displays its active song count and total runtime, e.g., 12 SONGS · 48M 30S).\n\n3. Export or share in one tap:\n    Download Setlist: Generates a crisp, 1-page printable PDF featuring your Band Logo (if uploaded during onboarding or under Band Settings → Band Details), show title, venue, date, numbered song order, keys/notes, durations, and the signature BANDMATH footer bar.\n    Copy Setlist Link (Web): Uploads the generated PDF and copies a direct shareable link ready to paste into email, WhatsApp, or text.\n    Send Setlist (iOS & Android): Opens your phone's native share sheet with the 1-page PDF attached for AirDrop, Messages, WhatsApp, or email.\n\n Stage Times Never Restrict Your Merch Table\nSetting a 45 min stage slot on a show keeps your Run of Show and Setlist aligned, while your band's Event Merch Window (defaulting to 3:00 PM – 4:00 AM or any custom window set by the organizer) covers the entire show day before and after your set.",
           "sections": [
             {
               "id": "overview",
@@ -2480,10 +2522,17 @@
             {
               "id": "4-tonights-setlist-1-page-printable-setlist-pdf-export",
               "heading": "4. `TONIGHT'S SETLIST` & 1-Page Printable Setlist PDF Export",
-              "content": "Attach any saved setlist directly to a show and generate a clean, stage-ready PDF for the floor, sound engineer, and lighting tech—no formatting in Word or Google Docs required:\n\n1. Open your show (**`Events` → Event Details → `BILL & INFO`**) and scroll to the **`TONIGHT'S SETLIST`** card.\n2. Tap the setlist selector to pick any saved setlist from your **Setlist Organizer** (each option displays its active song count and total runtime, e.g., `12 SONGS · 48M 30S`).\n3. Export or share in one tap:\n   * **`Download Setlist`:** Generates a crisp, **1-page printable PDF** featuring your **Band Logo** (if uploaded during onboarding or under **`Band Settings` → `Band Details`**), show title, venue, date, numbered song order, keys/notes, durations, and the signature `BANDMATH` footer bar.\n   * **`Copy Setlist Link`** *(Web)*: Uploads the generated PDF and copies a direct shareable link ready to paste into email, WhatsApp, or text.\n   * **`Send Setlist`** *(iOS & Android)*: Opens your phone's native share sheet with the 1-page PDF attached for AirDrop, Messages, WhatsApp, or email.\n\n![Event Details — Tonight's Setlist & PDF Export](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_bill.png)\n\n:::tip Stage Times Never Restrict Your Merch Table\nSetting a `45 min` stage slot on a show keeps your Run of Show and Setlist aligned, while your band's **Event Merch Window** (defaulting to `3:00 PM – 4:00 AM` or any custom window set by the organizer) covers the entire show day before and after your set.\n:::",
+              "content": "Attach any saved setlist directly to a show and generate a clean, stage-ready PDF for the floor, sound engineer, and lighting tech—no formatting in Word or Google Docs required:\n\n1. Open your show (**`Events` → Event Details → `BILL & INFO`**) and scroll to the **`TONIGHT'S SETLIST`** card.\n2. Tap the setlist selector to pick any saved setlist from your **Setlist Organizer** (each option displays its active song count and total runtime, e.g., `12 SONGS · 48M 30S`).\n\n![Tonight's Setlist Selector Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_tonights_setlist_picker.png)\n\n3. Export or share in one tap:\n   * **`Download Setlist`:** Generates a crisp, **1-page printable PDF** featuring your **Band Logo** (if uploaded during onboarding or under **`Band Settings` → `Band Details`**), show title, venue, date, numbered song order, keys/notes, durations, and the signature `BANDMATH` footer bar.\n   * **`Copy Setlist Link`** *(Web)*: Uploads the generated PDF and copies a direct shareable link ready to paste into email, WhatsApp, or text.\n   * **`Send Setlist`** *(iOS & Android)*: Opens your phone's native share sheet with the 1-page PDF attached for AirDrop, Messages, WhatsApp, or email.\n\n![Event Details — Tonight's Setlist & PDF Export](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_bill.png)\n\n:::tip Stage Times Never Restrict Your Merch Table\nSetting a `45 min` stage slot on a show keeps your Run of Show and Setlist aligned, while your band's **Event Merch Window** (defaulting to `3:00 PM – 4:00 AM` or any custom window set by the organizer) covers the entire show day before and after your set.\n:::",
               "screenshots": [
                 {
                   "id": "screen-2",
+                  "sectionId": "4-tonights-setlist-1-page-printable-setlist-pdf-export",
+                  "sectionTitle": "4. `TONIGHT'S SETLIST` & 1-Page Printable Setlist PDF Export",
+                  "alt": "Tonight's Setlist Selector Sheet",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_tonights_setlist_picker.png"
+                },
+                {
+                  "id": "screen-3",
                   "sectionId": "4-tonights-setlist-1-page-printable-setlist-pdf-export",
                   "sectionTitle": "4. `TONIGHT'S SETLIST` & 1-Page Printable Setlist PDF Export",
                   "alt": "Event Details — Tonight's Setlist & PDF Export",
@@ -2502,6 +2551,13 @@
             },
             {
               "id": "screen-2",
+              "sectionId": "4-tonights-setlist-1-page-printable-setlist-pdf-export",
+              "sectionTitle": "4. `TONIGHT'S SETLIST` & 1-Page Printable Setlist PDF Export",
+              "alt": "Tonight's Setlist Selector Sheet",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_tonights_setlist_picker.png"
+            },
+            {
+              "id": "screen-3",
               "sectionId": "4-tonights-setlist-1-page-printable-setlist-pdf-export",
               "sectionTitle": "4. `TONIGHT'S SETLIST` & 1-Page Printable Setlist PDF Export",
               "alt": "Event Details — Tonight's Setlist & PDF Export",
@@ -2958,8 +3014,8 @@
           "title": "Choosing Your Account Type & Creating a Band",
           "sidebarLabel": "Account Types & Creating a Band",
           "position": 2,
-          "body": "\nWelcome to BandMath! Whether you play in a touring DIY band, promote local club bills, run an independent music venue, or manage multi-band tours, BandMath adapts your workspace to your exact role at the show.\n\n## 1. Logging In (Passwordless Email OTP, Google, Password & Terminal Pairing)\n\nWhen you open the BandMath app (or visit **[account.itsbandmath.com](https://account.itsbandmath.com)** for web billing), you can sign in using:\n* **Passwordless Email Verification:** Enter your email address and tap **`Continue`** to authenticate via email verification code / OTP—ideal during a loud load-in.\n* **Sign in with Google:** One-tap OAuth sign-in linked to your email address.\n* **Email + Password:** Expandable password login via **`Login with Password`**.\n* **`PAIR AS DOOR / BOUNCER TERMINAL`:** Instant QR hardware terminal pairing for box-office phones and entrance tablets without typing personal login credentials.\n\n![Login / Sign Up](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/shared_login.png)\n\n## 2. Workspaces & Account Types (`Artist`, `Promoter`, `Venue`, `Tour Manager`)\n\nBandMath supports four organizational workspace roles—plus scoped **Door / Box Office Staff** access:\n* **Band / Artist (Default):** Unlocks the full 5-tab band workspace (**Standings**, **Transaction Feed**, **Add Transaction**, **Merch Store**, **Events**), plus the Hamburger Menu (`≡`) with **Merch Warehouse**, **Setlist Organizer**, **Settings**, and **Switch Workspace**.\n* **Promoter:** Unlocks a dedicated 3-tab box-office and settlement workspace (**Ledger**, **Shows Calendar**, **Staff & Box Office Tills**) for booking bills, setting flat guarantees, collecting box office revenue, managing paired door terminals, and issuing nightly closing statements.\n* **Venue:** Unlocks the same streamlined 3-tab settlement & door operations hub tailored for house show calendars, hall fees / venue merch cuts, and room settlements.\n* **Tour Manager:** Unlocks the 3-tab settlement & advancing workspace designed for advancing shows, managing the Shared Show Pot across multi-band bills, and verifying payouts.\n\n:::tip Switch Workspaces Anytime (`Switch Workspace`)\nWear multiple hats in your local music scene—like playing bass in two bands while promoting club nights on weekends? Open the top-right **Menu Drawer (`≡`)** and tap **`Switch Workspace`** to flip seamlessly between your **Artist**, **Promoter**, **Venue**, and **Tour Manager** profiles under a single login. See [Promoters, Venues & Tour Managers Quickstart](/docs/Getting_Started/Venues_and_Tour_Managers) for external organization workflows.\n:::\n\n## 3. Setting Up Your Band Profile (2-Beat Onboarding & Band Logo)\n\nWhen creating a new **Band** workspace (via signup or **Create new band**), BandMath walks you through a fast **2-beat onboarding wizard**:\n\n### Beat 1: Band Details, Home Currency & Band Logo\nEnter your band name, your member display name, choose your **Base Currency** (`EUR €`, `USD $`, `GBP £`, etc.), and optionally tap **`ADD LOGO`** to upload a **Band Logo** (`PNG`, `JPG`, or `WebP`). Your logo appears automatically at the top of your band's 1-page printable **Setlist PDFs**—and you can upload, replace, or remove it anytime later under **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.\n\n![Band Onboarding & Logo Upload](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_new_band.png)\n\n### Beat 2: Roster & Band Charter Setup\nAdd bandmates right away as [Shadow Profiles](/docs/Team_Management/Shadow_Profiles) (each with a 6-character invite code) and review your [Band Charter](/docs/Getting_Started/The_Band_Charter) rules—including whether specific members participate in merch cuts.\n\n![Band Charter Setup](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n:::note Home Currency Permanently Locks After Activity (`BASE CURRENCY 🔒 LOCKED`)\nBandMath operates all ledgers `1:1` in exact integer cents in your chosen **Home Currency**. While an empty new band lets you review currency settings before starting, **once any transaction, merch order, or event is recorded, your Base Currency permanently locks (`LOCKED`)** to preserve historical accounting, inventory cost basis, and Stripe settlements. When touring abroad, see **[Multi-Currency Touring](/docs/Advanced_Workflows/Multi_Currency_Touring)**.\n:::\n\n## 4. The Default System Accounts\n\nEvery new Band workspace automatically provisions three built-in system accounts in your roster to power double-entry accounting:\n1. **[The Band Bank](/docs/Team_Management/The_Band_Bank):** Represents the communal money held in your band's shared business checking account.\n2. **[The Cash Box (`Cashbox`)](/docs/Team_Management/The_Cash_Box):** Tracks physical paper bills sitting in your merch till or show settlement pouch before being deposited or reconciled.\n3. **[The VAT Bank (`VAT RES.`)](/docs/Team_Management/The_VAT_Bank):** Automatically sets aside VAT or sales tax collected from fans so you never accidentally spend government tax money.\n\nThese system accounts cannot be deleted and are automatically excluded from member expense splits.\n\n## 5. Switching Between Bands & Organizations (`Switch Workspace`)\n\nBandMath supports multiple workspaces under a single login! You can belong to any combination of bands (as an active member or Admin for up to 5 created bands) alongside Promoter, Venue, and Tour Manager workspaces.\n\nTo switch active workspaces at any time:\n1. Open the top-right **Menu Drawer (`≡`)**.\n2. Tap **`Switch Workspace`**.\n3. Pick any listed workspace (badged clearly as **`ARTIST`**, **`PROMOTER`**, **`VENUE`**, or **`TOUR MANAGER`**).\n\n![Switch Workspace Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/shared_switch_workspace.png)\n\n## Next Steps\n\nOnce your band workspace is created, you are automatically assigned as the **Admin**. Next, build out your roster by [inviting your band members](/docs/Getting_Started/Inviting_the_Band).\n",
-          "plainText": "Choosing Your Account Type & Creating a Band\n\nWelcome to BandMath! Whether you play in a touring DIY band, promote local club bills, run an independent music venue, or manage multi-band tours, BandMath adapts your workspace to your exact role at the show.\n\n 1. Logging In (Passwordless Email OTP, Google, Password & Terminal Pairing)\n\nWhen you open the BandMath app (or visit account.itsbandmath.com for web billing), you can sign in using:\n Passwordless Email Verification: Enter your email address and tap Continue to authenticate via email verification code / OTP—ideal during a loud load-in.\n Sign in with Google: One-tap OAuth sign-in linked to your email address.\n Email + Password: Expandable password login via Login with Password.\n PAIR AS DOOR / BOUNCER TERMINAL: Instant QR hardware terminal pairing for box-office phones and entrance tablets without typing personal login credentials.\n\n 2. Workspaces & Account Types (Artist, Promoter, Venue, Tour Manager)\n\nBandMath supports four organizational workspace roles—plus scoped Door / Box Office Staff access:\n Band / Artist (Default): Unlocks the full 5-tab band workspace (Standings, Transaction Feed, Add Transaction, Merch Store, Events), plus the Hamburger Menu (≡) with Merch Warehouse, Setlist Organizer, Settings, and Switch Workspace.\n Promoter: Unlocks a dedicated 3-tab box-office and settlement workspace (Ledger, Shows Calendar, Staff & Box Office Tills) for booking bills, setting flat guarantees, collecting box office revenue, managing paired door terminals, and issuing nightly closing statements.\n Venue: Unlocks the same streamlined 3-tab settlement & door operations hub tailored for house show calendars, hall fees / venue merch cuts, and room settlements.\n Tour Manager: Unlocks the 3-tab settlement & advancing workspace designed for advancing shows, managing the Shared Show Pot across multi-band bills, and verifying payouts.\n\n Switch Workspaces Anytime (Switch Workspace)\nWear multiple hats in your local music scene—like playing bass in two bands while promoting club nights on weekends? Open the top-right Menu Drawer (≡) and tap Switch Workspace to flip seamlessly between your Artist, Promoter, Venue, and Tour Manager profiles under a single login. See Promoters, Venues & Tour Managers Quickstart for external organization workflows.\n\n 3. Setting Up Your Band Profile (2-Beat Onboarding & Band Logo)\n\nWhen creating a new Band workspace (via signup or Create new band), BandMath walks you through a fast 2-beat onboarding wizard:\n\n Beat 1: Band Details, Home Currency & Band Logo\nEnter your band name, your member display name, choose your Base Currency (EUR €, USD $, GBP £, etc.), and optionally tap ADD LOGO to upload a Band Logo (PNG, JPG, or WebP). Your logo appears automatically at the top of your band's 1-page printable Setlist PDFs—and you can upload, replace, or remove it anytime later under Menu (≡) → Settings → BAND SETTINGS → Band Details.\n\n Beat 2: Roster & Band Charter Setup\nAdd bandmates right away as Shadow Profiles (each with a 6-character invite code) and review your Band Charter rules—including whether specific members participate in merch cuts.\n\n Home Currency Permanently Locks After Activity (BASE CURRENCY 🔒 LOCKED)\nBandMath operates all ledgers 1:1 in exact integer cents in your chosen Home Currency. While an empty new band lets you review currency settings before starting, once any transaction, merch order, or event is recorded, your Base Currency permanently locks (LOCKED) to preserve historical accounting, inventory cost basis, and Stripe settlements. When touring abroad, see Multi-Currency Touring.\n\n 4. The Default System Accounts\n\nEvery new Band workspace automatically provisions three built-in system accounts in your roster to power double-entry accounting:\n1. The Band Bank: Represents the communal money held in your band's shared business checking account.\n2. The Cash Box (Cashbox): Tracks physical paper bills sitting in your merch till or show settlement pouch before being deposited or reconciled.\n3. The VAT Bank (VAT RES.): Automatically sets aside VAT or sales tax collected from fans so you never accidentally spend government tax money.\n\nThese system accounts cannot be deleted and are automatically excluded from member expense splits.\n\n 5. Switching Between Bands & Organizations (Switch Workspace)\n\nBandMath supports multiple workspaces under a single login! You can belong to any combination of bands (as an active member or Admin for up to 5 created bands) alongside Promoter, Venue, and Tour Manager workspaces.\n\nTo switch active workspaces at any time:\n1. Open the top-right Menu Drawer (≡).\n2. Tap Switch Workspace.\n3. Pick any listed workspace (badged clearly as ARTIST, PROMOTER, VENUE, or TOUR MANAGER).\n\n Next Steps\n\nOnce your band workspace is created, you are automatically assigned as the Admin. Next, build out your roster by inviting your band members.",
+          "body": "\nWelcome to BandMath! Whether you play in a touring DIY band, promote local club bills, run an independent music venue, or manage multi-band tours, BandMath adapts your workspace to your exact role at the show.\n\n## 1. Logging In (Passwordless Email OTP, Google, Password & Terminal Pairing)\n\nWhen you open the BandMath app (or visit **[account.itsbandmath.com](https://account.itsbandmath.com)** for web billing), you can sign in using:\n* **Passwordless Email Verification:** Enter your email address and tap **`Continue`** to authenticate via email verification code / OTP—ideal during a loud load-in.\n* **Sign in with Google:** One-tap OAuth sign-in linked to your email address.\n* **Email + Password:** Expandable password login via **`Login with Password`**.\n* **`PAIR AS DOOR / BOUNCER TERMINAL`:** Instant QR hardware terminal pairing for box-office phones and entrance tablets without typing personal login credentials.\n\n![Login / Sign Up](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/shared_login.png)\n\n## 2. Workspaces & Account Types (`Artist`, `Promoter`, `Venue`, `Tour Manager`)\n\nBandMath supports four organizational workspace roles—plus scoped **Door / Box Office Staff** access:\n* **Band / Artist (Default):** Unlocks the full 5-tab band workspace (**Standings**, **Transaction Feed**, **Add Transaction**, **Merch Store**, **Events**), plus the Hamburger Menu (`≡`) with **Merch Warehouse**, **Setlist Organizer**, **Settings**, and **Switch Workspace**.\n* **Promoter:** Unlocks a dedicated 3-tab box-office and settlement workspace (**Ledger**, **Shows Calendar**, **Staff & Box Office Tills**) for booking bills, setting flat guarantees, collecting box office revenue, managing paired door terminals, and issuing nightly closing statements.\n* **Venue:** Unlocks the same streamlined 3-tab settlement & door operations hub tailored for house show calendars, hall fees / venue merch cuts, and room settlements.\n* **Tour Manager:** Unlocks the 3-tab settlement & advancing workspace designed for advancing shows, managing the Shared Show Pot across multi-band bills, and verifying payouts.\n\n### Choosing Your Role (`Which are you?`)\nRight after signing up, choose **`A Band`**, **`A Venue`**, **`A Promoter`**, **`A Tour Manager`**, or **`Join with Invite Code (Band or Staff)`**.\n\n![Onboarding Role Picker (Which are you?)](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_which_are_you.png)\n\n### External Organization Setup (`Venue`, `Promoter`, `Tour Manager`)\nSelecting **`A Venue`**, **`A Promoter`**, or **`A Tour Manager`** opens a streamlined organization setup screen (organization name, your name, and optional day-of-show phone contact) before dropping you into your 3-tab hub.\n\n![Venue Account Setup](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_venue_setup.png)\n\n### Band Branch (`Creating a new band` vs. `Joining an existing band`)\nSelecting **`A Band`** lets you either start a fresh band workspace or join an existing band with a 6-character invite code.\n\n![Band Onboarding Branch](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_band_choice.png)\n\n:::tip Switch Workspaces Anytime (`Switch Workspace`)\nWear multiple hats in your local music scene—like playing bass in two bands while promoting club nights on weekends? Open the top-right **Menu Drawer (`≡`)** and tap **`Switch Workspace`** to flip seamlessly between your **Artist**, **Promoter**, **Venue**, and **Tour Manager** profiles under a single login. See [Promoters, Venues & Tour Managers Quickstart](/docs/Getting_Started/Venues_and_Tour_Managers) for external organization workflows.\n:::\n\n## 3. Setting Up Your Band Profile (2-Beat Onboarding & Band Logo)\n\nWhen creating a new **Band** workspace (via signup or **Create new band**), BandMath walks you through a fast **2-beat onboarding wizard**:\n\n### Beat 1: Band Details, Home Currency & Band Logo\nEnter your band name, your member display name, choose your **Base Currency** (`EUR €`, `USD $`, `GBP £`, etc.), and optionally tap **`ADD LOGO`** to upload a **Band Logo** (`PNG`, `JPG`, or `WebP`). Your logo appears automatically at the top of your band's 1-page printable **Setlist PDFs**—and you can upload, replace, or remove it anytime later under **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.\n\n![Band Onboarding & Logo Upload](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_new_band.png)\n\n### Beat 2: Roster & Band Charter Setup\nAdd bandmates right away as [Shadow Profiles](/docs/Team_Management/Shadow_Profiles) (each with a 6-character invite code) and review your [Band Charter](/docs/Getting_Started/The_Band_Charter) rules—including whether specific members participate in merch cuts.\n\n![Band Charter Setup](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n:::note Home Currency Permanently Locks After Activity (`BASE CURRENCY 🔒 LOCKED`)\nBandMath operates all ledgers `1:1` in exact integer cents in your chosen **Home Currency**. While an empty new band lets you review currency settings before starting, **once any transaction, merch order, or event is recorded, your Base Currency permanently locks (`LOCKED`)** to preserve historical accounting, inventory cost basis, and Stripe settlements. When touring abroad, see **[Multi-Currency Touring](/docs/Advanced_Workflows/Multi_Currency_Touring)**.\n:::\n\n## 4. The Default System Accounts\n\nEvery new Band workspace automatically provisions three built-in system accounts in your roster to power double-entry accounting:\n1. **[The Band Bank](/docs/Team_Management/The_Band_Bank):** Represents the communal money held in your band's shared business checking account.\n2. **[The Cash Box (`Cashbox`)](/docs/Team_Management/The_Cash_Box):** Tracks physical paper bills sitting in your merch till or show settlement pouch before being deposited or reconciled.\n3. **[The VAT Bank (`VAT RES.`)](/docs/Team_Management/The_VAT_Bank):** Automatically sets aside VAT or sales tax collected from fans so you never accidentally spend government tax money.\n\nThese system accounts cannot be deleted and are automatically excluded from member expense splits.\n\n## 5. Switching Between Bands & Organizations (`Switch Workspace`)\n\nBandMath supports multiple workspaces under a single login! You can belong to any combination of bands (as an active member or Admin for up to 5 created bands) alongside Promoter, Venue, and Tour Manager workspaces.\n\nTo switch active workspaces at any time:\n1. Open the top-right **Menu Drawer (`≡`)**.\n2. Tap **`Switch Workspace`**.\n3. Pick any listed workspace (badged clearly as **`ARTIST`**, **`PROMOTER`**, **`VENUE`**, or **`TOUR MANAGER`**).\n\n![Switch Workspace Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/shared_switch_workspace.png)\n\n## Next Steps\n\nOnce your band workspace is created, you are automatically assigned as the **Admin**. Next, build out your roster by [inviting your band members](/docs/Getting_Started/Inviting_the_Band).\n",
+          "plainText": "Choosing Your Account Type & Creating a Band\n\nWelcome to BandMath! Whether you play in a touring DIY band, promote local club bills, run an independent music venue, or manage multi-band tours, BandMath adapts your workspace to your exact role at the show.\n\n 1. Logging In (Passwordless Email OTP, Google, Password & Terminal Pairing)\n\nWhen you open the BandMath app (or visit account.itsbandmath.com for web billing), you can sign in using:\n Passwordless Email Verification: Enter your email address and tap Continue to authenticate via email verification code / OTP—ideal during a loud load-in.\n Sign in with Google: One-tap OAuth sign-in linked to your email address.\n Email + Password: Expandable password login via Login with Password.\n PAIR AS DOOR / BOUNCER TERMINAL: Instant QR hardware terminal pairing for box-office phones and entrance tablets without typing personal login credentials.\n\n 2. Workspaces & Account Types (Artist, Promoter, Venue, Tour Manager)\n\nBandMath supports four organizational workspace roles—plus scoped Door / Box Office Staff access:\n Band / Artist (Default): Unlocks the full 5-tab band workspace (Standings, Transaction Feed, Add Transaction, Merch Store, Events), plus the Hamburger Menu (≡) with Merch Warehouse, Setlist Organizer, Settings, and Switch Workspace.\n Promoter: Unlocks a dedicated 3-tab box-office and settlement workspace (Ledger, Shows Calendar, Staff & Box Office Tills) for booking bills, setting flat guarantees, collecting box office revenue, managing paired door terminals, and issuing nightly closing statements.\n Venue: Unlocks the same streamlined 3-tab settlement & door operations hub tailored for house show calendars, hall fees / venue merch cuts, and room settlements.\n Tour Manager: Unlocks the 3-tab settlement & advancing workspace designed for advancing shows, managing the Shared Show Pot across multi-band bills, and verifying payouts.\n\n Choosing Your Role (Which are you?)\nRight after signing up, choose A Band, A Venue, A Promoter, A Tour Manager, or Join with Invite Code (Band or Staff).\n\n External Organization Setup (Venue, Promoter, Tour Manager)\nSelecting A Venue, A Promoter, or A Tour Manager opens a streamlined organization setup screen (organization name, your name, and optional day-of-show phone contact) before dropping you into your 3-tab hub.\n\n Band Branch (Creating a new band vs. Joining an existing band)\nSelecting A Band lets you either start a fresh band workspace or join an existing band with a 6-character invite code.\n\n Switch Workspaces Anytime (Switch Workspace)\nWear multiple hats in your local music scene—like playing bass in two bands while promoting club nights on weekends? Open the top-right Menu Drawer (≡) and tap Switch Workspace to flip seamlessly between your Artist, Promoter, Venue, and Tour Manager profiles under a single login. See Promoters, Venues & Tour Managers Quickstart for external organization workflows.\n\n 3. Setting Up Your Band Profile (2-Beat Onboarding & Band Logo)\n\nWhen creating a new Band workspace (via signup or Create new band), BandMath walks you through a fast 2-beat onboarding wizard:\n\n Beat 1: Band Details, Home Currency & Band Logo\nEnter your band name, your member display name, choose your Base Currency (EUR €, USD $, GBP £, etc.), and optionally tap ADD LOGO to upload a Band Logo (PNG, JPG, or WebP). Your logo appears automatically at the top of your band's 1-page printable Setlist PDFs—and you can upload, replace, or remove it anytime later under Menu (≡) → Settings → BAND SETTINGS → Band Details.\n\n Beat 2: Roster & Band Charter Setup\nAdd bandmates right away as Shadow Profiles (each with a 6-character invite code) and review your Band Charter rules—including whether specific members participate in merch cuts.\n\n Home Currency Permanently Locks After Activity (BASE CURRENCY 🔒 LOCKED)\nBandMath operates all ledgers 1:1 in exact integer cents in your chosen Home Currency. While an empty new band lets you review currency settings before starting, once any transaction, merch order, or event is recorded, your Base Currency permanently locks (LOCKED) to preserve historical accounting, inventory cost basis, and Stripe settlements. When touring abroad, see Multi-Currency Touring.\n\n 4. The Default System Accounts\n\nEvery new Band workspace automatically provisions three built-in system accounts in your roster to power double-entry accounting:\n1. The Band Bank: Represents the communal money held in your band's shared business checking account.\n2. The Cash Box (Cashbox): Tracks physical paper bills sitting in your merch till or show settlement pouch before being deposited or reconciled.\n3. The VAT Bank (VAT RES.): Automatically sets aside VAT or sales tax collected from fans so you never accidentally spend government tax money.\n\nThese system accounts cannot be deleted and are automatically excluded from member expense splits.\n\n 5. Switching Between Bands & Organizations (Switch Workspace)\n\nBandMath supports multiple workspaces under a single login! You can belong to any combination of bands (as an active member or Admin for up to 5 created bands) alongside Promoter, Venue, and Tour Manager workspaces.\n\nTo switch active workspaces at any time:\n1. Open the top-right Menu Drawer (≡).\n2. Tap Switch Workspace.\n3. Pick any listed workspace (badged clearly as ARTIST, PROMOTER, VENUE, or TOUR MANAGER).\n\n Next Steps\n\nOnce your band workspace is created, you are automatically assigned as the Admin. Next, build out your roster by inviting your band members.",
           "sections": [
             {
               "id": "overview",
@@ -2984,8 +3040,50 @@
             {
               "id": "2-workspaces-account-types-artist-promoter-venue-tour-manager",
               "heading": "2. Workspaces & Account Types (`Artist`, `Promoter`, `Venue`, `Tour Manager`)",
-              "content": "BandMath supports four organizational workspace roles—plus scoped **Door / Box Office Staff** access:\n* **Band / Artist (Default):** Unlocks the full 5-tab band workspace (**Standings**, **Transaction Feed**, **Add Transaction**, **Merch Store**, **Events**), plus the Hamburger Menu (`≡`) with **Merch Warehouse**, **Setlist Organizer**, **Settings**, and **Switch Workspace**.\n* **Promoter:** Unlocks a dedicated 3-tab box-office and settlement workspace (**Ledger**, **Shows Calendar**, **Staff & Box Office Tills**) for booking bills, setting flat guarantees, collecting box office revenue, managing paired door terminals, and issuing nightly closing statements.\n* **Venue:** Unlocks the same streamlined 3-tab settlement & door operations hub tailored for house show calendars, hall fees / venue merch cuts, and room settlements.\n* **Tour Manager:** Unlocks the 3-tab settlement & advancing workspace designed for advancing shows, managing the Shared Show Pot across multi-band bills, and verifying payouts.\n\n:::tip Switch Workspaces Anytime (`Switch Workspace`)\nWear multiple hats in your local music scene—like playing bass in two bands while promoting club nights on weekends? Open the top-right **Menu Drawer (`≡`)** and tap **`Switch Workspace`** to flip seamlessly between your **Artist**, **Promoter**, **Venue**, and **Tour Manager** profiles under a single login. See [Promoters, Venues & Tour Managers Quickstart](/docs/Getting_Started/Venues_and_Tour_Managers) for external organization workflows.\n:::",
+              "content": "BandMath supports four organizational workspace roles—plus scoped **Door / Box Office Staff** access:\n* **Band / Artist (Default):** Unlocks the full 5-tab band workspace (**Standings**, **Transaction Feed**, **Add Transaction**, **Merch Store**, **Events**), plus the Hamburger Menu (`≡`) with **Merch Warehouse**, **Setlist Organizer**, **Settings**, and **Switch Workspace**.\n* **Promoter:** Unlocks a dedicated 3-tab box-office and settlement workspace (**Ledger**, **Shows Calendar**, **Staff & Box Office Tills**) for booking bills, setting flat guarantees, collecting box office revenue, managing paired door terminals, and issuing nightly closing statements.\n* **Venue:** Unlocks the same streamlined 3-tab settlement & door operations hub tailored for house show calendars, hall fees / venue merch cuts, and room settlements.\n* **Tour Manager:** Unlocks the 3-tab settlement & advancing workspace designed for advancing shows, managing the Shared Show Pot across multi-band bills, and verifying payouts.",
               "screenshots": []
+            },
+            {
+              "id": "choosing-your-role-which-are-you",
+              "heading": "Choosing Your Role (`Which are you?`)",
+              "content": "Right after signing up, choose **`A Band`**, **`A Venue`**, **`A Promoter`**, **`A Tour Manager`**, or **`Join with Invite Code (Band or Staff)`**.\n\n![Onboarding Role Picker (Which are you?)](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_which_are_you.png)",
+              "screenshots": [
+                {
+                  "id": "screen-2",
+                  "sectionId": "choosing-your-role-which-are-you",
+                  "sectionTitle": "Choosing Your Role (`Which are you?`)",
+                  "alt": "Onboarding Role Picker (Which are you?)",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_which_are_you.png"
+                }
+              ]
+            },
+            {
+              "id": "external-organization-setup-venue-promoter-tour-manager",
+              "heading": "External Organization Setup (`Venue`, `Promoter`, `Tour Manager`)",
+              "content": "Selecting **`A Venue`**, **`A Promoter`**, or **`A Tour Manager`** opens a streamlined organization setup screen (organization name, your name, and optional day-of-show phone contact) before dropping you into your 3-tab hub.\n\n![Venue Account Setup](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_venue_setup.png)",
+              "screenshots": [
+                {
+                  "id": "screen-3",
+                  "sectionId": "external-organization-setup-venue-promoter-tour-manager",
+                  "sectionTitle": "External Organization Setup (`Venue`, `Promoter`, `Tour Manager`)",
+                  "alt": "Venue Account Setup",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_venue_setup.png"
+                }
+              ]
+            },
+            {
+              "id": "band-branch-creating-a-new-band-vs-joining-an-existing-band",
+              "heading": "Band Branch (`Creating a new band` vs. `Joining an existing band`)",
+              "content": "Selecting **`A Band`** lets you either start a fresh band workspace or join an existing band with a 6-character invite code.\n\n![Band Onboarding Branch](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_band_choice.png)\n\n:::tip Switch Workspaces Anytime (`Switch Workspace`)\nWear multiple hats in your local music scene—like playing bass in two bands while promoting club nights on weekends? Open the top-right **Menu Drawer (`≡`)** and tap **`Switch Workspace`** to flip seamlessly between your **Artist**, **Promoter**, **Venue**, and **Tour Manager** profiles under a single login. See [Promoters, Venues & Tour Managers Quickstart](/docs/Getting_Started/Venues_and_Tour_Managers) for external organization workflows.\n:::",
+              "screenshots": [
+                {
+                  "id": "screen-4",
+                  "sectionId": "band-branch-creating-a-new-band-vs-joining-an-existing-band",
+                  "sectionTitle": "Band Branch (`Creating a new band` vs. `Joining an existing band`)",
+                  "alt": "Band Onboarding Branch",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_band_choice.png"
+                }
+              ]
             },
             {
               "id": "3-setting-up-your-band-profile-2-beat-onboarding-band-logo",
@@ -2999,7 +3097,7 @@
               "content": "Enter your band name, your member display name, choose your **Base Currency** (`EUR €`, `USD $`, `GBP £`, etc.), and optionally tap **`ADD LOGO`** to upload a **Band Logo** (`PNG`, `JPG`, or `WebP`). Your logo appears automatically at the top of your band's 1-page printable **Setlist PDFs**—and you can upload, replace, or remove it anytime later under **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.\n\n![Band Onboarding & Logo Upload](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_new_band.png)",
               "screenshots": [
                 {
-                  "id": "screen-2",
+                  "id": "screen-5",
                   "sectionId": "beat-1-band-details-home-currency-band-logo",
                   "sectionTitle": "Beat 1: Band Details, Home Currency & Band Logo",
                   "alt": "Band Onboarding & Logo Upload",
@@ -3013,7 +3111,7 @@
               "content": "Add bandmates right away as [Shadow Profiles](/docs/Team_Management/Shadow_Profiles) (each with a 6-character invite code) and review your [Band Charter](/docs/Getting_Started/The_Band_Charter) rules—including whether specific members participate in merch cuts.\n\n![Band Charter Setup](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n:::note Home Currency Permanently Locks After Activity (`BASE CURRENCY 🔒 LOCKED`)\nBandMath operates all ledgers `1:1` in exact integer cents in your chosen **Home Currency**. While an empty new band lets you review currency settings before starting, **once any transaction, merch order, or event is recorded, your Base Currency permanently locks (`LOCKED`)** to preserve historical accounting, inventory cost basis, and Stripe settlements. When touring abroad, see **[Multi-Currency Touring](/docs/Advanced_Workflows/Multi_Currency_Touring)**.\n:::",
               "screenshots": [
                 {
-                  "id": "screen-3",
+                  "id": "screen-6",
                   "sectionId": "beat-2-roster-band-charter-setup",
                   "sectionTitle": "Beat 2: Roster & Band Charter Setup",
                   "alt": "Band Charter Setup",
@@ -3033,7 +3131,7 @@
               "content": "BandMath supports multiple workspaces under a single login! You can belong to any combination of bands (as an active member or Admin for up to 5 created bands) alongside Promoter, Venue, and Tour Manager workspaces.\n\nTo switch active workspaces at any time:\n1. Open the top-right **Menu Drawer (`≡`)**.\n2. Tap **`Switch Workspace`**.\n3. Pick any listed workspace (badged clearly as **`ARTIST`**, **`PROMOTER`**, **`VENUE`**, or **`TOUR MANAGER`**).\n\n![Switch Workspace Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/shared_switch_workspace.png)",
               "screenshots": [
                 {
-                  "id": "screen-4",
+                  "id": "screen-7",
                   "sectionId": "5-switching-between-bands-organizations-switch-workspace",
                   "sectionTitle": "5. Switching Between Bands & Organizations (`Switch Workspace`)",
                   "alt": "Switch Workspace Sheet",
@@ -3058,20 +3156,41 @@
             },
             {
               "id": "screen-2",
+              "sectionId": "choosing-your-role-which-are-you",
+              "sectionTitle": "Choosing Your Role (`Which are you?`)",
+              "alt": "Onboarding Role Picker (Which are you?)",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_which_are_you.png"
+            },
+            {
+              "id": "screen-3",
+              "sectionId": "external-organization-setup-venue-promoter-tour-manager",
+              "sectionTitle": "External Organization Setup (`Venue`, `Promoter`, `Tour Manager`)",
+              "alt": "Venue Account Setup",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_venue_setup.png"
+            },
+            {
+              "id": "screen-4",
+              "sectionId": "band-branch-creating-a-new-band-vs-joining-an-existing-band",
+              "sectionTitle": "Band Branch (`Creating a new band` vs. `Joining an existing band`)",
+              "alt": "Band Onboarding Branch",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_band_choice.png"
+            },
+            {
+              "id": "screen-5",
               "sectionId": "beat-1-band-details-home-currency-band-logo",
               "sectionTitle": "Beat 1: Band Details, Home Currency & Band Logo",
               "alt": "Band Onboarding & Logo Upload",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/onboarding_new_band.png"
             },
             {
-              "id": "screen-3",
+              "id": "screen-6",
               "sectionId": "beat-2-roster-band-charter-setup",
               "sectionTitle": "Beat 2: Roster & Band Charter Setup",
               "alt": "Band Charter Setup",
               "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png"
             },
             {
-              "id": "screen-4",
+              "id": "screen-7",
               "sectionId": "5-switching-between-bands-organizations-switch-workspace",
               "sectionTitle": "5. Switching Between Bands & Organizations (`Switch Workspace`)",
               "alt": "Switch Workspace Sheet",
@@ -4411,7 +4530,7 @@
         }
       ],
       "bm25": {
-        "avgDocLength": 383,
+        "avgDocLength": 385,
         "docCount": 69,
         "idf": {
           "10": 2.7444,
@@ -4485,7 +4604,7 @@
           "your": 0.2688,
           "standard": 1.7228,
           "smartphone": 2.9957,
-          "into": 0.7985,
+          "into": 0.7673,
           "secure": 2.7444,
           "card": 0.8641,
           "reader": 3.843,
@@ -4570,7 +4689,7 @@
           "not": 1.3863,
           "enabled": 3.843,
           "selling": 2.2336,
-          "vs": 1.3307,
+          "vs": 1.2781,
           "tickets": 1.1804,
           "can": 0.4757,
           "across": 1.0498,
@@ -4604,12 +4723,12 @@
           "order": 1.7228,
           "present": 3.843,
           "customer": 1.6458,
-          "screen": 1.8971,
+          "screen": 1.8061,
           "shows": 1.135,
           "charge": 2.3767,
           "amount": 1.8971,
           "name": 1.4451,
-          "prompt": 3.843,
+          "prompt": 3.3322,
           "ask": 2.5437,
           "hold": 1.4451,
           "their": 0.8308,
@@ -4621,7 +4740,7 @@
           "over": 2.1084,
           "symbol": 2.7444,
           "checkmark": 3.843,
-          "phone": 1.5077,
+          "phone": 1.4451,
           "smart": 2.7444,
           "against": 2.5437,
           "back": 1.7228,
@@ -4762,7 +4881,7 @@
           "credits": 2.7444,
           "vat": 1.5077,
           "res": 2.2336,
-          "opens": 2.9957,
+          "opens": 2.7444,
           "receipt": 1.5743,
           "check": 1.8061,
           "status": 3.3322,
@@ -4860,14 +4979,14 @@
           "merch-cut": 2.9957,
           "members": 1.1804,
           "debits": 3.843,
-          "which": 2.1084,
+          "which": 1.9972,
           "settles": 3.3322,
           "reconcile": 1.9972,
           "count": 1.9972,
           "settle": 1.5077,
           "multi-custodian": 2.9957,
           "tills": 1.8971,
-          "manager": 1.0498,
+          "manager": 1.0915,
           "sells": 2.5437,
           "those": 2.3767,
           "totals": 2.5437,
@@ -5355,8 +5474,8 @@
           "counted": 2.7444,
           "what": 1.5743,
           "converted": 2.9957,
-          "optional": 1.5743,
-          "choose": 1.7228,
+          "optional": 1.5077,
+          "choose": 1.8061,
           "business": 1.9972,
           "bob": 3.843,
           "puts": 3.3322,
@@ -5417,7 +5536,7 @@
           "prevent": 2.7444,
           "cross-currency": 3.843,
           "corrupting": 3.843,
-          "either": 2.2336,
+          "either": 2.1084,
           "party": 2.3767,
           "linked": 1.9972,
           "must": 2.5437,
@@ -5502,7 +5621,7 @@
           "generate": 2.7444,
           "download": 1.8971,
           "ipad": 3.3322,
-          "join": 1.5743,
+          "join": 1.5077,
           "multiple": 1.5743,
           "tables": 3.843,
           "large": 2.9957,
@@ -5521,7 +5640,7 @@
           "handoff": 3.843,
           "much": 2.9957,
           "supposed": 3.843,
-          "be": 1.4451,
+          "be": 1.5077,
           "based": 2.9957,
           "whoever": 2.9957,
           "took": 3.3322,
@@ -5861,7 +5980,7 @@
           "remains": 2.5437,
           "safely": 3.843,
           "accessible": 3.3322,
-          "managing": 2.5437,
+          "managing": 2.3767,
           "partners": 3.3322,
           "handle": 1.9972,
           "information": 2.7444,
@@ -5894,7 +6013,7 @@
           "deleting": 2.1084,
           "straightforward": 3.843,
           "stop": 2.9957,
-          "future": 2.9957,
+          "future": 2.7444,
           "downgrade": 3.843,
           "csv": 2.3767,
           "financial": 1.3863,
@@ -5916,8 +6035,8 @@
           "confirm": 2.7444,
           "goodbye": 3.843,
           "warning": 3.3322,
-          "dialog": 2.9957,
-          "joining": 2.5437,
+          "dialog": 3.3322,
+          "joining": 2.3767,
           "rarely": 2.9957,
           "solo": 3.843,
           "operations": 3.3322,
@@ -5962,7 +6081,7 @@
           "manages": 3.843,
           "yet": 2.2336,
           "row": 1.8971,
-          "reveal": 3.843,
+          "reveal": 3.3322,
           "attribution": 2.2336,
           "same-currency": 3.843,
           "whose": 2.9957,
@@ -5989,7 +6108,7 @@
           "weekend": 2.7444,
           "48h": 2.9957,
           "custom": 2.1084,
-          "start": 2.3767,
+          "start": 2.2336,
           "step": 2.5437,
           "claiming": 2.7444,
           "created": 2.3767,
@@ -6175,7 +6294,7 @@
           "appear": 2.7444,
           "3-button": 3.843,
           "square": 2.7444,
-          "preview": 3.843,
+          "preview": 3.3322,
           "unpin": 3.843,
           "biometric": 2.9957,
           "accessibility": 3.843,
@@ -6250,7 +6369,7 @@
           "privacy-scoped": 2.9957,
           "accountant-ready": 2.9957,
           "html": 3.843,
-          "contact": 2.1084,
+          "contact": 1.9972,
           "visiting": 3.843,
           "specifically": 2.9957,
           "complexities": 3.843,
@@ -6277,15 +6396,15 @@
           "books": 2.9957,
           "reflect": 3.3322,
           "reality": 2.5437,
-          "schedules": 2.5437,
+          "repeat": 2.5437,
           "re-entering": 3.843,
           "rehearsal": 2.5437,
           "leases": 2.9957,
           "storage": 3.3322,
           "units": 2.7444,
           "insurance": 3.843,
-          "repeat": 2.5437,
           "cadence": 3.843,
+          "picker": 3.843,
           "weekly": 2.5437,
           "quarterly": 2.9957,
           "yearly": 2.9957,
@@ -6294,19 +6413,21 @@
           "jan": 3.843,
           "feb": 3.843,
           "mar": 3.843,
+          "next-run": 3.843,
           "posts": 3.843,
           "scheduled": 3.3322,
           "occurrence": 3.843,
+          "schedules": 2.5437,
           "paused": 3.843,
           "resume": 2.9957,
           "frequency": 3.843,
+          "stopping": 3.843,
+          "occurrences": 3.843,
           "repeating": 3.843,
-          "guarded": 3.843,
           "auto-posted": 3.843,
           "carry": 3.843,
           "detail": 2.2336,
-          "edited": 3.3322,
-          "stopped": 3.843,
+          "series": 3.843,
           "erasing": 3.843,
           "team": 1.8971,
           "effort": 3.843,
@@ -6885,6 +7006,13 @@
           "calendars": 3.3322,
           "designed": 2.9957,
           "verifying": 3.843,
+          "signing": 3.843,
+          "selecting": 2.9957,
+          "day-of-show": 3.843,
+          "dropping": 3.843,
+          "branch": 3.843,
+          "existing": 2.9957,
+          "fresh": 3.843,
           "wear": 3.843,
           "scene": 3.843,
           "bass": 3.843,
@@ -6924,7 +7052,6 @@
           "double-tap": 3.3322,
           "permissions": 2.9957,
           "installs": 3.843,
-          "existing": 3.3322,
           "copied": 2.7444,
           "binds": 3.3322,
           "slows": 3.843,
@@ -7084,7 +7211,6 @@
           "funds": 2.5437,
           "performance": 3.843,
           "recipient": 3.843,
-          "selecting": 3.3322,
           "knows": 3.843,
           "treating": 3.843,
           "elegantly": 3.843,
@@ -7213,6 +7339,7 @@
           "refunds": 3.3322,
           "cleanup": 3.843,
           "original": 3.843,
+          "edited": 3.843,
           "realignment": 3.843,
           "reverses": 3.843,
           "auto-restock": 2.9957,

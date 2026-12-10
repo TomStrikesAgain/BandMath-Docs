@@ -24,6 +24,21 @@ BandMath supports four organizational workspace roles—plus scoped **Door / Box
 * **Venue:** Unlocks the same streamlined 3-tab settlement & door operations hub tailored for house show calendars, hall fees / venue merch cuts, and room settlements.
 * **Tour Manager:** Unlocks the 3-tab settlement & advancing workspace designed for advancing shows, managing the Shared Show Pot across multi-band bills, and verifying payouts.
 
+### Choosing Your Role (`Which are you?`)
+Right after signing up, choose **`A Band`**, **`A Venue`**, **`A Promoter`**, **`A Tour Manager`**, or **`Join with Invite Code (Band or Staff)`**.
+
+![Onboarding Role Picker (Which are you?)](./assets/onboarding-which-are-you.png)
+
+### External Organization Setup (`Venue`, `Promoter`, `Tour Manager`)
+Selecting **`A Venue`**, **`A Promoter`**, or **`A Tour Manager`** opens a streamlined organization setup screen (organization name, your name, and optional day-of-show phone contact) before dropping you into your 3-tab hub.
+
+![Venue Account Setup](./assets/onboarding-venue-setup.png)
+
+### Band Branch (`Creating a new band` vs. `Joining an existing band`)
+Selecting **`A Band`** lets you either start a fresh band workspace or join an existing band with a 6-character invite code.
+
+![Band Onboarding Branch](./assets/onboarding-band-choice.png)
+
 :::tip Switch Workspaces Anytime (`Switch Workspace`)
 Wear multiple hats in your local music scene—like playing bass in two bands while promoting club nights on weekends? Open the top-right **Menu Drawer (`≡`)** and tap **`Switch Workspace`** to flip seamlessly between your **Artist**, **Promoter**, **Venue**, and **Tour Manager** profiles under a single login. See [Promoters, Venues & Tour Managers Quickstart](./03_Venues_and_Tour_Managers.md) for external organization workflows.
 :::

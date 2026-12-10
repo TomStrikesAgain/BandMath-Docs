@@ -40,6 +40,9 @@ Attach any saved setlist directly to a show and generate a clean, stage-ready PD
 
 1. Open your show (**`Events` → Event Details → `BILL & INFO`**) and scroll to the **`TONIGHT'S SETLIST`** card.
 2. Tap the setlist selector to pick any saved setlist from your **Setlist Organizer** (each option displays its active song count and total runtime, e.g., `12 SONGS · 48M 30S`).
+
+![Tonight's Setlist Selector Sheet](./assets/tonights-setlist-picker.png)
+
 3. Export or share in one tap:
    * **`Download Setlist`:** Generates a crisp, **1-page printable PDF** featuring your **Band Logo** (if uploaded during onboarding or under **`Band Settings` → `Band Details`**), show title, venue, date, numbered song order, keys/notes, durations, and the signature `BANDMATH` footer bar.
    * **`Copy Setlist Link`** *(Web)*: Uploads the generated PDF and copies a direct shareable link ready to paste into email, WhatsApp, or text.

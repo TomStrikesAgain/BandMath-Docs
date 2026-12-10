@@ -30,13 +30,21 @@ Every standard ledger entry includes full inspection and editing controls via **
 
 ![Modify Transaction](./assets/shared-expenses-credits_01.png)
 
-### Recurring Transactions & `RECURRING SCHEDULES` Manager
+### Recurring Transactions (`Repeat Transaction`)
 Stop re-entering rehearsal room rent, van leases, storage units, insurance, or recurring band subscriptions every month:
-* **Enable `Repeat Transaction`:** When logging an **`EXPENSE`**, **`INCOME`**, or **`TRANSFER`** in **Add Transaction**, toggle **`Repeat Transaction`** and choose a cadence: **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`**, or **`Yearly`** (with automatic month-end date clamping—e.g., Jan 31 → Feb 28/29 → Mar 31—and an optional **End Date**). BandMath automatically posts each scheduled occurrence into your Ledger on its due date.
-* **Manage Schedules (`RECURRING SCHEDULES`):** Tap **`RECURRING SCHEDULES`** from the **Transaction Feed** header to view every active or paused schedule alongside its next run date. From one sheet you can **`PAUSE`** / **`RESUME`**, **`EDIT`** frequency or end date, or **`DELETE`** (stop repeating, guarded by a dedicated confirmation dialog).
-* **Recurring Badge on Ledger Entries:** Auto-posted transactions carry a recurring badge in **Transaction Detail** and can be edited or stopped without erasing historical ledger entries.
+* **Enable `Repeat Transaction`:** When logging an **`EXPENSE`**, **`INCOME`**, or **`TRANSFER`** in **Add Transaction**, toggle **`Repeat Transaction`** on to reveal the cadence picker (**`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`**, or **`Yearly`**), automatic month-end date clamping (e.g., Jan 31 → Feb 28/29 → Mar 31), next-run preview, and an optional **End Date**. BandMath automatically posts each scheduled occurrence into your Ledger on its due date.
+
+![Add Transaction with Repeat Transaction Enabled](./assets/add-transaction-recurring.png)
+
+### Managing `RECURRING SCHEDULES`
+* **Manage Schedules (`RECURRING SCHEDULES`):** Tap **`RECURRING SCHEDULES`** from the **Transaction Feed** header to view every active or paused schedule alongside its next run date. From one sheet you can **`PAUSE`** / **`RESUME`**, **`EDIT`** frequency or end date, or **`DELETE`** schedules.
 
 ![Recurring Schedules Manager](./assets/recurring-schedules-sheet.png)
+
+### Stopping or Deleting Future Occurrences
+* **Recurring Badge & Stop Repeating:** Auto-posted transactions carry a recurring badge in **Transaction Detail**. When editing a recurring entry in **Modify Transaction**, you can stop the series cleanly—deleting this and all future scheduled occurrences via a dedicated confirmation prompt without erasing historical ledger entries.
+
+![Stop Repeating / Delete Future Transactions Dialog](./assets/stop-repeating-transaction.png)
 
 ## Shared Expenses & Credits
 

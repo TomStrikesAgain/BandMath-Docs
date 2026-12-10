@@ -299,6 +299,30 @@
     {
       "shotId": "terminal_event_tickets",
       "targets": ["Events_and_Closing_Room/assets/terminal-event-tickets.png"]
+    },
+    {
+      "shotId": "onboarding_which_are_you",
+      "targets": ["Getting_Started/assets/onboarding-which-are-you.png"]
+    },
+    {
+      "shotId": "onboarding_venue_setup",
+      "targets": ["Getting_Started/assets/onboarding-venue-setup.png"]
+    },
+    {
+      "shotId": "onboarding_band_choice",
+      "targets": ["Getting_Started/assets/onboarding-band-choice.png"]
+    },
+    {
+      "shotId": "sheet_tonights_setlist_picker",
+      "targets": ["Features/assets/tonights-setlist-picker.png"]
+    },
+    {
+      "shotId": "band_add_transaction_recurring",
+      "targets": ["Features/assets/add-transaction-recurring.png"]
+    },
+    {
+      "shotId": "sheet_stop_repeating_transaction",
+      "targets": ["Features/assets/stop-repeating-transaction.png"]
     }
   ],
   "externalManualAssets": [
