@@ -36,6 +36,8 @@ Koniec z ręcznym wpisywaniem co miesiąc czynszu za salę prób, leasingu busa,
 * **Zarządzaj harmonogramami (`RECURRING SCHEDULES`):** Stuknij **`RECURRING SCHEDULES`** w nagłówku **Transaction Feed**, aby zobaczyć wszystkie aktywne i wstrzymane harmonogramy wraz z datą następnego wykonania. Z poziomu jednego arkusza możesz użyć **`PAUSE`** / **`RESUME`**, **`EDIT`** (zmiana częstotliwości lub daty końcowej) albo **`DELETE`** (zatrzymanie powtarzania, zabezpieczone dedykowanym oknem potwierdzenia).
 * **Odznaka cykliczności przy wpisach w księdze:** Automatycznie zaksięgowane transakcje mają w **Transaction Detail** oznaczenie transakcji cyklicznej i można je edytować lub zatrzymać bez usuwania historycznych wpisów z księgi.
 
+![Menedżer harmonogramów cyklicznych](./assets/recurring-schedules-sheet.png)
+
 ## Wspólne wydatki i uznania
 
 Trasa to gra zespołowa. Każda osoba w zespole może opłacić wydatek i rozdzielić go między dowolną kombinację aktywnych członków (`Split by`). Podobnie każdy może odebrać gotówkową wypłatę od klubu i uznać udział całego zespołu, podczas gdy BandMath precyzyjnie zapisuje, kto fizycznie trzyma pieniądze w **Transaction Detail**.

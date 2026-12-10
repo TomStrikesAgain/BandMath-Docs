@@ -34,7 +34,9 @@ Podczas tworzenia nowej przestrzeni **Band** (podczas rejestracji lub przez **Cr
 1. **Dane zespołu i opcjonalne logo zespołu (Band Logo):** Wpisz nazwę zespołu, swoją nazwę członka w zespole, wybierz **Walutę bazową (`Base Currency`)** (`EUR €`, `USD $`, `GBP £` itd.) i opcjonalnie wgraj **Band Logo** (`PNG`, `JPG` lub `WebP`). Twoje logo pojawi się automatycznie na górze 1-stronicowych plików **Setlist PDF** do druku — a później w każdej chwili możesz je wgrać, podmienić lub usunąć w **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.
 2. **Skład i Karta Zespołu (Roster & Band Charter):** Od razu dodaj kolegów i koleżanki z zespołu jako [Shadow Profiles](../Team_Management/02_Shadow_Profiles.md) (każda osoba z 6-znakowym kodem zaproszenia) i przejrzyj zasady swojej [Karty Zespołu](./00_The_Band_Charter.md) — w tym to, czy poszczególni członkowie uczestniczą w podziale przychodów z merchu.
 
-![Band Creation Dashboard](./assets/band-creation-dashboard.png)
+![Onboarding zespołu i logo](./assets/onboarding-new-band.png)
+
+![Karta Zespołu (Band Charter)](./assets/band-charter-sheet.png)
 
 :::note Waluta domowa blokuje się trwale po pierwszej aktywności (`BASE CURRENCY 🔒 LOCKED`)
 BandMath prowadzi wszystkie księgi `1:1` w dokładnych centach/groszach całkowitych w wybranej **Walucie domowej (Home Currency)**. W nowym, pustym zespole możesz jeszcze przejrzeć ustawienia waluty przed startem, jednak **z chwilą zapisania jakiejkolwiek transakcji, zamówienia merchu lub wydarzenia Twoja Base Currency zostaje trwale zablokowana (`LOCKED`)**, aby zachować spójność historycznej księgowości, wyceny kosztów magazynu oraz wypłat Stripe. Gdy ruszasz w trasę zagraniczną, przeczytaj **[Trasy wielowalutowe](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.

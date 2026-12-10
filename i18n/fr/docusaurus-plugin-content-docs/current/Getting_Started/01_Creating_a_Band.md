@@ -34,7 +34,9 @@ Lors de la création d'un nouvel espace **Band** (à l'inscription ou via **`Cre
 1. **Détails du Groupe & Logo Facultatif :** Saisissez le nom de votre groupe, votre nom d'affichage en tant que membre, choisissez votre **Devise de Base** (**`Base Currency`** : `EUR €`, `USD $`, `GBP £`, etc.) et importez éventuellement un **Logo du Groupe** (`PNG`, `JPG` ou `WebP`). Votre logo s'affiche automatiquement en haut de vos **PDF de Setlist** imprimables d'une page — et vous pouvez l'importer, le remplacer ou le supprimer à tout moment dans **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.
 2. **Effectif & Charte du Groupe :** Ajoutez immédiatement vos coéquipiers en tant que [Profils Fantômes (`Shadow Profiles`)](../Team_Management/02_Shadow_Profiles.md) (chacun avec un code d'invitation à 6 caractères) et passez en revue les règles de votre [Charte du Groupe (`Band Charter`)](./00_The_Band_Charter.md) — notamment pour définir quels membres participent aux recettes du merch.
 
-![Band Creation Dashboard](./assets/band-creation-dashboard.png)
+![Configuration du Groupe & Logo](./assets/onboarding-new-band.png)
+
+![Charte du Groupe (Band Charter)](./assets/band-charter-sheet.png)
 
 :::note La Devise de Base est Verrouillée Définitivement après Activité (`BASE CURRENCY 🔒 LOCKED`)
 BandMath gère tous les grands livres en `1:1` en centimes entiers exacts dans la **Devise de Base** choisie. Si un groupe nouvellement créé et vide permet encore de vérifier le réglage de devise avant de commencer, **dès qu'une transaction, commande merch ou événement est enregistré, votre Devise de Base se verrouille définitivement (`LOCKED`)** afin de préserver l'historique comptable, le coût unitaire du stock et les virements Stripe. Pour les tournées à l'étranger, consultez **[Tournées Multi-Devises](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.

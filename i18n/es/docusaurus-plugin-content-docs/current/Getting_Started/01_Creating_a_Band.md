@@ -34,7 +34,9 @@ Al crear un nuevo espacio de **Banda** (durante el registro o mediante **Create 
 1. **Datos de la Banda y Logo Opcional (`Band Details`):** Introduce el nombre de la banda, tu nombre visible como miembro, elige tu **Moneda Base (`Base Currency`)** (`EUR €`, `USD $`, `GBP £`, etc.) y, opcionalmente, sube un **Logo de la Banda** (`PNG`, `JPG` o `WebP`). Tu logo aparece automáticamente en la parte superior de los **PDFs de Setlist** imprimibles de 1 página de tu banda—y puedes subirlo, cambiarlo o eliminarlo en cualquier momento después desde **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.
 2. **Plantilla y Estatuto de la Banda:** Añade de inmediato a tus compañeros de banda como [Perfiles Sombra](../Team_Management/02_Shadow_Profiles.md) (cada uno con un código de invitación de 6 caracteres) y revisa las reglas de tu [Band Charter](./00_The_Band_Charter.md)—incluido si determinados miembros participan en el reparto de merch.
 
-![Panel de Creación de Banda](./assets/band-creation-dashboard.png)
+![Alta de Banda y Logo](./assets/onboarding-new-band.png)
+
+![Estatuto de la Banda (Band Charter)](./assets/band-charter-sheet.png)
 
 :::note La Moneda Local se Bloquea Permanentemente Tras la Primera Actividad (`BASE CURRENCY 🔒 LOCKED`)
 BandMath opera todos los libros contables `1:1` en céntimos enteros exactos en tu **Moneda Local (Home Currency)** elegida. Aunque una banda recién creada y vacía te permite revisar la moneda en Ajustes antes de empezar, **en cuanto se registra cualquier transacción, pedido de merch o evento, tu Moneda Base se bloquea permanentemente (`LOCKED`)** para proteger el historial contable, la base de coste de inventario y las liquidaciones de Stripe. Si sales de gira al extranjero, consulta **[Giras Multidivisa (Multi-Currency Touring)](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.

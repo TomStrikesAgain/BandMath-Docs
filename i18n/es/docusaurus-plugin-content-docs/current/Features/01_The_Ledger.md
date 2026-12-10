@@ -36,6 +36,8 @@ Deja de volver a introducir cada mes el alquiler del local de ensayo, el renting
 * **Gestiona Programaciones (`RECURRING SCHEDULES`):** Pulsa **`RECURRING SCHEDULES`** en la cabecera del **Transaction Feed** para ver cada programación activa o pausada junto con su próxima fecha de ejecución. Desde una misma hoja puedes usar **`PAUSE`** / **`RESUME`**, **`EDIT`** para cambiar la frecuencia o fecha de fin, o **`DELETE`** (dejar de repetir, protegido por un diálogo de confirmación específico).
 * **Insignia de Recurrencia en los Asientos del Libro:** Las transacciones registradas automáticamente muestran una insignia de recurrencia en **Transaction Detail** y pueden editarse o detenerse sin borrar los asientos históricos del libro mayor.
 
+![Gestor de Programaciones Recurrentes](./assets/recurring-schedules-sheet.png)
+
 ## Gastos y Créditos Compartidos
 
 Salir de gira es un trabajo en equipo. Cualquier miembro de la banda puede pagar un gasto y dividirlo entre cualquier combinación de miembros activos (**`Split by`**). Del mismo modo, cualquiera puede aceptar un pago en efectivo de una sala y abonar a toda la banda su parte correspondiente mientras BandMath rastrea con precisión quién tiene la custodia en **Transaction Detail**.

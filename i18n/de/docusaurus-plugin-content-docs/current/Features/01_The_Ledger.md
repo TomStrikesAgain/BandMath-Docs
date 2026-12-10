@@ -36,6 +36,8 @@ Gib Proberaummiete, Van-Leasing, Lagerräume, Versicherungen oder laufende Band-
 * **Zeitpläne verwalten (`RECURRING SCHEDULES`):** Tippe in der Kopfzeile des **Transaction Feed** auf **`RECURRING SCHEDULES`**, um alle aktiven oder pausierten Zeitpläne samt nächstem Ausführungsdatum einzusehen. In einem einzigen Sheet kannst du Zeitpläne per **`PAUSE`** / **`RESUME`** pausieren oder fortsetzen, Rhythmus oder Enddatum über **`EDIT`** anpassen oder die Wiederholung über **`DELETE`** beenden (abgesichert durch einen eigenen Bestätigungsdialog).
 * **Wiederholungs-Badge bei Ledger-Einträgen:** Automatisch gebuchte Transaktionen tragen in **Transaction Detail** ein Wiederkehr-Badge und lassen sich bearbeiten oder stoppen, ohne historische Ledger-Einträge zu löschen.
 
+![Wiederkehrende Zeitpläne (Recurring Schedules)](./assets/recurring-schedules-sheet.png)
+
 ## Geteilte Ausgaben & Gutschriften
 
 Touren ist Teamwork. Jedes Bandmitglied kann eine Ausgabe vorstrecken und sie auf eine beliebige Auswahl aktiver Mitglieder aufteilen (`Split by`). Ebenso kann jeder eine Barauszahlung vom Venue entgegennehmen und der gesamten Band ihren Anteil gutschreiben, während BandMath im **Transaction Detail** exakt festhält, wer das Geld verwahrt.

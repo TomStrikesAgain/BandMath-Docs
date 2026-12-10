@@ -36,6 +36,8 @@ Ne ressaisissez plus chaque mois le loyer du local de répétition, le leasing d
 * **Gérer les Échéanciers (`RECURRING SCHEDULES`) :** Appuyez sur **`RECURRING SCHEDULES`** depuis l'en-tête du **Transaction Feed** pour consulter chaque échéancier actif ou en pause avec sa prochaine date d'exécution. Depuis une seule fenêtre, vous pouvez mettre en pause / reprendre (**`PAUSE`** / **`RESUME`**), modifier la fréquence ou la date de fin (**`EDIT`**), ou supprimer l'échéancier (**`DELETE`** pour arrêter la répétition, protégé par une boîte de confirmation dédiée).
 * **Badge Récurrent sur les Écritures :** Les transactions générées automatiquement affichent un badge de récurrence dans **Transaction Detail** et peuvent être modifiées ou arrêtées sans effacer l'historique des écritures passées.
 
+![Gestionnaire d'Échéanciers Récurrents](./assets/recurring-schedules-sheet.png)
+
 ## Dépenses & Crédits Partagés
 
 Une tournée est un effort d'équipe. N'importe quel membre du groupe peut avancer une dépense et la diviser entre n'importe quelle combinaison de membres actifs (`Split by`). De même, n'importe qui peut recevoir un paiement en espèces d'une salle et créditer tout le groupe de sa part pendant que BandMath suit proprement la garde des fonds dans **Transaction Detail**.

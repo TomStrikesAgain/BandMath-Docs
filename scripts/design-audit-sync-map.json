@@ -277,6 +277,18 @@
     {
       "shotId": "sheet_merch_cut_term",
       "targets": ["Events_and_Closing_Room/assets/venue-merch-cuts-sheet.png"]
+    },
+    {
+      "shotId": "sheet_recurring_transactions",
+      "targets": ["Features/assets/recurring-schedules-sheet.png"]
+    },
+    {
+      "shotId": "sheet_band_charter",
+      "targets": ["Getting_Started/assets/band-charter-sheet.png"]
+    },
+    {
+      "shotId": "onboarding_new_band",
+      "targets": ["Getting_Started/assets/onboarding-new-band.png"]
     }
   ],
   "externalManualAssets": [

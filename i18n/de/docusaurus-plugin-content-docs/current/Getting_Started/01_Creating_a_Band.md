@@ -34,7 +34,9 @@ Wenn du einen neuen **Band**-Arbeitsbereich erstellst (bei der Registrierung ode
 1. **Band-Details & optionales Band-Logo:** Gib deinen Bandnamen sowie deinen Anzeigenamen als Mitglied ein, wähle deine **Base Currency** (`EUR €`, `USD $`, `GBP £` usw.) und lade optional ein **Band-Logo** (`PNG`, `JPG` oder `WebP`) hoch. Dein Logo erscheint automatisch oben auf den einseitigen druckfertigen **Setlist-PDFs** deiner Band – und du kannst es jederzeit später unter **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`** hochladen, ersetzen oder entfernen.
 2. **Roster & Band-Charta:** Füge Bandmitglieder direkt als [Shadow Profiles](../Team_Management/02_Shadow_Profiles.md) (jeweils mit einem 6-stelligen Einladungscode) hinzu und prüfe die Regeln eurer [Band-Charta](./00_The_Band_Charter.md) – einschließlich der Frage, ob bestimmte Mitglieder an Merch-Abzügen beteiligt sind.
 
-![Band Creation Dashboard](./assets/band-creation-dashboard.png)
+![Band-Onboarding & Logo-Upload](./assets/onboarding-new-band.png)
+
+![Band-Charta einrichten](./assets/band-charter-sheet.png)
 
 :::note Basiswährung sperrt sich dauerhaft nach erster Aktivität (`BASE CURRENCY 🔒 LOCKED`)
 BandMath führt alle Konten im Verhältnis `1:1` exakt in ganzzahligen Cents in deiner gewählten **Home Currency**. Solange ein neuer Arbeitsbereich leer ist, kannst du die Währung noch prüfen; **sobald jedoch eine Transaktion, eine Merch-Bestellung oder ein Event erfasst wurde, wird deine Base Currency dauerhaft gesperrt (`LOCKED`)**, um historische Buchhaltung, Lager-Einstandskosten und Stripe-Auszahlungen konsistent zu halten. Tipps für Auslandstourneen findest du unter **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.

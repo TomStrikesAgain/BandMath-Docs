@@ -36,6 +36,8 @@ Stop re-entering rehearsal room rent, van leases, storage units, insurance, or r
 * **Manage Schedules (`RECURRING SCHEDULES`):** Tap **`RECURRING SCHEDULES`** from the **Transaction Feed** header to view every active or paused schedule alongside its next run date. From one sheet you can **`PAUSE`** / **`RESUME`**, **`EDIT`** frequency or end date, or **`DELETE`** (stop repeating, guarded by a dedicated confirmation dialog).
 * **Recurring Badge on Ledger Entries:** Auto-posted transactions carry a recurring badge in **Transaction Detail** and can be edited or stopped without erasing historical ledger entries.
 
+![Recurring Schedules Manager](./assets/recurring-schedules-sheet.png)
+
 ## Shared Expenses & Credits
 
 Touring is a team effort. Anyone in the band can pay for an expense and split it across any combination of active members (`Split by`). Similarly, anyone can accept a cash payout from a venue and credit the entire band for their share while BandMath tracks custody cleanly in **Transaction Detail**.
