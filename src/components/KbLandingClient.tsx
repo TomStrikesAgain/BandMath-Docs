@@ -74,9 +74,9 @@ export function KbLandingClient({ locale }: KbLandingClientProps) {
                 value={heroInput}
                 maxLength={600}
                 onChange={(e) => setHeroInput(e.target.value)}
-                placeholder=""
+                placeholder={ui.askPlaceholder}
                 aria-label={ui.hubTitle}
-                className="w-full bg-transparent text-sm sm:text-base text-white caret-white focus:outline-none"
+                className="w-full bg-transparent text-sm sm:text-base text-white placeholder:text-zinc-400 caret-white focus:outline-none"
               />
             </div>
             <button
