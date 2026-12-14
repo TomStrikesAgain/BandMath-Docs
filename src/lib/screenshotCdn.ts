@@ -10,6 +10,16 @@ function applyAuditLocale(relativeAuditPath: string, locale?: string): string {
   return relativeAuditPath;
 }
 
+export function extractAuditShotId(src: string): string | null {
+  const match = src.match(/\/audit\/(?:[a-z]{2}\/)?([a-z0-9_]+)\.png/i);
+  return match ? match[1] : null;
+}
+
+export function toEnglishDocScreenshotFallback(url: string): string {
+  if (!url) return url;
+  return url.replace(/\/audit\/[a-z]{2}\//i, "/audit/");
+}
+
 export function resolveDocScreenshotUrl(src: string, locale?: string): string {
   if (!src || !src.startsWith(PROD_AUDIT_PREFIX)) {
     return src;

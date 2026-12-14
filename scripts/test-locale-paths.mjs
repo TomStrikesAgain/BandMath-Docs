@@ -1,7 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { buildLocalizedPath, stripLocalePrefix } from "../src/lib/locale.ts";
-import { resolveDocScreenshotUrl } from "../src/lib/screenshotCdn.ts";
+import {
+  extractAuditShotId,
+  resolveDocScreenshotUrl,
+  toEnglishDocScreenshotFallback,
+} from "../src/lib/screenshotCdn.ts";
 
 test("stripLocalePrefix collapses repeated locale prefixes", () => {
   assert.deepEqual(stripLocalePrefix("/es/es/docs/Troubleshooting/Retroactive_VAT"), {
@@ -46,4 +50,16 @@ test("resolveDocScreenshotUrl routes FR audit shots to /audit/fr/ without doubli
     resolveDocScreenshotUrl("/doc-assets/shared/Billing_and_Account/pricing-tiers-upgrade.png", "fr"),
     "/doc-assets/shared/Billing_and_Account/pricing-tiers-upgrade.png"
   );
+});
+
+test("extractAuditShotId matches both EN and localized /audit/<lang>/ paths and toEnglishDocScreenshotFallback strips locale", () => {
+  const enUrl =
+    "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings.png";
+  const frUrl =
+    "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/band_standings.png";
+
+  assert.equal(extractAuditShotId(enUrl), "band_standings");
+  assert.equal(extractAuditShotId(frUrl), "band_standings");
+  assert.equal(toEnglishDocScreenshotFallback(frUrl), enUrl);
+  assert.equal(toEnglishDocScreenshotFallback(enUrl), enUrl);
 });

@@ -1,8 +1,8 @@
 ---
 sidebar_position: 5
-sidebar_label: Organisateur de Setlists
+sidebar_label: Organiseur de setlist
 ---
-# L'Organisateur de Setlists (`Setlist Organizer`)
+# L'Organiseur de setlist (`Setlist Organizer`)
 
 Les grandes tournées reposent sur des sets millimétrés. Intégré directement dans votre **Menu Latéral (`≡`) → `Setlist Organizer`** (et relié directement depuis **`Event Details` → `Setlist Organizer`**), BandMath aide votre groupe à gérer plusieurs listes de morceaux, minuter les pauses et vérifier la durée de jeu en direct avant l'ouverture des portes.
 

@@ -29,7 +29,11 @@ import {
 } from "@/lib/kb";
 import { KbShell } from "./KbShell";
 import { MarkdownBlocks, renderInlineMarkdown } from "./MarkdownRenderer";
-import { resolveDocScreenshotUrl } from "@/lib/screenshotCdn";
+import {
+  extractAuditShotId,
+  resolveDocScreenshotUrl,
+  toEnglishDocScreenshotFallback,
+} from "@/lib/screenshotCdn";
 
 type PhoneBottomNavConfig = {
   mode: "band" | "external";
@@ -70,9 +74,8 @@ const EXTERNAL_NAV_TAB_BY_SHOT: Record<string, number> = {
 };
 
 function getPhoneBottomNavConfig(src: string): PhoneBottomNavConfig | null {
-  const match = src.match(/\/audit\/([a-z0-9_]+)\.png/i);
-  if (!match) return null;
-  const shotId = match[1];
+  const shotId = extractAuditShotId(src);
+  if (!shotId) return null;
   if (shotId in BAND_NAV_TAB_BY_SHOT) {
     return { mode: "band", activeIndex: BAND_NAV_TAB_BY_SHOT[shotId] };
   }
@@ -80,6 +83,16 @@ function getPhoneBottomNavConfig(src: string): PhoneBottomNavConfig | null {
     return { mode: "external", activeIndex: EXTERNAL_NAV_TAB_BY_SHOT[shotId] };
   }
   return null;
+}
+
+function handleScreenshotError(e: React.SyntheticEvent<HTMLImageElement>) {
+  const img = e.currentTarget;
+  if (img.dataset.enFallbackApplied === "1") return;
+  img.dataset.enFallbackApplied = "1";
+  const fallback = toEnglishDocScreenshotFallback(img.src);
+  if (fallback && fallback !== img.src) {
+    img.src = fallback;
+  }
 }
 
 interface DocArticleClientProps {
@@ -470,7 +483,8 @@ export function DocArticleClient({
                           >
                             <img
                               key={activeScreenshot.src}
-                              src={resolveDocScreenshotUrl(activeScreenshot.src)}
+                              src={resolveDocScreenshotUrl(activeScreenshot.src, locale)}
+                              onError={handleScreenshotError}
                               alt={
                                 activeScreenshot.alt ||
                                 activeScreenshot.sectionTitle
@@ -633,7 +647,8 @@ export function DocArticleClient({
             </div>
             <div className="flex-1 overflow-auto flex items-center justify-center bg-[#0A0A0A] p-2">
               <img
-                src={resolveDocScreenshotUrl(lightboxScreen.src)}
+                src={resolveDocScreenshotUrl(lightboxScreen.src, locale)}
+                onError={handleScreenshotError}
                 alt={lightboxScreen.alt}
                 className="max-h-[75vh] w-auto object-contain"
               />
@@ -669,7 +684,8 @@ export function DocArticleClient({
             </div>
             <div className="flex-1 overflow-auto flex items-center justify-center bg-[#0A0A0A] p-3">
               <img
-                src={resolveDocScreenshotUrl(mobilePeekScreen.src)}
+                src={resolveDocScreenshotUrl(mobilePeekScreen.src, locale)}
+                onError={handleScreenshotError}
                 alt={mobilePeekScreen.alt}
                 className="max-h-[68vh] w-auto object-contain"
               />
