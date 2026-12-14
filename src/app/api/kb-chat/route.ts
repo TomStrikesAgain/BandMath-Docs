@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createHmac, timingSafeEqual } from "crypto";
+import { detectAutoFlag, isFounderBioQuery } from "@/lib/kbChatGuards";
 import {
   getLocaleBundle,
   normalizeLocale,
@@ -141,21 +142,6 @@ function scrubPii(text: string): string {
     });
 }
 
-function detectAutoFlag(
-  reply: string,
-  citationsCount: number
-): "none" | "knowledge_gap" | "voice_drift" {
-  if (
-    citationsCount === 0 ||
-    /\b(not documented|don't have information|cannot find|not covered in the current|contact support)\b/i.test(
-      reply
-    )
-  ) {
-    return "knowledge_gap";
-  }
-  return "none";
-}
-
 interface FlightRecorderTurnPayload {
   sessionId: string;
   userMessage: string;
@@ -198,7 +184,8 @@ async function logAiBotTurn(payload: FlightRecorderTurnPayload): Promise<void> {
       p_latency_ms: Math.max(0, Math.round(payload.latencyMs)),
       p_auto_flag: detectAutoFlag(
         payload.assistantMessage,
-        payload.citationsCount
+        payload.citationsCount,
+        payload.modelName
       ),
     };
 
@@ -889,20 +876,8 @@ function synthesizeOfflineKbAnswer(
     };
   }
 
-  // Cross-domain founder / engineering story check (guarded against product words like "resume" schedule or "hire" seller)
-  const hasProductResumeOrHireContext =
-    /\b(pause|recurring|schedule|subscription|merch seller|door staff|sound guy|crew|bandmate)\b/i.test(
-      q
-    );
-  if (
-    /\b(tom mares|who built|who made|who created|founder|studio chronicle|ai studio architecture|portfolio)\b/i.test(
-      q
-    ) ||
-    (!hasProductResumeOrHireContext &&
-      /\b(cv|r[eé]sum[eé]|hire tom|hiring tom|tom'?s (?:cv|resume|career|background))\b/i.test(
-        q
-      ))
-  ) {
+  // Cross-domain founder / engineering story check (guarded against product words like "resume" schedule, "hire" seller, or "who created a transaction")
+  if (isFounderBioQuery(q)) {
     const reply =
       locale === "fr"
         ? `BandMath a été conçu et développé par **Tom Mares**. Pour découvrir les coulisses de la construction du studio, nos journaux d'ingénierie et l'architecture du projet, consultez le **[Blog & Chronique du Fondateur](https://blog.itsbandmath.com)** ou le portfolio professionnel de Tom sur **[tommares.com](https://tommares.com)**.\n\nPour commencer à utiliser l'application avec votre groupe ou votre salle, consultez **[Premiers Pas](/${locale}/docs/Getting_Started/The_First_Tour)**.`
@@ -1310,8 +1285,8 @@ ${ragContext}`;
     // Cascade across active 2026 Gemini models (matching tommares-portfolio)
     const candidateModels = [
       "gemini-3.5-flash-lite",
-      "gemini-3.8-flash",
       "gemini-3.1-flash-lite",
+      "gemini-3.8-flash",
     ];
 
     let candidateText = "";
@@ -1328,10 +1303,14 @@ ${ragContext}`;
 
     for (let i = 0; i < candidateModels.length; i++) {
       const model = candidateModels[i];
-      if (i > 0 && !checkGlobalDailyCircuitBreaker()) break;
+      if (i > 0) {
+        if (!checkGlobalDailyCircuitBreaker()) break;
+        await new Promise((resolve) => setTimeout(resolve, 350));
+      }
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
       const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 9000);
+      const timeoutMs = i === 0 ? 12000 : 9000;
+      const timeout = setTimeout(() => controller.abort(), timeoutMs);
 
       try {
         const res = await fetch(url, {
