@@ -19,10 +19,25 @@ Lorsque vous ouvrez l'application BandMath (ou visitez **[account.itsbandmath.co
 ## 2. Espaces de Travail & Types de Compte (`Artist`, `Promoter`, `Venue`, `Tour Manager`)
 
 BandMath prend en charge quatre rôles d'espace de travail organisationnels — plus un accès ciblé **Door / Box Office Staff** :
-* **Band / Artist (Par défaut) :** Débloque l'espace complet à 5 onglets (**`Standings`**, **`Transaction Feed`**, **`Add Transaction`**, **`Merch Store`**, **`Events`**), ainsi que le menu hamburger (`≡`) avec **`Merch Warehouse`**, **`Setlist Organizer`**, **`Settings`** et **`Switch Workspace`**.
+* **Band / Artist (Par défaut) :** Débloque l'espace complet à 5 onglets (**`Balances`**, **`Activité`**, **`Ajouter`**, **`Boutique`**, **`Concerts`**), ainsi que le menu hamburger (`≡`) avec **`Stock Merch`**, **`Organiseur de setlist`**, **`Paramètres`** et **`Switch Workspace`**.
 * **`Promoter` :** Débloque un espace dédié à 3 onglets pour la billetterie et les règlements (**`Ledger`**, **`Shows Calendar`**, **`Staff & Box Office Tills`**) afin de programmer des affiches, définir des cachets fixes, encaisser les recettes au guichet, gérer les terminaux d'entrée appairés et émettre les relevés de clôture.
-* **`Venue` :** Débloque le même hub rationalisé à 3 onglets dédié aux opérations de porte et règlements, pensé pour le calendrier maison de la salle, les frais de salle / pourcentages merch et la clôture de la soirée.
+* **`Venue` :** Débloque le même hub rationalisé à 3 onglets dédié aux opérations de porte et règlements, pensé pour le calendrier maison de la salle, les frais de salle / **Commissions Merch** et la **Salle de Clôture**.
 * **`Tour Manager` :** Débloque l'espace à 3 onglets conçu pour l'avancée des dates, la gestion du pot commun sur les affiches multi-groupes et la vérification des paiements.
+
+### Choisir votre rôle (`Which are you?`)
+Juste après l'inscription, choisissez **`A Band`**, **`A Venue`**, **`A Promoter`**, **`A Tour Manager`** ou **`Join with Invite Code (Band or Staff)`**.
+
+![Sélection du Rôle (Which are you?)](./assets/onboarding-which-are-you.png)
+
+### Configuration d'une organisation externe (`Venue`, `Promoter`, `Tour Manager`)
+Sélectionner **`A Venue`**, **`A Promoter`** ou **`A Tour Manager`** ouvre un écran de configuration simplifié (nom de l'organisation, votre nom et numéro de contact facultatif pour le jour du concert) avant d'arriver sur votre hub à 3 onglets.
+
+![Configuration du Compte Salle](./assets/onboarding-venue-setup.png)
+
+### Branche Groupe (`Creating a new band` vs. `Joining an existing band`)
+Sélectionner **`A Band`** vous permet soit de démarrer un nouvel espace groupe, soit de rejoindre un groupe existant avec un code d'invitation à 6 caractères.
+
+![Choix d'Onboarding Groupe](./assets/onboarding-band-choice.png)
 
 :::tip Changez d'Espace de Travail à Tout Moment (`Switch Workspace`)
 Vous portez plusieurs casquettes sur votre scène locale — par exemple bassiste dans deux groupes tout en programmant des soirées le week-end ? Ouvrez le **Menu Latéral (`≡`)** en haut à droite et appuyez sur **`Switch Workspace`** pour basculer librement entre vos profils **`Artist`**, **`Promoter`**, **`Venue`** et **`Tour Manager`** sous un seul identifiant. Consultez le [Guide Rapide : Promoteurs, Salles & Tour Managers](./03_Venues_and_Tour_Managers.md) pour les workflows d'organisation externe.
@@ -31,10 +46,14 @@ Vous portez plusieurs casquettes sur votre scène locale — par exemple bassist
 ## 3. Configurer le Profil de votre Groupe (Onboarding en 2 Étapes & Logo du Groupe)
 
 Lors de la création d'un nouvel espace **Band** (à l'inscription ou via **`Create new band`**), BandMath vous guide via un **assistant d'onboarding rapide en 2 étapes** :
-1. **Détails du Groupe & Logo Facultatif :** Saisissez le nom de votre groupe, votre nom d'affichage en tant que membre, choisissez votre **Devise de Base** (**`Base Currency`** : `EUR €`, `USD $`, `GBP £`, etc.) et importez éventuellement un **Logo du Groupe** (`PNG`, `JPG` ou `WebP`). Votre logo s'affiche automatiquement en haut de vos **PDF de Setlist** imprimables d'une page — et vous pouvez l'importer, le remplacer ou le supprimer à tout moment dans **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.
-2. **Effectif & Charte du Groupe :** Ajoutez immédiatement vos coéquipiers en tant que [Profils Fantômes (`Shadow Profiles`)](../Team_Management/02_Shadow_Profiles.md) (chacun avec un code d'invitation à 6 caractères) et passez en revue les règles de votre [Charte du Groupe (`Band Charter`)](./00_The_Band_Charter.md) — notamment pour définir quels membres participent aux recettes du merch.
+
+### Étape 1 : Détails du groupe, devise de base et logo
+Saisissez le nom de votre groupe, votre nom d'affichage en tant que membre, choisissez votre **Devise de Base** (**`Base Currency`** : `EUR €`, `USD $`, `GBP £`, etc.) et appuyez éventuellement sur **`ADD LOGO`** pour importer un **Logo du Groupe** (`PNG`, `JPG` ou `WebP`). Votre logo s'affiche automatiquement en haut de vos **PDF de Setlist** imprimables d'une page — et vous pouvez l'importer, le remplacer ou le supprimer à tout moment dans **`Menu (≡)` → `Paramètres` → `BAND SETTINGS` → `Band Details`**.
 
 ![Configuration du Groupe & Logo](./assets/onboarding-new-band.png)
+
+### Étape 2 : Effectif & Charte du Groupe
+Ajoutez immédiatement vos coéquipiers en tant que [Profils non inscrits (`Shadow Profiles`)](../Team_Management/02_Shadow_Profiles.md) (chacun avec un code d'invitation à 6 caractères) et passez en revue les règles de votre [Charte du Groupe (`Band Charter`)](./00_The_Band_Charter.md) — notamment pour définir quels membres participent aux recettes du merch.
 
 ![Charte du Groupe (Band Charter)](./assets/band-charter-sheet.png)
 
@@ -45,9 +64,9 @@ BandMath gère tous les grands livres en `1:1` en centimes entiers exacts dans l
 ## 4. Les Comptes Système par Défaut
 
 Chaque nouvel espace **Band** crée automatiquement trois comptes système intégrés dans votre équipe pour assurer la comptabilité en partie double :
-1. **[The Band Bank](../Team_Management/04_The_Band_Bank.md) :** Représente l'argent commun détenu sur le compte bancaire partagé du groupe.
-2. **[The Cash Box (`Cashbox`)](../Team_Management/05_The_Cash_Box.md) :** Suit les billets physiques présents dans votre caisse merch ou pochette de règlement avant leur dépôt ou rapprochement.
-3. **[The VAT Bank (`VAT RES.`)](../Team_Management/06_The_VAT_Bank.md) :** Met automatiquement de côté la TVA ou taxe sur les ventes collectée auprès des fans afin de ne jamais dépenser l'argent dû à l'État.
+1. **[La Banque du Groupe (`Band Bank`)](../Team_Management/04_The_Band_Bank.md) :** Représente l'argent commun détenu sur le compte bancaire partagé du groupe.
+2. **[La Caisse (`Cashbox`)](../Team_Management/05_The_Cash_Box.md) :** Suit les billets physiques présents dans votre caisse merch ou pochette de règlement avant leur dépôt ou rapprochement.
+3. **[La Réserve TVA (`VAT Bank` / `VAT RES.`)](../Team_Management/06_The_VAT_Bank.md) :** Met automatiquement de côté la TVA ou taxe sur les ventes collectée auprès des fans afin de ne jamais dépenser l'argent dû à l'État.
 
 Ces comptes système ne peuvent pas être supprimés et sont automatiquement exclus des répartitions de dépenses entre membres.
 

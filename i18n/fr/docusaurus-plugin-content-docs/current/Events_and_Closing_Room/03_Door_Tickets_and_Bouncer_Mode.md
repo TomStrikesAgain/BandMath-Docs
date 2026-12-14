@@ -8,22 +8,31 @@ Dès l'ouverture des portes d'un club ou d'un festival, le public sur place ach�
 
 ---
 
-## 1. POS Billetterie Porte Multi-Dépositaires (`ADD TICKET`)
+## 1. POS Billetterie Porte Multi-Dépositaires (`+ SELL` & `ADD TICKET`)
 
-Sur un concert, l'organisateur qui a géré les préventes en ligne n'est pas toujours la personne qui encaisse les espèces ou cartes à l'entrée. Tout participant autorisé sur le concert peut encaisser des entrées sur place sur son propre Compte Marchand connecté ou sa propre `Cashbox` :
+Sur un concert, l'organisateur qui a géré les préventes en ligne n'est pas toujours la personne qui encaisse les espèces ou cartes à l'entrée. Tout participant autorisé sur le concert peut encaisser des **Billets sur place** sur son propre Compte Marchand connecté ou sa propre **Caisse** :
 
-1. Appuyez pour vendre un tarif de billet sur le concert (ouvrant **`ADD TICKET`**), choisissez la quantité et indiquez s'il faut valider l'entrée immédiatement à la porte (**`Check in immediately (Walk-up door entry)`**) ou laisser la case décochée pour une **vente anticipée en personne** *(qui envoie par e-mail un billet QR actif et non scanné pour le soir du concert)*.
+### Étape 1 : Ouvrir l'onglet `TICKETS` du concert & appuyer sur `+ SELL`
+Ouvrez le concert du jour depuis votre terminal d'entrée appairé ou votre téléphone organisateur, passez sur l'onglet **`TICKETS`** et appuyez sur **`+ SELL`** sur n'importe quel tarif de billet.
+
+![Tarifs Billets Porte (+ SELL)](./assets/terminal-event-tickets.png)
+
+### Étape 2 : Choisir la quantité & la validation à la porte (`ADD TICKET`)
+Choisissez la quantité et indiquez s'il faut valider l'entrée immédiatement à la porte (**`Check in immediately (Walk-up door entry)`**) ou laisser la case décochée pour une **vente anticipée en personne** *(qui envoie par e-mail un billet QR actif et non scanné pour le soir du concert)*.
 
 ![Add Door Ticket Sheet](./assets/door-add-ticket.png)
 
-2. Ouvrez **`SHOPPING CART`** et encaissez le fan via **`Card`** (**Tap to Pay**), **`Cash`** ou **`Pay by QR Code`**.
-3. Si le fan doit recevoir un pass QR par e-mail, saisissez son adresse sur **`Sold! Send QR Tickets`** (avec option facultative RGPD **`Join Mailing List`**) — ou pour une entrée immédiate sur place (`Check in immediately`), saisissez l'e-mail ou appuyez sur **`Skip Receipt`** sur **`Sold! Email Receipt?`** pour fluidifier la file aux heures d'affluence !
+### Étape 3 : Encaisser le paiement (`SHOPPING CART`)
+Ouvrez **`SHOPPING CART`** et encaissez le fan via **`Card`** (**Tap to Pay**), **`Cash`** ou **`Pay by QR Code`**. Dans [La Salle de Clôture](./04_Multi_Band_Closing_Room.md), BandMath sépare `Web Sales Net` et `Door Sales Net` par dépositaire et déduit automatiquement les espèces porte déjà encaissées des versements finaux.
+
+![Panier Billetterie Porte](./assets/door-pos-cart.png)
+
+### Étape 4 : Envoyer les billets QR ou le reçu par e-mail
+Si le fan doit recevoir un pass QR par e-mail, saisissez son adresse sur **`Sold! Send QR Tickets`** (avec option facultative RGPD **`Join Mailing List`**) — ou pour une entrée immédiate sur place (`Check in immediately`), saisissez l'e-mail ou appuyez sur **`Skip Receipt`** sur **`Sold! Email Receipt?`** pour fluidifier la file aux heures d'affluence !
 
 ![Sold! Send QR Tickets](./assets/email-qr-tickets.png)
 
 ![Sold! Email Receipt with Skip Option](./assets/email-receipt-skip.png)
-
-4. **Compensation Automatique à la Table de Clôture :** Dans [The Closing Room](./04_Multi_Band_Closing_Room.md), BandMath sépare `Web Sales Net` et `Door Sales Net` par dépositaire et déduit automatiquement les espèces porte déjà encaissées des versements finaux.
 
 ---
 
