@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {
   SUPPORTED_LOCALES,
@@ -8,6 +9,7 @@ import {
   getPrevNextArticles,
   normalizeLocale,
 } from "@/lib/kb";
+import { buildDocArticleJsonLd, buildDocArticleMetadata } from "@/lib/seo";
 import { DocArticleClient } from "@/components/DocArticleClient";
 
 export function generateStaticParams() {
@@ -22,6 +24,24 @@ export function generateStaticParams() {
     }
   }
   return out;
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string[] }>;
+}): Promise<Metadata> {
+  const { locale: rawLocale, slug } = await params;
+  if (!SUPPORTED_LOCALES.includes(rawLocale as SupportedLocale)) {
+    return {};
+  }
+  const locale = normalizeLocale(rawLocale);
+  const article = findDocBySlug(locale, slug);
+  if (!article) return {};
+  const availableLocales = SUPPORTED_LOCALES.filter((loc) =>
+    Boolean(findDocBySlug(loc, article.routeSegments))
+  );
+  return buildDocArticleMetadata(locale, article, availableLocales);
 }
 
 export default async function LocalizedDocPage({
@@ -41,15 +61,25 @@ export default async function LocalizedDocPage({
 
   const bundle = getLocaleBundle(locale);
   const { prev, next } = getPrevNextArticles(locale, article.id);
+  const jsonLdSchemas = buildDocArticleJsonLd(locale, article, bundle.faqPairs);
 
   return (
-    <DocArticleClient
-      locale={locale}
-      article={article}
-      categories={bundle.categories}
-      rootArticles={bundle.rootArticles}
-      prevArticle={prev}
-      nextArticle={next}
-    />
+    <>
+      {jsonLdSchemas.map((schema, idx) => (
+        <script
+          key={idx}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
+      <DocArticleClient
+        locale={locale}
+        article={article}
+        categories={bundle.categories}
+        rootArticles={bundle.rootArticles}
+        prevArticle={prev}
+        nextArticle={next}
+      />
+    </>
   );
 }
