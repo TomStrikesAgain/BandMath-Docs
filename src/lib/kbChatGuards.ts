@@ -1,5 +1,12 @@
 export type AutoFlag = "none" | "knowledge_gap" | "voice_drift" | "fallback";
 
+export const KB_CHAT_MAX_OUTPUT_TOKENS = 1200;
+
+export const KB_CHAT_GENERATION_CONFIG = {
+  temperature: 0.25,
+  maxOutputTokens: KB_CHAT_MAX_OUTPUT_TOKENS,
+} as const;
+
 export function detectAutoFlag(
   reply: string,
   citationsCount: number,

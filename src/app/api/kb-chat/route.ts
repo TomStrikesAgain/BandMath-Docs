@@ -1,6 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createHmac, timingSafeEqual } from "crypto";
-import { detectAutoFlag, isFounderBioQuery } from "@/lib/kbChatGuards";
+import {
+  detectAutoFlag,
+  isFounderBioQuery,
+  KB_CHAT_GENERATION_CONFIG,
+} from "@/lib/kbChatGuards";
 import {
   getLocaleBundle,
   normalizeLocale,
@@ -1295,10 +1299,7 @@ ${ragContext}`;
     const reqBody = JSON.stringify({
       system_instruction: { parts: [{ text: systemInstruction }] },
       contents: formattedContents,
-      generationConfig: {
-        temperature: 0.25,
-        maxOutputTokens: 550,
-      },
+      generationConfig: KB_CHAT_GENERATION_CONFIG,
     });
 
     for (let i = 0; i < candidateModels.length; i++) {
