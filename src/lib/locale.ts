@@ -85,10 +85,14 @@ export function stripLocalePrefix(pathname: string): {
   rest: string;
 } {
   const segments = pathname.split("/").filter(Boolean);
-  if (segments.length > 0 && isSupportedLocale(segments[0])) {
+  let detectedLocale: SupportedLocale | null = null;
+  while (segments.length > 0 && isSupportedLocale(segments[0])) {
+    detectedLocale = segments.shift()!.trim().toLowerCase() as SupportedLocale;
+  }
+  if (detectedLocale !== null) {
     return {
-      locale: segments[0].trim().toLowerCase() as SupportedLocale,
-      rest: segments.length > 1 ? `/${segments.slice(1).join("/")}` : "/",
+      locale: detectedLocale,
+      rest: segments.length > 0 ? `/${segments.join("/")}` : "/",
     };
   }
   return {
@@ -101,7 +105,8 @@ export function buildLocalizedPath(
   targetLocale: SupportedLocale,
   cleanPath: string
 ): string {
-  const normalized = cleanPath.startsWith("/") ? cleanPath : `/${cleanPath}`;
+  const { rest } = stripLocalePrefix(cleanPath);
+  const normalized = rest.startsWith("/") ? rest : `/${rest}`;
   if (targetLocale === "en") {
     return normalized || "/";
   }

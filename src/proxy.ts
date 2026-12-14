@@ -45,8 +45,22 @@ export function proxy(request: NextRequest) {
     return res;
   }
 
-  // 2. Canonicalize /en and /en/... back to unprefixed English routes
+  // 2. Collapse any repeated locale prefixes (e.g. /es/es/docs/... -> /es/docs/...) with 301
+  const segments = pathname.split("/").filter(Boolean);
+  const hasRepeatedLocalePrefix =
+    segments.length >= 2 &&
+    isSupportedLocale(segments[0]) &&
+    isSupportedLocale(segments[1]);
   const { locale: pathLocale, rest } = stripLocalePrefix(pathname);
+  if (hasRepeatedLocalePrefix && pathLocale !== null) {
+    const targetUrl = request.nextUrl.clone();
+    targetUrl.pathname = buildLocalizedPath(pathLocale, rest);
+    const res = NextResponse.redirect(targetUrl, 301);
+    res.headers.set("Vary", "Accept-Language, Cookie");
+    return res;
+  }
+
+  // 3. Canonicalize /en and /en/... back to unprefixed English routes
   if (pathLocale === "en") {
     const targetUrl = request.nextUrl.clone();
     targetUrl.pathname = rest;

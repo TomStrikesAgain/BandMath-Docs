@@ -98,9 +98,9 @@ export function KbShell({
 
   // Compute localized target path when switching locales
   const buildLocaleHref = (targetLocale: SupportedLocale): string => {
-    // Strip existing locale prefix if any
+    // Strip all existing locale prefixes if any
     const segments = pathname.split("/").filter(Boolean);
-    if (
+    while (
       segments.length > 0 &&
       SUPPORTED_LOCALES.includes(segments[0] as SupportedLocale)
     ) {
