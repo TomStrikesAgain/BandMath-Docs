@@ -73,13 +73,17 @@
     },
     {
       "shotId": "band_event_details_tickets",
-      "targets": ["Events_and_Closing_Room/assets/event-tickets-tab.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/event-tickets-tab.png",
+        "Advanced_Workflows/assets/event-tickets-tab.png"
+      ]
     },
     {
       "shotId": "band_event_details_deal",
       "targets": [
         "Events_and_Closing_Room/assets/band-deal-sheet.png",
-        "Features/assets/shared-expenses-credits_03.png"
+        "Features/assets/shared-expenses-credits_03.png",
+        "Advanced_Workflows/assets/band-deal-sheet.png"
       ]
     },
     {
@@ -129,7 +133,10 @@
     },
     {
       "shotId": "promoter_ledger_hub",
-      "targets": ["Getting_Started/assets/promoter-ledger-hub.png"]
+      "targets": [
+        "Getting_Started/assets/promoter-ledger-hub.png",
+        "Advanced_Workflows/assets/promoter-ledger-hub.png"
+      ]
     },
     {
       "shotId": "promoter_staff_tills",
@@ -140,7 +147,10 @@
     },
     {
       "shotId": "promoter_event_details_deal",
-      "targets": ["Events_and_Closing_Room/assets/closing-room-deal-sheet.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/closing-room-deal-sheet.png",
+        "Advanced_Workflows/assets/closing-room-deal-sheet.png"
+      ]
     },
     {
       "shotId": "venue_shows_calendar",
@@ -156,7 +166,10 @@
     },
     {
       "shotId": "terminal_shows_pos",
-      "targets": ["Events_and_Closing_Room/assets/terminal-shift-checkout.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/terminal-shift-checkout.png",
+        "Advanced_Workflows/assets/terminal-shift-checkout.png"
+      ]
     },
     {
       "shotId": "terminal_user_settings",
@@ -164,7 +177,10 @@
     },
     {
       "shotId": "terminal_bouncer_scanner",
-      "targets": ["Events_and_Closing_Room/assets/bouncer-scanner-live.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/bouncer-scanner-live.png",
+        "Advanced_Workflows/assets/bouncer-scanner-live.png"
+      ]
     },
     {
       "shotId": "terminal_bouncer_wrong_date",
@@ -211,7 +227,10 @@
     },
     {
       "shotId": "sheet_share_link",
-      "targets": ["Events_and_Closing_Room/assets/share-ticket-link.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/share-ticket-link.png",
+        "Advanced_Workflows/assets/share-ticket-link.png"
+      ]
     },
     {
       "shotId": "sheet_member_selector",
@@ -269,20 +288,30 @@
       "shotId": "sheet_event_merch_breakdown",
       "targets": [
         "Events_and_Closing_Room/assets/event-merch-breakdown.png",
-        "Features/assets/event-merch-breakdown.png"
+        "Features/assets/event-merch-breakdown.png",
+        "Advanced_Workflows/assets/event-merch-breakdown.png"
       ]
     },
     {
       "shotId": "sheet_event_ticket_breakdown",
-      "targets": ["Events_and_Closing_Room/assets/event-ticket-breakdown.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/event-ticket-breakdown.png",
+        "Advanced_Workflows/assets/event-ticket-breakdown.png"
+      ]
     },
     {
       "shotId": "sheet_flat_deal_term",
-      "targets": ["Events_and_Closing_Room/assets/flat-deal-term.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/flat-deal-term.png",
+        "Advanced_Workflows/assets/flat-deal-term.png"
+      ]
     },
     {
       "shotId": "sheet_merch_cut_term",
-      "targets": ["Events_and_Closing_Room/assets/venue-merch-cuts-sheet.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/venue-merch-cuts-sheet.png",
+        "Advanced_Workflows/assets/venue-merch-cuts-sheet.png"
+      ]
     },
     {
       "shotId": "sheet_recurring_transactions",
@@ -298,7 +327,10 @@
     },
     {
       "shotId": "terminal_event_tickets",
-      "targets": ["Events_and_Closing_Room/assets/terminal-event-tickets.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/terminal-event-tickets.png",
+        "Advanced_Workflows/assets/terminal-event-tickets.png"
+      ]
     },
     {
       "shotId": "onboarding_which_are_you",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:12:07.429Z",
+  "generatedAt": "2026-12-15T12:29:09.507Z",
   "locales": {
     "en": {
       "categories": [
@@ -425,7 +425,7 @@
               "title": "How to Settle a Multi-Band Show Deal Sheet (Guarantee vs. Door Split)",
               "sidebarLabel": "Multi-Band Show Deal Sheet",
               "position": 5,
-              "screenshotCount": 0
+              "screenshotCount": 6
             },
             {
               "id": "en:Advanced_Workflows/Zero_Commission_Concert_Ticketing",
@@ -435,7 +435,7 @@
               "title": "Zero-Commission Concert Ticketing vs. Traditional Per-Ticket Fees",
               "sidebarLabel": "Zero-Commission Ticketing",
               "position": 6,
-              "screenshotCount": 0
+              "screenshotCount": 6
             }
           ]
         },
@@ -1145,41 +1145,131 @@
           "title": "How to Settle a Multi-Band Show Deal Sheet (Guarantee vs. Door Split)",
           "sidebarLabel": "Multi-Band Show Deal Sheet",
           "position": 5,
-          "body": "\nSettling a multi-band concert night shouldn't mean arguing over scribbled bar napkins or broken spreadsheets at 2:00 AM. Whether you are a **Promoter**, **Venue**, **Tour Manager**, or **Band**, BandMath's **Closing Room** (`Event Details` → **`DEAL SHEET`**) works as a live show settlement calculator and door split calculator—turning ticket sales, flat guarantees, room rent, merch cuts, and shared tips into one verified **Deal Sheet**.\n\n:::tip\nEvery core Closing Room and Deal Sheet settlement workflow in BandMath is **Free Forever (`€0`)**—explore the full feature breakdown at [itsbandmath.com/features](https://itsbandmath.com/features) and tier details at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---\n\n## 1. Choosing the Right Deal Structure: Guarantee vs. Door Split vs. Hybrid\n\nInside **`DEAL SHEET`**, organizers configure exact settlement terms per band or house deal using four supported deal structures:\n\n* **Guarantee (`$ FLAT FEE`):** A fixed minimum payout promised by the **Venue** or **Promoter** regardless of attendance (with quick presets or a custom amount). Best when a touring act needs predictable coverage for van, crew, and lodging.\n* **Door Split (`%`):** A percentage split of net ticket and door box-office revenue (after configured ticketing taxes and Stripe processing fees). Ideal for co-bills, local showcases, and risk-shared nights.\n* **Hybrid Guarantee + Door Split:** Combines a base **`$ FLAT FEE`** floor with an upside percentage split once net door revenue clears the agreed break-even point.\n* **Flat Room Rent:** Deducts a fixed venue rental cost from gross/net box-office receipts before distributing remaining door splits among the promoter and performing bands.\n\n---\n\n## 2. Accounting for Venue Merch Cuts & Merch Windows\n\nUnlike manual spreadsheets where merch totals get mixed up with multi-day tour stock, BandMath links show-night merch automatically:\n\n1. **Merch Window Attribution:** Every show defines a **`Merch Window`** (defaulting to `3:00 PM – 4:00 AM` or customized for matinees and festivals). Every **`Cash`** or **`Card`** merch sale logged inside that window flows straight into the show's **`MERCH BREAKDOWN`**.\n2. **Net Merch Cut Math:** When a **Promoter**, **Venue**, or **Tour Manager** configures **`MERCH CUTS`** on the **`DEAL SHEET`**, BandMath calculates the venue/promoter percentage on net merch revenue—excluding sales tax/VAT (`VAT Bank`) and Stripe processing fees—so bands never pay a hall cut on tax they owe the government.\n\n---\n\n## 3. Adding \"The Hat\" (Shared Show Pot & Fan Tips)\n\nWhen a show collects shared fan tips or a collective **Donations** pot (**The Hat**), BandMath keeps tip money separate from taxable ticket splits and routes each band's share cleanly onto their **`DEAL SHEET`** without distorting VAT calculations.\n\n---\n\n## 4. Master Privacy View, Lock Guards & Closing Statement Emails\n\n* **Organizer Master Deal Sheet vs. Band Privacy View:** Promoters, Venues, and Tour Managers can **`SWITCH`** between every band's deal sheet and check off the **`Settlement Checklist`**. Each linked band sees only its own **`PRIVATE DEAL VIEW`** (`Web Ticket Sales`, `Door Sales`, `Venue Merch Cut`, and **`TOTAL DEAL PAYOUT`**), keeping other acts' private guarantees confidential.\n* **Lock Guards & `UNMARK / REVERT`:** Once a party is marked **`SETTLED`**, financial edits are locked to prevent accidental post-payout drift—with an explicit **`UNMARK / REVERT`** guard if a correction is genuinely needed.\n* **Official Closing Statements:** Tap **`SEND CLOSING STATEMENTS`** to email itemized PDF/summary settlement receipts to every linked and offline visiting band.\n\nFor step-by-step UI walkthroughs, continue to [The Multi-Band Closing Room & Nightly Settlement](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), or compare plans at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n",
+          "body": "\nSettling a multi-band concert night shouldn't mean arguing over scribbled bar napkins or broken spreadsheets at 2:00 AM. Whether you are a **Promoter**, **Venue**, **Tour Manager**, or **Band**, BandMath's **Closing Room** (`Event Details` → **`DEAL SHEET`**) works as a live show settlement calculator and door split calculator—turning ticket sales, flat guarantees, room rent, merch cuts, and shared tips into one verified **Deal Sheet**.\n\n![Promoter Master Deal Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/promoter_event_details_deal.png)\n\n:::tip\nEvery core Closing Room and Deal Sheet settlement workflow in BandMath is **Free Forever (`€0`)**—explore the full feature breakdown at [itsbandmath.com/features](https://itsbandmath.com/features) and tier details at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---\n\n## 1. Choosing the Right Deal Structure: Guarantee vs. Door Split vs. Hybrid\n\nInside **`DEAL SHEET`**, organizers configure exact settlement terms per band or house deal using four supported deal structures:\n\n* **Guarantee (`$ FLAT FEE`):** A fixed minimum payout promised by the **Venue** or **Promoter** regardless of attendance (with quick presets or a custom amount). Best when a touring act needs predictable coverage for van, crew, and lodging.\n* **Door Split (`%`):** A percentage split of net ticket and door box-office revenue (after configured ticketing taxes and Stripe processing fees). Ideal for co-bills, local showcases, and risk-shared nights.\n* **Hybrid Guarantee + Door Split:** Combines a base **`$ FLAT FEE`** floor with an upside percentage split once net door revenue clears the agreed break-even point.\n* **Flat Room Rent:** Deducts a fixed venue rental cost from gross/net box-office receipts before distributing remaining door splits among the promoter and performing bands.\n\n![Flat Guarantee Term Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_flat_deal_term.png)\n\n---\n\n## 2. Accounting for Venue Merch Cuts & Merch Windows\n\nUnlike manual spreadsheets where merch totals get mixed up with multi-day tour stock, BandMath links show-night merch automatically:\n\n1. **Merch Window Attribution:** Every show defines a **`Merch Window`** (defaulting to `3:00 PM – 4:00 AM` or customized for matinees and festivals). Every **`Cash`** or **`Card`** merch sale logged inside that window flows straight into the show's **`MERCH BREAKDOWN`**.\n2. **Net Merch Cut Math:** When a **Promoter**, **Venue**, or **Tour Manager** configures **`MERCH CUTS`** on the **`DEAL SHEET`**, BandMath calculates the venue/promoter percentage on net merch revenue—excluding sales tax/VAT (`VAT Bank`) and Stripe processing fees—so bands never pay a hall cut on tax they owe the government.\n\n![Venue Merch Cuts Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_merch_cut_term.png)\n\n![Event Merch Breakdown Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_event_merch_breakdown.png)\n\n---\n\n## 3. Adding \"The Hat\" (Shared Show Pot & Fan Tips)\n\nWhen a show collects shared fan tips or a collective **Donations** pot (**The Hat**), BandMath keeps tip money separate from taxable ticket splits and routes each band's share cleanly onto their **`DEAL SHEET`** without distorting VAT calculations.\n\n![Promoter Ledger & Settlement Hub](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/promoter_ledger_hub.png)\n\n---\n\n## 4. Master Privacy View, Lock Guards & Closing Statement Emails\n\n* **Organizer Master Deal Sheet vs. Band Privacy View:** Promoters, Venues, and Tour Managers can **`SWITCH`** between every band's deal sheet and check off the **`Settlement Checklist`**. Each linked band sees only its own **`PRIVATE DEAL VIEW`** (`Web Ticket Sales`, `Door Sales`, `Venue Merch Cut`, and **`TOTAL DEAL PAYOUT`**), keeping other acts' private guarantees confidential.\n* **Lock Guards & `UNMARK / REVERT`:** Once a party is marked **`SETTLED`**, financial edits are locked to prevent accidental post-payout drift—with an explicit **`UNMARK / REVERT`** guard if a correction is genuinely needed.\n* **Official Closing Statements:** Tap **`SEND CLOSING STATEMENTS`** to email itemized PDF/summary settlement receipts to every linked and offline visiting band.\n\n![Band Private Deal Sheet View](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_deal.png)\n\nFor step-by-step UI walkthroughs, continue to [The Multi-Band Closing Room & Nightly Settlement](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), or compare plans at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n",
           "plainText": "How to Settle a Multi-Band Show Deal Sheet (Guarantee vs. Door Split)\n\nSettling a multi-band concert night shouldn't mean arguing over scribbled bar napkins or broken spreadsheets at 2:00 AM. Whether you are a Promoter, Venue, Tour Manager, or Band, BandMath's Closing Room (Event Details → DEAL SHEET) works as a live show settlement calculator and door split calculator—turning ticket sales, flat guarantees, room rent, merch cuts, and shared tips into one verified Deal Sheet.\n\nEvery core Closing Room and Deal Sheet settlement workflow in BandMath is Free Forever (€0)—explore the full feature breakdown at itsbandmath.com/features and tier details at itsbandmath.com/pricing.\n\n---\n\n 1. Choosing the Right Deal Structure: Guarantee vs. Door Split vs. Hybrid\n\nInside DEAL SHEET, organizers configure exact settlement terms per band or house deal using four supported deal structures:\n\n Guarantee ($ FLAT FEE): A fixed minimum payout promised by the Venue or Promoter regardless of attendance (with quick presets or a custom amount). Best when a touring act needs predictable coverage for van, crew, and lodging.\n Door Split (%): A percentage split of net ticket and door box-office revenue (after configured ticketing taxes and Stripe processing fees). Ideal for co-bills, local showcases, and risk-shared nights.\n Hybrid Guarantee + Door Split: Combines a base $ FLAT FEE floor with an upside percentage split once net door revenue clears the agreed break-even point.\n Flat Room Rent: Deducts a fixed venue rental cost from gross/net box-office receipts before distributing remaining door splits among the promoter and performing bands.\n\n---\n\n 2. Accounting for Venue Merch Cuts & Merch Windows\n\nUnlike manual spreadsheets where merch totals get mixed up with multi-day tour stock, BandMath links show-night merch automatically:\n\n1. Merch Window Attribution: Every show defines a Merch Window (defaulting to 3:00 PM – 4:00 AM or customized for matinees and festivals). Every Cash or Card merch sale logged inside that window flows straight into the show's MERCH BREAKDOWN.\n2. Net Merch Cut Math: When a Promoter, Venue, or Tour Manager configures MERCH CUTS on the DEAL SHEET, BandMath calculates the venue/promoter percentage on net merch revenue—excluding sales tax/VAT (VAT Bank) and Stripe processing fees—so bands never pay a hall cut on tax they owe the government.\n\n---\n\n 3. Adding \"The Hat\" (Shared Show Pot & Fan Tips)\n\nWhen a show collects shared fan tips or a collective Donations pot (The Hat), BandMath keeps tip money separate from taxable ticket splits and routes each band's share cleanly onto their DEAL SHEET without distorting VAT calculations.\n\n---\n\n 4. Master Privacy View, Lock Guards & Closing Statement Emails\n\n Organizer Master Deal Sheet vs. Band Privacy View: Promoters, Venues, and Tour Managers can SWITCH between every band's deal sheet and check off the Settlement Checklist. Each linked band sees only its own PRIVATE DEAL VIEW (Web Ticket Sales, Door Sales, Venue Merch Cut, and TOTAL DEAL PAYOUT), keeping other acts' private guarantees confidential.\n Lock Guards & UNMARK / REVERT: Once a party is marked SETTLED, financial edits are locked to prevent accidental post-payout drift—with an explicit UNMARK / REVERT guard if a correction is genuinely needed.\n Official Closing Statements: Tap SEND CLOSING STATEMENTS to email itemized PDF/summary settlement receipts to every linked and offline visiting band.\n\nFor step-by-step UI walkthroughs, continue to The Multi-Band Closing Room & Nightly Settlement, or compare plans at itsbandmath.com/pricing.",
           "sections": [
             {
               "id": "overview",
               "heading": "How to Settle a Multi-Band Show Deal Sheet (Guarantee vs. Door Split)",
-              "content": "Settling a multi-band concert night shouldn't mean arguing over scribbled bar napkins or broken spreadsheets at 2:00 AM. Whether you are a **Promoter**, **Venue**, **Tour Manager**, or **Band**, BandMath's **Closing Room** (`Event Details` → **`DEAL SHEET`**) works as a live show settlement calculator and door split calculator—turning ticket sales, flat guarantees, room rent, merch cuts, and shared tips into one verified **Deal Sheet**.\n\n:::tip\nEvery core Closing Room and Deal Sheet settlement workflow in BandMath is **Free Forever (`€0`)**—explore the full feature breakdown at [itsbandmath.com/features](https://itsbandmath.com/features) and tier details at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---",
-              "screenshots": []
+              "content": "Settling a multi-band concert night shouldn't mean arguing over scribbled bar napkins or broken spreadsheets at 2:00 AM. Whether you are a **Promoter**, **Venue**, **Tour Manager**, or **Band**, BandMath's **Closing Room** (`Event Details` → **`DEAL SHEET`**) works as a live show settlement calculator and door split calculator—turning ticket sales, flat guarantees, room rent, merch cuts, and shared tips into one verified **Deal Sheet**.\n\n![Promoter Master Deal Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/promoter_event_details_deal.png)\n\n:::tip\nEvery core Closing Room and Deal Sheet settlement workflow in BandMath is **Free Forever (`€0`)**—explore the full feature breakdown at [itsbandmath.com/features](https://itsbandmath.com/features) and tier details at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-1",
+                  "sectionId": "overview",
+                  "sectionTitle": "How to Settle a Multi-Band Show Deal Sheet (Guarantee vs. Door Split)",
+                  "alt": "Promoter Master Deal Sheet",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/promoter_event_details_deal.png"
+                }
+              ]
             },
             {
               "id": "1-choosing-the-right-deal-structure-guarantee-vs-door-split-vs-hybrid",
               "heading": "1. Choosing the Right Deal Structure: Guarantee vs. Door Split vs. Hybrid",
-              "content": "Inside **`DEAL SHEET`**, organizers configure exact settlement terms per band or house deal using four supported deal structures:\n\n* **Guarantee (`$ FLAT FEE`):** A fixed minimum payout promised by the **Venue** or **Promoter** regardless of attendance (with quick presets or a custom amount). Best when a touring act needs predictable coverage for van, crew, and lodging.\n* **Door Split (`%`):** A percentage split of net ticket and door box-office revenue (after configured ticketing taxes and Stripe processing fees). Ideal for co-bills, local showcases, and risk-shared nights.\n* **Hybrid Guarantee + Door Split:** Combines a base **`$ FLAT FEE`** floor with an upside percentage split once net door revenue clears the agreed break-even point.\n* **Flat Room Rent:** Deducts a fixed venue rental cost from gross/net box-office receipts before distributing remaining door splits among the promoter and performing bands.\n\n---",
-              "screenshots": []
+              "content": "Inside **`DEAL SHEET`**, organizers configure exact settlement terms per band or house deal using four supported deal structures:\n\n* **Guarantee (`$ FLAT FEE`):** A fixed minimum payout promised by the **Venue** or **Promoter** regardless of attendance (with quick presets or a custom amount). Best when a touring act needs predictable coverage for van, crew, and lodging.\n* **Door Split (`%`):** A percentage split of net ticket and door box-office revenue (after configured ticketing taxes and Stripe processing fees). Ideal for co-bills, local showcases, and risk-shared nights.\n* **Hybrid Guarantee + Door Split:** Combines a base **`$ FLAT FEE`** floor with an upside percentage split once net door revenue clears the agreed break-even point.\n* **Flat Room Rent:** Deducts a fixed venue rental cost from gross/net box-office receipts before distributing remaining door splits among the promoter and performing bands.\n\n![Flat Guarantee Term Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_flat_deal_term.png)\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-2",
+                  "sectionId": "1-choosing-the-right-deal-structure-guarantee-vs-door-split-vs-hybrid",
+                  "sectionTitle": "1. Choosing the Right Deal Structure: Guarantee vs. Door Split vs. Hybrid",
+                  "alt": "Flat Guarantee Term Sheet",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_flat_deal_term.png"
+                }
+              ]
             },
             {
               "id": "2-accounting-for-venue-merch-cuts-merch-windows",
               "heading": "2. Accounting for Venue Merch Cuts & Merch Windows",
-              "content": "Unlike manual spreadsheets where merch totals get mixed up with multi-day tour stock, BandMath links show-night merch automatically:\n\n1. **Merch Window Attribution:** Every show defines a **`Merch Window`** (defaulting to `3:00 PM – 4:00 AM` or customized for matinees and festivals). Every **`Cash`** or **`Card`** merch sale logged inside that window flows straight into the show's **`MERCH BREAKDOWN`**.\n2. **Net Merch Cut Math:** When a **Promoter**, **Venue**, or **Tour Manager** configures **`MERCH CUTS`** on the **`DEAL SHEET`**, BandMath calculates the venue/promoter percentage on net merch revenue—excluding sales tax/VAT (`VAT Bank`) and Stripe processing fees—so bands never pay a hall cut on tax they owe the government.\n\n---",
-              "screenshots": []
+              "content": "Unlike manual spreadsheets where merch totals get mixed up with multi-day tour stock, BandMath links show-night merch automatically:\n\n1. **Merch Window Attribution:** Every show defines a **`Merch Window`** (defaulting to `3:00 PM – 4:00 AM` or customized for matinees and festivals). Every **`Cash`** or **`Card`** merch sale logged inside that window flows straight into the show's **`MERCH BREAKDOWN`**.\n2. **Net Merch Cut Math:** When a **Promoter**, **Venue**, or **Tour Manager** configures **`MERCH CUTS`** on the **`DEAL SHEET`**, BandMath calculates the venue/promoter percentage on net merch revenue—excluding sales tax/VAT (`VAT Bank`) and Stripe processing fees—so bands never pay a hall cut on tax they owe the government.\n\n![Venue Merch Cuts Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_merch_cut_term.png)\n\n![Event Merch Breakdown Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_event_merch_breakdown.png)\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-3",
+                  "sectionId": "2-accounting-for-venue-merch-cuts-merch-windows",
+                  "sectionTitle": "2. Accounting for Venue Merch Cuts & Merch Windows",
+                  "alt": "Venue Merch Cuts Sheet",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_merch_cut_term.png"
+                },
+                {
+                  "id": "screen-4",
+                  "sectionId": "2-accounting-for-venue-merch-cuts-merch-windows",
+                  "sectionTitle": "2. Accounting for Venue Merch Cuts & Merch Windows",
+                  "alt": "Event Merch Breakdown Sheet",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_event_merch_breakdown.png"
+                }
+              ]
             },
             {
               "id": "3-adding-the-hat-shared-show-pot-fan-tips",
               "heading": "3. Adding \"The Hat\" (Shared Show Pot & Fan Tips)",
-              "content": "When a show collects shared fan tips or a collective **Donations** pot (**The Hat**), BandMath keeps tip money separate from taxable ticket splits and routes each band's share cleanly onto their **`DEAL SHEET`** without distorting VAT calculations.\n\n---",
-              "screenshots": []
+              "content": "When a show collects shared fan tips or a collective **Donations** pot (**The Hat**), BandMath keeps tip money separate from taxable ticket splits and routes each band's share cleanly onto their **`DEAL SHEET`** without distorting VAT calculations.\n\n![Promoter Ledger & Settlement Hub](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/promoter_ledger_hub.png)\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-5",
+                  "sectionId": "3-adding-the-hat-shared-show-pot-fan-tips",
+                  "sectionTitle": "3. Adding \"The Hat\" (Shared Show Pot & Fan Tips)",
+                  "alt": "Promoter Ledger & Settlement Hub",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/promoter_ledger_hub.png"
+                }
+              ]
             },
             {
               "id": "4-master-privacy-view-lock-guards-closing-statement-emails",
               "heading": "4. Master Privacy View, Lock Guards & Closing Statement Emails",
-              "content": "* **Organizer Master Deal Sheet vs. Band Privacy View:** Promoters, Venues, and Tour Managers can **`SWITCH`** between every band's deal sheet and check off the **`Settlement Checklist`**. Each linked band sees only its own **`PRIVATE DEAL VIEW`** (`Web Ticket Sales`, `Door Sales`, `Venue Merch Cut`, and **`TOTAL DEAL PAYOUT`**), keeping other acts' private guarantees confidential.\n* **Lock Guards & `UNMARK / REVERT`:** Once a party is marked **`SETTLED`**, financial edits are locked to prevent accidental post-payout drift—with an explicit **`UNMARK / REVERT`** guard if a correction is genuinely needed.\n* **Official Closing Statements:** Tap **`SEND CLOSING STATEMENTS`** to email itemized PDF/summary settlement receipts to every linked and offline visiting band.\n\nFor step-by-step UI walkthroughs, continue to [The Multi-Band Closing Room & Nightly Settlement](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), or compare plans at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).",
-              "screenshots": []
+              "content": "* **Organizer Master Deal Sheet vs. Band Privacy View:** Promoters, Venues, and Tour Managers can **`SWITCH`** between every band's deal sheet and check off the **`Settlement Checklist`**. Each linked band sees only its own **`PRIVATE DEAL VIEW`** (`Web Ticket Sales`, `Door Sales`, `Venue Merch Cut`, and **`TOTAL DEAL PAYOUT`**), keeping other acts' private guarantees confidential.\n* **Lock Guards & `UNMARK / REVERT`:** Once a party is marked **`SETTLED`**, financial edits are locked to prevent accidental post-payout drift—with an explicit **`UNMARK / REVERT`** guard if a correction is genuinely needed.\n* **Official Closing Statements:** Tap **`SEND CLOSING STATEMENTS`** to email itemized PDF/summary settlement receipts to every linked and offline visiting band.\n\n![Band Private Deal Sheet View](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_deal.png)\n\nFor step-by-step UI walkthroughs, continue to [The Multi-Band Closing Room & Nightly Settlement](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), or compare plans at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).",
+              "screenshots": [
+                {
+                  "id": "screen-6",
+                  "sectionId": "4-master-privacy-view-lock-guards-closing-statement-emails",
+                  "sectionTitle": "4. Master Privacy View, Lock Guards & Closing Statement Emails",
+                  "alt": "Band Private Deal Sheet View",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_deal.png"
+                }
+              ]
             }
           ],
-          "screenshots": []
+          "screenshots": [
+            {
+              "id": "screen-1",
+              "sectionId": "overview",
+              "sectionTitle": "How to Settle a Multi-Band Show Deal Sheet (Guarantee vs. Door Split)",
+              "alt": "Promoter Master Deal Sheet",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/promoter_event_details_deal.png"
+            },
+            {
+              "id": "screen-2",
+              "sectionId": "1-choosing-the-right-deal-structure-guarantee-vs-door-split-vs-hybrid",
+              "sectionTitle": "1. Choosing the Right Deal Structure: Guarantee vs. Door Split vs. Hybrid",
+              "alt": "Flat Guarantee Term Sheet",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_flat_deal_term.png"
+            },
+            {
+              "id": "screen-3",
+              "sectionId": "2-accounting-for-venue-merch-cuts-merch-windows",
+              "sectionTitle": "2. Accounting for Venue Merch Cuts & Merch Windows",
+              "alt": "Venue Merch Cuts Sheet",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_merch_cut_term.png"
+            },
+            {
+              "id": "screen-4",
+              "sectionId": "2-accounting-for-venue-merch-cuts-merch-windows",
+              "sectionTitle": "2. Accounting for Venue Merch Cuts & Merch Windows",
+              "alt": "Event Merch Breakdown Sheet",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_event_merch_breakdown.png"
+            },
+            {
+              "id": "screen-5",
+              "sectionId": "3-adding-the-hat-shared-show-pot-fan-tips",
+              "sectionTitle": "3. Adding \"The Hat\" (Shared Show Pot & Fan Tips)",
+              "alt": "Promoter Ledger & Settlement Hub",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/promoter_ledger_hub.png"
+            },
+            {
+              "id": "screen-6",
+              "sectionId": "4-master-privacy-view-lock-guards-closing-statement-emails",
+              "sectionTitle": "4. Master Privacy View, Lock Guards & Closing Statement Emails",
+              "alt": "Band Private Deal Sheet View",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_deal.png"
+            }
+          ]
         },
         {
           "id": "en:Advanced_Workflows/Zero_Commission_Concert_Ticketing",
@@ -1197,35 +1287,124 @@
           "title": "Zero-Commission Concert Ticketing vs. Traditional Per-Ticket Fees",
           "sidebarLabel": "Zero-Commission Ticketing",
           "position": 6,
-          "body": "\nTraditional ticketing platforms that charge per-ticket service fees eat into both fan budgets and artist or venue margins—especially on grassroots club shows where every euro counts. BandMath lets **Bands**, **Venues**, **Promoters**, and **Tour Managers** sell online tickets and walk-up **Door Tickets** with **0% BandMath platform commission**.\n\n:::note\nStandard **Stripe** card processing fees still apply on digital card transactions (`1.4% + €0.10` per transaction, plus `€0.10` daily-batched Tap on Mobile fee). Physical **Cash** door tickets are always unlimited and carry **0%** fees on every BandMath tier. See full pricing at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---\n\n## 1. Flat Tiered Access Instead of Per-Ticket Cuts\n\nRather than skimming a percentage or surcharge off every ticket sold:\n\n* **Artist / Band Merchant Account (`€15 / month`):** Unlocks Stripe Connect online ticketing (up to **200** digital tickets per event), **Tap to Pay**, and **Stripe QR** POS at **0% BandMath commission** (upgrade to **Artist Pro** at `€99 / month` for 200+ ticket shows). Only **one** subscription is needed per band workspace.\n* **Venue, Promoter & Tour Manager Merchant Account (`€99 / month` up to 200 tickets/event · `€249 / month` Pro for 200+ capacity & festivals):** Built for multi-device box offices, **Bouncer Mode** door scanning, and multi-band settlements—all at **0% BandMath commission**.\n* **The Bootstrappers Club (`€100` One-Time Lifetime Pass):** Strictly capped at 100 founding spots at [account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers), unlocking lifetime Tap to Pay, Stripe QR, and 200+ digital ticket capacity with `€0` monthly fees.\n\n---\n\n## 2. Fast Fan Checkout on `tix.itsbandmath.com` & Self-Serve Transfers\n\n* **Single-Tier-Per-Order Checkout:** Fans pick their ticket tier and quantity on your hosted **`tix.itsbandmath.com`** link and receive instant QR tickets by email—no forced account creation or app download required.\n* **Promoter Attribution Links (`?ref=`):** Track which promoter, band, or flyer drove each pre-sale cleanly into your show's **`DEAL SHEET`**.\n* **Fan Order Portal & `Transfer Ticket`:** Fans can reopen their order portal anytime to view their QR passes or **Transfer Ticket** to a friend before doors open—eliminating manual name-change emails for your box office.\n\n---\n\n## 3. Bouncer Mode, Partial Check-In & Multi-Custodian Door POS\n\n* **Bouncer Mode QR Scanner:** Pair staff phones via a 6-character till code to scan pre-sale QR tickets at the door without exposing private back-office ledgers, and monitor **`LIVE DOOR THROUGHPUT (15M)`**.\n* **Partial Check-In:** When friends arrive separately on a multi-ticket order, door staff can admit only the guests currently at the entrance and leave remaining passes active for latecomers.\n* **Walk-Up Door POS:** Any authorized staff terminal can ring up walk-up **Door Tickets** via **Cash**, **Tap to Pay** (iPhone/Android NFC), or **Pay by QR Code**, feeding straight into the nightly **Closing Room**.\n\nExplore the complete ticketing workflow in [Online Ticketing & Promoter Links](/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) and [Door Terminals, Cash Drops & Bouncer Mode](/docs/Events_and_Closing_Room/Door_Tickets_and_Bouncer_Mode), or view all capabilities at [itsbandmath.com/features](https://itsbandmath.com/features).\n",
+          "body": "\nTraditional ticketing platforms that charge per-ticket service fees eat into both fan budgets and artist or venue margins—especially on grassroots club shows where every euro counts. BandMath lets **Bands**, **Venues**, **Promoters**, and **Tour Managers** sell online tickets and walk-up **Door Tickets** with **0% BandMath platform commission**.\n\n![Event Tickets Dashboard](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_tickets.png)\n\n:::note\nStandard **Stripe** card processing fees still apply on digital card transactions (`1.4% + €0.10` per transaction, plus `€0.10` daily-batched Tap on Mobile fee). Physical **Cash** door tickets are always unlimited and carry **0%** fees on every BandMath tier. See full pricing at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---\n\n## 1. Flat Tiered Access Instead of Per-Ticket Cuts\n\nRather than skimming a percentage or surcharge off every ticket sold:\n\n* **Artist / Band Merchant Account (`€15 / month`):** Unlocks Stripe Connect online ticketing (up to **200** digital tickets per event), **Tap to Pay**, and **Stripe QR** POS at **0% BandMath commission** (upgrade to **Artist Pro** at `€99 / month` for 200+ ticket shows). Only **one** subscription is needed per band workspace.\n* **Venue, Promoter & Tour Manager Merchant Account (`€99 / month` up to 200 tickets/event · `€249 / month` Pro for 200+ capacity & festivals):** Built for multi-device box offices, **Bouncer Mode** door scanning, and multi-band settlements—all at **0% BandMath commission**.\n* **The Bootstrappers Club (`€100` One-Time Lifetime Pass):** Strictly capped at 100 founding spots at [account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers), unlocking lifetime Tap to Pay, Stripe QR, and 200+ digital ticket capacity with `€0` monthly fees.\n\n![Event Ticket Breakdown Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_event_ticket_breakdown.png)\n\n---\n\n## 2. Fast Fan Checkout on `tix.itsbandmath.com` & Self-Serve Transfers\n\n* **Single-Tier-Per-Order Checkout:** Fans pick their ticket tier and quantity on your hosted **`tix.itsbandmath.com`** link and receive instant QR tickets by email—no forced account creation or app download required.\n* **Promoter Attribution Links (`?ref=`):** Track which promoter, band, or flyer drove each pre-sale cleanly into your show's **`DEAL SHEET`**.\n* **Fan Order Portal & `Transfer Ticket`:** Fans can reopen their order portal anytime to view their QR passes or **Transfer Ticket** to a friend before doors open—eliminating manual name-change emails for your box office.\n\n![Share Ticket Link Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_share_link.png)\n\n---\n\n## 3. Bouncer Mode, Partial Check-In & Multi-Custodian Door POS\n\n* **Bouncer Mode QR Scanner:** Pair staff phones via a 6-character till code to scan pre-sale QR tickets at the door without exposing private back-office ledgers, and monitor **`LIVE DOOR THROUGHPUT (15M)`**.\n* **Partial Check-In:** When friends arrive separately on a multi-ticket order, door staff can admit only the guests currently at the entrance and leave remaining passes active for latecomers.\n* **Walk-Up Door POS:** Any authorized staff terminal can ring up walk-up **Door Tickets** via **Cash**, **Tap to Pay** (iPhone/Android NFC), or **Pay by QR Code**, feeding straight into the nightly **Closing Room**.\n\n![Door POS Ticket Tiers (+ SELL)](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_event_tickets.png)\n\n![Terminal Door POS Shift Check-Out](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_shows_pos.png)\n\n![Bouncer Mode QR Scanner](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_bouncer_scanner.png)\n\nExplore the complete ticketing workflow in [Online Ticketing & Promoter Links](/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) and [Door Terminals, Cash Drops & Bouncer Mode](/docs/Events_and_Closing_Room/Door_Tickets_and_Bouncer_Mode), or view all capabilities at [itsbandmath.com/features](https://itsbandmath.com/features).\n",
           "plainText": "Zero-Commission Concert Ticketing vs. Traditional Per-Ticket Fees\n\nTraditional ticketing platforms that charge per-ticket service fees eat into both fan budgets and artist or venue margins—especially on grassroots club shows where every euro counts. BandMath lets Bands, Venues, Promoters, and Tour Managers sell online tickets and walk-up Door Tickets with 0% BandMath platform commission.\n\nStandard Stripe card processing fees still apply on digital card transactions (1.4% + €0.10 per transaction, plus €0.10 daily-batched Tap on Mobile fee). Physical Cash door tickets are always unlimited and carry 0% fees on every BandMath tier. See full pricing at itsbandmath.com/pricing.\n\n---\n\n 1. Flat Tiered Access Instead of Per-Ticket Cuts\n\nRather than skimming a percentage or surcharge off every ticket sold:\n\n Artist / Band Merchant Account (€15 / month): Unlocks Stripe Connect online ticketing (up to 200 digital tickets per event), Tap to Pay, and Stripe QR POS at 0% BandMath commission (upgrade to Artist Pro at €99 / month for 200+ ticket shows). Only one subscription is needed per band workspace.\n Venue, Promoter & Tour Manager Merchant Account (€99 / month up to 200 tickets/event · €249 / month Pro for 200+ capacity & festivals): Built for multi-device box offices, Bouncer Mode door scanning, and multi-band settlements—all at 0% BandMath commission.\n The Bootstrappers Club (€100 One-Time Lifetime Pass): Strictly capped at 100 founding spots at account.itsbandmath.com/joinbootstrappers, unlocking lifetime Tap to Pay, Stripe QR, and 200+ digital ticket capacity with €0 monthly fees.\n\n---\n\n 2. Fast Fan Checkout on tix.itsbandmath.com & Self-Serve Transfers\n\n Single-Tier-Per-Order Checkout: Fans pick their ticket tier and quantity on your hosted tix.itsbandmath.com link and receive instant QR tickets by email—no forced account creation or app download required.\n Promoter Attribution Links (?ref=): Track which promoter, band, or flyer drove each pre-sale cleanly into your show's DEAL SHEET.\n Fan Order Portal & Transfer Ticket: Fans can reopen their order portal anytime to view their QR passes or Transfer Ticket to a friend before doors open—eliminating manual name-change emails for your box office.\n\n---\n\n 3. Bouncer Mode, Partial Check-In & Multi-Custodian Door POS\n\n Bouncer Mode QR Scanner: Pair staff phones via a 6-character till code to scan pre-sale QR tickets at the door without exposing private back-office ledgers, and monitor LIVE DOOR THROUGHPUT (15M).\n Partial Check-In: When friends arrive separately on a multi-ticket order, door staff can admit only the guests currently at the entrance and leave remaining passes active for latecomers.\n Walk-Up Door POS: Any authorized staff terminal can ring up walk-up Door Tickets via Cash, Tap to Pay (iPhone/Android NFC), or Pay by QR Code, feeding straight into the nightly Closing Room.\n\nExplore the complete ticketing workflow in Online Ticketing & Promoter Links and Door Terminals, Cash Drops & Bouncer Mode, or view all capabilities at itsbandmath.com/features.",
           "sections": [
             {
               "id": "overview",
               "heading": "Zero-Commission Concert Ticketing vs. Traditional Per-Ticket Fees",
-              "content": "Traditional ticketing platforms that charge per-ticket service fees eat into both fan budgets and artist or venue margins—especially on grassroots club shows where every euro counts. BandMath lets **Bands**, **Venues**, **Promoters**, and **Tour Managers** sell online tickets and walk-up **Door Tickets** with **0% BandMath platform commission**.\n\n:::note\nStandard **Stripe** card processing fees still apply on digital card transactions (`1.4% + €0.10` per transaction, plus `€0.10` daily-batched Tap on Mobile fee). Physical **Cash** door tickets are always unlimited and carry **0%** fees on every BandMath tier. See full pricing at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---",
-              "screenshots": []
+              "content": "Traditional ticketing platforms that charge per-ticket service fees eat into both fan budgets and artist or venue margins—especially on grassroots club shows where every euro counts. BandMath lets **Bands**, **Venues**, **Promoters**, and **Tour Managers** sell online tickets and walk-up **Door Tickets** with **0% BandMath platform commission**.\n\n![Event Tickets Dashboard](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_tickets.png)\n\n:::note\nStandard **Stripe** card processing fees still apply on digital card transactions (`1.4% + €0.10` per transaction, plus `€0.10` daily-batched Tap on Mobile fee). Physical **Cash** door tickets are always unlimited and carry **0%** fees on every BandMath tier. See full pricing at [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-1",
+                  "sectionId": "overview",
+                  "sectionTitle": "Zero-Commission Concert Ticketing vs. Traditional Per-Ticket Fees",
+                  "alt": "Event Tickets Dashboard",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_tickets.png"
+                }
+              ]
             },
             {
               "id": "1-flat-tiered-access-instead-of-per-ticket-cuts",
               "heading": "1. Flat Tiered Access Instead of Per-Ticket Cuts",
-              "content": "Rather than skimming a percentage or surcharge off every ticket sold:\n\n* **Artist / Band Merchant Account (`€15 / month`):** Unlocks Stripe Connect online ticketing (up to **200** digital tickets per event), **Tap to Pay**, and **Stripe QR** POS at **0% BandMath commission** (upgrade to **Artist Pro** at `€99 / month` for 200+ ticket shows). Only **one** subscription is needed per band workspace.\n* **Venue, Promoter & Tour Manager Merchant Account (`€99 / month` up to 200 tickets/event · `€249 / month` Pro for 200+ capacity & festivals):** Built for multi-device box offices, **Bouncer Mode** door scanning, and multi-band settlements—all at **0% BandMath commission**.\n* **The Bootstrappers Club (`€100` One-Time Lifetime Pass):** Strictly capped at 100 founding spots at [account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers), unlocking lifetime Tap to Pay, Stripe QR, and 200+ digital ticket capacity with `€0` monthly fees.\n\n---",
-              "screenshots": []
+              "content": "Rather than skimming a percentage or surcharge off every ticket sold:\n\n* **Artist / Band Merchant Account (`€15 / month`):** Unlocks Stripe Connect online ticketing (up to **200** digital tickets per event), **Tap to Pay**, and **Stripe QR** POS at **0% BandMath commission** (upgrade to **Artist Pro** at `€99 / month` for 200+ ticket shows). Only **one** subscription is needed per band workspace.\n* **Venue, Promoter & Tour Manager Merchant Account (`€99 / month` up to 200 tickets/event · `€249 / month` Pro for 200+ capacity & festivals):** Built for multi-device box offices, **Bouncer Mode** door scanning, and multi-band settlements—all at **0% BandMath commission**.\n* **The Bootstrappers Club (`€100` One-Time Lifetime Pass):** Strictly capped at 100 founding spots at [account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers), unlocking lifetime Tap to Pay, Stripe QR, and 200+ digital ticket capacity with `€0` monthly fees.\n\n![Event Ticket Breakdown Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_event_ticket_breakdown.png)\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-2",
+                  "sectionId": "1-flat-tiered-access-instead-of-per-ticket-cuts",
+                  "sectionTitle": "1. Flat Tiered Access Instead of Per-Ticket Cuts",
+                  "alt": "Event Ticket Breakdown Sheet",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_event_ticket_breakdown.png"
+                }
+              ]
             },
             {
               "id": "2-fast-fan-checkout-on-tixitsbandmathcom-self-serve-transfers",
               "heading": "2. Fast Fan Checkout on `tix.itsbandmath.com` & Self-Serve Transfers",
-              "content": "* **Single-Tier-Per-Order Checkout:** Fans pick their ticket tier and quantity on your hosted **`tix.itsbandmath.com`** link and receive instant QR tickets by email—no forced account creation or app download required.\n* **Promoter Attribution Links (`?ref=`):** Track which promoter, band, or flyer drove each pre-sale cleanly into your show's **`DEAL SHEET`**.\n* **Fan Order Portal & `Transfer Ticket`:** Fans can reopen their order portal anytime to view their QR passes or **Transfer Ticket** to a friend before doors open—eliminating manual name-change emails for your box office.\n\n---",
-              "screenshots": []
+              "content": "* **Single-Tier-Per-Order Checkout:** Fans pick their ticket tier and quantity on your hosted **`tix.itsbandmath.com`** link and receive instant QR tickets by email—no forced account creation or app download required.\n* **Promoter Attribution Links (`?ref=`):** Track which promoter, band, or flyer drove each pre-sale cleanly into your show's **`DEAL SHEET`**.\n* **Fan Order Portal & `Transfer Ticket`:** Fans can reopen their order portal anytime to view their QR passes or **Transfer Ticket** to a friend before doors open—eliminating manual name-change emails for your box office.\n\n![Share Ticket Link Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_share_link.png)\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-3",
+                  "sectionId": "2-fast-fan-checkout-on-tixitsbandmathcom-self-serve-transfers",
+                  "sectionTitle": "2. Fast Fan Checkout on `tix.itsbandmath.com` & Self-Serve Transfers",
+                  "alt": "Share Ticket Link Sheet",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_share_link.png"
+                }
+              ]
             },
             {
               "id": "3-bouncer-mode-partial-check-in-multi-custodian-door-pos",
               "heading": "3. Bouncer Mode, Partial Check-In & Multi-Custodian Door POS",
-              "content": "* **Bouncer Mode QR Scanner:** Pair staff phones via a 6-character till code to scan pre-sale QR tickets at the door without exposing private back-office ledgers, and monitor **`LIVE DOOR THROUGHPUT (15M)`**.\n* **Partial Check-In:** When friends arrive separately on a multi-ticket order, door staff can admit only the guests currently at the entrance and leave remaining passes active for latecomers.\n* **Walk-Up Door POS:** Any authorized staff terminal can ring up walk-up **Door Tickets** via **Cash**, **Tap to Pay** (iPhone/Android NFC), or **Pay by QR Code**, feeding straight into the nightly **Closing Room**.\n\nExplore the complete ticketing workflow in [Online Ticketing & Promoter Links](/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) and [Door Terminals, Cash Drops & Bouncer Mode](/docs/Events_and_Closing_Room/Door_Tickets_and_Bouncer_Mode), or view all capabilities at [itsbandmath.com/features](https://itsbandmath.com/features).",
-              "screenshots": []
+              "content": "* **Bouncer Mode QR Scanner:** Pair staff phones via a 6-character till code to scan pre-sale QR tickets at the door without exposing private back-office ledgers, and monitor **`LIVE DOOR THROUGHPUT (15M)`**.\n* **Partial Check-In:** When friends arrive separately on a multi-ticket order, door staff can admit only the guests currently at the entrance and leave remaining passes active for latecomers.\n* **Walk-Up Door POS:** Any authorized staff terminal can ring up walk-up **Door Tickets** via **Cash**, **Tap to Pay** (iPhone/Android NFC), or **Pay by QR Code**, feeding straight into the nightly **Closing Room**.\n\n![Door POS Ticket Tiers (+ SELL)](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_event_tickets.png)\n\n![Terminal Door POS Shift Check-Out](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_shows_pos.png)\n\n![Bouncer Mode QR Scanner](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_bouncer_scanner.png)\n\nExplore the complete ticketing workflow in [Online Ticketing & Promoter Links](/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) and [Door Terminals, Cash Drops & Bouncer Mode](/docs/Events_and_Closing_Room/Door_Tickets_and_Bouncer_Mode), or view all capabilities at [itsbandmath.com/features](https://itsbandmath.com/features).",
+              "screenshots": [
+                {
+                  "id": "screen-4",
+                  "sectionId": "3-bouncer-mode-partial-check-in-multi-custodian-door-pos",
+                  "sectionTitle": "3. Bouncer Mode, Partial Check-In & Multi-Custodian Door POS",
+                  "alt": "Door POS Ticket Tiers (+ SELL)",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_event_tickets.png"
+                },
+                {
+                  "id": "screen-5",
+                  "sectionId": "3-bouncer-mode-partial-check-in-multi-custodian-door-pos",
+                  "sectionTitle": "3. Bouncer Mode, Partial Check-In & Multi-Custodian Door POS",
+                  "alt": "Terminal Door POS Shift Check-Out",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_shows_pos.png"
+                },
+                {
+                  "id": "screen-6",
+                  "sectionId": "3-bouncer-mode-partial-check-in-multi-custodian-door-pos",
+                  "sectionTitle": "3. Bouncer Mode, Partial Check-In & Multi-Custodian Door POS",
+                  "alt": "Bouncer Mode QR Scanner",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_bouncer_scanner.png"
+                }
+              ]
             }
           ],
-          "screenshots": []
+          "screenshots": [
+            {
+              "id": "screen-1",
+              "sectionId": "overview",
+              "sectionTitle": "Zero-Commission Concert Ticketing vs. Traditional Per-Ticket Fees",
+              "alt": "Event Tickets Dashboard",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_event_details_tickets.png"
+            },
+            {
+              "id": "screen-2",
+              "sectionId": "1-flat-tiered-access-instead-of-per-ticket-cuts",
+              "sectionTitle": "1. Flat Tiered Access Instead of Per-Ticket Cuts",
+              "alt": "Event Ticket Breakdown Sheet",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_event_ticket_breakdown.png"
+            },
+            {
+              "id": "screen-3",
+              "sectionId": "2-fast-fan-checkout-on-tixitsbandmathcom-self-serve-transfers",
+              "sectionTitle": "2. Fast Fan Checkout on `tix.itsbandmath.com` & Self-Serve Transfers",
+              "alt": "Share Ticket Link Sheet",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_share_link.png"
+            },
+            {
+              "id": "screen-4",
+              "sectionId": "3-bouncer-mode-partial-check-in-multi-custodian-door-pos",
+              "sectionTitle": "3. Bouncer Mode, Partial Check-In & Multi-Custodian Door POS",
+              "alt": "Door POS Ticket Tiers (+ SELL)",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_event_tickets.png"
+            },
+            {
+              "id": "screen-5",
+              "sectionId": "3-bouncer-mode-partial-check-in-multi-custodian-door-pos",
+              "sectionTitle": "3. Bouncer Mode, Partial Check-In & Multi-Custodian Door POS",
+              "alt": "Terminal Door POS Shift Check-Out",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_shows_pos.png"
+            },
+            {
+              "id": "screen-6",
+              "sectionId": "3-bouncer-mode-partial-check-in-multi-custodian-door-pos",
+              "sectionTitle": "3. Bouncer Mode, Partial Check-In & Multi-Custodian Door POS",
+              "alt": "Bouncer Mode QR Scanner",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/terminal_bouncer_scanner.png"
+            }
+          ]
         },
         {
           "id": "en:Billing_and_Account/Upgrading_and_Downgrading",
@@ -8332,7 +8511,7 @@
               "title": "Comment régler une Feuille de Deal multi-groupes (Cachet garanti vs. Partage d'entrée)",
               "sidebarLabel": "Feuille de Deal multi-groupes",
               "position": 5,
-              "screenshotCount": 0
+              "screenshotCount": 6
             },
             {
               "id": "fr:Advanced_Workflows/Zero_Commission_Concert_Ticketing",
@@ -8342,7 +8521,7 @@
               "title": "Billetterie concert sans commission vs. frais par billet traditionnels",
               "sidebarLabel": "Billetterie sans commission",
               "position": 6,
-              "screenshotCount": 0
+              "screenshotCount": 6
             }
           ]
         },
@@ -8992,41 +9171,131 @@
           "title": "Comment régler une Feuille de Deal multi-groupes (Cachet garanti vs. Partage d'entrée)",
           "sidebarLabel": "Feuille de Deal multi-groupes",
           "position": 5,
-          "body": "\nRégler une soirée de concert avec plusieurs groupes ne devrait jamais se terminer à 2 h du matin autour d'un tableur cassé ou de notes griffonnées. Que vous soyez **Promoteur**, **Salle**, **Tour Manager** ou **Groupe**, la **Salle de Clôture** de BandMath (`Event Details` → **`DEAL SHEET`**) agit comme un calculateur de règlement de concert et de partage d'entrée en direct—transformant ventes de billets, cachets garantis, location de salle, commissions merch et pourboires partagés en une **Feuille de Deal** vérifiée.\n\n:::tip\nToutes les fonctions de base de la **Salle de Clôture** et de la **Feuille de Deal** sont **gratuites à vie (`0 €`)**—découvrez les fonctionnalités complètes sur [itsbandmath.com/features](https://itsbandmath.com/features) et les offres sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---\n\n## 1. Choisir la bonne structure : Cachet garanti vs. Partage d'entrée vs. Hybride\n\nDans **`DEAL SHEET`**, les organisateurs configurent les conditions exactes de chaque groupe selon quatre modèles pris en charge :\n\n* **Cachet garanti (`$ FLAT FEE`) :** Un montant minimum fixe versé par la **Salle** ou le **Promoteur** quelle que soit l'affluence (avec montants prédéfinis ou personnalisés). Idéal pour sécuriser les frais de route d'un groupe en tournée.\n* **Partage d'entrée (`%` / Door Split) :** Une répartition en pourcentage de la recette nette de billetterie et des **Billets sur place** (après taxes de billetterie configurées et frais Stripe). Parfait pour les plateaux locaux et soirées à risque partagé.\n* **Hybride Cachet garanti + Partage d'entrée :** Associe un socle **`$ FLAT FEE`** garanti à un bonus en pourcentage dès que la recette nette dépasse le seuil convenu.\n* **Location de salle fixe (Flat Room Rent) :** Déduit un coût fixe de location de salle de la recette avant de répartir le solde entre promoteur et groupes.\n\n---\n\n## 2. Intégrer la Commission Merch et la Fenêtre Merch\n\nContrairement aux tableurs où le stock de tournée se mélange avec les ventes du soir, BandMath relie automatiquement le merch au bon concert :\n\n1. **Attribution par Fenêtre Merch (`Merch Window`) :** Chaque concert définit sa fenêtre (par défaut `15 h 00 – 4 h 00`, ajustable pour les matinées ou festivals). Chaque vente **`Cash`** ou **`Card`** encaissée dans cette fenêtre est rattachée au **`MERCH BREAKDOWN`** du concert.\n2. **Calcul sur le net hors taxe :** Lorsqu'une **Salle**, un **Promoteur** ou un **Tour Manager** configure une **Commission Merch (`MERCH CUTS`)**, BandMath applique le pourcentage sur le net—hors TVA (`Réserve TVA`) et hors frais Stripe—afin que le groupe ne paie jamais de commission sur la TVA collectée.\n\n---\n\n## 3. Gérer « Le Chapeau » (Pot commun & Pourboires)\n\nLorsqu'une soirée collecte des pourboires ou une cagnotte partagée (**Le Chapeau** / **Donations**), BandMath isole ces montants des ventes taxables et répartit la part de chaque artiste proprement sur sa **Feuille de Deal** sans fausser la TVA.\n\n---\n\n## 4. Confidentialité par groupe, verrous et relevés de clôture\n\n* **Vue Organisateur vs. Vue Privée Groupe :** Les organisateurs peuvent basculer (`SWITCH`) d'un groupe à l'autre et valider la **`Settlement Checklist`**. Chaque groupe connecté ne voit que sa propre **`PRIVATE DEAL VIEW`** et son **`TOTAL DEAL PAYOUT`**, préservant la confidentialité des cachets des autres artistes.\n* **Verrous & `UNMARK / REVERT` :** Une fois marqué **`SETTLED`**, le règlement est verrouillé contre toute modification accidentelle, avec une action explicite **`UNMARK / REVERT`** si une correction s'avère nécessaire.\n* **Envoi des relevés officiels :** Appuyez sur **`SEND CLOSING STATEMENTS`** pour envoyer par e-mail le récapitulatif détaillé à chaque groupe (connecté ou invité hors ligne).\n\nPour le guide détaillé pas à pas, consultez [La Salle de Clôture Multi-Groupes](/fr/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), ou comparez les formules sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n",
+          "body": "\nRégler une soirée de concert avec plusieurs groupes ne devrait jamais se terminer à 2 h du matin autour d'un tableur cassé ou de notes griffonnées. Que vous soyez **Promoteur**, **Salle**, **Tour Manager** ou **Groupe**, la **Salle de Clôture** de BandMath (`Event Details` → **`DEAL SHEET`**) agit comme un calculateur de règlement de concert et de partage d'entrée en direct—transformant ventes de billets, cachets garantis, location de salle, commissions merch et pourboires partagés en une **Feuille de Deal** vérifiée.\n\n![Feuille de Deal Organisateur](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/promoter_event_details_deal.png)\n\n:::tip\nToutes les fonctions de base de la **Salle de Clôture** et de la **Feuille de Deal** sont **gratuites à vie (`0 €`)**—découvrez les fonctionnalités complètes sur [itsbandmath.com/features](https://itsbandmath.com/features) et les offres sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---\n\n## 1. Choisir la bonne structure : Cachet garanti vs. Partage d'entrée vs. Hybride\n\nDans **`DEAL SHEET`**, les organisateurs configurent les conditions exactes de chaque groupe selon quatre modèles pris en charge :\n\n* **Cachet garanti (`$ FLAT FEE`) :** Un montant minimum fixe versé par la **Salle** ou le **Promoteur** quelle que soit l'affluence (avec montants prédéfinis ou personnalisés). Idéal pour sécuriser les frais de route d'un groupe en tournée.\n* **Partage d'entrée (`%` / Door Split) :** Une répartition en pourcentage de la recette nette de billetterie et des **Billets sur place** (après taxes de billetterie configurées et frais Stripe). Parfait pour les plateaux locaux et soirées à risque partagé.\n* **Hybride Cachet garanti + Partage d'entrée :** Associe un socle **`$ FLAT FEE`** garanti à un bonus en pourcentage dès que la recette nette dépasse le seuil convenu.\n* **Location de salle fixe (Flat Room Rent) :** Déduit un coût fixe de location de salle de la recette avant de répartir le solde entre promoteur et groupes.\n\n![Conditions de Cachet Garanti](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_flat_deal_term.png)\n\n---\n\n## 2. Intégrer la Commission Merch et la Fenêtre Merch\n\nContrairement aux tableurs où le stock de tournée se mélange avec les ventes du soir, BandMath relie automatiquement le merch au bon concert :\n\n1. **Attribution par Fenêtre Merch (`Merch Window`) :** Chaque concert définit sa fenêtre (par défaut `15 h 00 – 4 h 00`, ajustable pour les matinées ou festivals). Chaque vente **`Cash`** ou **`Card`** encaissée dans cette fenêtre est rattachée au **`MERCH BREAKDOWN`** du concert.\n2. **Calcul sur le net hors taxe :** Lorsqu'une **Salle**, un **Promoteur** ou un **Tour Manager** configure une **Commission Merch (`MERCH CUTS`)**, BandMath applique le pourcentage sur le net—hors TVA (`Réserve TVA`) et hors frais Stripe—afin que le groupe ne paie jamais de commission sur la TVA collectée.\n\n![Commission Merch Salle](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_merch_cut_term.png)\n\n![Détail Merch du Concert](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_event_merch_breakdown.png)\n\n---\n\n## 3. Gérer « Le Chapeau » (Pot commun & Pourboires)\n\nLorsqu'une soirée collecte des pourboires ou une cagnotte partagée (**Le Chapeau** / **Donations**), BandMath isole ces montants des ventes taxables et répartit la part de chaque artiste proprement sur sa **Feuille de Deal** sans fausser la TVA.\n\n![Hub Financier Promoteur](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/promoter_ledger_hub.png)\n\n---\n\n## 4. Confidentialité par groupe, verrous et relevés de clôture\n\n* **Vue Organisateur vs. Vue Privée Groupe :** Les organisateurs peuvent basculer (`SWITCH`) d'un groupe à l'autre et valider la **`Settlement Checklist`**. Chaque groupe connecté ne voit que sa propre **`PRIVATE DEAL VIEW`** et son **`TOTAL DEAL PAYOUT`**, préservant la confidentialité des cachets des autres artistes.\n* **Verrous & `UNMARK / REVERT` :** Une fois marqué **`SETTLED`**, le règlement est verrouillé contre toute modification accidentelle, avec une action explicite **`UNMARK / REVERT`** si une correction s'avère nécessaire.\n* **Envoi des relevés officiels :** Appuyez sur **`SEND CLOSING STATEMENTS`** pour envoyer par e-mail le récapitulatif détaillé à chaque groupe (connecté ou invité hors ligne).\n\n![Vue Privée Feuille de Deal Groupe](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/band_event_details_deal.png)\n\nPour le guide détaillé pas à pas, consultez [La Salle de Clôture Multi-Groupes](/fr/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), ou comparez les formules sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n",
           "plainText": "Comment régler une Feuille de Deal multi-groupes (Cachet garanti vs. Partage d'entrée)\n\nRégler une soirée de concert avec plusieurs groupes ne devrait jamais se terminer à 2 h du matin autour d'un tableur cassé ou de notes griffonnées. Que vous soyez Promoteur, Salle, Tour Manager ou Groupe, la Salle de Clôture de BandMath (Event Details → DEAL SHEET) agit comme un calculateur de règlement de concert et de partage d'entrée en direct—transformant ventes de billets, cachets garantis, location de salle, commissions merch et pourboires partagés en une Feuille de Deal vérifiée.\n\nToutes les fonctions de base de la Salle de Clôture et de la Feuille de Deal sont gratuites à vie (0 €)—découvrez les fonctionnalités complètes sur itsbandmath.com/features et les offres sur itsbandmath.com/pricing.\n\n---\n\n 1. Choisir la bonne structure : Cachet garanti vs. Partage d'entrée vs. Hybride\n\nDans DEAL SHEET, les organisateurs configurent les conditions exactes de chaque groupe selon quatre modèles pris en charge :\n\n Cachet garanti ($ FLAT FEE) : Un montant minimum fixe versé par la Salle ou le Promoteur quelle que soit l'affluence (avec montants prédéfinis ou personnalisés). Idéal pour sécuriser les frais de route d'un groupe en tournée.\n Partage d'entrée (% / Door Split) : Une répartition en pourcentage de la recette nette de billetterie et des Billets sur place (après taxes de billetterie configurées et frais Stripe). Parfait pour les plateaux locaux et soirées à risque partagé.\n Hybride Cachet garanti + Partage d'entrée : Associe un socle $ FLAT FEE garanti à un bonus en pourcentage dès que la recette nette dépasse le seuil convenu.\n Location de salle fixe (Flat Room Rent) : Déduit un coût fixe de location de salle de la recette avant de répartir le solde entre promoteur et groupes.\n\n---\n\n 2. Intégrer la Commission Merch et la Fenêtre Merch\n\nContrairement aux tableurs où le stock de tournée se mélange avec les ventes du soir, BandMath relie automatiquement le merch au bon concert :\n\n1. Attribution par Fenêtre Merch (Merch Window) : Chaque concert définit sa fenêtre (par défaut 15 h 00 – 4 h 00, ajustable pour les matinées ou festivals). Chaque vente Cash ou Card encaissée dans cette fenêtre est rattachée au MERCH BREAKDOWN du concert.\n2. Calcul sur le net hors taxe : Lorsqu'une Salle, un Promoteur ou un Tour Manager configure une Commission Merch (MERCH CUTS), BandMath applique le pourcentage sur le net—hors TVA (Réserve TVA) et hors frais Stripe—afin que le groupe ne paie jamais de commission sur la TVA collectée.\n\n---\n\n 3. Gérer « Le Chapeau » (Pot commun & Pourboires)\n\nLorsqu'une soirée collecte des pourboires ou une cagnotte partagée (Le Chapeau / Donations), BandMath isole ces montants des ventes taxables et répartit la part de chaque artiste proprement sur sa Feuille de Deal sans fausser la TVA.\n\n---\n\n 4. Confidentialité par groupe, verrous et relevés de clôture\n\n Vue Organisateur vs. Vue Privée Groupe : Les organisateurs peuvent basculer (SWITCH) d'un groupe à l'autre et valider la Settlement Checklist. Chaque groupe connecté ne voit que sa propre PRIVATE DEAL VIEW et son TOTAL DEAL PAYOUT, préservant la confidentialité des cachets des autres artistes.\n Verrous & UNMARK / REVERT : Une fois marqué SETTLED, le règlement est verrouillé contre toute modification accidentelle, avec une action explicite UNMARK / REVERT si une correction s'avère nécessaire.\n Envoi des relevés officiels : Appuyez sur SEND CLOSING STATEMENTS pour envoyer par e-mail le récapitulatif détaillé à chaque groupe (connecté ou invité hors ligne).\n\nPour le guide détaillé pas à pas, consultez La Salle de Clôture Multi-Groupes, ou comparez les formules sur itsbandmath.com/pricing.",
           "sections": [
             {
               "id": "overview",
               "heading": "Comment régler une Feuille de Deal multi-groupes (Cachet garanti vs. Partage d'entrée)",
-              "content": "Régler une soirée de concert avec plusieurs groupes ne devrait jamais se terminer à 2 h du matin autour d'un tableur cassé ou de notes griffonnées. Que vous soyez **Promoteur**, **Salle**, **Tour Manager** ou **Groupe**, la **Salle de Clôture** de BandMath (`Event Details` → **`DEAL SHEET`**) agit comme un calculateur de règlement de concert et de partage d'entrée en direct—transformant ventes de billets, cachets garantis, location de salle, commissions merch et pourboires partagés en une **Feuille de Deal** vérifiée.\n\n:::tip\nToutes les fonctions de base de la **Salle de Clôture** et de la **Feuille de Deal** sont **gratuites à vie (`0 €`)**—découvrez les fonctionnalités complètes sur [itsbandmath.com/features](https://itsbandmath.com/features) et les offres sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---",
-              "screenshots": []
+              "content": "Régler une soirée de concert avec plusieurs groupes ne devrait jamais se terminer à 2 h du matin autour d'un tableur cassé ou de notes griffonnées. Que vous soyez **Promoteur**, **Salle**, **Tour Manager** ou **Groupe**, la **Salle de Clôture** de BandMath (`Event Details` → **`DEAL SHEET`**) agit comme un calculateur de règlement de concert et de partage d'entrée en direct—transformant ventes de billets, cachets garantis, location de salle, commissions merch et pourboires partagés en une **Feuille de Deal** vérifiée.\n\n![Feuille de Deal Organisateur](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/promoter_event_details_deal.png)\n\n:::tip\nToutes les fonctions de base de la **Salle de Clôture** et de la **Feuille de Deal** sont **gratuites à vie (`0 €`)**—découvrez les fonctionnalités complètes sur [itsbandmath.com/features](https://itsbandmath.com/features) et les offres sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-1",
+                  "sectionId": "overview",
+                  "sectionTitle": "Comment régler une Feuille de Deal multi-groupes (Cachet garanti vs. Partage d'entrée)",
+                  "alt": "Feuille de Deal Organisateur",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/promoter_event_details_deal.png"
+                }
+              ]
             },
             {
               "id": "1-choisir-la-bonne-structure-cachet-garanti-vs-partage-dentre-vs-hybride",
               "heading": "1. Choisir la bonne structure : Cachet garanti vs. Partage d'entrée vs. Hybride",
-              "content": "Dans **`DEAL SHEET`**, les organisateurs configurent les conditions exactes de chaque groupe selon quatre modèles pris en charge :\n\n* **Cachet garanti (`$ FLAT FEE`) :** Un montant minimum fixe versé par la **Salle** ou le **Promoteur** quelle que soit l'affluence (avec montants prédéfinis ou personnalisés). Idéal pour sécuriser les frais de route d'un groupe en tournée.\n* **Partage d'entrée (`%` / Door Split) :** Une répartition en pourcentage de la recette nette de billetterie et des **Billets sur place** (après taxes de billetterie configurées et frais Stripe). Parfait pour les plateaux locaux et soirées à risque partagé.\n* **Hybride Cachet garanti + Partage d'entrée :** Associe un socle **`$ FLAT FEE`** garanti à un bonus en pourcentage dès que la recette nette dépasse le seuil convenu.\n* **Location de salle fixe (Flat Room Rent) :** Déduit un coût fixe de location de salle de la recette avant de répartir le solde entre promoteur et groupes.\n\n---",
-              "screenshots": []
+              "content": "Dans **`DEAL SHEET`**, les organisateurs configurent les conditions exactes de chaque groupe selon quatre modèles pris en charge :\n\n* **Cachet garanti (`$ FLAT FEE`) :** Un montant minimum fixe versé par la **Salle** ou le **Promoteur** quelle que soit l'affluence (avec montants prédéfinis ou personnalisés). Idéal pour sécuriser les frais de route d'un groupe en tournée.\n* **Partage d'entrée (`%` / Door Split) :** Une répartition en pourcentage de la recette nette de billetterie et des **Billets sur place** (après taxes de billetterie configurées et frais Stripe). Parfait pour les plateaux locaux et soirées à risque partagé.\n* **Hybride Cachet garanti + Partage d'entrée :** Associe un socle **`$ FLAT FEE`** garanti à un bonus en pourcentage dès que la recette nette dépasse le seuil convenu.\n* **Location de salle fixe (Flat Room Rent) :** Déduit un coût fixe de location de salle de la recette avant de répartir le solde entre promoteur et groupes.\n\n![Conditions de Cachet Garanti](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_flat_deal_term.png)\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-2",
+                  "sectionId": "1-choisir-la-bonne-structure-cachet-garanti-vs-partage-dentre-vs-hybride",
+                  "sectionTitle": "1. Choisir la bonne structure : Cachet garanti vs. Partage d'entrée vs. Hybride",
+                  "alt": "Conditions de Cachet Garanti",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_flat_deal_term.png"
+                }
+              ]
             },
             {
               "id": "2-intgrer-la-commission-merch-et-la-fentre-merch",
               "heading": "2. Intégrer la Commission Merch et la Fenêtre Merch",
-              "content": "Contrairement aux tableurs où le stock de tournée se mélange avec les ventes du soir, BandMath relie automatiquement le merch au bon concert :\n\n1. **Attribution par Fenêtre Merch (`Merch Window`) :** Chaque concert définit sa fenêtre (par défaut `15 h 00 – 4 h 00`, ajustable pour les matinées ou festivals). Chaque vente **`Cash`** ou **`Card`** encaissée dans cette fenêtre est rattachée au **`MERCH BREAKDOWN`** du concert.\n2. **Calcul sur le net hors taxe :** Lorsqu'une **Salle**, un **Promoteur** ou un **Tour Manager** configure une **Commission Merch (`MERCH CUTS`)**, BandMath applique le pourcentage sur le net—hors TVA (`Réserve TVA`) et hors frais Stripe—afin que le groupe ne paie jamais de commission sur la TVA collectée.\n\n---",
-              "screenshots": []
+              "content": "Contrairement aux tableurs où le stock de tournée se mélange avec les ventes du soir, BandMath relie automatiquement le merch au bon concert :\n\n1. **Attribution par Fenêtre Merch (`Merch Window`) :** Chaque concert définit sa fenêtre (par défaut `15 h 00 – 4 h 00`, ajustable pour les matinées ou festivals). Chaque vente **`Cash`** ou **`Card`** encaissée dans cette fenêtre est rattachée au **`MERCH BREAKDOWN`** du concert.\n2. **Calcul sur le net hors taxe :** Lorsqu'une **Salle**, un **Promoteur** ou un **Tour Manager** configure une **Commission Merch (`MERCH CUTS`)**, BandMath applique le pourcentage sur le net—hors TVA (`Réserve TVA`) et hors frais Stripe—afin que le groupe ne paie jamais de commission sur la TVA collectée.\n\n![Commission Merch Salle](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_merch_cut_term.png)\n\n![Détail Merch du Concert](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_event_merch_breakdown.png)\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-3",
+                  "sectionId": "2-intgrer-la-commission-merch-et-la-fentre-merch",
+                  "sectionTitle": "2. Intégrer la Commission Merch et la Fenêtre Merch",
+                  "alt": "Commission Merch Salle",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_merch_cut_term.png"
+                },
+                {
+                  "id": "screen-4",
+                  "sectionId": "2-intgrer-la-commission-merch-et-la-fentre-merch",
+                  "sectionTitle": "2. Intégrer la Commission Merch et la Fenêtre Merch",
+                  "alt": "Détail Merch du Concert",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_event_merch_breakdown.png"
+                }
+              ]
             },
             {
               "id": "3-grer-le-chapeau-pot-commun-pourboires",
               "heading": "3. Gérer « Le Chapeau » (Pot commun & Pourboires)",
-              "content": "Lorsqu'une soirée collecte des pourboires ou une cagnotte partagée (**Le Chapeau** / **Donations**), BandMath isole ces montants des ventes taxables et répartit la part de chaque artiste proprement sur sa **Feuille de Deal** sans fausser la TVA.\n\n---",
-              "screenshots": []
+              "content": "Lorsqu'une soirée collecte des pourboires ou une cagnotte partagée (**Le Chapeau** / **Donations**), BandMath isole ces montants des ventes taxables et répartit la part de chaque artiste proprement sur sa **Feuille de Deal** sans fausser la TVA.\n\n![Hub Financier Promoteur](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/promoter_ledger_hub.png)\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-5",
+                  "sectionId": "3-grer-le-chapeau-pot-commun-pourboires",
+                  "sectionTitle": "3. Gérer « Le Chapeau » (Pot commun & Pourboires)",
+                  "alt": "Hub Financier Promoteur",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/promoter_ledger_hub.png"
+                }
+              ]
             },
             {
               "id": "4-confidentialit-par-groupe-verrous-et-relevs-de-clture",
               "heading": "4. Confidentialité par groupe, verrous et relevés de clôture",
-              "content": "* **Vue Organisateur vs. Vue Privée Groupe :** Les organisateurs peuvent basculer (`SWITCH`) d'un groupe à l'autre et valider la **`Settlement Checklist`**. Chaque groupe connecté ne voit que sa propre **`PRIVATE DEAL VIEW`** et son **`TOTAL DEAL PAYOUT`**, préservant la confidentialité des cachets des autres artistes.\n* **Verrous & `UNMARK / REVERT` :** Une fois marqué **`SETTLED`**, le règlement est verrouillé contre toute modification accidentelle, avec une action explicite **`UNMARK / REVERT`** si une correction s'avère nécessaire.\n* **Envoi des relevés officiels :** Appuyez sur **`SEND CLOSING STATEMENTS`** pour envoyer par e-mail le récapitulatif détaillé à chaque groupe (connecté ou invité hors ligne).\n\nPour le guide détaillé pas à pas, consultez [La Salle de Clôture Multi-Groupes](/fr/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), ou comparez les formules sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).",
-              "screenshots": []
+              "content": "* **Vue Organisateur vs. Vue Privée Groupe :** Les organisateurs peuvent basculer (`SWITCH`) d'un groupe à l'autre et valider la **`Settlement Checklist`**. Chaque groupe connecté ne voit que sa propre **`PRIVATE DEAL VIEW`** et son **`TOTAL DEAL PAYOUT`**, préservant la confidentialité des cachets des autres artistes.\n* **Verrous & `UNMARK / REVERT` :** Une fois marqué **`SETTLED`**, le règlement est verrouillé contre toute modification accidentelle, avec une action explicite **`UNMARK / REVERT`** si une correction s'avère nécessaire.\n* **Envoi des relevés officiels :** Appuyez sur **`SEND CLOSING STATEMENTS`** pour envoyer par e-mail le récapitulatif détaillé à chaque groupe (connecté ou invité hors ligne).\n\n![Vue Privée Feuille de Deal Groupe](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/band_event_details_deal.png)\n\nPour le guide détaillé pas à pas, consultez [La Salle de Clôture Multi-Groupes](/fr/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), ou comparez les formules sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).",
+              "screenshots": [
+                {
+                  "id": "screen-6",
+                  "sectionId": "4-confidentialit-par-groupe-verrous-et-relevs-de-clture",
+                  "sectionTitle": "4. Confidentialité par groupe, verrous et relevés de clôture",
+                  "alt": "Vue Privée Feuille de Deal Groupe",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/band_event_details_deal.png"
+                }
+              ]
             }
           ],
-          "screenshots": []
+          "screenshots": [
+            {
+              "id": "screen-1",
+              "sectionId": "overview",
+              "sectionTitle": "Comment régler une Feuille de Deal multi-groupes (Cachet garanti vs. Partage d'entrée)",
+              "alt": "Feuille de Deal Organisateur",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/promoter_event_details_deal.png"
+            },
+            {
+              "id": "screen-2",
+              "sectionId": "1-choisir-la-bonne-structure-cachet-garanti-vs-partage-dentre-vs-hybride",
+              "sectionTitle": "1. Choisir la bonne structure : Cachet garanti vs. Partage d'entrée vs. Hybride",
+              "alt": "Conditions de Cachet Garanti",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_flat_deal_term.png"
+            },
+            {
+              "id": "screen-3",
+              "sectionId": "2-intgrer-la-commission-merch-et-la-fentre-merch",
+              "sectionTitle": "2. Intégrer la Commission Merch et la Fenêtre Merch",
+              "alt": "Commission Merch Salle",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_merch_cut_term.png"
+            },
+            {
+              "id": "screen-4",
+              "sectionId": "2-intgrer-la-commission-merch-et-la-fentre-merch",
+              "sectionTitle": "2. Intégrer la Commission Merch et la Fenêtre Merch",
+              "alt": "Détail Merch du Concert",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_event_merch_breakdown.png"
+            },
+            {
+              "id": "screen-5",
+              "sectionId": "3-grer-le-chapeau-pot-commun-pourboires",
+              "sectionTitle": "3. Gérer « Le Chapeau » (Pot commun & Pourboires)",
+              "alt": "Hub Financier Promoteur",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/promoter_ledger_hub.png"
+            },
+            {
+              "id": "screen-6",
+              "sectionId": "4-confidentialit-par-groupe-verrous-et-relevs-de-clture",
+              "sectionTitle": "4. Confidentialité par groupe, verrous et relevés de clôture",
+              "alt": "Vue Privée Feuille de Deal Groupe",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/band_event_details_deal.png"
+            }
+          ]
         },
         {
           "id": "fr:Advanced_Workflows/Zero_Commission_Concert_Ticketing",
@@ -9044,35 +9313,124 @@
           "title": "Billetterie concert sans commission vs. frais par billet traditionnels",
           "sidebarLabel": "Billetterie sans commission",
           "position": 6,
-          "body": "\nLes plateformes de billetterie traditionnelles qui facturent des frais par billet rognent autant le budget des fans que la marge des artistes et des salles—surtout sur les concerts de club indépendants où chaque euro compte. BandMath permet aux **Groupes**, **Salles**, **Promoteurs** et **Tour Managers** de vendre des billets en ligne et des **Billets sur place** avec **0 % de commission BandMath**.\n\n:::note\nLes frais standards de traitement par carte **Stripe** s'appliquent toujours aux paiements numériques (`1,4 % + 0,10 €` par transaction, plus `0,10 €` regroupés par jour pour Tap on Mobile). Les **Billets sur place** réglés en **Espèces** restent illimités et sans frais sur toutes les formules. Consultez les tarifs sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---\n\n## 1. Un abonnement fixe plutôt qu'une ponction par billet\n\nAu lieu de prélever un pourcentage ou une surtaxe sur chaque billet vendu :\n\n* **Compte Marchand Artiste / Groupe (`15 € / mois`) :** Débloque la billetterie en ligne Stripe Connect (jusqu'à **200** billets numériques par événement), **Tap to Pay** et le POS **Stripe QR** avec **0 % de commission BandMath** (passez à **Artist Pro** à `99 € / mois` au-delà de 200 billets). Un **seul** abonnement suffit par espace de groupe.\n* **Compte Marchand Salle, Promoteur & Tour Manager (`99 € / mois` jusqu'à 200 billets/événement · `249 € / mois` Pro pour 200+ places et festivals) :** Conçu pour les caisses multi-appareils, le scan **Mode Bouncer** et la **Salle de Clôture** multi-groupes—toujours à **0 % de commission BandMath**.\n* **Club des Bootstrappers (`100 €` en une fois à vie) :** Limité à 100 places fondatrices sur [account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers), donnant accès à vie à Tap to Pay, Stripe QR et 200+ billets numériques sans abonnement mensuel.\n\n---\n\n## 2. Paiement fluide sur `tix.itsbandmath.com` & transfert autonome\n\n* **Commande rapide par catégorie :** Les fans choisissent leur tarif et quantité sur votre lien **`tix.itsbandmath.com`** et reçoivent instantanément leurs billets QR par e-mail—sans création de compte ni téléchargement d'application.\n* **Liens d'attribution promoteur (`?ref=`) :** Suivez précisément quel promoteur, groupe ou flyer a généré chaque prévente dans votre **`DEAL SHEET`**.\n* **Portail Fan & `Transférer un billet` :** Les acheteurs peuvent rouvrir leur commande à tout moment pour afficher leurs QR codes ou transférer un billet à un ami avant l'ouverture des portes.\n\n---\n\n## 3. Mode Bouncer, Arrivée partielle & Caisse sur place\n\n* **Scanner QR Mode Bouncer :** Jumelez les téléphones de votre équipe via un code à 6 caractères pour scanner les billets QR à l'entrée sans exposer la comptabilité du back-office, tout en suivant le débit en direct (`LIVE DOOR THROUGHPUT (15M)`).\n* **Arrivée partielle (`Partial Check-In`) :** Lorsque des amis arrivent séparément sur une même commande de plusieurs billets, l'équipe d'accueil valide uniquement les personnes présentes et laisse les autres billets actifs.\n* **Caisse porte multi-terminaux :** Chaque terminal autorisé peut encaisser des **Billets sur place** en **Espèces**, **Tap to Pay** ou **Payer par QR Code**, alimentant directement la **Salle de Clôture** du soir.\n\nRetrouvez les guides complets dans [Billetterie en ligne & Liens Promoteurs](/fr/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) et [Terminaux porte, remises en espèces & Mode Bouncer](/fr/docs/Events_and_Closing_Room/Door_Tickets_and_Bouncer_Mode), ou explorez toutes les fonctionnalités sur [itsbandmath.com/features](https://itsbandmath.com/features).\n",
+          "body": "\nLes plateformes de billetterie traditionnelles qui facturent des frais par billet rognent autant le budget des fans que la marge des artistes et des salles—surtout sur les concerts de club indépendants où chaque euro compte. BandMath permet aux **Groupes**, **Salles**, **Promoteurs** et **Tour Managers** de vendre des billets en ligne et des **Billets sur place** avec **0 % de commission BandMath**.\n\n![Tableau de Bord Billetterie du Concert](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/band_event_details_tickets.png)\n\n:::note\nLes frais standards de traitement par carte **Stripe** s'appliquent toujours aux paiements numériques (`1,4 % + 0,10 €` par transaction, plus `0,10 €` regroupés par jour pour Tap on Mobile). Les **Billets sur place** réglés en **Espèces** restent illimités et sans frais sur toutes les formules. Consultez les tarifs sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---\n\n## 1. Un abonnement fixe plutôt qu'une ponction par billet\n\nAu lieu de prélever un pourcentage ou une surtaxe sur chaque billet vendu :\n\n* **Compte Marchand Artiste / Groupe (`15 € / mois`) :** Débloque la billetterie en ligne Stripe Connect (jusqu'à **200** billets numériques par événement), **Tap to Pay** et le POS **Stripe QR** avec **0 % de commission BandMath** (passez à **Artist Pro** à `99 € / mois` au-delà de 200 billets). Un **seul** abonnement suffit par espace de groupe.\n* **Compte Marchand Salle, Promoteur & Tour Manager (`99 € / mois` jusqu'à 200 billets/événement · `249 € / mois` Pro pour 200+ places et festivals) :** Conçu pour les caisses multi-appareils, le scan **Mode Bouncer** et la **Salle de Clôture** multi-groupes—toujours à **0 % de commission BandMath**.\n* **Club des Bootstrappers (`100 €` en une fois à vie) :** Limité à 100 places fondatrices sur [account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers), donnant accès à vie à Tap to Pay, Stripe QR et 200+ billets numériques sans abonnement mensuel.\n\n![Détail Net Billetterie du Concert](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_event_ticket_breakdown.png)\n\n---\n\n## 2. Paiement fluide sur `tix.itsbandmath.com` & transfert autonome\n\n* **Commande rapide par catégorie :** Les fans choisissent leur tarif et quantité sur votre lien **`tix.itsbandmath.com`** et reçoivent instantanément leurs billets QR par e-mail—sans création de compte ni téléchargement d'application.\n* **Liens d'attribution promoteur (`?ref=`) :** Suivez précisément quel promoteur, groupe ou flyer a généré chaque prévente dans votre **`DEAL SHEET`**.\n* **Portail Fan & `Transférer un billet` :** Les acheteurs peuvent rouvrir leur commande à tout moment pour afficher leurs QR codes ou transférer un billet à un ami avant l'ouverture des portes.\n\n![Partager le Lien Billetterie](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_share_link.png)\n\n---\n\n## 3. Mode Bouncer, Arrivée partielle & Caisse sur place\n\n* **Scanner QR Mode Bouncer :** Jumelez les téléphones de votre équipe via un code à 6 caractères pour scanner les billets QR à l'entrée sans exposer la comptabilité du back-office, tout en suivant le débit en direct (`LIVE DOOR THROUGHPUT (15M)`).\n* **Arrivée partielle (`Partial Check-In`) :** Lorsque des amis arrivent séparément sur une même commande de plusieurs billets, l'équipe d'accueil valide uniquement les personnes présentes et laisse les autres billets actifs.\n* **Caisse porte multi-terminaux :** Chaque terminal autorisé peut encaisser des **Billets sur place** en **Espèces**, **Tap to Pay** ou **Payer par QR Code**, alimentant directement la **Salle de Clôture** du soir.\n\n![Caisse Porte & Catégories (+ VENDRE)](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_event_tickets.png)\n\n![Prise de Poste Terminal Caisse Porte](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_shows_pos.png)\n\n![Scanner QR Mode Bouncer](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_bouncer_scanner.png)\n\nRetrouvez les guides complets dans [Billetterie en ligne & Liens Promoteurs](/fr/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) et [Terminaux porte, remises en espèces & Mode Bouncer](/fr/docs/Events_and_Closing_Room/Door_Tickets_and_Bouncer_Mode), ou explorez toutes les fonctionnalités sur [itsbandmath.com/features](https://itsbandmath.com/features).\n",
           "plainText": "Billetterie concert sans commission vs. frais par billet traditionnels\n\nLes plateformes de billetterie traditionnelles qui facturent des frais par billet rognent autant le budget des fans que la marge des artistes et des salles—surtout sur les concerts de club indépendants où chaque euro compte. BandMath permet aux Groupes, Salles, Promoteurs et Tour Managers de vendre des billets en ligne et des Billets sur place avec 0 % de commission BandMath.\n\nLes frais standards de traitement par carte Stripe s'appliquent toujours aux paiements numériques (1,4 % + 0,10 € par transaction, plus 0,10 € regroupés par jour pour Tap on Mobile). Les Billets sur place réglés en Espèces restent illimités et sans frais sur toutes les formules. Consultez les tarifs sur itsbandmath.com/pricing.\n\n---\n\n 1. Un abonnement fixe plutôt qu'une ponction par billet\n\nAu lieu de prélever un pourcentage ou une surtaxe sur chaque billet vendu :\n\n Compte Marchand Artiste / Groupe (15 € / mois) : Débloque la billetterie en ligne Stripe Connect (jusqu'à 200 billets numériques par événement), Tap to Pay et le POS Stripe QR avec 0 % de commission BandMath (passez à Artist Pro à 99 € / mois au-delà de 200 billets). Un seul abonnement suffit par espace de groupe.\n Compte Marchand Salle, Promoteur & Tour Manager (99 € / mois jusqu'à 200 billets/événement · 249 € / mois Pro pour 200+ places et festivals) : Conçu pour les caisses multi-appareils, le scan Mode Bouncer et la Salle de Clôture multi-groupes—toujours à 0 % de commission BandMath.\n Club des Bootstrappers (100 € en une fois à vie) : Limité à 100 places fondatrices sur account.itsbandmath.com/joinbootstrappers, donnant accès à vie à Tap to Pay, Stripe QR et 200+ billets numériques sans abonnement mensuel.\n\n---\n\n 2. Paiement fluide sur tix.itsbandmath.com & transfert autonome\n\n Commande rapide par catégorie : Les fans choisissent leur tarif et quantité sur votre lien tix.itsbandmath.com et reçoivent instantanément leurs billets QR par e-mail—sans création de compte ni téléchargement d'application.\n Liens d'attribution promoteur (?ref=) : Suivez précisément quel promoteur, groupe ou flyer a généré chaque prévente dans votre DEAL SHEET.\n Portail Fan & Transférer un billet : Les acheteurs peuvent rouvrir leur commande à tout moment pour afficher leurs QR codes ou transférer un billet à un ami avant l'ouverture des portes.\n\n---\n\n 3. Mode Bouncer, Arrivée partielle & Caisse sur place\n\n Scanner QR Mode Bouncer : Jumelez les téléphones de votre équipe via un code à 6 caractères pour scanner les billets QR à l'entrée sans exposer la comptabilité du back-office, tout en suivant le débit en direct (LIVE DOOR THROUGHPUT (15M)).\n Arrivée partielle (Partial Check-In) : Lorsque des amis arrivent séparément sur une même commande de plusieurs billets, l'équipe d'accueil valide uniquement les personnes présentes et laisse les autres billets actifs.\n Caisse porte multi-terminaux : Chaque terminal autorisé peut encaisser des Billets sur place en Espèces, Tap to Pay ou Payer par QR Code, alimentant directement la Salle de Clôture du soir.\n\nRetrouvez les guides complets dans Billetterie en ligne & Liens Promoteurs et Terminaux porte, remises en espèces & Mode Bouncer, ou explorez toutes les fonctionnalités sur itsbandmath.com/features.",
           "sections": [
             {
               "id": "overview",
               "heading": "Billetterie concert sans commission vs. frais par billet traditionnels",
-              "content": "Les plateformes de billetterie traditionnelles qui facturent des frais par billet rognent autant le budget des fans que la marge des artistes et des salles—surtout sur les concerts de club indépendants où chaque euro compte. BandMath permet aux **Groupes**, **Salles**, **Promoteurs** et **Tour Managers** de vendre des billets en ligne et des **Billets sur place** avec **0 % de commission BandMath**.\n\n:::note\nLes frais standards de traitement par carte **Stripe** s'appliquent toujours aux paiements numériques (`1,4 % + 0,10 €` par transaction, plus `0,10 €` regroupés par jour pour Tap on Mobile). Les **Billets sur place** réglés en **Espèces** restent illimités et sans frais sur toutes les formules. Consultez les tarifs sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---",
-              "screenshots": []
+              "content": "Les plateformes de billetterie traditionnelles qui facturent des frais par billet rognent autant le budget des fans que la marge des artistes et des salles—surtout sur les concerts de club indépendants où chaque euro compte. BandMath permet aux **Groupes**, **Salles**, **Promoteurs** et **Tour Managers** de vendre des billets en ligne et des **Billets sur place** avec **0 % de commission BandMath**.\n\n![Tableau de Bord Billetterie du Concert](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/band_event_details_tickets.png)\n\n:::note\nLes frais standards de traitement par carte **Stripe** s'appliquent toujours aux paiements numériques (`1,4 % + 0,10 €` par transaction, plus `0,10 €` regroupés par jour pour Tap on Mobile). Les **Billets sur place** réglés en **Espèces** restent illimités et sans frais sur toutes les formules. Consultez les tarifs sur [itsbandmath.com/pricing](https://itsbandmath.com/pricing).\n:::\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-1",
+                  "sectionId": "overview",
+                  "sectionTitle": "Billetterie concert sans commission vs. frais par billet traditionnels",
+                  "alt": "Tableau de Bord Billetterie du Concert",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/band_event_details_tickets.png"
+                }
+              ]
             },
             {
               "id": "1-un-abonnement-fixe-plutt-quune-ponction-par-billet",
               "heading": "1. Un abonnement fixe plutôt qu'une ponction par billet",
-              "content": "Au lieu de prélever un pourcentage ou une surtaxe sur chaque billet vendu :\n\n* **Compte Marchand Artiste / Groupe (`15 € / mois`) :** Débloque la billetterie en ligne Stripe Connect (jusqu'à **200** billets numériques par événement), **Tap to Pay** et le POS **Stripe QR** avec **0 % de commission BandMath** (passez à **Artist Pro** à `99 € / mois` au-delà de 200 billets). Un **seul** abonnement suffit par espace de groupe.\n* **Compte Marchand Salle, Promoteur & Tour Manager (`99 € / mois` jusqu'à 200 billets/événement · `249 € / mois` Pro pour 200+ places et festivals) :** Conçu pour les caisses multi-appareils, le scan **Mode Bouncer** et la **Salle de Clôture** multi-groupes—toujours à **0 % de commission BandMath**.\n* **Club des Bootstrappers (`100 €` en une fois à vie) :** Limité à 100 places fondatrices sur [account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers), donnant accès à vie à Tap to Pay, Stripe QR et 200+ billets numériques sans abonnement mensuel.\n\n---",
-              "screenshots": []
+              "content": "Au lieu de prélever un pourcentage ou une surtaxe sur chaque billet vendu :\n\n* **Compte Marchand Artiste / Groupe (`15 € / mois`) :** Débloque la billetterie en ligne Stripe Connect (jusqu'à **200** billets numériques par événement), **Tap to Pay** et le POS **Stripe QR** avec **0 % de commission BandMath** (passez à **Artist Pro** à `99 € / mois` au-delà de 200 billets). Un **seul** abonnement suffit par espace de groupe.\n* **Compte Marchand Salle, Promoteur & Tour Manager (`99 € / mois` jusqu'à 200 billets/événement · `249 € / mois` Pro pour 200+ places et festivals) :** Conçu pour les caisses multi-appareils, le scan **Mode Bouncer** et la **Salle de Clôture** multi-groupes—toujours à **0 % de commission BandMath**.\n* **Club des Bootstrappers (`100 €` en une fois à vie) :** Limité à 100 places fondatrices sur [account.itsbandmath.com/joinbootstrappers](https://account.itsbandmath.com/joinbootstrappers), donnant accès à vie à Tap to Pay, Stripe QR et 200+ billets numériques sans abonnement mensuel.\n\n![Détail Net Billetterie du Concert](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_event_ticket_breakdown.png)\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-2",
+                  "sectionId": "1-un-abonnement-fixe-plutt-quune-ponction-par-billet",
+                  "sectionTitle": "1. Un abonnement fixe plutôt qu'une ponction par billet",
+                  "alt": "Détail Net Billetterie du Concert",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_event_ticket_breakdown.png"
+                }
+              ]
             },
             {
               "id": "2-paiement-fluide-sur-tixitsbandmathcom-transfert-autonome",
               "heading": "2. Paiement fluide sur `tix.itsbandmath.com` & transfert autonome",
-              "content": "* **Commande rapide par catégorie :** Les fans choisissent leur tarif et quantité sur votre lien **`tix.itsbandmath.com`** et reçoivent instantanément leurs billets QR par e-mail—sans création de compte ni téléchargement d'application.\n* **Liens d'attribution promoteur (`?ref=`) :** Suivez précisément quel promoteur, groupe ou flyer a généré chaque prévente dans votre **`DEAL SHEET`**.\n* **Portail Fan & `Transférer un billet` :** Les acheteurs peuvent rouvrir leur commande à tout moment pour afficher leurs QR codes ou transférer un billet à un ami avant l'ouverture des portes.\n\n---",
-              "screenshots": []
+              "content": "* **Commande rapide par catégorie :** Les fans choisissent leur tarif et quantité sur votre lien **`tix.itsbandmath.com`** et reçoivent instantanément leurs billets QR par e-mail—sans création de compte ni téléchargement d'application.\n* **Liens d'attribution promoteur (`?ref=`) :** Suivez précisément quel promoteur, groupe ou flyer a généré chaque prévente dans votre **`DEAL SHEET`**.\n* **Portail Fan & `Transférer un billet` :** Les acheteurs peuvent rouvrir leur commande à tout moment pour afficher leurs QR codes ou transférer un billet à un ami avant l'ouverture des portes.\n\n![Partager le Lien Billetterie](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_share_link.png)\n\n---",
+              "screenshots": [
+                {
+                  "id": "screen-3",
+                  "sectionId": "2-paiement-fluide-sur-tixitsbandmathcom-transfert-autonome",
+                  "sectionTitle": "2. Paiement fluide sur `tix.itsbandmath.com` & transfert autonome",
+                  "alt": "Partager le Lien Billetterie",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_share_link.png"
+                }
+              ]
             },
             {
               "id": "3-mode-bouncer-arrive-partielle-caisse-sur-place",
               "heading": "3. Mode Bouncer, Arrivée partielle & Caisse sur place",
-              "content": "* **Scanner QR Mode Bouncer :** Jumelez les téléphones de votre équipe via un code à 6 caractères pour scanner les billets QR à l'entrée sans exposer la comptabilité du back-office, tout en suivant le débit en direct (`LIVE DOOR THROUGHPUT (15M)`).\n* **Arrivée partielle (`Partial Check-In`) :** Lorsque des amis arrivent séparément sur une même commande de plusieurs billets, l'équipe d'accueil valide uniquement les personnes présentes et laisse les autres billets actifs.\n* **Caisse porte multi-terminaux :** Chaque terminal autorisé peut encaisser des **Billets sur place** en **Espèces**, **Tap to Pay** ou **Payer par QR Code**, alimentant directement la **Salle de Clôture** du soir.\n\nRetrouvez les guides complets dans [Billetterie en ligne & Liens Promoteurs](/fr/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) et [Terminaux porte, remises en espèces & Mode Bouncer](/fr/docs/Events_and_Closing_Room/Door_Tickets_and_Bouncer_Mode), ou explorez toutes les fonctionnalités sur [itsbandmath.com/features](https://itsbandmath.com/features).",
-              "screenshots": []
+              "content": "* **Scanner QR Mode Bouncer :** Jumelez les téléphones de votre équipe via un code à 6 caractères pour scanner les billets QR à l'entrée sans exposer la comptabilité du back-office, tout en suivant le débit en direct (`LIVE DOOR THROUGHPUT (15M)`).\n* **Arrivée partielle (`Partial Check-In`) :** Lorsque des amis arrivent séparément sur une même commande de plusieurs billets, l'équipe d'accueil valide uniquement les personnes présentes et laisse les autres billets actifs.\n* **Caisse porte multi-terminaux :** Chaque terminal autorisé peut encaisser des **Billets sur place** en **Espèces**, **Tap to Pay** ou **Payer par QR Code**, alimentant directement la **Salle de Clôture** du soir.\n\n![Caisse Porte & Catégories (+ VENDRE)](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_event_tickets.png)\n\n![Prise de Poste Terminal Caisse Porte](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_shows_pos.png)\n\n![Scanner QR Mode Bouncer](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_bouncer_scanner.png)\n\nRetrouvez les guides complets dans [Billetterie en ligne & Liens Promoteurs](/fr/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) et [Terminaux porte, remises en espèces & Mode Bouncer](/fr/docs/Events_and_Closing_Room/Door_Tickets_and_Bouncer_Mode), ou explorez toutes les fonctionnalités sur [itsbandmath.com/features](https://itsbandmath.com/features).",
+              "screenshots": [
+                {
+                  "id": "screen-4",
+                  "sectionId": "3-mode-bouncer-arrive-partielle-caisse-sur-place",
+                  "sectionTitle": "3. Mode Bouncer, Arrivée partielle & Caisse sur place",
+                  "alt": "Caisse Porte & Catégories (+ VENDRE)",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_event_tickets.png"
+                },
+                {
+                  "id": "screen-5",
+                  "sectionId": "3-mode-bouncer-arrive-partielle-caisse-sur-place",
+                  "sectionTitle": "3. Mode Bouncer, Arrivée partielle & Caisse sur place",
+                  "alt": "Prise de Poste Terminal Caisse Porte",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_shows_pos.png"
+                },
+                {
+                  "id": "screen-6",
+                  "sectionId": "3-mode-bouncer-arrive-partielle-caisse-sur-place",
+                  "sectionTitle": "3. Mode Bouncer, Arrivée partielle & Caisse sur place",
+                  "alt": "Scanner QR Mode Bouncer",
+                  "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_bouncer_scanner.png"
+                }
+              ]
             }
           ],
-          "screenshots": []
+          "screenshots": [
+            {
+              "id": "screen-1",
+              "sectionId": "overview",
+              "sectionTitle": "Billetterie concert sans commission vs. frais par billet traditionnels",
+              "alt": "Tableau de Bord Billetterie du Concert",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/band_event_details_tickets.png"
+            },
+            {
+              "id": "screen-2",
+              "sectionId": "1-un-abonnement-fixe-plutt-quune-ponction-par-billet",
+              "sectionTitle": "1. Un abonnement fixe plutôt qu'une ponction par billet",
+              "alt": "Détail Net Billetterie du Concert",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_event_ticket_breakdown.png"
+            },
+            {
+              "id": "screen-3",
+              "sectionId": "2-paiement-fluide-sur-tixitsbandmathcom-transfert-autonome",
+              "sectionTitle": "2. Paiement fluide sur `tix.itsbandmath.com` & transfert autonome",
+              "alt": "Partager le Lien Billetterie",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_share_link.png"
+            },
+            {
+              "id": "screen-4",
+              "sectionId": "3-mode-bouncer-arrive-partielle-caisse-sur-place",
+              "sectionTitle": "3. Mode Bouncer, Arrivée partielle & Caisse sur place",
+              "alt": "Caisse Porte & Catégories (+ VENDRE)",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_event_tickets.png"
+            },
+            {
+              "id": "screen-5",
+              "sectionId": "3-mode-bouncer-arrive-partielle-caisse-sur-place",
+              "sectionTitle": "3. Mode Bouncer, Arrivée partielle & Caisse sur place",
+              "alt": "Prise de Poste Terminal Caisse Porte",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_shows_pos.png"
+            },
+            {
+              "id": "screen-6",
+              "sectionId": "3-mode-bouncer-arrive-partielle-caisse-sur-place",
+              "sectionTitle": "3. Mode Bouncer, Arrivée partielle & Caisse sur place",
+              "alt": "Scanner QR Mode Bouncer",
+              "src": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/terminal_bouncer_scanner.png"
+            }
+          ]
         },
         {
           "id": "fr:Billing_and_Account/Upgrading_and_Downgrading",

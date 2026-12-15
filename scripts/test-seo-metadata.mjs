@@ -107,3 +107,45 @@ test("Home metadata emits 5-locale hreflang + x-default", () => {
   assert.equal(meta.alternates?.languages?.["x-default"], "https://learn.itsbandmath.com/");
   assert.equal(meta.alternates?.languages?.pl, "https://learn.itsbandmath.com/pl");
 });
+
+test("B2-837 SEO guides wire Sticky Phone Viewer audit screenshots in EN and FR", () => {
+  const expected = [
+    {
+      slug: "Multi_Band_Show_Deal_Sheet",
+      shotIds: [
+        "promoter_event_details_deal",
+        "sheet_flat_deal_term",
+        "sheet_merch_cut_term",
+        "sheet_event_merch_breakdown",
+        "promoter_ledger_hub",
+        "band_event_details_deal",
+      ],
+    },
+    {
+      slug: "Zero_Commission_Concert_Ticketing",
+      shotIds: [
+        "band_event_details_tickets",
+        "sheet_event_ticket_breakdown",
+        "sheet_share_link",
+        "terminal_event_tickets",
+        "terminal_shows_pos",
+        "terminal_bouncer_scanner",
+      ],
+    },
+  ];
+
+  for (const locale of ["en", "fr"]) {
+    const auditPrefix = locale === "fr" ? "/audit/fr/" : "/audit/";
+    for (const { slug, shotIds } of expected) {
+      const article = kbIndex.locales[locale].articles.find((a) => a.slug === slug);
+      assert.ok(article, `Expected ${locale} article ${slug}`);
+      assert.deepEqual(
+        article.screenshots.map((s) => s.src),
+        shotIds.map(
+          (id) =>
+            `https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots${auditPrefix}${id}.png`
+        )
+      );
+    }
+  }
+});
