@@ -1,6 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { detectAutoFlag, isFounderBioQuery } from "../src/lib/kbChatGuards.ts";
+import {
+  detectAutoFlag,
+  isFounderBioQuery,
+  KB_CHAT_GENERATION_CONFIG,
+  KB_CHAT_MAX_OUTPUT_TOKENS,
+} from "../src/lib/kbChatGuards.ts";
 
 test("detectAutoFlag flags bm25-offline-synth as fallback even with citations", () => {
   assert.equal(
@@ -41,4 +46,10 @@ test("isFounderBioQuery rejects e37079cc recurring rent pause/resume and product
 test("isFounderBioQuery matches genuine founder and CV queries", () => {
   assert.equal(isFounderBioQuery("Who built BandMath?"), true);
   assert.equal(isFounderBioQuery("Where can I see Tom Mares's CV?"), true);
+});
+
+test("KB_CHAT_GENERATION_CONFIG provides >= 1024 output tokens to prevent mid-sentence truncation", () => {
+  assert.equal(KB_CHAT_MAX_OUTPUT_TOKENS, 1200);
+  assert.ok(KB_CHAT_GENERATION_CONFIG.maxOutputTokens >= 1024);
+  assert.equal(KB_CHAT_GENERATION_CONFIG.temperature, 0.25);
 });

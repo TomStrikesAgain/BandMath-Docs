@@ -30,13 +30,21 @@ Chaque écriture standard du grand livre dispose de contrôles complets d'inspec
 
 ![Modify Transaction](./assets/shared-expenses-credits_01.png)
 
-### Transactions Récurrentes & Gestionnaire `RECURRING SCHEDULES`
+### Transactions Récurrentes (`Repeat Transaction`)
 Ne ressaisissez plus chaque mois le loyer du local de répétition, le leasing du van, le box de stockage, l'assurance ou les abonnements récurrents du groupe :
-* **Activer `Repeat Transaction` :** Lors de la saisie d'une **`EXPENSE`**, d'un **`INCOME`** ou d'un **`TRANSFER`** dans **Add Transaction**, activez **`Repeat Transaction`** et choisissez une fréquence : **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`** ou **`Yearly`** (avec ajustement automatique de fin de mois — ex. 31 janv. → 28/29 févr. → 31 mars — et une **Date de fin** facultative). BandMath enregistre automatiquement chaque échéance programmée dans votre Grand Livre à sa date d'échéance.
-* **Gérer les Échéanciers (`RECURRING SCHEDULES`) :** Appuyez sur **`RECURRING SCHEDULES`** depuis l'en-tête du **Transaction Feed** pour consulter chaque échéancier actif ou en pause avec sa prochaine date d'exécution. Depuis une seule fenêtre, vous pouvez mettre en pause / reprendre (**`PAUSE`** / **`RESUME`**), modifier la fréquence ou la date de fin (**`EDIT`**), ou supprimer l'échéancier (**`DELETE`** pour arrêter la répétition, protégé par une boîte de confirmation dédiée).
-* **Badge Récurrent sur les Écritures :** Les transactions générées automatiquement affichent un badge de récurrence dans **Transaction Detail** et peuvent être modifiées ou arrêtées sans effacer l'historique des écritures passées.
+* **Activer `Repeat Transaction` :** Lors de la saisie d'une **`EXPENSE`**, d'un **`INCOME`** ou d'un **`TRANSFER`** dans **`Ajouter` (`Add Transaction`)**, activez **`Repeat Transaction`** et choisissez une fréquence : **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`** ou **`Yearly`** (avec ajustement automatique de fin de mois — ex. 31 janv. → 28/29 févr. → 31 mars — et une **Date de fin** facultative). BandMath enregistre automatiquement chaque échéance programmée dans votre Grand Livre à sa date d'échéance.
+
+![Ajouter une Transaction avec Repeat Transaction Activé](./assets/add-transaction-recurring.png)
+
+### Gérer les Échéanciers (`RECURRING SCHEDULES`)
+* **Gérer les Échéanciers (`RECURRING SCHEDULES`) :** Appuyez sur **`RECURRING SCHEDULES`** depuis l'en-tête d'**`Activité` (`Transaction Feed`)** pour consulter chaque échéancier actif ou en pause avec sa prochaine date d'exécution. Depuis une seule fenêtre, vous pouvez mettre en pause / reprendre (**`PAUSE`** / **`RESUME`**), modifier la fréquence ou la date de fin (**`EDIT`**), ou supprimer l'échéancier (**`DELETE`**).
 
 ![Gestionnaire d'Échéanciers Récurrents](./assets/recurring-schedules-sheet.png)
+
+### Arrêter ou Supprimer les Échéances Futures
+* **Badge Récurrent & Arrêter la Répétition :** Les transactions générées automatiquement affichent un badge de récurrence dans **Transaction Detail**. Lors de l'édition d'une écriture récurrente dans **Modify Transaction**, vous pouvez arrêter la série proprement — en supprimant cette occurrence et toutes les échéances futures via une boîte de confirmation dédiée sans effacer l'historique passé.
+
+![Confirmation d'Arrêt / Suppression des Échéances Futures](./assets/stop-repeating-transaction.png)
 
 ## Dépenses & Crédits Partagés
 

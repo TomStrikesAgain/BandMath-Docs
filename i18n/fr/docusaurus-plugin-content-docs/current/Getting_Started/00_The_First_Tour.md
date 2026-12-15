@@ -15,21 +15,25 @@ Si vous organisez des concerts, gérez une salle ou encadrez plusieurs artistes 
 
 ## 1. Naviguer dans l'Espace Groupe à 5 Onglets & le Menu Latéral
 
+### La barre de navigation inférieure à 5 onglets
 Lorsque vous vous connectez en tant que **Groupe** (`Artist`), la barre de navigation inférieure vous donne un accès instantané en 1 clic à chaque workflow essentiel :
-* **Soldes (`Standings`) :** Votre solde en temps réel (`YOUR STANDING`), la **Trésorerie du Groupe (`Band Treasury`)** (**`Band Bank`**, **Réserve TVA (`VAT RES.`)** et **`Cashbox`** avec un bouton **`RECONCILE`** en 1 clic), ainsi que les soldes individuels des membres (**Band Member Balances**).
-* **Fil d'Opérations (`Transaction Feed`) :** Votre historique consultable et filtrable (`ALL`, `INFLOW`, `EXPENSE`, `MERCH`, `TRANSFER`) avec un sélecteur **`Group Daily Sales`**.
-* **Ajouter une Transaction (`Add Transaction` / `+`) :** Enregistrez n'importe quelle **`EXPENSE`**, **`INCOME`** ou **`TRANSFER`** en quelques secondes, joignez des photos de reçus et personnalisez qui doit quoi.
-* **Boutique Merch (`Merch Store` / `Merch Stand`) :** Votre grille Point de Vente (POS) en direct par catégorie de merch, avec un bouton flottant **`Cart`** en bas à droite.
-* **Concerts (`Events`) :** Votre **Calendrier du Groupe** interactif (`Month` / `2 WEEKS`), votre programme **Today** (`+ ADD`), **Upcoming Events**, **Past Events**, vos liens de billetterie en ligne et vos règlements de fin de soirée dans la **Closing Room**.
+* **Balances (`Standings`) :** Votre solde en temps réel (`YOUR STANDING`), la **Trésorerie du Groupe** (**Banque du Groupe**, **Réserve TVA (`VAT RES.`)** et **Caisse (`Cashbox`)** avec un bouton **`RECONCILE`** en 1 clic), ainsi que les soldes individuels des membres.
+* **Activité (`Transaction Feed`) :** Votre historique consultable et filtrable (`ALL`, `INFLOW`, `EXPENSE`, `MERCH`, `TRANSFER`) avec un sélecteur **`Group Daily Sales`**.
+* **Ajouter (`+` / `Add Transaction`) :** Enregistrez n'importe quelle **`EXPENSE`**, **`INCOME`** ou **`TRANSFER`** en quelques secondes, joignez des photos de reçus et personnalisez qui doit quoi.
+* **Boutique (`Merch Store` / `Stand de Merch`) :** Votre grille Point de Vente (POS) en direct par catégorie de merch, avec un bouton flottant **`Cart`** en bas à droite.
+* **Concerts (`Events`) :** Votre **Calendrier du Groupe** interactif (`Month` / `2 WEEKS`), votre programme **Today** (`+ ADD`), **Upcoming Events**, **Past Events**, vos liens de billetterie en ligne et vos règlements de fin de soirée dans la **Salle de Clôture**.
 
-![Menu Drawer](./assets/menu-drawer.png)
+![Espace Groupe à 5 Onglets & Balances](./assets/standings-summary.png)
 
+### Le menu latéral (`≡`)
 Ouvrez le **Menu Latéral (`≡`)** en haut à droite à tout moment pour accéder à vos outils de gestion et de compte :
-* **`Merch Warehouse`** (valorisation du stock, recommandations de réassort, ajout de stock et gestion des visuels/types)
-* **`Setlist Organizer`** (blocs de set, durée en direct, ordre des morceaux)
-* **`Settings`** (`BAND SETTINGS` & `USER SETTINGS`)
+* **`Stock Merch` (`Merch Warehouse`)** (valorisation du stock, recommandations de réassort, ajout de stock et gestion des visuels/types)
+* **`Organiseur de setlist` (`Setlist Organizer`)** (blocs de set, durée en direct, ordre des morceaux)
+* **`Paramètres` (`Settings`)** (`BAND SETTINGS` & `USER SETTINGS`, dont **Langue → Français**)
 * **`Support`** (fenêtre Support & Feedback intégrée)
 * **`Switch Workspace`** (basculez instantanément entre plusieurs profils **Band**, **Promoter**, **Venue** ou **Tour Manager**)
+
+![Menu Latéral](./assets/menu-drawer.png)
 
 ## 2. Enregistrer une Dépense (`Add Transaction`)
 

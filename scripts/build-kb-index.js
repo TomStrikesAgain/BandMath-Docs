@@ -149,7 +149,8 @@ function rewriteImageSrc(src, locale, categoryId) {
   const targetKey = categoryId ? `${categoryId}/${cleanRel}` : cleanRel;
   const mappedShotId = DESIGN_AUDIT_SHOT_MAP.get(targetKey);
   if (mappedShotId) {
-    return `${SCREENSHOTS_BASE}/audit/${mappedShotId}.png`;
+    const auditLocaleSegment = locale === 'fr' ? 'fr/' : '';
+    return `${SCREENSHOTS_BASE}/audit/${auditLocaleSegment}${mappedShotId}.png`;
   }
   // Use locale-specific override only if a localized binary physically exists;
   // otherwise resolve non-mapped static/lifestyle assets to the shared store.
