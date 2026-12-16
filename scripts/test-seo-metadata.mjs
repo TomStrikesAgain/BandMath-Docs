@@ -169,4 +169,14 @@ test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are i
     assert.match(showsGuide.plainText, /SHOW SCHEDULE/);
     assert.match(showsGuide.plainText, /House Tech Specs/);
   }
+
+  for (const locale of ["en", "fr", "es", "de", "pl"]) {
+    const closingRoom = kbIndex.locales[locale].articles.find(
+      (a) => a.slug === "Multi_Band_Closing_Room"
+    );
+    assert.ok(closingRoom, `Expected ${locale} Multi_Band_Closing_Room`);
+    assert.match(closingRoom.plainText, /Sound \/ Crew/);
+    assert.match(closingRoom.plainText, /FLAT PAY/);
+    assert.match(closingRoom.plainText, /Shared Across Bands/);
+  }
 });
