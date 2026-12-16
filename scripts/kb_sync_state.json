@@ -14,11 +14,7 @@
     "totalFrArticles": 46,
     "greenCopyEn": 46,
     "greenCopyFr": 46,
-    "staleScreenshots": [
-      "band_event_details_bill",
-      "promoter_event_details_bill",
-      "band_settings"
-    ],
+    "staleScreenshots": [],
     "requestedNewShots": [
       "sheet_contact_tech_sheet"
     ]
@@ -28,23 +24,23 @@
       "slug": "Getting_Started/The_Band_Charter",
       "enStatus": "GREEN",
       "frStatus": "GREEN",
-      "notes": "FR translation added under B2-859."
+      "notes": "FR translation added under B2-859; ES/DE/PL added under B2-860 follow-up."
     },
     {
       "slug": "Events_and_Closing_Room/Creating_and_Joining_Shows",
-      "enStatus": "STALE_SCREENSHOT",
-      "frStatus": "STALE_SCREENSHOT",
+      "enStatus": "GREEN",
+      "frStatus": "GREEN",
       "mappedShots": [
         "venue_shows_calendar",
         "band_event_details_bill",
         "sheet_event_merch_window"
       ],
-      "notes": "B2-445 Tech Sheets & B2-818 Show Schedule PDF copy added in EN+FR; awaiting band_event_details_bill refresh + sheet_contact_tech_sheet from Studio Lead 1."
+      "notes": "band_event_details_bill refreshed EN+FR (mobile+desktop) by Sandbox Operator (a0a8fba8); sheet_contact_tech_sheet tracked under B2-880."
     },
     {
       "slug": "Getting_Started/Venues_and_Tour_Managers",
-      "enStatus": "STALE_SCREENSHOT",
-      "frStatus": "STALE_SCREENSHOT",
+      "enStatus": "GREEN",
+      "frStatus": "GREEN",
       "mappedShots": [
         "promoter_ledger_hub",
         "promoter_shows_calendar",
@@ -53,28 +49,28 @@
         "band_user_settings",
         "tm_shows_calendar"
       ],
-      "notes": "Venue House Tech Specs & Show Schedule PDF copy added in EN+FR."
+      "notes": "promoter_event_details_bill & band_settings refreshed EN+FR (mobile+desktop) by Sandbox Operator (a0a8fba8)."
     },
     {
       "slug": "Team_Management/Admins_vs_Members",
-      "enStatus": "STALE_SCREENSHOT",
-      "frStatus": "STALE_SCREENSHOT",
+      "enStatus": "GREEN",
+      "frStatus": "GREEN",
       "mappedShots": [
         "band_settings",
         "sheet_leave_band"
       ],
-      "notes": "Band Tech Sheet / Stage Plot copy added in EN+FR; awaiting band_settings refresh from Studio Lead 1."
+      "notes": "band_settings refreshed EN+FR (mobile+desktop) by Sandbox Operator (a0a8fba8)."
     },
     {
       "slug": "Features/Setlist_Organizer",
-      "enStatus": "STALE_SCREENSHOT",
-      "frStatus": "STALE_SCREENSHOT",
+      "enStatus": "GREEN",
+      "frStatus": "GREEN",
       "mappedShots": [
         "band_setlist_organizer",
         "sheet_tonights_setlist_picker",
         "band_event_details_bill"
       ],
-      "notes": "band_setlist_organizer shows populated 6-item setlist; band_event_details_bill pending refresh for B2-445/B2-818."
+      "notes": "band_event_details_bill refreshed EN+FR (mobile+desktop) by Sandbox Operator (a0a8fba8)."
     }
   ]
 }
