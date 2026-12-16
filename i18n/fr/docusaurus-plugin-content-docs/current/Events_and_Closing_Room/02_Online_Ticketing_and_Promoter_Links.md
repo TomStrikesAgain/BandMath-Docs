@@ -17,10 +17,10 @@ BandMath gère chacun de ces cas proprement grâce à la **Réclamation Billette
 Chaque événement doté de tarifs de billets passe par trois états dans l'onglet **`TICKETS`** :
 
 ### État 1 : Non Réclamée (Configuration Gratuite)
-Tout espace gratuit **Band**, **Promoter**, **Venue** ou **Tour Manager** peut créer un événement et configurer les tarifs de billets, prix, jauges et le [Taux de Taxe Billetterie de l'Événement](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) avant qu'un marchand billetterie ne soit désigné.
+Tout espace gratuit **Band**, **Promoter**, **Venue** ou **Tour Manager** peut créer un événement et configurer les tarifs de billets, prix, jauges et le [Taux de Taxe Billetterie de l'Événement](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) avant qu'un marchand billetterie ne soit désigné. Tant que la billetterie en ligne n'est pas réclamée, **la vente en espèces sur place reste active ci-dessous**, tandis que la prévente en ligne et les paiements par carte nécessitent Stripe Connect.
 
 ### État 2 : Réclamée & Modifiable (`0` Billet Vendu)
-Tout participant connecté disposant d'un abonnement Marchand actif et d'un compte Stripe relié — **`Promoter`**, **`Venue`**, **`Tour Manager`** ou **`Band`** — peut réclamer la billetterie en ligne tant que **`0` billet a été vendu**. Tant qu'aucun billet n'a été vendu, le titulaire peut encore être réaffecté.
+Seul l'**organisateur du concert (Guichet)** disposant d'un abonnement Marchand actif et d'un compte Stripe relié — **`Promoter`**, **`Venue`**, **`Tour Manager`** ou **`Band`** — peut appuyer sur **`ACTIVER LA BILLETTERIE`** tant que **`0` billet a été vendu**. Tant qu'aucun billet n'a été vendu, le titulaire peut encore être réaffecté (`PASSER SUR MON COMPTE`).
 
 ### État 3 : Verrouillée Définitivement dès le Billet n°1 (`🔒`)
 À l'instant où le **premier billet en ligne est vendu**, BandMath verrouille la billetterie en ligne (badge **`ONLINE TICKETING LOCKED`** en haut de l'onglet **`TICKETS`**) :
@@ -41,10 +41,11 @@ Lorsque quatre groupes et un promoteur partagent une affiche, tout le monde veut
 
 ![Share Ticket Link Sheet](./assets/share-ticket-link.png)
 
-1. Appuyez sur **`Share`** sur l'événement pour ouvrir le panneau **`Share Ticket Link`**.
-2. Choisissez votre **`ATTRIBUTION LINK TARGET`** (`My Link`, ou générez un lien au nom du **`Promoter`**, **`Tour Manager`** ou de la **`Venue`** connectés).
-3. Appuyez sur **`Copy Link`**, **`Share Black QR Code`** *(encre foncée pour affiches claires)* ou **`Share White QR Code`** *(encre blanche sur fond transparent pour flyers sombres)* !
-4. Chaque vente finalisée via ce lien crédite directement le participant correspondant sous **`WEB TICKET LINK ATTRIBUTION`** dans l'onglet **`TICKETS`** — sans avoir besoin de créer des tarifs en double.
+1. Connectez d'abord Stripe et activez la billetterie en ligne (`ACTIVER LA BILLETTERIE`) — **`Share Ticket Link` est verrouillé tant que la billetterie n'est pas réclamée** afin qu'aucun fan n'arrive sur un lien non configuré.
+2. Appuyez sur **`Share`** sur l'événement pour ouvrir le panneau **`Share Ticket Link`**.
+3. Choisissez votre **`ATTRIBUTION LINK TARGET`** (`My Link`, ou générez un lien au nom du **`Promoter`**, **`Tour Manager`** ou de la **`Venue`** connectés).
+4. Appuyez sur **`Copy Link`**, **`Share Black QR Code`** *(encre foncée pour affiches claires)* ou **`Share White QR Code`** *(encre blanche sur fond transparent pour flyers sombres)* !
+5. Chaque vente finalisée via ce lien crédite directement le participant correspondant sous **`WEB TICKET LINK ATTRIBUTION`** dans l'onglet **`TICKETS`** — sans avoir besoin de créer des tarifs en double. La page de billetterie fan **`tix.itsbandmath.com`** affiche également automatiquement le logo de l'organisateur dans l'en-tête au-dessus du pied de page **`BandMath Ticketing`**.
 
 ---
 

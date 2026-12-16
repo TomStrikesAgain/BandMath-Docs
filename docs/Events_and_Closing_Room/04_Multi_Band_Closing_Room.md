@@ -54,6 +54,7 @@ When a settlement item is marked settled:
 
 Once the **`Settlement Checklist`** is complete, the Closing Officer taps **`Email Final Closing Receipts`** at the bottom of **`DEAL SHEET`**:
 * BandMath emails privacy-scoped, accountant-ready HTML closing statements to the Venue, Promoter, Tour Manager, and every Band on the bill (including unlinked/offline band slots with a contact email).
+* Each external payee (**Venue**, **Promoter**, **Tour Manager**) and **Band** receives a role-scoped breakdown heading (e.g., `VENUE SETTLEMENT BREAKDOWN — <NAME>`) with payouts formatted from the recipient's positive (`+`) perspective and empty `€0.00` shared-expense rows omitted.
 
 :::tip International Touring Bands (Different Home Currency)
 Because a Multi-Band Closing Room operates in a single shared currency, visiting international bands using a different Home Currency stay as **offline/unlinked slots** on the Organizer's Deal Sheet with their email address. They still receive the full itemized **Event Closing Statement** email in the local show currency and log their converted payout in their own Home Currency ledger! See **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.

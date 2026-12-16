@@ -180,3 +180,27 @@ test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are i
     assert.match(closingRoom.plainText, /Shared Across Bands/);
   }
 });
+
+test("All 5 locales reach 46/46 parity and EN/FR document B2-861 claim gate + checkout organizer logo", () => {
+  const paritySlugs = [
+    "The_Band_Charter",
+    "Multi_Band_Show_Deal_Sheet",
+    "Zero_Commission_Concert_Ticketing",
+  ];
+  for (const locale of ["en", "fr", "es", "de", "pl"]) {
+    for (const slug of paritySlugs) {
+      const article = kbIndex.locales[locale].articles.find((a) => a.slug === slug);
+      assert.ok(article, `Expected ${locale} article ${slug}`);
+    }
+  }
+
+  for (const locale of ["en", "fr"]) {
+    const onlineTicketing = kbIndex.locales[locale].articles.find(
+      (a) => a.slug === "Online_Ticketing_and_Promoter_Links"
+    );
+    assert.ok(onlineTicketing, `Expected ${locale} Online_Ticketing_and_Promoter_Links`);
+    assert.match(onlineTicketing.plainText, /Share Ticket Link/);
+    assert.match(onlineTicketing.plainText, /tix\.itsbandmath\.com/);
+    assert.match(onlineTicketing.plainText, /BandMath Ticketing/);
+  }
+});

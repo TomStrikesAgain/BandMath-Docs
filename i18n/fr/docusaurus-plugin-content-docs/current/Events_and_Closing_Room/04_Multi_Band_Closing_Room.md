@@ -54,6 +54,7 @@ Lorsqu'un élément de règlement est marqué comme réglé (`SETTLED`) :
 
 Une fois la **`Settlement Checklist`** terminée, le responsable de clôture appuie sur **`Email Final Closing Receipts`** tout en bas de **`DEAL SHEET`** :
 * BandMath envoie par e-mail des relevés de clôture HTML prêts pour la comptabilité et cloisonnés par confidentialité à la Salle (`Venue`), au Promoteur (`Promoter`), au `Tour Manager` et à chaque groupe à l'affiche (y compris les créneaux hors-ligne/non liés disposant d'une adresse e-mail de contact).
+* Chaque bénéficiaire externe (**Venue**, **Promoter**, **Tour Manager**) et chaque **Band** reçoit un titre de ventilation adapté à son rôle (par ex. `VENUE SETTLEMENT BREAKDOWN — <NAME>`) avec les paiements affichés depuis sa perspective positive (`+`) et les lignes de frais partagés vides (`€0.00`) masquées.
 
 :::tip Groupes en Tournée Internationale (Devise de Base Différente)
 Parce qu'une Closing Room multi-groupes opère dans une seule devise partagée, les groupes internationaux de passage utilisant une autre Devise de Base restent sous forme de **créneaux hors-ligne / non liés** sur la `Deal Sheet` de l'organisateur avec leur adresse e-mail. Ils reçoivent tout de même l'**`Event Closing Statement`** complet et détaillé par e-mail dans la devise locale du concert et enregistrent leur cachet converti dans leur propre grand livre en Devise de Base ! Consultez **[Tournées Multi-Devises](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
