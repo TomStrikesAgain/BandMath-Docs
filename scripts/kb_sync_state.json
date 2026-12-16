@@ -3,11 +3,11 @@
   "ticket": "B2-859",
   "lastVerifiedAt": "2026-12-16",
   "repoWatermark": {
-    "BandMath-Backend": "dd36e2d",
-    "BandMathApp": "c697e02",
-    "BandMath-Docs": "29910bf",
+    "BandMath-Backend": "2020fd9",
+    "BandMathApp": "209f33b",
+    "BandMath-Docs": "eb2b318",
     "BandMath-Marketing": "4633a0f",
-    "BandMath-WebCheckout": "6079e2f"
+    "BandMath-WebCheckout": "d1a5f56"
   },
   "summary": {
     "totalEnArticles": 46,
@@ -34,28 +34,46 @@
       "slug": "Events_and_Closing_Room/Creating_and_Joining_Shows",
       "enStatus": "STALE_SCREENSHOT",
       "frStatus": "STALE_SCREENSHOT",
-      "mappedShots": ["venue_shows_calendar", "band_event_details_bill", "sheet_event_merch_window"],
+      "mappedShots": [
+        "venue_shows_calendar",
+        "band_event_details_bill",
+        "sheet_event_merch_window"
+      ],
       "notes": "B2-445 Tech Sheets & B2-818 Show Schedule PDF copy added in EN+FR; awaiting band_event_details_bill refresh + sheet_contact_tech_sheet from Studio Lead 1."
     },
     {
       "slug": "Getting_Started/Venues_and_Tour_Managers",
       "enStatus": "STALE_SCREENSHOT",
       "frStatus": "STALE_SCREENSHOT",
-      "mappedShots": ["promoter_ledger_hub", "promoter_shows_calendar", "promoter_staff_tills", "terminal_user_settings", "band_user_settings", "tm_shows_calendar"],
+      "mappedShots": [
+        "promoter_ledger_hub",
+        "promoter_shows_calendar",
+        "promoter_staff_tills",
+        "terminal_user_settings",
+        "band_user_settings",
+        "tm_shows_calendar"
+      ],
       "notes": "Venue House Tech Specs & Show Schedule PDF copy added in EN+FR."
     },
     {
       "slug": "Team_Management/Admins_vs_Members",
       "enStatus": "STALE_SCREENSHOT",
       "frStatus": "STALE_SCREENSHOT",
-      "mappedShots": ["band_settings", "sheet_leave_band"],
+      "mappedShots": [
+        "band_settings",
+        "sheet_leave_band"
+      ],
       "notes": "Band Tech Sheet / Stage Plot copy added in EN+FR; awaiting band_settings refresh from Studio Lead 1."
     },
     {
       "slug": "Features/Setlist_Organizer",
       "enStatus": "STALE_SCREENSHOT",
       "frStatus": "STALE_SCREENSHOT",
-      "mappedShots": ["band_setlist_organizer", "sheet_tonights_setlist_picker", "band_event_details_bill"],
+      "mappedShots": [
+        "band_setlist_organizer",
+        "sheet_tonights_setlist_picker",
+        "band_event_details_bill"
+      ],
       "notes": "band_setlist_organizer shows populated 6-item setlist; band_event_details_bill pending refresh for B2-445/B2-818."
     }
   ]

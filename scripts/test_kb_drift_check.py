@@ -257,18 +257,17 @@ class KbDriftCheckTests(unittest.TestCase):
             self.assertEqual(written["counts"]["STALE_SCREENSHOT"], 1)
             self.assertEqual(written["currencyScorePct"], 50.0)
 
-    def test_real_workspace_baseline_detects_afternoon_commits(self) -> None:
+    def test_real_workspace_is_clean_and_all_locales_at_parity(self) -> None:
         parser = kb_drift_check.build_parser()
-        args = parser.parse_args(["--json", "--no-fail"])
+        args = parser.parse_args(["--json", "--strict-all-locales"])
         rc, payload = kb_drift_check.run_check(args)
         self.assertEqual(rc, 0)
-        repos = payload["drift"]["repos"]
-        self.assertEqual(repos["BandMath-Backend"]["headSha"], "50a8751")
-        self.assertEqual(repos["BandMathApp"]["headSha"], "209f33b")
-        self.assertEqual(repos["BandMath-WebCheckout"]["headSha"], "d1a5f56")
-        self.assertEqual(payload["drift"]["status"], "DRIFT_DETECTED")
+        self.assertEqual(payload["drift"]["status"], "CLEAN")
         self.assertTrue(payload["drift"]["primaryLocaleParityOk"])
-        self.assertEqual(payload["localeParity"]["fr"]["count"], 46)
+        self.assertTrue(payload["drift"]["regressionCoverageOk"])
+        for loc in ("en", "fr", "es", "de", "pl"):
+            self.assertEqual(payload["localeParity"][loc]["count"], 46)
+            self.assertEqual(payload["localeParity"][loc]["missing"], [])
 
 
 if __name__ == "__main__":
