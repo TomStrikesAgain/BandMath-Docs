@@ -56,6 +56,22 @@ BandMath dissocie **l'heure à laquelle un groupe joue sur scène** de **la plag
 
 ![Merch Sales Time Window Sheet](./assets/event-merch-window.png)
 
+---
+
+## 4. Fiches Techniques, Plans de Scène & PDF `SHOW SCHEDULE` Imprimable
+
+Chaque participant connecté sur **`BILL & INFO`** reste aligné avant les balances grâce aux **Fiches Techniques** intégrées et à l'export **PDF Programme du Concert (`SHOW SCHEDULE`)** :
+
+### Fiches Techniques & Plans de Scène (`SHOW CALL SHEET`)
+* **Importez une Fois dans les Réglages, Référencée Partout :** Les groupes peuvent importer une **Fiche Technique / Plan de Scène (`BAND TECH SHEET / STAGE PLOT`)** par défaut (`PDF`, `PNG`, `JPG`, `WEBP`) dans **`Band Settings` → `Band Details`**, et les **Salles (`Venues`)** peuvent importer leurs **Spécifications Techniques Salle (`House Tech Specs`)** dans **`Settings` → `USER SETTINGS`**. Dès que vous créez ou rejoignez un concert, votre fichier est automatiquement référencé sur la **`Show Call Sheet`** afin que toute personne rattachée à l'événement puisse le consulter, le télécharger (**`DOWNLOAD`**) ou copier son lien public (**`COPY LINK`**) pour la régie son et lumière.
+* **Droits d'Édition par Créneau :** Chaque **Groupe** connecté gère la fiche technique de son propre créneau, chaque **Salle** connectée gère ses **`House Tech Specs`**, et l'**Organisateur** peut importer, remplacer ou supprimer les fiches des créneaux de groupe ou de salle non encore liés.
+* **Diffusion Groupée (`Broadcast`) :** Lors d'un message groupé sur l'événement, l'organisateur peut appuyer sur **`+ Insert Show Tech Sheet Links`** pour insérer automatiquement les liens des fiches techniques de la salle et des groupes.
+
+### PDF `SHOW SCHEDULE` Imprimable
+Juste sous la **`Show Call Sheet`** dans **`Event Details` → `BILL & INFO`**, la carte **`SHOW SCHEDULE`** permet à tout participant connecté d'exporter un PDF A4 imprimable en 1 page :
+* **`Download PDF`** télécharge le programme, tandis que **`Share Schedule`** *(iOS & Android)* ou **`Copy PDF Link`** *(Web)* permet de le partager en un clic avec l'équipe et les groupes.
+* Inclut le titre du concert, la date, les horaires d'ouverture des portes / début de concert, l'affiche éventuelle et chaque créneau de passage (rôle, nom et logo/monogramme du groupe, horaire et durée, ou `TBD` si non fixé).
+
 :::tip Étape Suivante : Réclamer la Billetterie en Ligne
 Une fois votre événement créé, lisez [Billetterie en Ligne, Verrouillage 1er Billet & Liens Promo](./02_Online_Ticketing_and_Promoter_Links.md) pour découvrir comment n'importe quel marchand connecté à l'affiche peut lancer les préventes et partager des flyers QR suivis par attribution.
 :::

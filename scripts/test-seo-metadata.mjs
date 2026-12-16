@@ -149,3 +149,24 @@ test("B2-837 SEO guides wire Sticky Phone Viewer audit screenshots in EN and FR"
     }
   }
 });
+
+test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are indexed in EN and FR", () => {
+  const enCharter = kbIndex.locales.en.articles.find(
+    (a) => a.slug === "The_Band_Charter"
+  );
+  const frCharter = kbIndex.locales.fr.articles.find(
+    (a) => a.slug === "The_Band_Charter"
+  );
+  assert.ok(enCharter, "Expected EN The_Band_Charter");
+  assert.ok(frCharter, "Expected FR The_Band_Charter");
+  assert.equal(frCharter.url, "/fr/docs/Getting_Started/The_Band_Charter");
+
+  for (const locale of ["en", "fr"]) {
+    const showsGuide = kbIndex.locales[locale].articles.find(
+      (a) => a.slug === "Creating_and_Joining_Shows"
+    );
+    assert.ok(showsGuide, `Expected ${locale} Creating_and_Joining_Shows`);
+    assert.match(showsGuide.plainText, /SHOW SCHEDULE/);
+    assert.match(showsGuide.plainText, /House Tech Specs/);
+  }
+});

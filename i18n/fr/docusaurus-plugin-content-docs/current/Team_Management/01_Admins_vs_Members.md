@@ -15,7 +15,7 @@ Depuis **`Menu (≡)` → `Settings`** (`BAND SETTINGS`), les Admins gèrent dir
 
 L'utilisateur qui crée l'espace groupe est automatiquement désigné comme premier **Admin**. Les Admins peuvent :
 * **Gérer l'Équipe & les Rôles :** Ajouter des membres (`+ ADD`), promouvoir/rétrograder des Admins, activer/désactiver **`Active`** et **`Merch cut`**, et copier les codes d'accès.
-* **Configurer les Paramètres du Groupe :** Modifier le nom du groupe, définir **`DEFAULT TAX RATE (%)`**, connecter **Stripe Payouts**, exporter **`Ledger CSV`** / **`Fan Emails`**, ou utiliser **`Delete Band Forever`**.
+* **Configurer les Paramètres du Groupe :** Modifier le nom du groupe, importer un **Logo du Groupe** et une **Fiche Technique / Plan de Scène (`BAND TECH SHEET / STAGE PLOT`)** par défaut (`PDF`, `PNG`, `JPG`, `WEBP` dans **`Band Details`**), définir **`DEFAULT TAX RATE (%)`**, connecter **Stripe Payouts**, exporter **`Ledger CSV`** / **`Fan Emails`**, ou utiliser **`Delete Band Forever`**.
 * **Gérer la Facturation :** Mettre à niveau ou mettre en pause les abonnements sur `account.itsbandmath.com`.
 * **Gérer le `Merch Warehouse` :** Ajouter du stock, personnaliser les catégories et modifier coûts/prix.
 

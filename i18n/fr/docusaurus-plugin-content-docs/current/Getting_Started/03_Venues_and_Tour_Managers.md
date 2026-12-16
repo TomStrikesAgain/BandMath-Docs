@@ -34,6 +34,7 @@ Même si vous n'êtes pas un groupe multi-membres, BandMath provisionne en arri�
 
 Ouvrez **`Menu (≡)` → `Settings`** pour basculer entre les réglages de l'organisation (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) et **`USER SETTINGS`** (où les opérateurs commerciaux peuvent également choisir leur **`Organization Role Badge`** : **`VENUE`**, **`PROMOTER`** ou **`TOUR MANAGER`**) :
 * **Profil & Coordonnées :** Enregistrez le nom de l'organisation, la ville/le lieu, le nom du contact et le numéro de téléphone.
+* **Spécifications Techniques Salle par défaut (`House Tech Specs`) :** Les espaces **`Venue`** peuvent importer une fois leur fiche technique / plan de scène (`PDF`, `PNG`, `JPG`, `WEBP`) dans **`USER SETTINGS`** pour l'associer automatiquement à chaque **`SHOW CALL SHEET`**.
 * **Marchand & Facturation (`Stripe Payouts Connected`) :** Connectez Stripe pour réclamer les préventes en ligne et accepter le **Tap to Pay** sans contact à l'entrée avec **0% de commission BandMath**. Gérez votre formule (**`€99/mo`** Promoter / Venue / Tour Manager Merchant jusqu'à 200 billets numériques/concert, **`€249/mo`** Pro pour les salles & festivals `200+`, ou **`€100`** **`BOOTSTRAPPER LIFETIME`** à vie) sur `account.itsbandmath.com`.
 * **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`) :** Se verrouille sur votre Devise de Base dès le début de l'activité comptable.
 
@@ -53,7 +54,7 @@ Tout espace **`Promoter`**, **`Venue`**, **`Tour Manager`** ou **`Band`** gratui
 
 ### Étape 1 : Créer des Options (`Holds`) ou Concerts sur votre Calendrier
 * **Poser une Option (`Hold`) :** Appuyez sur **`+ ADD`** sur n'importe quelle date (`New Schedule Item`) pour enregistrer un **`DATE HOLD`** ou **`OFF DAY`** (`DARK DAY`), définir des règles de récurrence (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`) et conserver les coordonnées salle/agent et notes d'avancée.
-* **Créer un Concert & Inviter Groupes / Salles :** Créez directement le concert (`Live Show`) en configurant les tarifs de billets, le taux de taxe et l'affiche. BandMath génère un **Code d'Invitation Groupe à 6 Caractères (`6-Character Band Invite Code`)** unique pour chaque créneau de groupe sur **`BILL & INFO`** (les groupes rejoignent via **`Events` → `JOIN SHOW`**), ainsi qu'un **`VENUE INVITE CODE`** en appuyant sur la ligne **`VENUE`** dans **`BILL & INFO` → `SHOW CALL SHEET`** si aucun espace `Venue` n'est encore connecté.
+* **Créer un Concert & Inviter Groupes / Salles :** Créez directement le concert (`Live Show`) en configurant les tarifs de billets, le taux de taxe et l'affiche. BandMath génère un **Code d'Invitation Groupe à 6 Caractères (`6-Character Band Invite Code`)** unique pour chaque créneau de groupe sur **`BILL & INFO`** (les groupes rejoignent via **`Events` → `JOIN SHOW`**), ainsi qu'un **`VENUE INVITE CODE`** en appuyant sur la ligne **`VENUE`** dans **`BILL & INFO` → `SHOW CALL SHEET`** si aucun espace `Venue` n'est encore connecté. Une fois les créneaux renseignés, appuyez sur n'importe quelle ligne pour télécharger/copier les **Fiches Techniques** ou exporter le PDF **`SHOW SCHEDULE`** en 1 page (`Download PDF` / `Copy PDF Link`).
 
 ![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
 
