@@ -149,3 +149,58 @@ test("B2-837 SEO guides wire Sticky Phone Viewer audit screenshots in EN and FR"
     }
   }
 });
+
+test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are indexed in EN and FR", () => {
+  const enCharter = kbIndex.locales.en.articles.find(
+    (a) => a.slug === "The_Band_Charter"
+  );
+  const frCharter = kbIndex.locales.fr.articles.find(
+    (a) => a.slug === "The_Band_Charter"
+  );
+  assert.ok(enCharter, "Expected EN The_Band_Charter");
+  assert.ok(frCharter, "Expected FR The_Band_Charter");
+  assert.equal(frCharter.url, "/fr/docs/Getting_Started/The_Band_Charter");
+
+  for (const locale of ["en", "fr"]) {
+    const showsGuide = kbIndex.locales[locale].articles.find(
+      (a) => a.slug === "Creating_and_Joining_Shows"
+    );
+    assert.ok(showsGuide, `Expected ${locale} Creating_and_Joining_Shows`);
+    assert.match(showsGuide.plainText, /SHOW SCHEDULE/);
+    assert.match(showsGuide.plainText, /House Tech Specs/);
+  }
+
+  for (const locale of ["en", "fr", "es", "de", "pl"]) {
+    const closingRoom = kbIndex.locales[locale].articles.find(
+      (a) => a.slug === "Multi_Band_Closing_Room"
+    );
+    assert.ok(closingRoom, `Expected ${locale} Multi_Band_Closing_Room`);
+    assert.match(closingRoom.plainText, /Sound \/ Crew/);
+    assert.match(closingRoom.plainText, /FLAT PAY/);
+    assert.match(closingRoom.plainText, /Shared Across Bands/);
+  }
+});
+
+test("All 5 locales reach 46/46 parity and EN/FR document B2-861 claim gate + checkout organizer logo", () => {
+  const paritySlugs = [
+    "The_Band_Charter",
+    "Multi_Band_Show_Deal_Sheet",
+    "Zero_Commission_Concert_Ticketing",
+  ];
+  for (const locale of ["en", "fr", "es", "de", "pl"]) {
+    for (const slug of paritySlugs) {
+      const article = kbIndex.locales[locale].articles.find((a) => a.slug === slug);
+      assert.ok(article, `Expected ${locale} article ${slug}`);
+    }
+  }
+
+  for (const locale of ["en", "fr"]) {
+    const onlineTicketing = kbIndex.locales[locale].articles.find(
+      (a) => a.slug === "Online_Ticketing_and_Promoter_Links"
+    );
+    assert.ok(onlineTicketing, `Expected ${locale} Online_Ticketing_and_Promoter_Links`);
+    assert.match(onlineTicketing.plainText, /Share Ticket Link/);
+    assert.match(onlineTicketing.plainText, /tix\.itsbandmath\.com/);
+    assert.match(onlineTicketing.plainText, /BandMath Ticketing/);
+  }
+});

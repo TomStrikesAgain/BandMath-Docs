@@ -17,10 +17,10 @@ BandMath handles all of them cleanly with our **3-State Online Ticketing Claim**
 Every event with ticket tiers moves through three states on the **`TICKETS`** tab:
 
 ### State 1: Unclaimed (Free Setup)
-Any free **Band**, **Promoter**, **Venue**, or **Tour Manager** workspace can create an event and set ticket tiers, pricing, capacities, and the [Event Ticket Tax Rate](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) before a ticketing merchant is assigned.
+Any free **Band**, **Promoter**, **Venue**, or **Tour Manager** workspace can create an event and set ticket tiers, pricing, capacities, and the [Event Ticket Tax Rate](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) before a ticketing merchant is assigned. While online ticketing is unclaimed, **Cash** door ticket sales remain active below, while online pre-sales and card payments require Stripe Connect.
 
 ### State 2: Claimed & Switchable (`0` Tickets Sold)
-Any connected participant with an active Merchant subscription and linked Stripe account—**Promoter**, **Venue**, **Tour Manager**, or **Band**—can claim online ticketing while **`0` tickets have been sold**. As long as zero tickets have sold, ownership can still be reassigned.
+Only the **Event Organizer (Box Office)** with an active Merchant subscription and linked Stripe account—**Promoter**, **Venue**, **Tour Manager**, or **Band**—can tap **`CLAIM TICKETING`** while **`0` tickets have been sold**. As long as zero tickets have sold, ownership can still be reassigned (`SWITCH TO ME`).
 
 ### State 3: Permanently Locked on Ticket #1 (`🔒`)
 The instant the **first online ticket is sold**, BandMath locks online ticketing (`ONLINE TICKETING LOCKED` badge at the top of the **`TICKETS`** tab):
@@ -41,10 +41,11 @@ When four bands and a promoter share a bill, everyone wants transparent pre-sale
 
 ![Share Ticket Link Sheet](./assets/share-ticket-link.png)
 
-1. Tap **`Share`** on the event to open the **`Share Ticket Link`** sheet.
-2. Pick your **`ATTRIBUTION LINK TARGET`** (`My Link`, or generate a link on behalf of the connected **Promoter**, **Tour Manager**, or **Venue**).
-3. Tap **`Copy Link`**, **`Share Black QR Code`** *(dark ink for bright/light posters)*, or **`Share White QR Code`** *(white ink with transparent background for dark gig flyers)*!
-4. Every sale completed through that link credits the matching party directly under **`WEB TICKET LINK ATTRIBUTION`** on the **`TICKETS`** tab—no duplicate ticket tiers needed.
+1. First connect Stripe and claim online ticketing (`CLAIM TICKETING`) — **`Share Ticket Link` is gated behind claiming online ticketing** so fans never land on an unconfigured checkout link.
+2. Tap **`Share`** on the event to open the **`Share Ticket Link`** sheet.
+3. Pick your **`ATTRIBUTION LINK TARGET`** (`My Link`, or generate a link on behalf of the connected **Promoter**, **Tour Manager**, or **Venue**).
+4. Tap **`Copy Link`**, **`Share Black QR Code`** *(dark ink for bright/light posters)*, or **`Share White QR Code`** *(white ink with transparent background for dark gig flyers)*!
+5. Every sale completed through that link credits the matching party directly under **`WEB TICKET LINK ATTRIBUTION`** on the **`TICKETS`** tab—no duplicate ticket tiers needed. The hosted **`tix.itsbandmath.com`** fan checkout page also automatically displays the organizer's uploaded logo in the checkout header above the **`BandMath Ticketing`** footer.
 
 ---
 

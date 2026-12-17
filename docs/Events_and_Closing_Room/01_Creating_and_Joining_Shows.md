@@ -56,6 +56,22 @@ BandMath keeps **when a band plays on stage** separate from **when merch sales a
 
 ![Merch Sales Time Window Sheet](./assets/event-merch-window.png)
 
+---
+
+## 4. Tech Sheets, Stage Plots & Printable `SHOW SCHEDULE` PDF
+
+Every connected participant on **`BILL & INFO`** stays aligned before load-in with built-in **Tech Sheets** and a one-tap **Show Schedule PDF**:
+
+### Tech Sheets & Stage Plots (`SHOW CALL SHEET`)
+* **Upload Once in Settings, Auto-Attached Everywhere:** Bands can upload a default **Band Tech Sheet / Stage Plot** (`PDF`, `PNG`, `JPG`, or `WEBP`) under **`Band Settings` → `Band Details`**, and **Venues** can upload default **House Tech Specs** under **`Settings` → `USER SETTINGS`**. Whenever you create or join a show, your default file is automatically referenced on the **`SHOW CALL SHEET`** so anyone attached to the event can view, **`DOWNLOAD`**, or **`COPY LINK`** (`Copy Public Link`) to share with sound and stage crew.
+* **Slot Edit Permissions:** Connected **Bands** manage their own slot's Tech Sheet, connected **Venues** manage **`House Tech Specs`**, and the **Organizer** can upload, replace, or remove tech sheets on unlinked/open Band or Venue slots (updating directly from the row's Contact Details sheet).
+* **Broadcast Links:** When sending an Event Broadcast, organizers can tap **`+ Insert Show Tech Sheet Links`** to append all attached Venue and Band tech sheet URLs automatically.
+
+### Printable `SHOW SCHEDULE` PDF
+Directly below **`SHOW CALL SHEET`** on **`Event Details` → `BILL & INFO`**, the **`SHOW SCHEDULE`** card lets any connected participant export a clean, stage-ready 1-page A4 PDF:
+* **`Download PDF`** downloads the schedule directly, while **`Share Schedule`** *(iOS & Android)* or **`Copy PDF Link`** *(Web)* shares it with crew, doors, and visiting bands.
+* Includes the event title, date, Doors/Show times, optional show flyer, and every lineup slot with role badge, band name, band logo/monogram, set time, and duration (`TBD` if unscheduled).
+
 :::tip Next Step: Claiming Online Ticketing
 Once your event is created, read [Online Ticketing, First-Sale Lock & Promo Links](./02_Online_Ticketing_and_Promoter_Links.md) to see how any connected merchant on the bill can run pre-sales and share tracked attribution QR flyers.
 :::

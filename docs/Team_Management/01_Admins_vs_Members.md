@@ -15,7 +15,7 @@ From **`Menu (≡)` → `Settings`** (`BAND SETTINGS`), Admins manage every memb
 
 The user who creates the band workspace is automatically assigned as the first **Admin**. Admins can:
 * **Manage Roster & Roles:** Add members (`+ ADD`), promote/demote Admins, toggle **`Active`** and **`Merch cut`**, and copy join codes.
-* **Configure Band Settings:** Edit the band name, configure **`DEFAULT TAX RATE (%)`**, connect **Stripe Payouts**, export **`Ledger CSV`** / **`Fan Emails`**, or **`Delete Band Forever`**.
+* **Configure Band Settings:** Edit the band name, upload a **Band Logo** and default **`BAND TECH SHEET / STAGE PLOT`** (`PDF`, `PNG`, `JPG`, `WEBP` under **`Band Details`**), configure **`DEFAULT TAX RATE (%)`**, connect **Stripe Payouts**, export **`Ledger CSV`** / **`Fan Emails`**, or **`Delete Band Forever`**.
 * **Manage Billing:** Upgrade or pause subscriptions at `account.itsbandmath.com`.
 * **Manage Merch Warehouse:** Add stock, customize categories, and edit costs/prices.
 

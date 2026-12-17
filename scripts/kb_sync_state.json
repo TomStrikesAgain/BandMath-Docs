@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "ticket": "B2-859",
+  "lastVerifiedAt": "2026-12-16",
+  "repoWatermark": {
+    "BandMath-Backend": "2020fd9",
+    "BandMathApp": "209f33b",
+    "BandMath-Docs": "eb2b318",
+    "BandMath-Marketing": "4633a0f",
+    "BandMath-WebCheckout": "d1a5f56"
+  },
+  "summary": {
+    "totalEnArticles": 46,
+    "totalFrArticles": 46,
+    "greenCopyEn": 46,
+    "greenCopyFr": 46,
+    "staleScreenshots": [],
+    "requestedNewShots": [
+      "sheet_contact_tech_sheet"
+    ]
+  },
+  "flaggedGuides": [
+    {
+      "slug": "Getting_Started/The_Band_Charter",
+      "enStatus": "GREEN",
+      "frStatus": "GREEN",
+      "notes": "FR translation added under B2-859; ES/DE/PL added under B2-860 follow-up."
+    },
+    {
+      "slug": "Events_and_Closing_Room/Creating_and_Joining_Shows",
+      "enStatus": "GREEN",
+      "frStatus": "GREEN",
+      "mappedShots": [
+        "venue_shows_calendar",
+        "band_event_details_bill",
+        "sheet_event_merch_window"
+      ],
+      "notes": "band_event_details_bill refreshed EN+FR (mobile+desktop) by Sandbox Operator (a0a8fba8); sheet_contact_tech_sheet tracked under B2-880."
+    },
+    {
+      "slug": "Getting_Started/Venues_and_Tour_Managers",
+      "enStatus": "GREEN",
+      "frStatus": "GREEN",
+      "mappedShots": [
+        "promoter_ledger_hub",
+        "promoter_shows_calendar",
+        "promoter_staff_tills",
+        "terminal_user_settings",
+        "band_user_settings",
+        "tm_shows_calendar"
+      ],
+      "notes": "promoter_event_details_bill & band_settings refreshed EN+FR (mobile+desktop) by Sandbox Operator (a0a8fba8)."
+    },
+    {
+      "slug": "Team_Management/Admins_vs_Members",
+      "enStatus": "GREEN",
+      "frStatus": "GREEN",
+      "mappedShots": [
+        "band_settings",
+        "sheet_leave_band"
+      ],
+      "notes": "band_settings refreshed EN+FR (mobile+desktop) by Sandbox Operator (a0a8fba8)."
+    },
+    {
+      "slug": "Features/Setlist_Organizer",
+      "enStatus": "GREEN",
+      "frStatus": "GREEN",
+      "mappedShots": [
+        "band_setlist_organizer",
+        "sheet_tonights_setlist_picker",
+        "band_event_details_bill"
+      ],
+      "notes": "band_event_details_bill refreshed EN+FR (mobile+desktop) by Sandbox Operator (a0a8fba8)."
+    }
+  ]
+}

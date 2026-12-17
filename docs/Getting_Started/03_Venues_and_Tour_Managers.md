@@ -34,6 +34,7 @@ Even though you aren't a multi-member band, BandMath provisions a dedicated **Me
 
 Open **`Menu (≡)` → `Settings`** to switch between Organization Settings (**`VENUE SETTINGS` / `PROMOTER SETTINGS`**) and **`USER SETTINGS`** (where commercial operators can also pick their **`Organization Role Badge`**: **`VENUE`**, **`PROMOTER`**, or **`TOUR MANAGER`**):
 * **Profile & Contact Info:** Save organization name, city/location, contact name, and phone number.
+* **Default `House Tech Specs` (Venues):** Venue workspaces can upload a default stage plot / house tech sheet (`PDF`, `PNG`, `JPG`, `WEBP`) once in **`USER SETTINGS`** so it auto-attaches to every show's **`SHOW CALL SHEET`**.
 * **Merchant & Billing (`Stripe Payouts Connected`):** Connect Stripe so you can claim online ticket pre-sales and accept contactless **Tap to Pay** at the door with **0% BandMath platform commission**. Manage your plan (**`€99/mo`** Promoter / Venue / Tour Manager Merchant up to 200 digital tickets/event, **`€249/mo`** Pro for `200+` capacity halls & festivals, or **`€100`** **`BOOTSTRAPPER LIFETIME`** founding pass) via `account.itsbandmath.com`.
 * **`Base Currency` (`HOME CURRENCY 🔒 LOCKED`):** Locks to your Home Currency once ledger activity begins.
 
@@ -53,7 +54,7 @@ Any free **Promoter**, **Venue**, **Tour Manager**, or **Band** workspace can cr
 
 ### Step 1: Create Holds or Shows on Your Calendar
 * **Advancing a Hold:** Tap **`+ ADD`** on any calendar date (`New Schedule Item`) to log a **`DATE HOLD`** or **`OFF DAY`** (`DARK DAY`), set repeat rules (`ONCE`, `WEEKLY`, `2 WEEKS`, `MONTHLY`), and store venue/agent contact & advancing notes.
-* **Creating a Show & Inviting Bands / Venues:** Create the live show directly (setting ticket tiers, tax rate, and bill lineup). BandMath generates a unique **6-Character Band Invite Code** for each band slot on **`BILL & INFO`** (bands join via **`Events` → `JOIN SHOW`**), plus a **`VENUE INVITE CODE`** when tapping the **`VENUE`** row on **`BILL & INFO` → `SHOW CALL SHEET`** if no Venue workspace is connected yet.
+* **Creating a Show & Inviting Bands / Venues:** Create the live show directly (setting ticket tiers, tax rate, and bill lineup). BandMath generates a unique **6-Character Band Invite Code** for each band slot on **`BILL & INFO`** (bands join via **`Events` → `JOIN SHOW`**), plus a **`VENUE INVITE CODE`** when tapping the **`VENUE`** row on **`BILL & INFO` → `SHOW CALL SHEET`** if no Venue workspace is connected yet. Once slots are filled, tap any row to download/copy **Tech Sheets** or export the 1-page **`SHOW SCHEDULE`** PDF (`Download PDF` / `Copy PDF Link`).
 
 ![Tour Manager Shows Calendar](./assets/tm-shows-calendar.png)
 
