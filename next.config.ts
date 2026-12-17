@@ -17,6 +17,11 @@ const nextConfig: NextConfig = {
         destination: "/",
         statusCode: 301,
       },
+      {
+        source: "/docs/Features/Venue_Split_Calculator",
+        destination: "/docs/Events_and_Closing_Room/Multi_Band_Closing_Room",
+        statusCode: 301,
+      },
     ];
   },
 };
