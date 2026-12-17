@@ -148,7 +148,7 @@ export function installDocsErrorListeners(
   let sentCount = 0;
 
   const emitError = (details: {
-    error_type: string;
+    error_type: "js_error" | "unhandled_rejection" | "http_5xx" | "react_error_boundary";
     message: string;
     source_file?: string;
     line_no?: number | null;
@@ -171,7 +171,7 @@ export function installDocsErrorListeners(
   const onError = (event: ErrorEvent) => {
     const errObj = event.error as Error | undefined;
     emitError({
-      error_type: errObj?.name || "ErrorEvent",
+      error_type: "js_error",
       message: String(event.message || errObj?.message || "Unknown window error"),
       source_file: event.filename || undefined,
       line_no: typeof event.lineno === "number" ? event.lineno : null,
@@ -184,7 +184,7 @@ export function installDocsErrorListeners(
     const reason = event.reason;
     const isErr = reason instanceof Error;
     emitError({
-      error_type: isErr ? reason.name || "UnhandledRejection" : "UnhandledRejection",
+      error_type: "unhandled_rejection",
       message: isErr
         ? reason.message || "Unhandled promise rejection"
         : String(reason ?? "Unhandled promise rejection"),

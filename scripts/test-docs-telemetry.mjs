@@ -86,6 +86,7 @@ test("installDocsErrorListeners rate-limits client_error events to 5 per session
   assert.ok(onError);
   assert.ok(onRej);
 
+  onRej({ reason: new Error("Rejected first") });
   for (let i = 0; i < MAX_CLIENT_ERRORS_PER_SESSION + 3; i += 1) {
     onError({
       message: `Boom ${i}`,
@@ -95,15 +96,16 @@ test("installDocsErrorListeners rate-limits client_error events to 5 per session
       error: new TypeError(`Type boom ${i}`),
     });
   }
-  onRej({ reason: new Error("Rejected after cap") });
 
   assert.equal(emitted.length, MAX_CLIENT_ERRORS_PER_SESSION);
   assert.equal(emitted[0].event_type, "client_error");
-  assert.equal(emitted[0].error_type, "TypeError");
-  assert.equal(emitted[0].source_file, "app.js");
-  assert.equal(emitted[0].line_no, 10);
-  assert.equal(emitted[0].col_no, 2);
-  assert.ok(typeof emitted[0].stack_preview === "string");
+  assert.equal(emitted[0].error_type, "unhandled_rejection");
+  assert.equal(emitted[1].event_type, "client_error");
+  assert.equal(emitted[1].error_type, "js_error");
+  assert.equal(emitted[1].source_file, "app.js");
+  assert.equal(emitted[1].line_no, 10);
+  assert.equal(emitted[1].col_no, 2);
+  assert.ok(typeof emitted[1].stack_preview === "string");
 
   cleanup();
   assert.equal(listeners.size, 0);
