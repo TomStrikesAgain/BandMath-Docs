@@ -6,9 +6,9 @@ BandMath provides a complete, touring-grade merchandise management and Point-of-
 
 Open **`Menu (≡)` → `Merch Warehouse`** to manage your entire tour backroom across three dedicated tabs:
 
-* **`STOCK` (Inventory Valuation & Restock Alerts):** View your total **Stock Value**, **Potential Profit**, **Total Units**, expected **ROI**, **Merch Type & Size Distributions**, and automated **Recommendations** flagging fast-selling SKUs (`Shows until stock alert`). See the full [Merch Warehouse & Inventory Analyzer Guide](./04_Inventory_Analyzer.md).
+* **`STOCK` (Inventory Valuation & Restock Alerts):** View your total **Stock Value**, **Potential Profit**, **Total Units**, expected **ROI**, **Merch Type & Size Distributions**, and automated **Recommendations** flagging fast-selling items (`Shows until stock alert`). See the full [Merch Warehouse & Inventory Analyzer Guide](./04_Inventory_Analyzer.md).
 * **`ADD STOCK` (Historical Batch Costing):** Because pressing vinyl or screen-printing shirts changes price between print runs, BandMath records the exact **Retail price** and **weighted-average unit cost** (`Unit price`) of every batch during **`+ STOCK`** across **`XS`, `S`, `M`, `L`, `XL`, `XXL`**, and **`N/A`** (for hats, posters, stickers, or vinyl) so your ROI metrics stay 100% historically accurate.
-* **`CATALOG` (Custom Categories & Designs):** Create unlimited Merch Types (**`+ Create Your First Merch Type`** when empty, or **`+ Edit Types`** → **Merch Types** / **Modify Merch Types**) and use **`Create Item`** to define SKU/product metadata (name, category, sizes, and optional square artwork)—pricing is intentionally omitted here because **retail price and weighted-average unit cost are entered during `+ STOCK`**. Jump straight to **`+ STOCK`** from any item.
+* **`CATALOG` (Custom Categories & Designs):** Create unlimited Merch Types (**`+ Create Your First Merch Type`** when empty, or **`+ Edit Types`** → **Merch Types** / **Modify Merch Types**) and use **`Create Item`** to define item details (name, category, sizes, and optional square artwork)—pricing is intentionally omitted here because **retail price and weighted-average unit cost are entered during `+ STOCK`**. Jump straight to **`+ STOCK`** from any item.
 
 ## 2. The Merch Store (Point-of-Sale System)
 
