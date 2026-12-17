@@ -14,7 +14,7 @@ Otwórz **`Menu (≡)` → `Merch Warehouse` → `STOCK`**, aby w jednym miejscu
 
 * **`INVENTORY SUMMARY`:** Śledzi na żywo **`STOCK VALUE`** (wartość po kosztach produkcji), **`POT. PROFIT`** (potencjalny zysk), **`TOTAL UNITS`**, łączny **`ROI`**, **`Merch Type Distribution`** oraz **`Size Distribution (Units)`**.
 * **`Recommendations` i `Shows until stock alert`:** Nigdy nie zostańcie bez bestsellerów w połowie trasy. Ustaw własny bufor **`Shows until stock alert`**, a BandMath automatycznie:
-  1. **Wylicza tempo na koncert:** Dzieli liczbę sztuk sprzedanych dla każdego SKU/rozmiaru w ostatnich koncertach ze sprzedażą merchu przez liczbę tych koncertów.
+  1. **Wylicza tempo na koncert:** Dzieli liczbę sztuk sprzedanych dla każdego produktu/rozmiaru w ostatnich koncertach ze sprzedażą merchu przez liczbę tych koncertów.
   2. **Prognozuje pozostałe koncerty:** Dzieli bieżący fizyczny stan magazynowy przez tempo sprzedaży na koncert, aby przewidzieć, na ile występów wystarczy towaru przed wyprzedaniem.
   3. **Wyzwala konkretne ostrzeżenia:** Wyróżnia w sekcji **`Recommendations`** każdy produkt lub rozmiar, którego zapas spadnie poniżej progu **`Shows until stock alert`**.
 

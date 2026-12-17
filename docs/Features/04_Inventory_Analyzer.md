@@ -21,7 +21,7 @@ Immediately below the financial summary, BandMath breaks down unit totals across
 
 ## Stock Alert Recommendations
 
-The **`Recommendations`** panel monitors sales velocity across recent shows and flags SKUs at risk of selling out (e.g., *"You only have 4 left. You will run out in 1 show!"*). Adjust the **`Shows until stock alert`** threshold directly inside the card to match your printer's turnaround time.
+The **`Recommendations`** panel monitors sales velocity across recent shows and flags items at risk of selling out (e.g., *"You only have 4 left. You will run out in 1 show!"*). Adjust the **`Shows until stock alert`** threshold directly inside the card to match your printer's turnaround time.
 
 ## Design-by-Design Breakdown & Quick Edits (`UPDATE INVENTORY DETAILS`)
 

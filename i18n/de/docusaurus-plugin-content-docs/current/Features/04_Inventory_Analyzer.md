@@ -21,7 +21,7 @@ Direkt unter der Finanzübersicht schlüsselt BandMath die Stückzahlen weiter a
 
 ## Lagerwarnungen & Nachbestell-Empfehlungen
 
-Das Panel **`Recommendations`** überwacht die Abverkaufsgeschwindigkeit der letzten Shows und markiert SKUs, die bald ausverkauft sind (z. B. *„Du hast nur noch 4 Stück übrig. In 1 Show bist du ausverkauft!“*). Passe den Schwellenwert **`Shows until stock alert`** direkt in der Karte an die Lieferzeit deiner Druckerei an.
+Das Panel **`Recommendations`** überwacht die Abverkaufsgeschwindigkeit der letzten Shows und markiert Artikel, die bald ausverkauft sind (z. B. *„Du hast nur noch 4 Stück übrig. In 1 Show bist du ausverkauft!“*). Passe den Schwellenwert **`Shows until stock alert`** direkt in der Karte an die Lieferzeit deiner Druckerei an.
 
 ## Aufschlüsselung nach Design & Schnellbearbeitung (`UPDATE INVENTORY DETAILS`)
 
