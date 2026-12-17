@@ -59,6 +59,10 @@ C'est la magie de BandMath. Au lieu de créer un écheveau inextricable de « qu
 Appuyez sur la ligne de n'importe quel membre ou sur votre bannière personnelle pour ouvrir **`Settle Up`** :
 * **Règlement Optimisé (`Optimized Settlement Payout`) :** Affiche le paiement unique exact avec le minimum de virements nécessaire (ex. `Kika OWES Band Bank €25`) aux côtés de tous les **Soldes Directs (`Direct Balances` : `Band Bank`, `Cashbox`, `VAT Bank` et membres individuels)** ainsi que les soldes de groupe dépliables.
 
+:::note Cartes Bancaires à Solde Nul sur `Standings`
+Sur un groupe nouvellement créé ou dès que leur solde est à `0` (`€0` ou `0` dans toute devise de base), les cartes **Band Bank** et **VAT Bank** (`VAT RES.`) sont automatiquement masquées sur le tableau de bord **`Standings`** pour alléger l'affichage — et réapparaissent automatiquement dès qu'une opération non nulle est enregistrée.
+:::
+
 ![Settle Up Overview](./assets/automated-debt-settlement_01.png)
 
 * **Enregistrer un Paiement (`Make a payment`) :** Appuyez sur **`RECORD PAYMENT`** pour enregistrer en un clic la date, **`Payment From`**, **`Pay to`**, **`Amount`** et **`Payment Method`** (**`Cash`**, **`Card`** ou **`Bank Transfer`**).
