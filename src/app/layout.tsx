@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import DocsTelemetryBeacon from "../components/DocsTelemetryBeacon";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -43,6 +44,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen bg-[#0A0A0A] text-[#F5F5F5] antialiased selection:bg-[#E5FE00] selection:text-black">
+        <DocsTelemetryBeacon />
         {children}
       </body>
     </html>
