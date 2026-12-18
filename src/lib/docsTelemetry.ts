@@ -1,7 +1,5 @@
 export const MAX_CLIENT_ERRORS_PER_SESSION = 5;
 
-const DEFAULT_PROD_SUPABASE_URL = "https://gktdqqfghkmdsgtyzfmt.supabase.co";
-
 export type DocsTelemetryPayload = Record<string, unknown> & {
   event_type: "pageview" | "client_error" | string;
 };
@@ -24,14 +22,12 @@ export function isPrivacyOptedOut(
 export function getDocsTrackEndpoint(
   hostname: string | undefined = typeof window !== "undefined"
     ? window.location.hostname
-    : undefined,
-  envUrl: string | undefined = process.env.NEXT_PUBLIC_SUPABASE_URL
+    : undefined
 ): string {
   if (hostname === "localhost" || hostname === "127.0.0.1") {
     return "http://127.0.0.1:54321/functions/v1/track-marketing-event";
   }
-  const base = (envUrl && envUrl.trim()) || DEFAULT_PROD_SUPABASE_URL;
-  return `${base.replace(/\/$/, "")}/functions/v1/track-marketing-event`;
+  return "/api/t";
 }
 
 export function getDocsEnvironment(
@@ -118,7 +114,7 @@ export function sendDocsTelemetryEvent(
     ...payload,
   };
 
-  const endpoint = getDocsTrackEndpoint(hostname, opts.envUrl);
+  const endpoint = getDocsTrackEndpoint(hostname);
 
   try {
     Promise.resolve(

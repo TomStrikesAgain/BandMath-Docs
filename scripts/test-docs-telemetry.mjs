@@ -7,20 +7,18 @@ import {
   MAX_CLIENT_ERRORS_PER_SESSION,
   sendDocsTelemetryEvent,
 } from "../src/lib/docsTelemetry.ts";
+import { OPTIONS, POST } from "../src/app/api/t/route.ts";
 
-test("getDocsTrackEndpoint routes localhost to sandbox 54321 and prod to supabase", () => {
+test("getDocsTrackEndpoint routes localhost to sandbox 54321 and prod to /api/t", () => {
   assert.equal(
-    getDocsTrackEndpoint("localhost", undefined),
+    getDocsTrackEndpoint("localhost"),
     "http://127.0.0.1:54321/functions/v1/track-marketing-event"
   );
   assert.equal(
-    getDocsTrackEndpoint("127.0.0.1", undefined),
+    getDocsTrackEndpoint("127.0.0.1"),
     "http://127.0.0.1:54321/functions/v1/track-marketing-event"
   );
-  assert.equal(
-    getDocsTrackEndpoint("learn.itsbandmath.com", undefined),
-    "https://gktdqqfghkmdsgtyzfmt.supabase.co/functions/v1/track-marketing-event"
-  );
+  assert.equal(getDocsTrackEndpoint("learn.itsbandmath.com"), "/api/t");
 });
 
 test("isPrivacyOptedOut and sendDocsTelemetryEvent honor DNT and GPC with cookieless fetch", () => {
@@ -109,4 +107,61 @@ test("installDocsErrorListeners rate-limits client_error events to 5 per session
 
   cleanup();
   assert.equal(listeners.size, 0);
+});
+
+test("/api/t OPTIONS returns 204 with zero Set-Cookie headers", () => {
+  const res = OPTIONS();
+  assert.equal(res.status, 204);
+  assert.equal(res.headers.get("set-cookie"), null);
+});
+
+test("/api/t POST relays raw body and country/client headers cookielessly", async () => {
+  const originalFetch = globalThis.fetch;
+  const originalUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const forwarded = [];
+
+  globalThis.fetch = async (url, init) => {
+    forwarded.push({ url, init });
+    return new Response(null, { status: 204 });
+  };
+
+  try {
+    delete process.env.NEXT_PUBLIC_SUPABASE_URL;
+    const req = new Request("https://learn.itsbandmath.com/api/t", {
+      method: "POST",
+      headers: {
+        "content-type": "text/plain",
+        "x-vercel-ip-country": "FR",
+        origin: "https://learn.itsbandmath.com",
+        "user-agent": "Mozilla/5.0 Test",
+        "x-forwarded-for": "203.0.113.42",
+        cookie: "ignored=1",
+      },
+      body: JSON.stringify({ event_type: "pageview", path: "/fr/docs" }),
+    });
+
+    const res = await POST(req);
+    assert.equal(res.status, 204);
+    assert.equal(res.headers.get("set-cookie"), null);
+    assert.equal(forwarded.length, 1);
+    assert.equal(
+      forwarded[0].url,
+      "https://gktdqqfghkmdsgtyzfmt.supabase.co/functions/v1/track-marketing-event"
+    );
+    assert.equal(forwarded[0].init.method, "POST");
+    assert.equal(forwarded[0].init.body, JSON.stringify({ event_type: "pageview", path: "/fr/docs" }));
+
+    const outHeaders = new Headers(forwarded[0].init.headers);
+    assert.equal(outHeaders.get("content-type"), "text/plain");
+    assert.equal(outHeaders.get("x-vercel-ip-country"), "FR");
+    assert.equal(outHeaders.get("origin"), "https://learn.itsbandmath.com");
+    assert.equal(outHeaders.get("user-agent"), "Mozilla/5.0 Test");
+    assert.equal(outHeaders.get("x-forwarded-for"), "203.0.113.42");
+    assert.equal(outHeaders.get("cookie"), null);
+  } finally {
+    globalThis.fetch = originalFetch;
+    if (originalUrl !== undefined) {
+      process.env.NEXT_PUBLIC_SUPABASE_URL = originalUrl;
+    }
+  }
 });
