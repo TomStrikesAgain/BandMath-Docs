@@ -181,7 +181,7 @@ test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are i
   }
 });
 
-test("All 5 locales reach 46/46 parity and EN/FR document B2-861 claim gate + checkout organizer logo", () => {
+test("All 5 locales reach 45/45 parity and EN/FR document B2-861 claim gate + checkout organizer logo", () => {
   const paritySlugs = [
     "The_Band_Charter",
     "Multi_Band_Show_Deal_Sheet",
@@ -203,4 +203,46 @@ test("All 5 locales reach 46/46 parity and EN/FR document B2-861 claim gate + ch
     assert.match(onlineTicketing.plainText, /tix\.itsbandmath\.com/);
     assert.match(onlineTicketing.plainText, /BandMath Ticketing/);
   }
+});
+
+test("Unified Merch_and_POS wires 6 sequential screenshots across all 5 locales and removes Inventory_Analyzer with 301 redirects", () => {
+  const expectedShots = [
+    "band_merch_warehouse_catalog",
+    "band_merch_warehouse_add_stock",
+    "band_merch_dashboard",
+    "sheet_cart_review_merch",
+    "band_merch_warehouse_stock",
+    "sheet_update_qty",
+  ];
+
+  for (const locale of ["en", "fr", "de", "es", "pl"]) {
+    const legacy = kbIndex.locales[locale].articles.find(
+      (a) => a.slug === "Inventory_Analyzer"
+    );
+    assert.equal(legacy, undefined, `Expected ${locale} Inventory_Analyzer to be removed`);
+
+    const unified = kbIndex.locales[locale].articles.find(
+      (a) => a.slug === "Merch_and_POS"
+    );
+    assert.ok(unified, `Expected ${locale} Merch_and_POS`);
+
+    const auditPrefix = locale === "fr" ? "/audit/fr/" : "/audit/";
+    assert.deepEqual(
+      unified.screenshots.map((s) => s.src),
+      expectedShots.map(
+        (id) =>
+          `https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots${auditPrefix}${id}.png`
+      )
+    );
+  }
+
+  const nextConfigPath = new URL("../next.config.ts", import.meta.url);
+  const nextConfigSrc = fs.readFileSync(nextConfigPath, "utf8");
+  assert.match(nextConfigSrc, /source:\s*"\/docs\/Features\/Inventory_Analyzer"/);
+  assert.match(
+    nextConfigSrc,
+    /source:\s*"\/:locale\(fr\|de\|es\|pl\)\/docs\/Features\/Inventory_Analyzer"/
+  );
+  assert.match(nextConfigSrc, /destination:\s*"\/docs\/Features\/Merch_and_POS"/);
+  assert.match(nextConfigSrc, /destination:\s*"\/:locale\/docs\/Features\/Merch_and_POS"/);
 });

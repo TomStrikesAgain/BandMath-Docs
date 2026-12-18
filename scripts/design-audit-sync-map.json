@@ -43,7 +43,10 @@
     },
     {
       "shotId": "band_merch_dashboard",
-      "targets": ["Getting_Started/assets/pos-add-to-cart.png"]
+      "targets": [
+        "Getting_Started/assets/pos-add-to-cart.png",
+        "Features/assets/merch-stand-dashboard.png"
+      ]
     },
     {
       "shotId": "band_merch_warehouse_stock",
@@ -53,12 +56,16 @@
       "shotId": "band_merch_warehouse_add_stock",
       "targets": [
         "Getting_Started/assets/add-inventory-flow.png",
-        "Settings_and_Preferences/assets/currency-formatting.png"
+        "Settings_and_Preferences/assets/currency-formatting.png",
+        "Features/assets/merch-warehouse-add-stock.png"
       ]
     },
     {
       "shotId": "band_merch_warehouse_catalog",
-      "targets": ["Getting_Started/assets/add-designs.png"]
+      "targets": [
+        "Getting_Started/assets/add-designs.png",
+        "Features/assets/merch-warehouse-catalog.png"
+      ]
     },
     {
       "shotId": "band_events_calendar",
