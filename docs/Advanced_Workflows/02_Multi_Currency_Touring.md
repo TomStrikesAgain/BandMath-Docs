@@ -75,7 +75,7 @@ Whenever a fan hands you foreign banknotes (`£20` or `100 PLN`) for a shirt:
 2. Select **`Cash` → Received by: `Cashbox`**.
 3. Drop the physical foreign bills into your zipper pouch or lockbox.
 
-By ringing the normal Home Currency SKU, your **Inventory Matrix** deducts the exact shirt size (`M`, `L`, `XL`), your unit production costs (COGS) stay accurate in `€ EUR`, and your **`Cashbox`** tracks a running **"expected book value"** in your Home Currency. You don't need to worry that `£20` (`~€23.80`) or `100 PLN` (`~€23.20`) isn't exactly `€25.00`—that gap is reconciled automatically in one tap at the end of the tour!
+By ringing the normal Home Currency merch item, your **Inventory Matrix** deducts the exact shirt size (`M`, `L`, `XL`), your unit production costs (COGS) stay accurate in `€ EUR`, and your **`Cashbox`** tracks a running **"expected book value"** in your Home Currency. You don't need to worry that `£20` (`~€23.80`) or `100 PLN` (`~€23.20`) isn't exactly `€25.00`—that gap is reconciled automatically in one tap at the end of the tour!
 
 ---
 

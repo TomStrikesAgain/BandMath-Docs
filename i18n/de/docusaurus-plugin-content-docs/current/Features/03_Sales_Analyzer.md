@@ -14,7 +14,7 @@ Daten sind Macht. BandMath integriert Echtzeit-Verkaufs-, Gewinn- und Bestandsan
 
 * **`INVENTORY SUMMARY`:** Zeigt live **`STOCK VALUE`** (zum Einkaufspreis), **`POT. PROFIT`** (potenzieller Gewinn), **`TOTAL UNITS`**, deinen Gesamt-**`ROI`**, **`Merch Type Distribution`** und **`Size Distribution (Units)`**.
 * **`Recommendations` & `Shows until stock alert`:** Gehe mitten auf Tour nie bei deinen Bestsellern leer aus. Lege deinen individuellen Schwellenwert **`Shows until stock alert`** fest, und BandMath:
-  1. **Berechnet den Abverkauf pro Show:** Teilt die verkauften Stückzahlen pro SKU/Größe über die letzten Shows mit Merch-Verkäufen durch die Anzahl dieser Shows.
+  1. **Berechnet den Abverkauf pro Show:** Teilt die verkauften Stückzahlen pro Artikel/Größe über die letzten Shows mit Merch-Verkäufen durch die Anzahl dieser Shows.
   2. **Rechnet verbleibende Shows hoch:** Teilt deinen aktuellen physischen Lagerbestand durch den Abverkauf pro Show, um vorherzusagen, wie viele Shows der Vorrat noch reicht.
   3. **Löst konkrete Warnungen aus:** Meldet jeden Artikel und jede Größe direkt in **`Recommendations`**, sobald die Reichweite unter **`Shows until stock alert`** fällt.
 

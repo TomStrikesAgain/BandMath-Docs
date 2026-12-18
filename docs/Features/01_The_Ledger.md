@@ -59,6 +59,10 @@ This is the magic of BandMath. Instead of creating a tangled web of "who owes wh
 Tap any member row or your personal standing banner to open **`Settle Up`**:
 * **Optimized Settlement Payout:** Shows the exact single minimum-transfer payout needed (`e.g. Kika OWES Band Bank €25`) alongside all **Direct Balances** (`Band Bank`, `Cashbox`, `VAT Bank`, and individual bandmates) plus collapsible group balances.
 
+:::note Zero-Balance Bank Cards on Standings
+On a fresh band or whenever their balance is `0` (`€0` or `0` in any Home Currency), the **Band Bank** and **VAT Bank** (`VAT RES.`) cards automatically hide on the **Standings** dashboard to keep the view uncluttered—and automatically reappear as soon as non-zero activity is logged.
+:::
+
 ![Settle Up Overview](./assets/automated-debt-settlement_01.png)
 
 * **Record a Payment (`Make a payment`):** Tap **`RECORD PAYMENT`** to log the date, **`Payment From`**, **`Pay to`**, **`Amount`**, and **`Payment Method`** (**`Cash`**, **`Card`**, or **`Bank Transfer`**) in one tap.

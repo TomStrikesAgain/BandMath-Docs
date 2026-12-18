@@ -41,5 +41,5 @@ At the end of the night (or after converting foreign cash on an international le
 3. **Add Optional Note & Save:** BandMath atomically logs the transfer out AND any `"FX & Till Reconciliation"` variance adjustment across merch-cut members in one tap!
 
 :::tip Touring Abroad with Foreign Cash?
-Your built-in **`Cashbox`** doubles as your foreign currency envelope—letting you ring Home Currency SKUs while collecting `£ GBP`, `CHF`, or `PLN` banknotes at the table. Read **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)** for all 3 end-of-tour closeout paths!
+Your built-in **`Cashbox`** doubles as your foreign currency envelope—letting you ring Home Currency merch items while collecting `£ GBP`, `CHF`, or `PLN` banknotes at the table. Read **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)** for all 3 end-of-tour closeout paths!
 :::

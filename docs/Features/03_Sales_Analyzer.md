@@ -14,7 +14,7 @@ Open **`Menu (≡)` → `Merch Warehouse` → `STOCK`** to see your live catalog
 
 * **`INVENTORY SUMMARY`:** Tracks live **`STOCK VALUE`** (at manufacturing cost), **`POT. PROFIT`** (potential retail profit), **`TOTAL UNITS`**, overall **`ROI`**, **`Merch Type Distribution`**, and **`Size Distribution (Units)`**.
 * **`Recommendations` & `Shows until stock alert`:** Never run out of your best sellers mid-tour. Set your custom **`Shows until stock alert`** runway and BandMath automatically:
-  1. **Calculates Per-Show Velocity:** Divides units sold per SKU/size across recent shows with merch sales by the number of shows with merch sales.
+  1. **Calculates Per-Show Velocity:** Divides units sold per item/size across recent shows with merch sales by the number of shows with merch sales.
   2. **Projects Shows Remaining:** Divides your current physical stock on hand by your per-show velocity to predict how many shows remain before selling out.
   3. **Triggers Actionable Warnings:** Flags any item or size inside **`Recommendations`** as soon as its projected runway drops below your **`Shows until stock alert`** threshold.
 

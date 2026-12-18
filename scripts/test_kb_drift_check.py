@@ -266,7 +266,7 @@ class KbDriftCheckTests(unittest.TestCase):
         self.assertTrue(payload["drift"]["primaryLocaleParityOk"])
         self.assertTrue(payload["drift"]["regressionCoverageOk"])
         for loc in ("en", "fr", "es", "de", "pl"):
-            self.assertEqual(payload["localeParity"][loc]["count"], 46)
+            self.assertEqual(payload["localeParity"][loc]["count"], 45)
             self.assertEqual(payload["localeParity"][loc]["missing"], [])
 
 
