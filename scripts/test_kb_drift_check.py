@@ -269,6 +269,75 @@ class KbDriftCheckTests(unittest.TestCase):
             self.assertEqual(payload["localeParity"][loc]["count"], 45)
             self.assertEqual(payload["localeParity"][loc]["missing"], [])
 
+    def test_non_kb_tickets_allowlist_unblocks_advance_if_synced(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            bandmath_root, docs_root, state_file = self._build_fixture(Path(td))
+            state = json.loads(state_file.read_text(encoding="utf-8"))
+            state["nonKbTickets"] = ["B2-991"]
+            state_file.write_text(json.dumps(state, indent=2), encoding="utf-8")
+
+            commit_files(
+                bandmath_root / "BandMathApp",
+                {
+                    "lib/pages/closing_widget.dart": "// B2-991 internal refactor\n",
+                    "test/pages/closing_widget_test.dart": "// test\n",
+                },
+                "feat(events): B2-991 internal state refactor",
+            )
+            rc, payload = self._run_cli(
+                bandmath_root, docs_root, state_file, ["--advance-if-synced"]
+            )
+            self.assertEqual(rc, 0)
+            self.assertEqual(payload["drift"]["status"], "CLEAN")
+            self.assertEqual(payload["drift"]["uncoveredTickets"], [])
+            self.assertTrue(payload["watermarkAdvanced"])
+
+    def test_admin_design_audit_and_marketing_swaps_do_not_trigger_drift(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            bandmath_root, docs_root, state_file = self._build_fixture(Path(td))
+            commit_files(
+                bandmath_root / "BandMath-Backend",
+                {"BandMath-Admin/public/design-audit/shot.png": "png\n"},
+                "feat(admin): B2-992 refresh design audit gallery shot",
+            )
+            commit_files(
+                bandmath_root / "BandMath-Marketing",
+                {"src/pages/Home.tsx": "// B2-993 hero swap\n"},
+                "feat(marketing): B2-993 swap hero carousel slide",
+            )
+            rc, payload = self._run_cli(bandmath_root, docs_root, state_file)
+            self.assertEqual(rc, 0)
+            self.assertEqual(payload["drift"]["status"], "CLEAN")
+            self.assertEqual(payload["drift"]["uncoveredTickets"], [])
+
+    def test_fix_perf_test_exempt_unless_kb_impact_tagged(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            bandmath_root, docs_root, state_file = self._build_fixture(Path(td))
+            commit_files(
+                bandmath_root / "BandMathApp",
+                {
+                    "lib/pages/ledger_widget.dart": "// bugfix\n",
+                    "test/pages/ledger_widget_test.dart": "// test\n",
+                },
+                "fix(ledger): B2-994 guard null currency symbol",
+            )
+            rc_fix, payload_fix = self._run_cli(bandmath_root, docs_root, state_file)
+            self.assertEqual(rc_fix, 0)
+            self.assertEqual(payload_fix["drift"]["status"], "CLEAN")
+
+            commit_files(
+                bandmath_root / "BandMathApp",
+                {
+                    "lib/pages/ledger_widget.dart": "// kb-impact fix\n",
+                    "test/pages/ledger_widget_test.dart": "// test\n",
+                },
+                "fix(ledger): B2-995 update cashbox label kb-impact",
+            )
+            rc_impact, payload_impact = self._run_cli(bandmath_root, docs_root, state_file)
+            self.assertEqual(rc_impact, 2)
+            self.assertEqual(payload_impact["drift"]["status"], "DRIFT_DETECTED")
+            self.assertEqual(payload_impact["drift"]["uncoveredTickets"], ["B2-995"])
+
 
 if __name__ == "__main__":
     unittest.main()
