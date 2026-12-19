@@ -20,13 +20,10 @@ export function isPrivacyOptedOut(
 }
 
 export function getDocsTrackEndpoint(
-  hostname: string | undefined = typeof window !== "undefined"
+  _hostname: string | undefined = typeof window !== "undefined"
     ? window.location.hostname
     : undefined
 ): string {
-  if (hostname === "localhost" || hostname === "127.0.0.1") {
-    return "http://127.0.0.1:54321/functions/v1/track-marketing-event";
-  }
   return "/api/t";
 }
 

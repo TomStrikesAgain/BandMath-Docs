@@ -9,15 +9,9 @@ import {
 } from "../src/lib/docsTelemetry.ts";
 import { OPTIONS, POST } from "../src/app/api/t/route.ts";
 
-test("getDocsTrackEndpoint routes localhost to sandbox 54321 and prod to /api/t", () => {
-  assert.equal(
-    getDocsTrackEndpoint("localhost"),
-    "http://127.0.0.1:54321/functions/v1/track-marketing-event"
-  );
-  assert.equal(
-    getDocsTrackEndpoint("127.0.0.1"),
-    "http://127.0.0.1:54321/functions/v1/track-marketing-event"
-  );
+test("getDocsTrackEndpoint routes both localhost and prod through same-origin /api/t", () => {
+  assert.equal(getDocsTrackEndpoint("localhost"), "/api/t");
+  assert.equal(getDocsTrackEndpoint("127.0.0.1"), "/api/t");
   assert.equal(getDocsTrackEndpoint("learn.itsbandmath.com"), "/api/t");
 });
 
@@ -57,9 +51,28 @@ test("isPrivacyOptedOut and sendDocsTelemetryEvent honor DNT and GPC with cookie
   assert.equal(calls[0].init.keepalive, true);
   assert.equal(calls[0].init.headers["Content-Type"], "text/plain");
   const body = JSON.parse(calls[0].init.body);
+  assert.equal(calls[0].url, "/api/t");
   assert.equal(body.event_type, "pageview");
   assert.equal(body.environment, "production");
   assert.equal(body.path, "/fr/docs/Features/The_Ledger");
+
+  const localSent = sendDocsTelemetryEvent(
+    { event_type: "pageview" },
+    {
+      fetchImpl: mockFetch,
+      navigatorLike: { doNotTrack: "0", userAgent: "Mozilla/5.0" },
+      hostname: "localhost",
+      pathname: "/docs",
+      locale: "en",
+    }
+  );
+  assert.equal(localSent, true);
+  assert.equal(calls.length, 2);
+  assert.equal(calls[1].url, "/api/t");
+  assert.equal(calls[1].init.keepalive, true);
+  assert.equal(calls[1].init.credentials, "omit");
+  assert.equal(calls[1].init.headers["Content-Type"], "text/plain");
+  assert.equal(JSON.parse(calls[1].init.body).environment, "sandbox");
 });
 
 test("installDocsErrorListeners rate-limits client_error events to 5 per session", () => {
@@ -162,6 +175,45 @@ test("/api/t POST relays raw body and country/client headers cookielessly", asyn
     globalThis.fetch = originalFetch;
     if (originalUrl !== undefined) {
       process.env.NEXT_PUBLIC_SUPABASE_URL = originalUrl;
+    }
+  }
+});
+
+test("/api/t POST from localhost relays to local Supabase :54321 without requiring .env", async () => {
+  const originalFetch = globalThis.fetch;
+  const originalUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const forwarded = [];
+
+  globalThis.fetch = async (url, init) => {
+    forwarded.push({ url, init });
+    return new Response(null, { status: 204 });
+  };
+
+  try {
+    process.env.NEXT_PUBLIC_SUPABASE_URL = "https://gktdqqfghkmdsgtyzfmt.supabase.co";
+    const req = new Request("http://localhost:3002/api/t", {
+      method: "POST",
+      headers: {
+        "content-type": "text/plain",
+        origin: "http://localhost:3002",
+      },
+      body: JSON.stringify({ event_type: "pageview", environment: "sandbox", path: "/docs" }),
+    });
+
+    const res = await POST(req);
+    assert.equal(res.status, 204);
+    assert.equal(res.headers.get("set-cookie"), null);
+    assert.equal(forwarded.length, 1);
+    assert.equal(
+      forwarded[0].url,
+      "http://127.0.0.1:54321/functions/v1/track-marketing-event"
+    );
+  } finally {
+    globalThis.fetch = originalFetch;
+    if (originalUrl !== undefined) {
+      process.env.NEXT_PUBLIC_SUPABASE_URL = originalUrl;
+    } else {
+      delete process.env.NEXT_PUBLIC_SUPABASE_URL;
     }
   }
 });
