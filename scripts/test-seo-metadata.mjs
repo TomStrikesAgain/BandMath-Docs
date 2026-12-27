@@ -3,13 +3,49 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { registerHooks } from "node:module";
+import { fileURLToPath, pathToFileURL } from "node:url";
+
+const srcRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../src");
 
 registerHooks({
   resolve(specifier, context, nextResolve) {
     if (specifier === "./locale" && context.parentURL?.endsWith("/src/lib/seo.ts")) {
       return nextResolve("./locale.ts", context);
     }
+    if (specifier === "@/data/kb_search_index.json") {
+      return {
+        shortCircuit: true,
+        url: pathToFileURL(path.join(srcRoot, "data/kb_search_index.json")).href,
+      };
+    }
+    if (specifier.startsWith("@/lib/")) {
+      const rel = specifier.slice("@/lib/".length);
+      return {
+        shortCircuit: true,
+        url: pathToFileURL(path.join(srcRoot, "lib", `${rel}.ts`)).href,
+      };
+    }
     return nextResolve(specifier, context);
+  },
+  load(url, context, nextLoad) {
+    if (url.endsWith(".json")) {
+      return {
+        format: "module",
+        shortCircuit: true,
+        source: `export default ${fs.readFileSync(fileURLToPath(url), "utf8")};`,
+      };
+    }
+    if (url.endsWith("/src/lib/kb.ts")) {
+      const source = fs
+        .readFileSync(fileURLToPath(url), "utf8")
+        .replace("  SupportedLocale,", "  type SupportedLocale,");
+      return {
+        format: "module-typescript",
+        shortCircuit: true,
+        source,
+      };
+    }
+    return nextLoad(url, context);
   },
 });
 
@@ -18,6 +54,7 @@ const {
   buildDocArticleMetadata,
   buildHomeMetadata,
 } = await import("../src/lib/seo.ts");
+const { default: sitemap } = await import("../src/app/sitemap.ts");
 
 const indexPath = new URL("../src/data/kb_search_index.json", import.meta.url);
 const kbIndex = JSON.parse(fs.readFileSync(indexPath, "utf8"));
@@ -245,4 +282,25 @@ test("Unified Merch_and_POS wires 6 sequential screenshots across all 5 locales 
   );
   assert.match(nextConfigSrc, /destination:\s*"\/docs\/Features\/Merch_and_POS"/);
   assert.match(nextConfigSrc, /destination:\s*"\/:locale\/docs\/Features\/Merch_and_POS"/);
+});
+
+test("sitemap omits redirecting /docs index and emits root, locale roots, and all 5-locale articles", () => {
+  const entries = sitemap();
+  const urls = entries.map((entry) => entry.url);
+
+  assert.equal(new Set(urls).size, urls.length, "Expected zero duplicate sitemap URLs");
+  assert.equal(urls.length, 5 + 5 * 45, "Expected 5 locale roots + 5 * 45 articles");
+
+  assert.ok(urls.includes("https://learn.itsbandmath.com/"));
+  for (const locale of ["fr", "de", "es", "pl"]) {
+    assert.ok(urls.includes(`https://learn.itsbandmath.com/${locale}`));
+    assert.ok(!urls.includes(`https://learn.itsbandmath.com/${locale}/docs`));
+  }
+  assert.ok(!urls.includes("https://learn.itsbandmath.com/docs"));
+  assert.ok(
+    urls.includes("https://learn.itsbandmath.com/docs/Getting_Started/The_First_Tour")
+  );
+  assert.ok(
+    urls.includes("https://learn.itsbandmath.com/fr/docs/Getting_Started/The_First_Tour")
+  );
 });

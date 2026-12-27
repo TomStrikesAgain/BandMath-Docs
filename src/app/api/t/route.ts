@@ -1,4 +1,5 @@
 const DEFAULT_PROD_SUPABASE_URL = "https://gktdqqfghkmdsgtyzfmt.supabase.co";
+const LOCAL_SANDBOX_SUPABASE_URL = "http://127.0.0.1:54321";
 
 const FORWARDED_HEADERS = [
   "x-vercel-ip-country",
@@ -7,9 +8,31 @@ const FORWARDED_HEADERS = [
   "x-forwarded-for",
 ] as const;
 
-function getUpstreamTrackUrl(): string {
-  const raw = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const base = (raw && raw.trim()) || DEFAULT_PROD_SUPABASE_URL;
+function isLocalHostname(hostname: string): boolean {
+  return hostname === "localhost" || hostname === "127.0.0.1";
+}
+
+function isLocalRequest(request: Request): boolean {
+  try {
+    const hostname = new URL(request.url).hostname.toLowerCase();
+    if (isLocalHostname(hostname)) return true;
+  } catch {
+    // Fall through to Host header check.
+  }
+  const hostHeader = (request.headers.get("host") || "").split(":")[0].toLowerCase();
+  return isLocalHostname(hostHeader);
+}
+
+function getUpstreamTrackUrl(request: Request): string {
+  const raw = process.env.NEXT_PUBLIC_SUPABASE_URL?.trim();
+  if (isLocalRequest(request)) {
+    const localBase =
+      raw && (raw.includes("127.0.0.1") || raw.includes("localhost"))
+        ? raw
+        : LOCAL_SANDBOX_SUPABASE_URL;
+    return `${localBase.replace(/\/$/, "")}/functions/v1/track-marketing-event`;
+  }
+  const base = raw || DEFAULT_PROD_SUPABASE_URL;
   return `${base.replace(/\/$/, "")}/functions/v1/track-marketing-event`;
 }
 
@@ -36,7 +59,7 @@ export async function POST(request: Request): Promise<Response> {
   }
 
   try {
-    const upstream = await fetch(getUpstreamTrackUrl(), {
+    const upstream = await fetch(getUpstreamTrackUrl(request), {
       method: "POST",
       headers,
       body,

@@ -14,11 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1.0,
     },
-    {
-      url: `${BASE_URL}/docs`,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
   ];
 
   for (const locale of SUPPORTED_LOCALES) {

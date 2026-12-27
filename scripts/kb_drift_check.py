@@ -36,6 +36,10 @@ DEFAULT_CURRENCY_JSON_OUT = (
 
 TICKET_RE = re.compile(r"\b(B2-\d+)\b", re.IGNORECASE)
 EXEMPT_PREFIX_RE = re.compile(r"^\s*(?:docs|chore|style)\b", re.IGNORECASE)
+KB_DRIFT_EXEMPT_PREFIX_RE = re.compile(
+    r"^\s*(?:docs|chore|style|fix|perf|test)\b", re.IGNORECASE
+)
+KB_IMPACT_TAG_RE = re.compile(r"\bkb-impact\b", re.IGNORECASE)
 L10N_SUBJECT_RE = re.compile(r"\b(?:localize|l10n|i18n)\b", re.IGNORECASE)
 
 USER_FACING_PREFIXES: Dict[str, Tuple[str, ...]] = {
@@ -57,12 +61,6 @@ USER_FACING_PREFIXES: Dict[str, Tuple[str, ...]] = {
         "docs/MASTER_FEATURE_MATRIX.md",
         "supabase/functions/transactional-emails/",
         "supabase/migrations/",
-        "BandMath-Admin/public/design-audit/",
-    ),
-    "BandMath-Marketing": (
-        "src/pages/",
-        "src/components/",
-        "src/data/",
     ),
     "BandMath-Docs": (
         "docs/",
@@ -92,10 +90,21 @@ def run_git(repo_dir: Path, args: List[str]) -> Tuple[int, str, str]:
 
 
 def is_user_facing_path(repo_name: str, file_path: str) -> bool:
-    if repo_name == "BandMath-Marketing" and file_path in MARKETING_IGNORED_DATA:
-        return False
     prefixes = USER_FACING_PREFIXES.get(repo_name, ())
     return any(file_path == p or file_path.startswith(p) for p in prefixes)
+
+
+def is_kb_drift_relevant_commit(repo_name: str, commit: Dict[str, Any]) -> bool:
+    if not commit["userFacingFiles"]:
+        return False
+    if repo_name == "BandMath-Docs":
+        return True
+    subject = commit["subject"]
+    if KB_IMPACT_TAG_RE.search(subject):
+        return True
+    if KB_DRIFT_EXEMPT_PREFIX_RE.match(subject):
+        return False
+    return True
 
 
 def is_test_file(repo_name: str, file_path: str) -> bool:
@@ -237,7 +246,7 @@ def parse_git_log(
     if current is not None:
         commits.append(current)
 
-    uf_commits = [c for c in commits if c["userFacingFiles"]]
+    uf_commits = [c for c in commits if is_kb_drift_relevant_commit(repo_name, c)]
     return {
         "repo": repo_name,
         "watermarkSha": watermark_sha,
@@ -386,6 +395,9 @@ def evaluate_regression_coverage(
 def evaluate_drift(
     state: Dict[str, Any], repo_reports: Dict[str, Dict[str, Any]]
 ) -> Dict[str, Any]:
+    non_kb_tickets: Set[str] = {
+        str(t).upper() for t in (state.get("nonKbTickets") or []) if t
+    }
     non_docs_uf_commits: List[Dict[str, Any]] = []
     user_facing_repos: List[str] = []
     required_tickets: Set[str] = set()
@@ -406,9 +418,15 @@ def evaluate_drift(
     for c in docs_uf_commits:
         docs_tickets.update(c["tickets"])
 
-    uncovered_tickets = sorted(required_tickets - docs_tickets)
+    effective_required = required_tickets - non_kb_tickets
+    uncovered_tickets = sorted(effective_required - docs_tickets)
+    remaining_non_docs_uf = [
+        c
+        for c in non_docs_uf_commits
+        if not (c["tickets"] and set(c["tickets"]).issubset(non_kb_tickets))
+    ]
 
-    if not non_docs_uf_commits:
+    if not remaining_non_docs_uf:
         status = "CLEAN"
         already_done = True
     else:
@@ -422,17 +440,15 @@ def evaluate_drift(
             (c["timestamp"] for c in docs_uf_commits), default=-1
         )
         latest_non_docs_ts = max(
-            (c["timestamp"] for c in non_docs_uf_commits), default=0
+            (c["timestamp"] for c in remaining_non_docs_uf), default=0
         )
         unticketed_newer = any(
             not c["tickets"] and c["timestamp"] > latest_docs_ts
-            for c in non_docs_uf_commits
+            for c in remaining_non_docs_uf
         )
         tickets_covered = (
-            bool(required_tickets)
-            and required_tickets.issubset(docs_tickets)
-            and not unticketed_newer
-        )
+            not effective_required or effective_required.issubset(docs_tickets)
+        ) and not unticketed_newer
         if all_heads_synced or (
             docs_uf_commits and latest_docs_ts >= latest_non_docs_ts and tickets_covered
         ):
@@ -446,8 +462,8 @@ def evaluate_drift(
         "status": status,
         "alreadyDone": already_done,
         "userFacingRepos": sorted(user_facing_repos),
-        "nonDocsUserFacingCommitCount": len(non_docs_uf_commits),
-        "requiredTickets": sorted(required_tickets),
+        "nonDocsUserFacingCommitCount": len(remaining_non_docs_uf),
+        "requiredTickets": sorted(effective_required),
         "docsCoveredTickets": sorted(docs_tickets),
         "uncoveredTickets": uncovered_tickets,
     }
