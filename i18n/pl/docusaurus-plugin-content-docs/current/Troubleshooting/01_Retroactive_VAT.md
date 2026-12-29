@@ -1,28 +1,28 @@
-# The Retroactive VAT Correction
+# Wsteczna korekta podatku VAT
 
-**The Scenario:** 
-A band records a full night's worth of merch transactions using the Point-of-Sale system. At the end of the night, they realize their band's tax rate was set incorrectly. As a result, the `VAT Bank` has collected either too much or too little of the profit pool across dozens of transactions. 
+**Scenariusz:**
+Zespół rejestruje całą noc sprzedaży merchu za pomocą systemu Point-of-Sale (POS). Pod koniec wieczoru orientuje się, że stawka podatku zespołu była ustawiona nieprawidłowo. W efekcie `VAT Bank` zebrał za dużo lub za mało środków z puli zysków w kilkudziesięciu transakcjach.
 
-**The Nightmare:** 
-In a traditional spreadsheet, the band would have to manually edit every single line item and recalculate the split for every band member.
+**Koszmar:**
+W tradycyjnym arkuszu kalkulacyjnym zespół musiałby ręcznie edytować każdą pozycję z osobna i przeliczać podział dla każdego członka zespołu.
 
-**The BandMath Solution ("The Grand Adjustment"):**
-Bands do not need to delete a single transaction or mess with their merch inventory. Because of the double-entry routing algorithm, they can fix the entire night in seconds with a single manual transaction.
+**Rozwiązanie BandMath („Wielka Korekta”):**
+Zespół nie musi usuwać ani jednej transakcji ani poprawiać stanów magazynowych merchu. Dzięki algorytmowi podwójnego zapisu można naprawić cały wieczór w kilka sekund za pomocą jednej ręcznej transakcji.
 
-First, calculate the total discrepancy (e.g., "We collected $100 for tax, but it should have been $150. We are short $50").
+Najpierw oblicz łączną różnicę (np. „Zebraliśmy `$100` na podatek, a powinno być `$150`. Brakuje nam `$50`”).
 
-### Scenario A: The VAT was too LOW (Short $50)
-If the band is short $50 in tax, it means the band members accidentally pocketed $50 of profit that rightfully belongs to the government.
-1. Go to the ledger and click **Add Transaction**.
-2. Create a manual **Expense** for **$50** and title it "VAT Correction".
-3. Set the "Paid By" field to the **VAT Bank**.
+### Scenariusz A: VAT był za NISKI (brakuje `$50`)
+Jeśli zespołowi brakuje `$50` podatku, oznacza to, że członkowie zespołu przypadkowo zabrali do podziału `$50` zysku, który prawnie należy do urzędu skarbowego.
+1. Przejdź do księgi i kliknij **Add Transaction**.
+2. Utwórz ręczny wydatek (**Expense**) na kwotę **`$50`** i nazwij go „Korekta VAT” (`VAT Correction`).
+3. W polu **Paid By** ustaw **VAT Bank**.
 
-*Result:* The algorithm instantly registers that the VAT Bank covered a $50 expense for the group. It automatically deducts the respective split from each active member's standings and routes that money directly into the VAT Bank's balance.
+*Efekt:* Algorytm natychmiast rejestruje, że VAT Bank pokrył wydatek `$50` za grupę. Automatycznie odejmuje odpowiedni udział z sald każdego aktywnego członka i kieruje te pieniądze bezpośrednio na saldo VAT Banku.
 
-### Scenario B: The VAT was too HIGH (Overpaid $50)
-If the VAT bank accidentally captured $50 too much, it means the VAT Bank is holding $50 of the band's rightful profit.
-1. Go to the ledger and click **Add Transaction**.
-2. Create a manual **Income** for **$50** and title it "VAT Refund".
-3. Set the "Collected By" field to the **VAT Bank**.
+### Scenariusz B: VAT był za WYSOKI (nadpłacono `$50`)
+Jeśli VAT Bank przypadkowo pobrał o `$50` za dużo, oznacza to, że VAT Bank przetrzymuje `$50` należnego zespołowi zysku.
+1. Przejdź do księgi i kliknij **Add Transaction**.
+2. Utwórz ręczny przychód (**Income**) na kwotę **`$50`** i nazwij go „Zwrot VAT” (`VAT Refund`).
+3. W polu **Collected By** ustaw **VAT Bank**.
 
-*Result:* The algorithm sees that the VAT Bank just collected $50 of band income. It instantly forces the VAT Bank to surrender that money and evenly distributes it back into the band members' balances.
+*Efekt:* Algorytm widzi, że VAT Bank właśnie zebrał `$50` przychodu zespołu. Natychmiast zmusza VAT Bank do oddania tych pieniędzy i równomiernie rozdziela je z powrotem na salda członków zespołu.

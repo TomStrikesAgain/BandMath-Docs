@@ -1,45 +1,45 @@
-# Working with Hired Merch Sellers
+# Trabajar con Vendedores de Merch Contratados
 
-If your band frequently hires local hourly workers to sell merchandise at shows, it might seem complicated to track their cash tills and credit card sales. However, you can perfectly track their cash custody without needing to invite temporary workers to your BandMath workspace using their personal phone numbers or emails.
+Si tu banda contrata con frecuencia a trabajadores locales por horas para vender merchandise en los conciertos, puede parecer complicado llevar el control de sus cajas de efectivo y ventas con tarjeta de crédito. Sin embargo, puedes controlar a la perfección su custodia del efectivo sin necesidad de invitar a trabajadores temporales a tu espacio de trabajo de BandMath usando sus números de teléfono o correos electrónicos personales.
 
-Instead, we recommend setting up dedicated, generic "Merch Station" accounts.
+En su lugar, recomendamos configurar cuentas genéricas dedicadas de tipo "Merch Station".
 
-## 1. Creating Generic Accounts
+## 1. Crear Cuentas Genéricas
 
-Rather than inviting the individual, an Admin can create a generic **Active Profile** for the merch table.
+En lugar de invitar a la persona individual, un Admin puede crear un **Perfil Activo (`Active Profile`)** genérico para el puesto de merch.
 
-1. Create a dummy email address or use a band alias (e.g., `merch1@yourband.com`).
-2. Generate an invite code from the **Band Settings** page for a new member named "Merch Station 1".
-3. Download the BandMath app on your dedicated merch iPad or mobile device.
-4. Use the dummy email to create an account and join the band using the invite code.
-5. The device can now remain permanently logged into this generic account.
+1. Crea una dirección de correo ficticia o usa un alias de la banda (por ejemplo, `merch1@tubanda.com`).
+2. Genera un código de invitación desde la página **Band Settings** para un nuevo miembro llamado "Merch Station 1".
+3. Descarga la app BandMath en tu iPad o dispositivo móvil dedicado al merch.
+4. Usa el correo ficticio para crear una cuenta y unirte a la banda con el código de invitación.
+5. Ahora el dispositivo puede permanecer conectado permanentemente a esta cuenta genérica.
 
 :::tip
 
-If you run multiple merch tables at large venues, you can create "Merch Station 2", "Merch Station 3", etc., each with its own device.
+Si montas varios puestos de merch en recintos grandes, puedes crear "Merch Station 2", "Merch Station 3", etc., cada uno con su propio dispositivo.
 
 :::
 
-## 2. Working the Table (POS)
+## 2. Trabajar en el Puesto (POS)
 
-During the show, the hired seller uses the POS on their dedicated device just like any other band member.
+Durante el concierto, el vendedor contratado usa el POS en su dispositivo dedicado igual que cualquier otro miembro de la banda.
 
-* **Cash Sales:** When the seller logs a cash sale, BandMath automatically attributes that cash to the "Merch Station 1" profile. In the ledger, Merch Station 1 now "owes" the band that cash because they are physically holding it in their cash box.
-* **Credit Card Sales:** When they log a card sale, the money goes straight to your Band Bank (or the connected Stripe/bank account). Credit card transactions do not affect the seller's physical cash balance in BandMath.
+* **Ventas en Efectivo:** Cuando el vendedor registra una venta en efectivo, BandMath atribuye automáticamente ese efectivo al perfil "Merch Station 1". En el libro mayor, Merch Station 1 ahora "debe" ese efectivo a la banda porque lo tiene físicamente en su caja.
+* **Ventas con Tarjeta de Crédito:** Cuando registra una venta con tarjeta, el dinero va directo a tu Band Bank (o a la cuenta conectada de Stripe/banco). Las transacciones con tarjeta de crédito no afectan al saldo de efectivo físico del vendedor en BandMath.
 
-## 3. End-of-Night Cash Handoff
+## 3. Entrega de Efectivo al Final de la Noche
 
-At the end of the night, it's time to reconcile the till and collect the cash. The BandMath ledger will show exactly how much cash "Merch Station 1" is supposed to be holding based on their cash sales.
+Al terminar la noche, toca cuadrar la caja y recoger el efectivo. El libro mayor de BandMath mostrará exactamente cuánto efectivo se supone que tiene "Merch Station 1" según sus ventas en efectivo.
 
-1. The hired seller counts their cash box and physically hands the cash over to a bandmate or the Tour Manager.
-2. In BandMath, log a **Transfer** transaction:
-   * **Who Paid:** Merch Station 1
-   * **Who Owes:** Tour Manager (or whoever took the cash)
-   * **Amount:** The total cash handed over (e.g., $500)
-3. **The Magic:** This instantly zeroes out the Merch Station's balance (they no longer owe the band anything) and transfers that cash custody to the Tour Manager, who is now responsible for depositing it or keeping it safe!
+1. El vendedor contratado cuenta su caja de efectivo y entrega físicamente el dinero a un miembro de la banda o al Tour Manager.
+2. En BandMath, registra una transacción de **Transferencia (`Transfer`)**:
+   * **Quién Pagó (`Who Paid`):** Merch Station 1
+   * **Quién Debe (`Who Owes`):** Tour Manager (o quien haya recogido el efectivo)
+   * **Importe (`Amount`):** El efectivo total entregado (por ejemplo, $500)
+3. **La Magia:** Esto deja a cero al instante el saldo de Merch Station (ya no debe nada a la banda) y transfiere la custodia de ese efectivo al Tour Manager, ¡quien ahora es responsable de ingresarlo o guardarlo a salvo!
 
 :::note
 
-Since the hired sellers are paid separately (e.g. hourly via an eventual paycheck), their pay is completely decoupled from the nightly merch till reconciliation. When you eventually pay them, you can just log that as a standard Expense paid for by the Band Bank!
+Como a los vendedores contratados se les paga por separado (por ejemplo, por horas mediante un pago posterior), su remuneración está completamente desvinculada del cuadre nocturno de la caja de merch. Cuando finalmente les pagues, simplemente puedes registrarlo como un Gasto (`Expense`) estándar pagado por el Band Bank.
 
 :::

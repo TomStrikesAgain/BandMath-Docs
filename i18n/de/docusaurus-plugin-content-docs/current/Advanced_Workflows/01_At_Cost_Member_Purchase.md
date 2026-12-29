@@ -1,21 +1,21 @@
-# The "At-Cost" Member Purchase
+# Der „At-Cost“-Kauf durch Bandmitglieder
 
-**The Scenario:** 
-A band member wants to buy one of the band's shirts for themselves, but they only want to pay the wholesale cost (e.g., the shirt costs $5 to print, but retails for $25). They want to take the shirt, ensure the inventory stays accurate, and properly reimburse the rest of the band for the wholesale cost.
+**Das Szenario:** 
+Ein Bandmitglied möchte eines der Band-Shirts für sich selbst kaufen, will aber nur den Einkaufspreis zahlen (z. B. kostet das Shirt im Druck 5 $, wird aber für 25 $ verkauft). Es möchte das Shirt mitnehmen, sicherstellen, dass der Bestand korrekt bleibt, und dem Rest der Band den Einkaufspreis sauber erstatten.
 
-**The Nightmare:** 
-In a spreadsheet, you'd have to manually deduct the inventory, calculate the cost basis, and then somehow inject a $5 debt for that specific member without inflating your gross retail sales numbers.
+**Der Albtraum:** 
+In einer Tabellenkalkulation müsstest du den Bestand manuell abziehen, die Kostenbasis berechnen und dann irgendwie eine Schuld von 5 $ für genau dieses Mitglied eintragen, ohne deine Brutto-Einzelhandelsumsätze künstlich aufzublähen.
 
-**The BandMath Solution (The "At Cost" POS Checkout):**
-Because BandMath handles inventory and double-entry routing seamlessly, this is processed exactly like a normal fan sale, but utilizing the built-in "At Cost" toggle.
+**Die BandMath-Lösung (Der „At Cost“-POS-Checkout):**
+Da BandMath Bestand und Double-Entry-Routing nahtlos abwickelt, wird dies genau wie ein normaler Fan-Verkauf verbucht – nur unter Verwendung des integrierten „At Cost“-Schalters.
 
-1. Go to the **Point of Sale (POS)** and add the shirt to the cart.
-2. Under the Merch Total, toggle the pricing selector from **Retail** to **At Cost**. This automatically reduces the cart total to match the exact wholesale cost of the items.
-3. Tap **Cash**, ensure the active band member is set to the person taking the shirt, and tap **Go!** to checkout.
-*Note: No physical cash actually needs to change hands.*
+1. Öffne das **Point of Sale (POS)** und lege das Shirt in den Warenkorb.
+2. Schalte unter der Merch-Gesamtsumme die Preisauswahl von **Retail** auf **At Cost** um. Dadurch reduziert sich die Warenkorbsumme automatisch auf den exakten Einkaufspreis der Artikel.
+3. Tippe auf **Cash**, stelle sicher, dass als aktives Bandmitglied die Person ausgewählt ist, die das Shirt nimmt, und tippe auf **Go!**, um den Checkout abzuschließen.
+*Hinweis: Es muss tatsächlich kein physisches Bargeld den Besitzer wechseln.*
 
 ![POS At Cost Toggle](./assets/pos-at-cost-toggle.png)
 
-**Why this works flawlessly:**
-* **Inventory & Analytics:** The POS system automatically deducts the shirt from inventory and logs the sale at $5. This ensures the Sales Analyzer's ROI and profit margins remain 100% accurate (it doesn't look like a shirt was "lost" or stolen).
-* **The Settlement Routing:** The algorithm registers that the band member "collected" $5 in cash. Since no actual cash was put into a lockbox, that member is personally holding the $5. The algorithm will automatically split that $5 revenue among the band, meaning the member will effectively "owe" the rest of the band out of their share, perfectly reimbursing the group for the cost of the shirt!
+**Warum das reibungslos funktioniert:**
+* **Bestand & Analysen:** Das POS-System zieht das Shirt automatisch vom Bestand ab und verbucht den Verkauf mit 5 $. So bleiben der ROI und die Gewinnmargen im **Sales Analyzer** zu 100 % exakt (es sieht nicht so aus, als wäre ein Shirt „verloren gegangen“ oder gestohlen worden).
+* **Das Abrechnungs-Routing:** Der Algorithmus registriert, dass das Bandmitglied 5 $ in bar „eingenommen“ hat. Da kein echtes Bargeld in eine Kasse gelegt wurde, hält dieses Mitglied die 5 $ persönlich. Der Algorithmus teilt diese 5 $ Einnahmen automatisch unter der Band auf, sodass das Mitglied dem Rest der Band effektiv seinen Anteil schuldet und die Kosten des Shirts perfekt an die Gruppe erstattet!

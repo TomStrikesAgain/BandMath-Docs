@@ -1,23 +1,23 @@
-# The Band Bank
+# El Banco de la Banda (`The Band Bank`)
 
-**The Band Bank** is a permanent profile in BandMath that acts as a proxy for your real-world checking account.
+**El Banco de la Banda (`Band Bank`)** es un perfil permanente en BandMath que actúa como equivalente de tu cuenta corriente bancaria real.
 
-BandMath uses **Entity-Based Accounting**. This means it doesn't just calculate a flat percentage of your overall bank balance (e.g., "Alice owns 25% of the total revenue"). Instead, it tracks each member's individual share on a *per-transaction* basis. Because of this, when money goes into the Band Bank, the Bank now *owes* each individual member their respective share of that deposit.
+BandMath utiliza **Contabilidad Basada en Entidades**. Esto significa que no se limita a calcular un porcentaje fijo sobre el saldo total de tu banco (por ejemplo, "Alice es dueña del 25% de los ingresos totales"). En su lugar, rastrea la participación individual de cada miembro *transacción por transacción*. Por ello, cuando entra dinero en el Band Bank, el Banco pasa a *deber* a cada miembro su parte respectiva de ese depósito.
 
-## How it Tracks Ownership
+## Cómo Rastrea la Propiedad
 
-Instead of waiting until the end of the year to slice up a massive pie, BandMath calculates this debt instantly. Every time a $100 merch sale hits the Band Bank, the ledger records that the Bank now owes the individual band members for their specific share of that $100 (using the [Penny Catcher](../Features/06_The_Penny_Catcher.md) algorithm to perfectly balance fractional cents).
+En lugar de esperar hasta final de año para repartir un pastel enorme, BandMath calcula esta deuda al instante. Cada vez que una venta de merch de $100 entra en el Band Bank, el libro mayor registra que el Banco ahora debe a los miembros individuales de la banda su parte específica de esos $100 (usando el algoritmo [Penny Catcher](../Features/06_The_Penny_Catcher.md) para cuadrar a la perfección las fracciones de céntimo).
 
-The Band Bank isn't a savings account where money just sits indefinitely. That money always belongs to somebody. Because it acts purely as a container holding the cash, the exact dollar amount it owes to each member gets routed directly into BandMath's overall debt settlement algorithm. This means the Band Bank's balance simply becomes part of the final settle-up equation.
+El Band Bank no es una cuenta de ahorros donde el dinero simplemente se queda guardado indefinidamente. Ese dinero siempre pertenece a alguien. Como actúa únicamente como un contenedor que custodia el dinero, el importe exacto en dólares o euros que debe a cada miembro se dirige directamente al algoritmo general de liquidación de deudas de BandMath. Esto significa que el saldo del Band Bank simplemente pasa a formar parte de la ecuación final de liquidación.
 
-When it comes time to pay out the band at the end of a tour, you simply look at the standings and log a **Transfer** from the Band Bank to the individual members to settle those exact debts.
+Cuando llegue el momento de pagar a la banda al final de una gira, solo tienes que mirar los saldos en **Standings** y registrar una **Transferencia (`Transfer`)** desde el Band Bank hacia los miembros individuales para saldar esas deudas exactas.
 
-## Keeping it Synced
+## Mantenerlo Sincronizado
 
-While the Band Bank is not digitally linked to your real bank account, its balance in the app should always stay perfectly synced with the actual amount of communal money you have. 
+Aunque el Band Bank no está vinculado digitalmente a tu cuenta bancaria real, su saldo en la aplicación debería mantenerse siempre perfectamente sincronizado con la cantidad real de dinero común que tenéis.
 
-This happens in two ways:
-1. **Automated Payouts:** When you accept a digital merch sale, the funds automatically flow into the Band Bank's balance as soon as Stripe processes the payout.
-2. **Manual Income:** When a venue wires you a performance guarantee (or any other income that hits the bank account directly), you manually log it as an **Income** transaction. By setting the recipient to the Band Bank and selecting the active members in the "Split By" section, the app knows the bank is holding the money, but owes it back to those specific members.
+Esto ocurre de dos maneras:
+1. **Pagos Automáticos (`Automated Payouts`):** Cuando aceptas una venta digital de merch, los fondos fluyen automáticamente al saldo del Band Bank en cuanto Stripe procesa el pago.
+2. **Ingresos Manuales (`Manual Income`):** Cuando una sala os transfiere un caché garantizado (o cualquier otro ingreso que llegue directamente a la cuenta bancaria), lo registras manualmente como una transacción de **Ingreso (`Income`)**. Al establecer el destinatario en el Band Bank y seleccionar a los miembros activos en la sección "Split By", la aplicación sabe que el banco guarda el dinero, pero se lo debe de vuelta a esos miembros específicos.
 
-By treating the band as its own profile, BandMath can elegantly handle scenarios that spreadsheets fail at, such as using the band's communal funds to pay a local sound engineer, or settling out the [Cash Box](./05_The_Cash_Box.md), all while keeping everyone's personal standings mathematically perfect.
+Al tratar a la banda como su propio perfil, BandMath puede gestionar con elegancia escenarios en los que las hojas de cálculo fallan, como usar los fondos comunes de la banda para pagar a un técnico de sonido local o liquidar la [Caja Física (`Cash Box`)](./05_The_Cash_Box.md), todo ello manteniendo los saldos personales de todos matemáticamente perfectos.

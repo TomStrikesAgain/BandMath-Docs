@@ -1,16 +1,16 @@
-# Inventory Missing or Showing Zero
+# Stock manquant ou affiché à zéro
 
-**The Problem:** 
-You are looking at your Merch Stand and an item is showing a much lower quantity than you physically have on hand, or it is reporting `0` inventory entirely—but you know for a fact that you still have some in the merch bin!
+**Le problème :**
+Vous regardez votre **`Merch Stand`** et un article affiche une quantité bien inférieure à ce que vous avez physiquement sous la main, voire un stock à `0` — alors que vous savez pertinemment qu'il en reste dans la caisse de merch !
 
-**The Cause:** 
-You likely have items sitting in your active shopping cart. 
+**La cause :**
+Vous avez probablement des articles en attente dans votre panier actif.
 
-To prevent two band members from accidentally selling the same physical shirt at the exact same time (double-selling), BandMath automatically reserves inventory the moment it is added to a cart. If a shirt is sitting in an active or abandoned cart, it is immediately deducted from the available inventory count, even if the sale hasn't been finalized yet.
+Pour éviter que deux membres du groupe ne vendent accidentellement le même t-shirt physique au même moment (double vente), BandMath réserve automatiquement le stock dès qu'un article est ajouté à un panier. Si un t-shirt reste dans un panier actif ou abandonné, il est immédiatement déduit du stock disponible affiché, même si la vente n'a pas encore été finalisée.
 
-**The Solution:**
-1. Navigate to the **Checkout** or **Cart** screen in the BandMath app.
-2. Review the items currently sitting in the cart.
-3. Tap **Clear Cart** (or swipe to remove the individual items).
+**La solution :**
+1. Rendez-vous sur l'écran **`Checkout`** ou **`Cart`** (Panier) dans l'application BandMath.
+2. Vérifiez les articles actuellement présents dans le panier.
+3. Appuyez sur **`Clear Cart`** (ou balayez pour retirer les articles un par un).
 
-As soon as the cart is emptied, the reserved items are instantly released back into your available inventory, and your counts will return to normal!
+Dès que le panier est vidé, les articles réservés sont instantanément libérés dans votre stock disponible, et vos quantités redeviennent normales !

@@ -1,16 +1,16 @@
-# Inventory Missing or Showing Zero
+# Brakujące stany magazynowe lub zero na stanie
 
-**The Problem:** 
-You are looking at your Merch Stand and an item is showing a much lower quantity than you physically have on hand, or it is reporting `0` inventory entirely—but you know for a fact that you still have some in the merch bin!
+**Problem:**
+Patrzysz na swój **Merch Stand** i widzisz, że dany produkt pokazuje znacznie mniejszą liczbę sztuk niż masz fizycznie pod ręką, albo wręcz wyświetla `0` na stanie — mimo że na pewno masz jeszcze sztuki w skrzyni z merchem!
 
-**The Cause:** 
-You likely have items sitting in your active shopping cart. 
+**Przyczyna:**
+Najprawdopodobniej masz produkty umieszczone w aktywnym koszyku zakupowym.
 
-To prevent two band members from accidentally selling the same physical shirt at the exact same time (double-selling), BandMath automatically reserves inventory the moment it is added to a cart. If a shirt is sitting in an active or abandoned cart, it is immediately deducted from the available inventory count, even if the sale hasn't been finalized yet.
+Aby zapobiec sytuacji, w której dwóch członków zespołu przypadkowo sprzeda tę samą fizyczną koszulkę w tym samym momencie (podwójna sprzedaż), BandMath automatycznie rezerwuje towar w chwili dodania go do koszyka. Jeśli koszulka leży w aktywnym lub porzuconym koszyku, jest natychmiast odejmowana od dostępnego stanu magazynowego, nawet jeśli sprzedaż nie została jeszcze sfinalizowana.
 
-**The Solution:**
-1. Navigate to the **Checkout** or **Cart** screen in the BandMath app.
-2. Review the items currently sitting in the cart.
-3. Tap **Clear Cart** (or swipe to remove the individual items).
+**Rozwiązanie:**
+1. Przejdź do ekranu **Checkout** lub **Cart** w aplikacji BandMath.
+2. Sprawdź produkty znajdujące się aktualnie w koszyku.
+3. Stuknij **Clear Cart** (lub przesuń palcem, aby usunąć pojedyncze pozycje).
 
-As soon as the cart is emptied, the reserved items are instantly released back into your available inventory, and your counts will return to normal!
+Gdy tylko koszyk zostanie opróżniony, zarezerwowane sztuki są natychmiast zwalniane z powrotem do dostępnego magazynu, a stany wracają do normy!

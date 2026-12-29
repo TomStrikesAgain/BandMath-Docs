@@ -1,16 +1,16 @@
-# Inventory Missing or Showing Zero
+# Inventario Faltante o en Cero
 
-**The Problem:** 
-You are looking at your Merch Stand and an item is showing a much lower quantity than you physically have on hand, or it is reporting `0` inventory entirely—but you know for a fact that you still have some in the merch bin!
+**El Problema:**
+Estás mirando tu Puesto de Merch (`Merch Stand`) y un artículo muestra una cantidad mucho menor de la que tienes físicamente a mano, o directamente marca `0` de inventario, ¡pero sabes perfectamente que todavía quedan unidades en la caja de merch!
 
-**The Cause:** 
-You likely have items sitting in your active shopping cart. 
+**La Causa:**
+Es muy probable que tengas artículos metidos en tu carrito de compra activo.
 
-To prevent two band members from accidentally selling the same physical shirt at the exact same time (double-selling), BandMath automatically reserves inventory the moment it is added to a cart. If a shirt is sitting in an active or abandoned cart, it is immediately deducted from the available inventory count, even if the sale hasn't been finalized yet.
+Para evitar que dos miembros de la banda vendan por accidente la misma camiseta física exactamente al mismo tiempo (venta duplicada), BandMath reserva el inventario automáticamente en el momento en que se añade a un carrito. Si una camiseta está en un carrito activo o abandonado, se descuenta al instante del recuento de inventario disponible, incluso si la venta aún no se ha finalizado.
 
-**The Solution:**
-1. Navigate to the **Checkout** or **Cart** screen in the BandMath app.
-2. Review the items currently sitting in the cart.
-3. Tap **Clear Cart** (or swipe to remove the individual items).
+**La Solución:**
+1. Ve a la pantalla **Checkout** o **Cart** en la aplicación BandMath.
+2. Revisa los artículos que están actualmente en el carrito.
+3. Pulsa **Clear Cart** (o desliza para eliminar los artículos individuales).
 
-As soon as the cart is emptied, the reserved items are instantly released back into your available inventory, and your counts will return to normal!
+En cuanto se vacíe el carrito, los artículos reservados se liberan al instante de vuelta a tu inventario disponible, ¡y tus recuentos volverán a la normalidad!

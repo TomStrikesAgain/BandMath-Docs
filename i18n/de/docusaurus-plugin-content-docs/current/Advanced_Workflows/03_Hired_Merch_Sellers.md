@@ -1,45 +1,45 @@
-# Working with Hired Merch Sellers
+# Zusammenarbeit mit bezahlten Merch-Verkäufern
 
-If your band frequently hires local hourly workers to sell merchandise at shows, it might seem complicated to track their cash tills and credit card sales. However, you can perfectly track their cash custody without needing to invite temporary workers to your BandMath workspace using their personal phone numbers or emails.
+Wenn deine Band häufig lokale Stundenkräfte engagiert, um bei Konzerten Merchandise zu verkaufen, wirkt die Abrechnung ihrer Barkassen und Kreditkartenverkäufe vielleicht erst einmal kompliziert. Du kannst ihre Bargeld-Verwahrung jedoch perfekt nachverfolgen, ohne vorübergehende Helfer mit ihren privaten Telefonnummern oder E-Mail-Adressen in deinen BandMath-Workspace einladen zu müssen.
 
-Instead, we recommend setting up dedicated, generic "Merch Station" accounts.
+Stattdessen empfehlen wir, eigene generische „Merch Station“-Konten einzurichten.
 
-## 1. Creating Generic Accounts
+## 1. Generische Konten erstellen
 
-Rather than inviting the individual, an Admin can create a generic **Active Profile** for the merch table.
+Anstatt die Einzelperson einzuladen, kann ein Admin ein generisches **Active Profile** für den Merch-Tisch anlegen.
 
-1. Create a dummy email address or use a band alias (e.g., `merch1@yourband.com`).
-2. Generate an invite code from the **Band Settings** page for a new member named "Merch Station 1".
-3. Download the BandMath app on your dedicated merch iPad or mobile device.
-4. Use the dummy email to create an account and join the band using the invite code.
-5. The device can now remain permanently logged into this generic account.
+1. Lege eine Dummy-E-Mail-Adresse an oder nutze einen Band-Alias (z. B. `merch1@yourband.com`).
+2. Erzeuge auf der Seite **Band Settings** einen Invite Code für ein neues Mitglied namens „Merch Station 1“.
+3. Lade die BandMath-App auf euer dediziertes Merch-iPad oder Smartphone herunter.
+4. Nutze die Dummy-E-Mail, um ein Konto zu erstellen und der Band über den Invite Code beizutreten.
+5. Das Gerät kann nun dauerhaft in diesem generischen Konto eingeloggt bleiben.
 
 :::tip
 
-If you run multiple merch tables at large venues, you can create "Merch Station 2", "Merch Station 3", etc., each with its own device.
+Wenn ihr bei größeren Konzerten mehrere Merch-Stände betreibt, könnt ihr „Merch Station 2“, „Merch Station 3“ usw. anlegen – jeweils mit einem eigenen Gerät.
 
 :::
 
-## 2. Working the Table (POS)
+## 2. Am Tisch arbeiten (POS)
 
-During the show, the hired seller uses the POS on their dedicated device just like any other band member.
+Während der Show nutzt der engagierte Verkäufer das POS auf seinem dedizierten Gerät genau wie jedes andere Bandmitglied.
 
-* **Cash Sales:** When the seller logs a cash sale, BandMath automatically attributes that cash to the "Merch Station 1" profile. In the ledger, Merch Station 1 now "owes" the band that cash because they are physically holding it in their cash box.
-* **Credit Card Sales:** When they log a card sale, the money goes straight to your Band Bank (or the connected Stripe/bank account). Credit card transactions do not affect the seller's physical cash balance in BandMath.
+* **Barverkäufe:** Wenn der Verkäufer einen Barverkauf bucht, ordnet BandMath dieses Bargeld automatisch dem Profil „Merch Station 1“ zu. Im Ledger „schuldet“ Merch Station 1 der Band nun dieses Bargeld, weil es physisch in seiner Kasse liegt.
+* **Kreditkartenverkäufe:** Wenn er einen Kartenverkauf bucht, fließt das Geld direkt in eure Band Bank (oder auf das verknüpfte Stripe-/Bankkonto). Kreditkartentransaktionen wirken sich in BandMath nicht auf den physischen Bargeldsaldo des Verkäufers aus.
 
-## 3. End-of-Night Cash Handoff
+## 3. Bargeldübergabe am Ende des Abends
 
-At the end of the night, it's time to reconcile the till and collect the cash. The BandMath ledger will show exactly how much cash "Merch Station 1" is supposed to be holding based on their cash sales.
+Am Ende der Nacht ist es Zeit für den Kassensturz und das Einsammeln des Bargelds. Das BandMath-Ledger zeigt anhand der Barverkäufe auf den Cent genau, wie viel Bargeld „Merch Station 1“ in der Kasse haben müsste.
 
-1. The hired seller counts their cash box and physically hands the cash over to a bandmate or the Tour Manager.
-2. In BandMath, log a **Transfer** transaction:
+1. Der bezahlte Verkäufer zählt seine Kasse und übergibt das Bargeld physisch einem Bandmitglied oder dem Tour Manager.
+2. Buche in BandMath eine **Transfer**-Transaktion:
    * **Who Paid:** Merch Station 1
-   * **Who Owes:** Tour Manager (or whoever took the cash)
-   * **Amount:** The total cash handed over (e.g., $500)
-3. **The Magic:** This instantly zeroes out the Merch Station's balance (they no longer owe the band anything) and transfers that cash custody to the Tour Manager, who is now responsible for depositing it or keeping it safe!
+   * **Who Owes:** Tour Manager (oder wer auch immer das Geld entgegengenommen hat)
+   * **Amount:** Das insgesamt übergebene Bargeld (z. B. 500 $)
+3. **Der Effekt:** Dadurch wird der Saldo von Merch Station sofort auf null gesetzt (sie schuldet der Band nichts mehr) und die Bargeld-Verwahrung geht auf den Tour Manager über, der nun für die Einzahlung oder sichere Aufbewahrung verantwortlich ist!
 
 :::note
 
-Since the hired sellers are paid separately (e.g. hourly via an eventual paycheck), their pay is completely decoupled from the nightly merch till reconciliation. When you eventually pay them, you can just log that as a standard Expense paid for by the Band Bank!
+Da die engagierten Merch-Verkäufer separat bezahlt werden (z. B. auf Stundenbasis über eine spätere Abrechnung), ist ihr Lohn komplett vom abendlichen Kassensturz entkoppelt. Wenn du sie schließlich bezahlst, kannst du das einfach als ganz normale Expense über die Band Bank verbuchen!
 
 :::

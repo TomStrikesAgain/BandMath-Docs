@@ -1,40 +1,40 @@
-# The Penny Catcher Algorithm
+# Algorytm Penny Catcher
 
-Accounting software is only as good as its ability to balance a ledger. While most apps handle basic arithmetic fine, they often fall apart when dealing with uneven splits and fractions of a cent, leading to ledgers that are perpetually off by $0.01 or $0.02. 
+Oprogramowanie księgowe jest tak dobre, jak jego zdolność do bilansowania księgi. Choć większość aplikacji radzi sobie z prostą arytmetyką, często wykładają się przy nierównych podziałach i ułamkach grosza lub centa, co prowadzi do ksiąg stale rozjechanych o `$0.01` lub `$0.02`.
 
-BandMath solves this using our proprietary **Penny Catcher Algorithm**.
+BandMath rozwiązuje ten problem dzięki naszemu autorskiemu algorytmowi **Penny Catcher**.
 
-## The Problem with Percentages
+## Problem z procentami
 
-Imagine your band has 3 members with an equal 33.33% profit split. 
+Wyobraź sobie, że Twój zespół ma 3 członków z równym podziałem zysku `33.33%`.
 
-You sell a CD for $10.00. 
-* Member A gets $3.333333...
-* Member B gets $3.333333...
-* Member C gets $3.333333...
+Sprzedajesz płytę CD za `$10.00`.
+* Członek A dostaje `$3.333333...`
+* Członek B dostaje `$3.333333...`
+* Członek C dostaje `$3.333333...`
 
-Because physical currency cannot be divided into thirds of a cent, traditional spreadsheet formulas will round these numbers down to $3.33 each. 
+Ponieważ fizycznej waluty nie da się podzielić na trzecie części centa, tradycyjne formuły w arkuszach kalkulacyjnych zaokrąglą te kwoty w dół do `$3.33` dla każdego.
 
-However, $3.33 + $3.33 + $3.33 = $9.99. 
+Jednak `$3.33 + $3.33 + $3.33 = $9.99`.
 
-Where did the remaining $0.01 go? In a standard spreadsheet, that penny is completely lost. Over the course of a 30-date tour with thousands of transactions, these lost pennies snowball, causing the digital ledger to drift away from the actual amount of physical cash in the bank account. 
+Gdzie podział się brakujący `$0.01`? W zwykłym arkuszu kalkulacyjnym ten jeden cent przepada bez śladu. W trakcie 30-koncertowej trasy z tysiącami transakcji takie zgubione grosze narastają jak kula śnieżna, powodując, że cyfrowa księga rozjeżdża się z rzeczywistą ilością fizycznej gotówki na koncie bankowym.
 
-## How the Penny Catcher Works
+## Jak działa Penny Catcher
 
-BandMath never drops remainders. When an uneven split occurs, the Penny Catcher algorithm intercepts the fractional remainder before it can be lost.
+BandMath nigdy nie gubi reszty z dzielenia. Gdy pojawia się nierówny podział, algorytm Penny Catcher przechwytuje ułamkową resztę, zanim zdąży przepaść.
 
-It then algorithmically assigns that stray penny to a band member to ensure the transaction balances perfectly to the exact cent.
+Następnie algorytmicznie przypisuje ten dodatkowy cent jednemu z członków zespołu, zapewniając, że transakcja bilansuje się co do joty.
 
-1. **Transaction 1 ($10.00 split 3 ways):**
-   * Member A receives: $3.34 (Penny Catcher awards the extra cent here)
-   * Member B receives: $3.33
-   * Member C receives: $3.33
-   * *Total: $10.00*
+1. **Transakcja 1 (`$10.00` podzielone na 3 osoby):**
+   * Członek A otrzymuje: `$3.34` (Penny Catcher przyznaje tutaj dodatkowy cent)
+   * Członek B otrzymuje: `$3.33`
+   * Członek C otrzymuje: `$3.33`
+   * *Suma: `$10.00`*
 
-2. **Transaction 2 ($10.00 split 3 ways):**
-   * Member A receives: $3.33 
-   * Member B receives: $3.34 (Penny Catcher awards the extra cent here)
-   * Member C receives: $3.33
-   * *Total: $10.00*
+2. **Transakcja 2 (`$10.00` podzielone na 3 osoby):**
+   * Członek A otrzymuje: `$3.33`
+   * Członek B otrzymuje: `$3.34` (Penny Catcher przyznaje tutaj dodatkowy cent)
+   * Członek C otrzymuje: `$3.33`
+   * *Suma: `$10.00`*
 
-By acting in a round-robin fashion, the algorithm ensures that the ledger remains mathematically perfect, while ensuring that the distribution of those fractional pennies remains completely fair and balanced among the band members over time.
+Działając rotacyjnie (round-robin), algorytm gwarantuje, że księga pozostaje matematycznie bezbłędna, a rozkład ułamkowych centów między członkami zespołu jest w pełni sprawiedliwy i zrównoważony w czasie.

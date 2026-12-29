@@ -1,16 +1,16 @@
-# Data Exports
+# Eksport danych
 
-We believe your data belongs to you. BandMath makes it easy to export your information for accounting, marketing, or personal archives.
+Wierzymy, że Twoje dane należą do Ciebie. BandMath ułatwia eksportowanie informacji do celów księgowych, marketingowych lub do prywatnego archiwum.
 
-## Ledger Export to CSV
+## Eksport księgi do CSV
 
-Need to send your financial records to an accountant for tax season? 
-You can export your entire ledger to a detailed CSV file. The export includes every transaction, the exact date, the payer, the receivers, and the calculated balances.
+Musisz wysłać dokumentację finansową do księgowego na czas rozliczeń podatkowych?
+Możesz wyeksportować całą księgę do szczegółowego pliku CSV. Eksport zawiera każdą transakcję, dokładną datę, płatnika, odbiorców oraz wyliczone salda.
 
-![Data Exports Screen](./assets/data-exports-screen.png)
+![Ekran eksportu danych](./assets/data-exports-screen.png)
 
-## Email Contact List Export
+## Eksport listy kontaktów e-mail
 
-If you've been using the POS system to capture customer emails at the merch table, you can easily export this list. 
+Jeśli używasz systemu POS do zbierania adresów e-mail klientów przy stoliku z merchem, możesz łatwo wyeksportować tę listę.
 
-The exported CSV is perfectly formatted to be imported into any major email marketing platform (like Mailchimp or Klaviyo), allowing you to seamlessly market your next tour or album release to your most loyal fans.
+Wyeksportowany plik CSV jest idealnie sformatowany pod kątem importu do dowolnej popularnej platformy e-mail marketingowej (takiej jak Mailchimp czy Klaviyo), co pozwala sprawnie promować kolejną trasę lub premierę płyty wśród najwierniejszych fanów.

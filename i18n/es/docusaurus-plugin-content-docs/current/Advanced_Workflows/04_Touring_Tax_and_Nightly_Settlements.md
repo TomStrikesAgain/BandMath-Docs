@@ -1,114 +1,114 @@
 ---
 sidebar_position: 4
-sidebar_label: Touring Tax & Nightly Settlements
+sidebar_label: Impuestos de Gira y Liquidaciones Nocturnas
 ---
 
-# Live Music Touring Tax, Ticket VAT & Nightly Settlements (EU & US)
+# Impuestos en Giras de Música en Vivo, IVA de Entradas y Liquidaciones Nocturnas (UE y EE. UU.)
 
-When the lights come up after an encore and everyone gathers in the back office to settle the show, the fastest way for a band, promoter, or venue to accidentally lose money is by splitting **Gross** receipts without backing out consumer tax first.
+Cuando se encienden las luces tras el bis y todo el mundo se reúne en la oficina de producción para liquidar el concierto, la forma más rápida de que una banda, un promotor o una sala pierdan dinero por accidente es repartir los ingresos **Brutos** sin descontar primero los impuestos al consumo.
 
-Whether you are dealing with **Value-Added Tax (VAT)** in the European Union and UK or **Sales Tax** across state lines in the United States, tax collected from fans at the door or the merch table is **not** show revenue—it is money held in trust for the government.
+Tanto si trabajas con el **Impuesto sobre el Valor Añadido (IVA)** en la Unión Europea y Reino Unido como con el **Impuesto sobre las Ventas (*Sales Tax*)** entre estados en Estados Unidos, el impuesto recaudado de los fans en taquilla o en el puesto de merch **no** es ingreso del concierto: es dinero retenido en depósito para el gobierno.
 
-This guide breaks down how live music taxes work in the real world across Europe and North America, why ticket tax and merch tax are almost never the same rate, and how BandMath's **Two-Tier Tax Model** protects every band, tour manager, and venue at the closing table.
+Esta guía explica cómo funcionan en el mundo real los impuestos de la música en vivo en Europa y Norteamérica, por qué el impuesto de las entradas y el del merch casi nunca tienen el mismo tipo impositivo, y cómo el **Modelo Fiscal de Dos Niveles** de BandMath protege a cada banda, tour manager y sala en la mesa de cierre.
 
 ---
 
-## 1. Why Tax Matters at the Night-of-Show Closing Table
+## 1. Por Qué Importan los Impuestos en la Mesa de Cierre de la Noche
 
-Every ticket or T-shirt sold to a fan in a taxable jurisdiction includes a portion owed to the tax authority. To find the true **Net Revenue** from a tax-inclusive sale, you divide the gross price by `1 + Tax Rate`:
+Cada entrada o camiseta vendida a un fan en una jurisdicción sujeta a impuestos incluye una parte que corresponde a la autoridad fiscal. Para hallar el verdadero **Ingreso Neto (`Net Revenue`)** de una venta con impuestos incluidos, divides el precio bruto entre `1 + Tipo Impositivo`:
 
 ```text
 Net Revenue = Gross Receipts / (1 + Tax Rate)
 Tax Set-Aside = Gross Receipts - Net Revenue
 ```
 
-### The "Gross Split" Trap
+### La Trampa del "Reparto Bruto"
 
-Imagine a venue processes **€5,350** in ticket sales in a country with **7% Ticket VAT** (`€5,000` Net Revenue + `€350` VAT):
-* **If you split Gross (`80% / 20%` of €5,350):** The band walks out with €4,280 and the venue keeps €1,070. At the end of the quarter, the venue (as the merchant of record who processed those sales) still owes the government the full **€350** in VAT—leaving the venue with only €720 (`14.4%` instead of `20%`).
-* **If you split Net (`80% / 20%` after backing out 7% VAT):** The **€350** tax set-aside stays with the merchant who processed the tickets so they can pay the government. The remaining **€5,000 Net Ticket Pool** is split cleanly: **€4,000** to the band and **€1,000** to the venue.
+Imagina que una sala procesa **€5,350** en venta de entradas en un país con un **7% de IVA en Entradas** (`€5,000` de Ingreso Neto + `€350` de IVA):
+* **Si repartes sobre el Bruto (`80% / 20%` de €5,350):** La banda se marcha con €4,280 y la sala se queda €1,070. Al final del trimestre, la sala (como comercio titular que procesó esas ventas) sigue debiendo al gobierno los **€350** íntegros de IVA, lo que deja a la sala con solo €720 (`14.4%` en lugar de `20%`).
+* **Si repartes sobre el Neto (`80% / 20%` tras descontar el 7% de IVA):** La reserva fiscal de **€350** se queda con el comercio que procesó las entradas para que pueda pagar al gobierno. Los **€5,000 de Bolsa Neta de Entradas (`Net Ticket Pool`)** restantes se reparten limpiamente: **€4,000** para la banda y **€1,000** para la sala.
 
-### Venue Merch Cuts (`15%–25%`)
+### Porcentajes de Merch de la Sala (`15%–25%`)
 
-The exact same rule applies when a venue takes a percentage of a band's merchandise sales (a "venue merch cut" or "hall fee"):
-* Because the band is the merchant of record on their own **Merch Stand**, the band is legally responsible for remitting the VAT or sales tax on every shirt sold, plus absorbing any Stripe card processing fees.
-* Standard industry practice calculates the venue's merch commission **Net of Tax and Card Processing Fees**. Otherwise, the band would be paying the venue a 20% commission on tax money that belongs to the government and processing fees already kept by Stripe!
+Exactamente la misma regla se aplica cuando una sala se lleva un porcentaje de las ventas de merchandise de la banda (un "venue merch cut" o "hall fee"):
+* Como la banda es el comercio titular en su propio **Puesto de Merch (`Merch Stand`)**, la banda es legalmente responsable de declarar el IVA o impuesto sobre las ventas de cada camiseta vendida, además de asumir las comisiones de procesamiento con tarjeta de Stripe.
+* La práctica estándar del sector calcula la comisión de merch de la sala **Neta de Impuestos y Comisiones de Tarjeta**. De lo contrario, ¡la banda estaría pagando a la sala una comisión del 20% sobre dinero de impuestos que pertenece al gobierno y sobre comisiones ya retenidas por Stripe!
 
 :::tip
-In BandMath, every settlement calculation—both for **Ticket Pools** and **Venue Merch Cuts**—automatically backs out the applicable tax set-aside and card processing fees first, ensuring neither the band nor the house ever pays commission on government tax money.
+En BandMath, cada cálculo de liquidación —tanto para **Bolsas de Entradas (`Ticket Pools`)** como para **Porcentajes de Merch de la Sala (`Venue Merch Cuts`)**— descuenta automáticamente primero la reserva fiscal correspondiente y las comisiones de procesamiento con tarjeta, garantizando que ni la banda ni la sala paguen jamás comisiones sobre dinero de impuestos del gobierno.
 :::
 
 ---
 
-## 2. How Touring Tax Works in the European Union (EU & UK)
+## 2. Cómo Funcionan los Impuestos de Gira en la Unión Europea (UE y Reino Unido)
 
-Under EU VAT law, live concerts and in-person merchandise sales follow the **Place of Supply Rule**: both event admission (tickets) and physical goods sold to fans on-site (merch) are taxed at the rates of the country where the venue is physically located.
+Según la legislación de IVA de la UE, los conciertos en vivo y las ventas presenciales de merchandise siguen la **Regla del Lugar de Prestación / Entrega**: tanto la entrada al evento (tickets) como los bienes físicos vendidos a los fans en el recinto (merch) tributan a los tipos del país donde está ubicada físicamente la sala.
 
-When touring Europe, two critical tax realities affect nearly every show settlement:
+Al girar por Europa, dos realidades fiscales críticas afectan a casi todas las liquidaciones de conciertos:
 
-### Crucial EU Nuance #1: Ticket VAT ≠ Merch VAT
+### Matiz Crucial de la UE #1: IVA de Entradas ≠ IVA de Merch
 
-Almost every EU member state treats live concert admission as a protected cultural activity with a **reduced VAT rate**, while taxing physical merchandise (T-shirts, hoodies, vinyl, hats) at the **standard goods rate**:
+Casi todos los estados miembros de la UE tratan el acceso a conciertos en vivo como una actividad cultural protegida con un **tipo de IVA reducido**, mientras que gravan el merchandise físico (camisetas, sudaderas, vinilos, gorras) al **tipo general de bienes**:
 
-| Country | Concert Ticket VAT (Reduced Cultural Rate) | Physical Merch VAT (Standard Goods Rate) |
+| País | IVA de Entradas de Concierto (Tipo Cultural Reducido) | IVA de Merch Físico (Tipo General de Bienes) |
 | :--- | :--- | :--- |
-| **Germany** | `7%` | `19%` |
-| **France** | `5.5%` *(or `2.1%` for qualifying early runs)* | `20%` |
-| **Netherlands** | `9%` | `21%` |
-| **Belgium** | `6%` | `21%` |
-| **Spain** | `10%` | `21%` |
+| **Alemania** | `7%` | `19%` |
+| **Francia** | `5.5%` *(o `2.1%` para primeras funciones calificadas)* | `20%` |
+| **Países Bajos** | `9%` | `21%` |
+| **Bélgica** | `6%` | `21%` |
+| **España** | `10%` | `21%` |
 | **Austria** | `13%` | `20%` |
-| **Poland** | `8%` | `23%` |
+| **Polonia** | `8%` | `23%` |
 
-Because of this gap, a single "Show Tax Rate" can never accurately settle both the box office and the merch table in Europe.
+Debido a esta diferencia, un único "Tipo Impositivo del Concierto" nunca puede liquidar con precisión tanto la taquilla como el puesto de merch en Europa.
 
-### Crucial EU Nuance #2: VAT-Registered Headliners vs. VAT-Exempt Openers (`0%` SME)
+### Matiz Crucial de la UE #2: Cabezas de Cartel Sujetos a IVA vs. Teloneros Exentos (`0%` PYME)
 
-On a multi-band bill, different bands on the exact same stage often have completely different legal tax statuses:
-* **VAT-Registered Touring Acts & Venues:** Established touring bands and venues registered for VAT must back out `19%–21%` VAT on their merch sales.
-* **VAT-Exempt Indie & Support Bands (`0%`):** Emerging bands operating under their country's small-business exemption (such as Germany's *Kleinunternehmerregelung*, France's *Franchise en base de TVA*, or the **EU Cross-Border SME Scheme**) are legally **VAT-exempt (`0%`)**. They do not charge VAT on their merch and cannot deduct input VAT.
+En un cartel con varias bandas, distintas bandas sobre exactamente el mismo escenario suelen tener estatus fiscales legales completamente diferentes:
+* **Artistas en Gira y Salas Registrados en el IVA:** Las bandas consolidadas y las salas registradas a efectos de IVA deben descontar el `19%–21%` de IVA en sus ventas de merch.
+* **Bandas Indie y Teloneras Exentas de IVA (`0%`):** Las bandas emergentes que operan bajo la exención de pequeñas empresas de su país (como la *Kleinunternehmerregelung* de Alemania, la *Franchise en base de TVA* de Francia o el **Régimen Transfronterizo de PYMEs de la UE**) están legalmente **exentas de IVA (`0%`)**. No cobran IVA en su merch y no pueden deducir IVA soportado.
 
-If a closing room forced a flat `20%` merch VAT rate onto a VAT-exempt opener, it would artificially shrink their net merch total before calculating a venue cut. Conversely, if it forced `0%` onto a VAT-registered headliner, the headliner would overpay the venue cut out of their VAT liability.
-
----
-
-## 3. How Touring Sales Tax Works in the United States
-
-In the United States, there is no federal VAT. Instead, retail sales are governed by state, county, and municipal **Sales Tax** (plus local **Admissions / Amusement Taxes** on tickets in certain cities and states).
-
-### Physical Presence Nexus on Tour
-
-When your band sets up a merch table inside a venue in another state, selling physical goods in person generally creates temporary **physical presence nexus** in that jurisdiction for the night of the show:
-* **Local Rate Variations:** A Tuesday night show in Austin, Texas (`8.25%` combined state + city sales tax) has a completely different rate than a Thursday night show in Portland, Oregon (`0%` state sales tax).
-* **Product-Specific Exemptions:** A few US states exempt everyday clothing (like T-shirts and hoodies) below a certain dollar threshold while still taxing vinyl, posters, and accessories (for example, Pennsylvania, New Jersey, Massachusetts, and New York below `$110`).
-
-### Tax-Inclusive Flat Pricing at the Merch Table
-
-No band wants to make change with coins in a dark club because a `$30` T-shirt rang up at `$32.48` with tax. Working bands across the US price their merch in clean, round, **tax-inclusive** numbers (`$30 T-Shirt`, `$40 Vinyl`).
-
-During the show, fans pay flat round prices. At the end of the night, BandMath uses tax-inclusive math (`$30 / 1.0825 = $27.71 Net`, `$2.29 Tax Set-Aside`) to route the exact tax portion into your [VAT Bank](../Team_Management/06_The_VAT_Bank.md) and compute the venue's merch cut strictly on your `$27.71` net revenue.
+Si una sala de cierre obligara a aplicar un IVA fijo del `20%` a un telonero exento de IVA, reduciría artificialmente su total neto de merch antes de calcular el porcentaje de la sala. A la inversa, si aplicara un `0%` a un cabeza de cartel sujeto a IVA, el cabeza de cartel pagaría de más a la sala a costa de su propia obligación de IVA.
 
 ---
 
-## 4. How BandMath Models This Cleanly: Two-Tier Transparency
+## 3. Cómo Funcionan los Impuestos sobre las Ventas en Giras por Estados Unidos
 
-To support both EU reduced-ticket / standard-merch VAT rules and multi-band bills with mixed tax statuses, BandMath separates show taxation into two transparent, independent tiers:
+En Estados Unidos no existe un IVA federal. En su lugar, las ventas minoristas se rigen por el **Impuesto sobre las Ventas (`Sales Tax`)** estatal, del condado y municipal (además de **Impuestos Locales de Admisión / Espectáculos** sobre las entradas en determinadas ciudades y estados).
 
-### Tier 1: Standardized Event Ticket Tax Rate
+### Nexo de Presencia Física en Gira
 
-Ticket tax applies to admission to a specific event in a specific venue, so it is standardized across the entire show:
-1. **Set Upfront on the Event:** The Event Organizer (Venue, Tour Manager, or Originating Band) sets the **Event Ticket Tax Rate** when creating or editing the event.
-2. **Visible in the Event Header:** Every participant on the bill can see the active ticket tax badge (e.g., **`[ TICKET TAX 7% ]`**) right in the Event Header, and the organizer can adjust it prior to locking the final settlement.
-3. **Protects Every Ticket Collector:** Every ticket sold for that event—whether an online pre-sale or a Door Ticket rung up in cash or Tap to Pay by the Venue, Tour Manager, or any Band—uses that single agreed **Event Ticket Tax Rate**. Whoever processed the ticket sale retains the exact tax set-aside in their own account so they are never left short when filing taxes, while the **Net Ticket Pool** flows into the Closing Room for the split.
+Cuando tu banda monta un puesto de merch dentro de una sala en otro estado, vender bienes físicos en persona genera por lo general un **nexo de presencia física** temporal en esa jurisdicción durante la noche del concierto:
+* **Variaciones de Tipos Locales:** Un concierto un martes por la noche en Austin, Texas (`8.25%` de impuesto combinado estatal + municipal) tiene un tipo completamente distinto al de un concierto un jueves por la noche en Portland, Oregón (`0%` de impuesto estatal).
+* **Exenciones Específicas de Producto:** Algunos estados de EE. UU. eximen la ropa de uso diario (como camisetas y sudaderas) por debajo de cierto umbral en dólares, mientras siguen gravando vinilos, pósteres y accesorios (por ejemplo, Pensilvania, Nueva Jersey, Massachusetts y Nueva York por debajo de `$110`).
 
-### Tier 2: Per-Band Merch Tax Rate with Deal Sheet Transparency
+### Precios Redondos con Impuestos Incluidos en el Puesto de Merch
 
-Because every band is the legal merchant of record for their own merchandise, each band controls their own **Merch Tax Rate** inside their Band Settings (or directly from their **Show Call Sheet** card):
-1. **Automatic VAT Bank Routing:** Whenever a band sells merch in the **Merch Stand** at a show, their configured Merch Tax Rate automatically sets aside the tax liability into their band's [VAT Bank](../Team_Management/06_The_VAT_Bank.md) in **Standings**.
-2. **Call Sheet & Deal Sheet Transparency:** In a multi-band closing room, a venue or promoter should never have to guess why two bands with similar gross merch sales have different net numbers. BandMath prints each band's declared Merch Tax Rate directly on:
-   * Their **Show Call Sheet Info Card** (visible to the Closing Officer and band).
-   * Every **Deal Sheet** merch cut line item—displaying the exact math in plain sight (for example, `15% of €228.77 (Net of 19% VAT & Stripe)` for a VAT-registered headliner, or `15% of €142.50 (0% VAT · Net of Stripe)` for a VAT-exempt opener).
+Ninguna banda quiere andar dando cambio con monedas en un club oscuro porque una camiseta de `$30` marcó `$32.48` con impuestos. Las bandas en activo de todo EE. UU. fijan los precios de su merch en números limpios y redondos **con impuestos incluidos** (`Camiseta $30`, `Vinilo $40`).
+
+Durante el concierto, los fans pagan precios redondos. Al final de la noche, BandMath utiliza el cálculo con impuestos incluidos (`$30 / 1.0825 = $27.71 Neto`, `$2.29 Reserva Fiscal`) para dirigir la porción exacta de impuestos a tu [VAT Bank](../Team_Management/06_The_VAT_Bank.md) y calcular el porcentaje de merch de la sala estrictamente sobre tus `$27.71` de ingreso neto.
+
+---
+
+## 4. Cómo Modela Esto BandMath con Limpieza: Transparencia en Dos Niveles
+
+Para soportar tanto las reglas de IVA reducido en entradas / general en merch de la UE como los carteles con varias bandas de distintos estatus fiscales, BandMath separa la tributación del concierto en dos niveles independientes y transparentes:
+
+### Nivel 1: Tipo Impositivo Estandarizado de Entradas del Evento
+
+El impuesto de entradas se aplica al acceso a un evento concreto en una sala concreta, por lo que está estandarizado en todo el concierto:
+1. **Configurado de Antemano en el Evento:** El Organizador del Evento (Sala, Tour Manager o Banda Promotora) establece el **Tipo Impositivo de Entradas del Evento (`Event Ticket Tax Rate`)** al crear o editar el evento.
+2. **Visible en la Cabecera del Evento:** Todos los participantes del cartel pueden ver la insignia activa del impuesto de entradas (por ejemplo, **`[ TICKET TAX 7% ]`**) directamente en la Cabecera del Evento, y el organizador puede ajustarlo antes de bloquear la liquidación final.
+3. **Protege a Cada Recaudador de Entradas:** Cada entrada vendida para ese evento —ya sea una preventa online o una Entrada en Puerta cobrada en efectivo o con Tap to Pay por la Sala, el Tour Manager o cualquier Banda— utiliza ese mismo **Tipo Impositivo de Entradas del Evento** acordado. Quien procesó la venta de la entrada retiene la reserva fiscal exacta en su propia cuenta para no quedarse corto al presentar impuestos, mientras que la **Bolsa Neta de Entradas (`Net Ticket Pool`)** pasa a la Sala de Cierre (`Closing Room`) para el reparto.
+
+### Nivel 2: Tipo Impositivo de Merch por Banda con Transparencia en la Hoja de Acuerdo (`Deal Sheet`)
+
+Como cada banda es el comercio titular legal de su propio merchandise, cada banda controla su propio **Tipo Impositivo de Merch (`Merch Tax Rate`)** dentro de sus **Band Settings** (o directamente desde su tarjeta **Show Call Sheet**):
+1. **Enrutamiento Automático al VAT Bank:** Siempre que una banda vende merch en el **Merch Stand** durante un concierto, su Tipo Impositivo de Merch configurado aparta automáticamente la obligación fiscal en el [VAT Bank](../Team_Management/06_The_VAT_Bank.md) de su banda dentro de **Standings**.
+2. **Transparencia en la Hoja de Ruta y Hoja de Acuerdo:** En una sala de cierre con varias bandas, una sala o promotor nunca debería tener que adivinar por qué dos bandas con ventas brutas de merch similares tienen cifras netas diferentes. BandMath imprime el Tipo Impositivo de Merch declarado por cada banda directamente en:
+   * Su **Tarjeta de Información de Show Call Sheet** (visible para el Responsable de Cierre y la banda).
+   * Cada línea de porcentaje de merch de la **Deal Sheet**, mostrando el cálculo exacto a la vista (por ejemplo, `15% of €228.77 (Net of 19% VAT & Stripe)` para un cabeza de cartel sujeto a IVA, o `15% of €142.50 (0% VAT · Net of Stripe)` para un telonero exento de IVA).
 
 :::note
-Need to change your band's Merch Tax Rate when crossing a border on tour? Update your tax rate in **Band Settings** before opening your Merch Stand for the night, and BandMath will apply the new rate to that night's sales and Deal Sheet without altering any of your previous shows!
+¿Necesitas cambiar el Tipo Impositivo de Merch de tu banda al cruzar una frontera en gira? Actualiza tu tipo impositivo en **Band Settings** antes de abrir tu Puesto de Merch esa noche, y BandMath aplicará el nuevo tipo a las ventas y a la Deal Sheet de esa noche sin alterar ninguno de tus conciertos anteriores.
 :::

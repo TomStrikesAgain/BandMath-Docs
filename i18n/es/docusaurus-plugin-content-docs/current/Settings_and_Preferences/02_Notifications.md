@@ -1,18 +1,18 @@
-# Notifications
+# Notificaciones
 
-BandMath keeps you informed about important financial events in your band's workspace.
+BandMath te mantiene informado sobre los eventos financieros importantes en el espacio de trabajo de tu banda.
 
-## System Alerts
+## Alertas del Sistema
 
-Currently, BandMath relies primarily on in-app alerts and transactional emails (such as payment receipts or subscription warnings from Stripe). 
+Actualmente, BandMath se apoya principalmente en alertas dentro de la aplicación y correos electrónicos transaccionales (como recibos de pago o avisos de suscripción de Stripe).
 
-If a recurring subscription payment fails, you will receive an email from our billing provider to the email address associated with the Admin account.
+Si falla un pago recurrente de suscripción, recibirás un correo electrónico de nuestro proveedor de facturación en la dirección asociada a la cuenta de Admin.
 
-## Future Notification Updates
+## Futuras Actualizaciones de Notificaciones
 
-We are actively developing push notifications to alert you when:
-* You are added to a transaction by another member
-* Your band's inventory levels drop below a critical threshold (The Sales Analyzer currently provides these warnings in-app, but soon they will be pushed to your phone).
-* A settlement period has closed.
+Estamos desarrollando activamente notificaciones push para avisarte cuando:
+* Otro miembro te añade a una transacción.
+* Los niveles de inventario de tu banda caen por debajo de un umbral crítico (el Analizador de Ventas / `Sales Analyzer` ya ofrece estos avisos dentro de la app, pero pronto llegarán como notificación a tu teléfono).
+* Se cierra un periodo de liquidación.
 
-Stay tuned to our blog for updates on these features!
+¡Permanece atento a nuestro blog para enterarte de las novedades sobre estas funciones!

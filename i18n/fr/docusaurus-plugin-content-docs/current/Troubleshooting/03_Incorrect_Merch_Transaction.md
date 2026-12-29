@@ -1,14 +1,14 @@
-# The Incorrect Merch Transaction
+# Erreur sur une transaction merch
 
-**The Scenario:** 
-A band member was rushing at the merch table and accidentally checked out the wrong item or size (e.g., ringing up a Medium shirt instead of a Large). They realize the mistake a few minutes later and need to fix it.
+**Le scénario :**
+Un membre du groupe était pressé au stand de merch et a encaissé par erreur le mauvais article ou la mauvaise taille (par exemple, un t-shirt M au lieu d'un L). Il s'en rend compte quelques minutes plus tard et doit corriger l'erreur.
 
-**The Solution: Manual Inventory Override**
-Whether the customer paid with Cash or Credit Card, you **should not delete the transaction** if the total dollar amount charged was correct. Deleting a transaction that was paid via Credit Card in BandMath does not automatically refund your payment processor (like Stripe or Square), and you do not want to force the customer to swipe their card again or hand back cash for a simple inventory logging mistake.
+**La solution : ajustement manuel du stock**
+Que le client ait payé en espèces ou par carte bancaire, vous **ne devez pas supprimer la transaction** si le montant total encaissé était correct. Supprimer dans BandMath une transaction payée par carte bancaire ne déclenche pas de remboursement automatique auprès de votre prestataire de paiement (comme Stripe ou Square), et vous ne voulez pas obliger le client à repasser sa carte ou lui rendre du liquide pour une simple erreur de saisie de stock.
 
-To fix the error:
-1. Leave the transaction alone in the Ledger. The financial amount perfectly matches the money deposited into your cash box or bank account. 
-2. An Admin should navigate to the **Merch Inventory** page and long press the item. 
-3. Manually adjust the stock counts to reflect reality (e.g., manually add +1 to the Medium shirt stock, and subtract -1 from the Large shirt stock). 
+Pour corriger l'erreur :
+1. Laissez la transaction intacte dans le grand livre. Le montant financier correspond exactement à l'argent déposé dans votre caisse ou sur votre compte bancaire.
+2. Un Admin doit se rendre sur la page **`Merch Inventory`** et effectuer un appui long sur l'article concerné.
+3. Ajustez manuellement les quantités en stock pour refléter la réalité (par exemple, ajoutez manuellement `+1` au stock du t-shirt M et retirez `-1` au stock du t-shirt L).
 
-This instantly corrects your physical inventory counts for the rest of the tour without creating a messy trail of deleted transactions in your financial ledger.
+Cela corrige instantanément vos niveaux de stock physique pour le reste de la tournée sans laisser de traces de transactions supprimées dans votre grand livre financier.
