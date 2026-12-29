@@ -1,21 +1,21 @@
-# The "At-Cost" Member Purchase
+# Zakup członka zespołu „po kosztach” (`At Cost`)
 
-**The Scenario:** 
-A band member wants to buy one of the band's shirts for themselves, but they only want to pay the wholesale cost (e.g., the shirt costs $5 to print, but retails for $25). They want to take the shirt, ensure the inventory stays accurate, and properly reimburse the rest of the band for the wholesale cost.
+**Scenariusz:**
+Członek zespołu chce wziąć jedną z koszulek zespołu dla siebie, ale chce zapłacić jedynie koszt hurtowy produkcji (np. wydruk koszulki kosztuje `$5`, a w sprzedaży detalicznej kosztuje `$25`). Chce zabrać koszulkę, dopilnować, aby stan magazynowy pozostał dokładny, oraz uczciwie zwrócić reszcie zespołu koszt zakupu.
 
-**The Nightmare:** 
-In a spreadsheet, you'd have to manually deduct the inventory, calculate the cost basis, and then somehow inject a $5 debt for that specific member without inflating your gross retail sales numbers.
+**Koszmar:**
+W arkuszu kalkulacyjnym trzeba by ręcznie odjąć sztukę z magazynu, policzyć koszt własny, a potem jakoś dopisać temu konkretnemu członkowi `$5` długu bez sztucznego zawyżania przychodów ze sprzedaży detalicznej.
 
-**The BandMath Solution (The "At Cost" POS Checkout):**
-Because BandMath handles inventory and double-entry routing seamlessly, this is processed exactly like a normal fan sale, but utilizing the built-in "At Cost" toggle.
+**Rozwiązanie BandMath (kasa POS w trybie „At Cost”):**
+Ponieważ BandMath płynnie obsługuje magazyn i księgowanie podwójnym zapisem, obsługuje się to dokładnie tak samo jak zwykłą sprzedaż dla fana, ale z użyciem wbudowanego przełącznika „At Cost”.
 
-1. Go to the **Point of Sale (POS)** and add the shirt to the cart.
-2. Under the Merch Total, toggle the pricing selector from **Retail** to **At Cost**. This automatically reduces the cart total to match the exact wholesale cost of the items.
-3. Tap **Cash**, ensure the active band member is set to the person taking the shirt, and tap **Go!** to checkout.
-*Note: No physical cash actually needs to change hands.*
+1. Przejdź do **Point of Sale (POS)** i dodaj koszulkę do koszyka.
+2. Pod sumą **Merch Total** przełącz selektor cen z **Retail** na **At Cost**. To automatycznie obniży sumę koszyka do dokładnego kosztu hurtowego produktów.
+3. Stuknij **Cash**, upewnij się, że aktywny członek zespołu jest ustawiony na osobę zabierającą koszulkę, i stuknij **Go!**, aby sfinalizować.
+*Uwaga: żadna fizyczna gotówka nie musi faktycznie przechodzić z ręki do ręki.*
 
-![POS At Cost Toggle](./assets/pos-at-cost-toggle.png)
+![Przełącznik At Cost w POS](./assets/pos-at-cost-toggle.png)
 
-**Why this works flawlessly:**
-* **Inventory & Analytics:** The POS system automatically deducts the shirt from inventory and logs the sale at $5. This ensures the Sales Analyzer's ROI and profit margins remain 100% accurate (it doesn't look like a shirt was "lost" or stolen).
-* **The Settlement Routing:** The algorithm registers that the band member "collected" $5 in cash. Since no actual cash was put into a lockbox, that member is personally holding the $5. The algorithm will automatically split that $5 revenue among the band, meaning the member will effectively "owe" the rest of the band out of their share, perfectly reimbursing the group for the cost of the shirt!
+**Dlaczego to działa bezbłędnie:**
+* **Magazyn i analityka:** System POS automatycznie odejmuje koszulkę ze stanu magazynowego i zapisuje sprzedaż na kwotę `$5`. Dzięki temu wskaźniki ROI i marże zysku w **Sales Analyzer** pozostają w 100% dokładne (nie wygląda to tak, jakby koszulka „zginęła” lub została skradziona).
+* **Kierowanie rozliczeń:** Algorytm rejestruje, że członek zespołu „odebrał” `$5` w gotówce. Ponieważ żadna prawdziwa gotówka nie trafiła do kasetki, to ten członek osobiście trzyma owe `$5`. Algorytm automatycznie podzieli ten przychód `$5` między zespół, co oznacza, że ten członek efektywnie „odda” reszcie zespołu ich część ze swojego udziału, idealnie zwracając grupie koszt koszulki!

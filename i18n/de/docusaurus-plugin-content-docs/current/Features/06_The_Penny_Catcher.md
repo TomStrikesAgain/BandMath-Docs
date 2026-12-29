@@ -1,40 +1,40 @@
-# The Penny Catcher Algorithm
+# Der Penny-Catcher-Algorithmus
 
-Accounting software is only as good as its ability to balance a ledger. While most apps handle basic arithmetic fine, they often fall apart when dealing with uneven splits and fractions of a cent, leading to ledgers that are perpetually off by $0.01 or $0.02. 
+Eine Buchhaltungssoftware ist nur so gut wie ihre Fähigkeit, ein Ledger exakt auszugleichen. Während die meisten Apps einfache Grundrechenarten problemlos beherrschen, scheitern sie oft bei ungeraden Aufteilungen und Cent-Bruchteilen – was zu Büchern führt, die dauerhaft um 0,01 $ oder 0,02 $ danebenliegen.
 
-BandMath solves this using our proprietary **Penny Catcher Algorithm**.
+BandMath löst dieses Problem mit unserem proprietären **Penny Catcher Algorithmus**.
 
-## The Problem with Percentages
+## Das Problem mit Prozentwerten
 
-Imagine your band has 3 members with an equal 33.33% profit split. 
+Stell dir vor, deine Band hat 3 Mitglieder mit einer gleichmäßigen Gewinnaufteilung von je 33,33 %.
 
-You sell a CD for $10.00. 
-* Member A gets $3.333333...
-* Member B gets $3.333333...
-* Member C gets $3.333333...
+Ihr verkauft eine CD für 10,00 $.
+* Mitglied A erhält 3,333333... $
+* Mitglied B erhält 3,333333... $
+* Mitglied C erhält 3,333333... $
 
-Because physical currency cannot be divided into thirds of a cent, traditional spreadsheet formulas will round these numbers down to $3.33 each. 
+Da physisches Geld nicht in Drittel-Cents aufgeteilt werden kann, runden herkömmliche Tabellenkalkulationen diese Beträge jeweils auf 3,33 $ ab.
 
-However, $3.33 + $3.33 + $3.33 = $9.99. 
+Allerdings gilt: 3,33 $ + 3,33 $ + 3,33 $ = 9,99 $.
 
-Where did the remaining $0.01 go? In a standard spreadsheet, that penny is completely lost. Over the course of a 30-date tour with thousands of transactions, these lost pennies snowball, causing the digital ledger to drift away from the actual amount of physical cash in the bank account. 
+Wo ist der verbleibende 0,01 $ geblieben? In einer normalen Tabelle geht dieser Cent komplett verloren. Über eine Tour mit 30 Konzerten und Tausenden von Transaktionen summieren sich diese verlorenen Cents, sodass das digitale Ledger immer weiter vom tatsächlich vorhandenen Bargeld auf dem Bankkonto abweicht.
 
-## How the Penny Catcher Works
+## So funktioniert der Penny Catcher
 
-BandMath never drops remainders. When an uneven split occurs, the Penny Catcher algorithm intercepts the fractional remainder before it can be lost.
+BandMath lässt niemals Restbeträge unter den Tisch fallen. Tritt eine ungerade Aufteilung auf, fängt der Penny-Catcher-Algorithmus den verbleibenden Cent-Bruchteil ab, bevor er verloren gehen kann.
 
-It then algorithmically assigns that stray penny to a band member to ensure the transaction balances perfectly to the exact cent.
+Anschließend weist er diesen einzelnen Cent algorithmisch einem Bandmitglied zu, damit die Transaktion auf den Cent genau aufgeht.
 
-1. **Transaction 1 ($10.00 split 3 ways):**
-   * Member A receives: $3.34 (Penny Catcher awards the extra cent here)
-   * Member B receives: $3.33
-   * Member C receives: $3.33
-   * *Total: $10.00*
+1. **Transaktion 1 (10,00 $ aufgeteilt auf 3 Personen):**
+   * Mitglied A erhält: 3,34 $ (Der Penny Catcher vergibt hier den zusätzlichen Cent)
+   * Mitglied B erhält: 3,33 $
+   * Mitglied C erhält: 3,33 $
+   * *Gesamt: 10,00 $*
 
-2. **Transaction 2 ($10.00 split 3 ways):**
-   * Member A receives: $3.33 
-   * Member B receives: $3.34 (Penny Catcher awards the extra cent here)
-   * Member C receives: $3.33
-   * *Total: $10.00*
+2. **Transaktion 2 (10,00 $ aufgeteilt auf 3 Personen):**
+   * Mitglied A erhält: 3,33 $
+   * Mitglied B erhält: 3,34 $ (Der Penny Catcher vergibt hier den zusätzlichen Cent)
+   * Mitglied C erhält: 3,33 $
+   * *Gesamt: 10,00 $*
 
-By acting in a round-robin fashion, the algorithm ensures that the ledger remains mathematically perfect, while ensuring that the distribution of those fractional pennies remains completely fair and balanced among the band members over time.
+Durch dieses Rotationsprinzip (Round-Robin) stellt der Algorithmus sicher, dass das Ledger mathematisch perfekt bleibt und sich diese einzelnen Cents über die Zeit hinweg vollkommen fair und gleichmäßig auf alle Bandmitglieder verteilen.

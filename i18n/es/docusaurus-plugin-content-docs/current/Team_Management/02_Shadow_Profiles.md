@@ -1,20 +1,20 @@
-# Shadow Profiles
+# Perfiles Sombra (`Shadow Profiles`)
 
-BandMath's architecture is designed around a unique concept called **Shadow Profiles**. This feature exists because we understand the reality of touring bands: not everyone wants to download a finance app. 
+La arquitectura de BandMath está diseñada en torno a un concepto único llamado **Perfiles Sombra (`Shadow Profiles`)**. Esta función existe porque entendemos la realidad de las bandas de gira: no todo el mundo quiere descargarse una aplicación de finanzas.
 
-Whether it's a stubborn drummer or a temporary hired musician, you still need to track their financial shares and debts accurately.
+Ya sea un batería cabezota o un músico contratado temporalmente, sigues necesitando rastrear sus participaciones financieras y deudas con precisión.
 
-## What is a Shadow Profile?
+## ¿Qué es un Perfil Sombra?
 
-When an Admin adds a new member to the band's roster, BandMath creates a "Shadow Profile" in the database. This profile has a name and a role, but it is not yet attached to a real user account.
+Cuando un Admin añade un nuevo miembro a la plantilla de la banda, BandMath crea un "Perfil Sombra" en la base de datos. Este perfil tiene un nombre y un rol, pero todavía no está vinculado a una cuenta de usuario real.
 
-Because the Shadow Profile exists in your band's ledger, you can immediately start assigning transactions to them. You can log that the Shadow Profile paid for gas, or that they owe a split of the hotel bill. BandMath will calculate their balances and settlements perfectly, just as it would for an active user.
+Como el Perfil Sombra existe en el libro mayor de tu banda, puedes empezar a asignarle transacciones de inmediato. Puedes registrar que el Perfil Sombra pagó la gasolina o que debe una parte de la factura del hotel. BandMath calculará sus saldos y liquidaciones a la perfección, exactamente igual que lo haría para un usuario activo.
 
-## Active Profiles vs. Shadow Profiles
+## Perfiles Activos vs. Perfiles Sombra
 
-* **Active Profiles:** These are members who have downloaded the BandMath app, created an account, and joined the band using an invite code. They can log in and see their own balances on their phone.
-* **Shadow Profiles:** These are placeholders in your ledger. The Admin tracks their finances on their behalf.
+* **Perfiles Activos (`Active Profiles`):** Son miembros que han descargado la aplicación BandMath, han creado una cuenta y se han unido a la banda mediante un código de invitación. Pueden iniciar sesión y ver sus propios saldos en su teléfono.
+* **Perfiles Sombra (`Shadow Profiles`):** Son marcadores de posición en tu libro mayor. El Admin lleva el seguimiento de sus finanzas en su nombre.
 
-## Transitioning to an Active Profile
+## Pasar a un Perfil Activo
 
-If a member with a Shadow Profile decides they *do* want to download the app, they can easily claim their profile and instantly access all their historical data. See [Claiming a Profile](./03_Claiming_a_Profile.md) for instructions on how this process works.
+Si un miembro con un Perfil Sombra decide que *sí* quiere descargarse la aplicación, puede reclamar su perfil fácilmente y acceder al instante a todo su historial de datos. Consulta [Reclamar un Perfil (`Claiming a Profile`)](./03_Claiming_a_Profile.md) para ver instrucciones sobre cómo funciona este proceso.

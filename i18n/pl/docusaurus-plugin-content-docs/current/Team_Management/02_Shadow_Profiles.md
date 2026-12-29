@@ -1,20 +1,20 @@
-# Shadow Profiles
+# Profile Cienia (`Shadow Profiles`)
 
-BandMath's architecture is designed around a unique concept called **Shadow Profiles**. This feature exists because we understand the reality of touring bands: not everyone wants to download a finance app. 
+Architektura BandMath została zaprojektowana wokół unikalnej koncepcji o nazwie **Shadow Profiles (Profile Cienia)**. Funkcja ta powstała, ponieważ rozumiemy realia zespołów w trasie: nie każdy chce pobierać kolejną aplikację finansową.
 
-Whether it's a stubborn drummer or a temporary hired musician, you still need to track their financial shares and debts accurately.
+Niezależnie od tego, czy chodzi o opornego perkusistę, czy o tymczasowego muzyka sesyjnego, nadal musisz dokładnie śledzić ich udziały finansowe i rozliczenia.
 
-## What is a Shadow Profile?
+## Czym jest Profil Cień?
 
-When an Admin adds a new member to the band's roster, BandMath creates a "Shadow Profile" in the database. This profile has a name and a role, but it is not yet attached to a real user account.
+Gdy Admin dodaje nowego członka do składu zespołu, BandMath tworzy w bazie danych „Profil Cień” (`Shadow Profile`). Taki profil ma imię i rolę, ale nie jest jeszcze powiązany z prawdziwym kontem użytkownika.
 
-Because the Shadow Profile exists in your band's ledger, you can immediately start assigning transactions to them. You can log that the Shadow Profile paid for gas, or that they owe a split of the hotel bill. BandMath will calculate their balances and settlements perfectly, just as it would for an active user.
+Ponieważ Profil Cień istnieje w księdze zespołu, możesz od razu przypisywać do niego transakcje. Możesz zapisać, że Profil Cień zapłacił za paliwo albo że jest winien swoją część rachunku za hotel. BandMath obliczy jego salda i rozliczenia bezbłędnie — dokładnie tak samo, jak dla aktywnego użytkownika.
 
-## Active Profiles vs. Shadow Profiles
+## Aktywne profile vs. Profile Cienia
 
-* **Active Profiles:** These are members who have downloaded the BandMath app, created an account, and joined the band using an invite code. They can log in and see their own balances on their phone.
-* **Shadow Profiles:** These are placeholders in your ledger. The Admin tracks their finances on their behalf.
+* **Aktywne profile (`Active Profiles`):** To członkowie, którzy pobrali aplikację BandMath, założyli konto i dołączyli do zespołu za pomocą kodu zaproszenia. Mogą się logować i sprawdzać swoje salda na własnym telefonie.
+* **Profile Cienia (`Shadow Profiles`):** To zastępcze profile w Waszej księdze. Admin prowadzi ich rozliczenia w ich imieniu.
 
-## Transitioning to an Active Profile
+## Przejście na aktywny profil
 
-If a member with a Shadow Profile decides they *do* want to download the app, they can easily claim their profile and instantly access all their historical data. See [Claiming a Profile](./03_Claiming_a_Profile.md) for instructions on how this process works.
+Jeśli członek posiadający Profil Cień zdecyduje się jednak pobrać aplikację, może z łatwością przejąć swój profil i natychmiast uzyskać dostęp do całej swojej historii danych. Zobacz [Przejęcie Profilu](./03_Claiming_a_Profile.md), aby dowiedzieć się, jak przebiega ten proces.

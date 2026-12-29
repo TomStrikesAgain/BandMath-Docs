@@ -1,14 +1,14 @@
-# The Incorrect Merch Transaction
+# Die fehlerhafte Merch-Transaktion
 
-**The Scenario:** 
-A band member was rushing at the merch table and accidentally checked out the wrong item or size (e.g., ringing up a Medium shirt instead of a Large). They realize the mistake a few minutes later and need to fix it.
+**Das Szenario:** 
+Ein Bandmitglied war am Merch-Tisch in Eile und hat versehentlich den falschen Artikel oder die falsche Größe abkassiert (z. B. ein Shirt in M statt in L gebucht). Ein paar Minuten später fällt der Fehler auf und muss korrigiert werden.
 
-**The Solution: Manual Inventory Override**
-Whether the customer paid with Cash or Credit Card, you **should not delete the transaction** if the total dollar amount charged was correct. Deleting a transaction that was paid via Credit Card in BandMath does not automatically refund your payment processor (like Stripe or Square), and you do not want to force the customer to swipe their card again or hand back cash for a simple inventory logging mistake.
+**Die Lösung: Manuelle Bestandskorrektur**
+Egal, ob der Fan bar oder per Kreditkarte bezahlt hat – du **solltest die Transaktion nicht löschen**, wenn der berechnete Gesamtbetrag korrekt war. Das Löschen einer per Kreditkarte bezahlten Transaktion in BandMath löst bei deinem Zahlungsanbieter (wie Stripe oder Square) keine automatische Rückerstattung aus, und du willst den Fan wegen eines einfachen Erfassungsfehlers sicher nicht bitten, noch einmal die Karte aufzulegen oder Bargeld zurückzugeben.
 
-To fix the error:
-1. Leave the transaction alone in the Ledger. The financial amount perfectly matches the money deposited into your cash box or bank account. 
-2. An Admin should navigate to the **Merch Inventory** page and long press the item. 
-3. Manually adjust the stock counts to reflect reality (e.g., manually add +1 to the Medium shirt stock, and subtract -1 from the Large shirt stock). 
+So behebst du den Fehler:
+1. Lass die Transaktion im Ledger einfach unangetastet. Der Geldbetrag stimmt exakt mit dem Geld in eurer Kasse oder auf dem Bankkonto überein.
+2. Ein Admin navigiert zur Seite **Merch Inventory** und drückt lange (**long press**) auf den jeweiligen Artikel.
+3. Passe die Bestandszahlen manuell an die Realität an (z. B. manuell +1 beim Shirt in M hinzufügen und -1 beim Shirt in L abziehen).
 
-This instantly corrects your physical inventory counts for the rest of the tour without creating a messy trail of deleted transactions in your financial ledger.
+Damit sind deine physischen Bestandszahlen für den Rest der Tour sofort wieder korrekt, ohne dass ein unübersichtliches Chaos aus gelöschten Transaktionen in deinem Finanz-Ledger entsteht.

@@ -1,20 +1,20 @@
-# Managing Payment Methods
+# Gestión de Métodos de Pago
 
-BandMath partners with **Stripe** to securely handle all billing and subscription data. This ensures that your credit card information is never stored directly on BandMath servers.
+BandMath colabora con **Stripe** para gestionar de forma segura todos los datos de facturación y suscripción. Esto garantiza que la información de tu tarjeta de crédito nunca se almacene directamente en los servidores de BandMath.
 
-## Updating Your Credit Card
+## Actualizar tu Tarjeta de Crédito
 
-If your credit card has expired, or you simply want to switch the billing to a different card, you can do so through the Stripe Customer Portal.
+Si tu tarjeta de crédito ha caducado o simplemente quieres cambiar la facturación a otra tarjeta, puedes hacerlo a través del Portal de Clientes de Stripe.
 
-1. Navigate to **[account.itsbandmath.com](https://account.itsbandmath.com)** in your web browser.
-2. Log in and select **Manage Subscription**.
-3. This will open the secure Stripe Customer Portal.
-4. Under the **Payment Methods** section, you can add a new card, delete an old card, or set a new default payment method.
+1. Entra en **[account.itsbandmath.com](https://account.itsbandmath.com)** en tu navegador web.
+2. Inicia sesión y selecciona **Manage Subscription**.
+3. Esto abrirá el Portal de Clientes seguro de Stripe.
+4. En la sección **Payment Methods**, puedes añadir una tarjeta nueva, eliminar una tarjeta antigua o establecer un nuevo método de pago predeterminado.
 
-![Stripe Customer Portal](./assets/stripe-customer-portal.png)
+![Portal de Clientes de Stripe](./assets/stripe-customer-portal.png)
 
-## Failed Payments
+## Pagos Fallidos
 
-If a recurring subscription payment fails, Stripe will automatically attempt to retry the charge a few days later. You will receive an email notification prompting you to update your payment method.
+Si falla un pago recurrente de suscripción, Stripe intentará volver a realizar el cobro automáticamente unos días después. Recibirás una notificación por correo electrónico pidiéndote que actualices tu método de pago.
 
-If the payment continues to fail after several retries, your band workspace will automatically be downgraded to the free/core tier until the payment issue is resolved.
+Si el pago sigue fallando tras varios reintentos, el espacio de trabajo de tu banda pasará automáticamente al plan gratuito/básico hasta que se resuelva el problema de pago.

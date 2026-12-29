@@ -1,45 +1,45 @@
-# The VAT Bank
+# El Banco de IVA (`VAT Bank`)
 
-If the [Band Bank](./04_The_Band_Bank.md) is a proxy for your shared checking account, the **VAT Bank** is a proxy for the government. 
+Si el [Banco de la Banda (`Band Bank`)](./04_The_Band_Bank.md) es un equivalente de tu cuenta corriente compartida, el **Banco de IVA (`VAT Bank`)** es un equivalente de Hacienda o la autoridad fiscal.
 
-It is an invisible, provisioned shadow profile designed to hold tax liabilities. It doesn't represent a physical bank account or a physical cash box—it represents the reality that at the end of the touring season, somebody is going to have to write a check to the tax authority.
+Es un perfil sombra invisible y aprovisionado automáticamente, diseñado para registrar las obligaciones fiscales. No representa una cuenta bancaria física ni una caja metálica de efectivo: representa la realidad de que, al final de la temporada de giras, alguien tendrá que hacer el pago de impuestos a la autoridad fiscal.
 
-## The Inverse of the Band Bank
+## El Inverso del Banco de la Banda
 
-The VAT Bank operates as the exact inverse of the Band Bank within our Entity-Based Accounting system:
+El Banco de IVA funciona exactamente a la inversa que el Banco de la Banda dentro de nuestro sistema de Contabilidad Basada en Entidades:
 
-* **Band Bank:** The *Bank* holds the physical cash, which means the Bank **owes** money back out to the individual band members for their respective shares. 
-* **VAT Bank:** The *Members* hold the physical cash (collected at the merch table), but a percentage of that cash doesn't actually belong to them. Therefore, the Members **owe** money back out to the VAT Bank.
+* **Banco de la Banda (`Band Bank`):** El *Banco* guarda el dinero físico o digital, lo que significa que el Banco **debe** dinero a los miembros individuales de la banda por sus respectivas participaciones.
+* **Banco de IVA (`VAT Bank`):** Los *Miembros* guardan el efectivo físico (cobrado en el puesto de merch), pero un porcentaje de ese dinero en realidad no les pertenece. Por lo tanto, los Miembros **deben** ese dinero al Banco de IVA.
 
-## How It Works in Practice
+## Cómo Funciona en la Práctica
 
-When you play shows in regions that require you to remit VAT (Value Added Tax) or sales tax, you are collecting that tax from the fans on behalf of the government. 
+Cuando das conciertos en regiones donde estás obligado a declarar el IVA (Impuesto sobre el Valor Añadido) o impuestos sobre las ventas (*sales tax*), estás recaudando ese impuesto de los fans en nombre del gobierno.
 
-1. **Collecting Tax:** As you log transactions or settle up nightly merch sales, any tax collected is assigned to the VAT Bank profile. 
-2. **Accruing Debt:** Because the physical cash from the show was handed to the band members (or deposited into the checking account), the ledger records that the members now *owe* the VAT Bank for that collected tax. 
-3. **Writing the Check:** Over the course of the tour, the VAT Bank will accumulate a positive balance in the Standings (because everyone owes it money). At the end of the quarter or tour, when you file your taxes, whoever physically writes the check to the government simply logs a **Transfer** for the tax amount and assigns the VAT Bank as the **payee**. 
+1. **Recaudar el Impuesto:** A medida que registras transacciones o liquidas las ventas nocturnas de merch, cualquier impuesto recaudado se asigna al perfil del Banco de IVA.
+2. **Acumular la Deuda:** Como el dinero físico del concierto se entregó a los miembros de la banda (o se ingresó en la cuenta corriente), el libro mayor registra que los miembros ahora *deben* al Banco de IVA ese impuesto recaudado.
+3. **Realizar el Pago Fiscal:** A lo largo de la gira, el Banco de IVA acumulará un saldo positivo en **Standings** (porque todos le deben dinero). Al final del trimestre o de la gira, cuando presentes tus impuestos, quien realice físicamente el pago al gobierno simplemente registra una **Transferencia (`Transfer`)** por el importe del impuesto y asigna al Banco de IVA como **beneficiario (`payee`)**.
 
-If the money to pay the tax comes out of the shared checking account, the Band Bank is logged as the **payer**. If a member (like Charlie) pays the tax out of his own pocket, Charlie is logged as the **payer**. This instantly zeroes out the VAT Bank's balance, and whoever wrote the check is properly credited for covering the band's tax liability through the standard automated debt settlement system.
+Si el dinero para pagar el impuesto sale de la cuenta corriente compartida, se registra al **Band Bank** como **pagador (`payer`)**. Si un miembro (como Charlie) paga el impuesto de su propio bolsillo, se registra a Charlie como **pagador (`payer`)**. Esto deja el saldo del Banco de IVA a cero al instante, y quien realizó el pago recibe el crédito correspondiente por haber cubierto la obligación fiscal de la banda mediante el sistema estándar de liquidación automática de deudas.
 
-## Configuring Your Tax Rate
+## Configurar tu Tipo Impositivo
 
-You can update your band's active tax rate at any time by navigating to the **Band Settings** page and looking under **Financial Settings**.
+Puedes actualizar el tipo impositivo activo de tu banda en cualquier momento yendo a la página **Band Settings** y buscando en **Financial Settings**.
 
-* If you leave your tax rate set to **0%**, you won't ever have to deal with the VAT Bank, and it will remain dormant. 
-* If you want to use the VAT Bank to track your tax liabilities, simply plug your local tax rate in there and BandMath will automatically calculate and route the appropriate funds.
+* Si dejas tu tipo impositivo en **0%**, nunca tendrás que lidiar con el Banco de IVA y permanecerá inactivo.
+* Si quieres usar el Banco de IVA para hacer seguimiento de tus obligaciones fiscales, simplemente introduce ahí tu tipo impositivo local y BandMath calculará y dirigirá automáticamente los fondos correspondientes.
 
-## The Stripe Tax Alternative
+## La Alternativa de Stripe Tax
 
-If you rely heavily on digital transactions, you have the option to use Stripe's built-in tax services. [Stripe Tax](https://stripe.com/docs/tax) automatically calculates, collects, and reports sales tax and VAT based on your customer's location. 
+Si dependes en gran medida de las transacciones digitales, tienes la opción de usar los servicios fiscales integrados de Stripe. [Stripe Tax](https://stripe.com/docs/tax) calcula, recauda y declara automáticamente el impuesto sobre las ventas y el IVA según la ubicación de tu cliente.
 
-However, before enabling Stripe Tax, you must consider the following:
+Sin embargo, antes de activar Stripe Tax, debes tener en cuenta lo siguiente:
 
-* **Cash Transactions:** Stripe Tax only monitors digital transactions processed through the Stripe terminal. It cannot calculate or track tax liability for cash sales logged at the merch table.
-* **Double-Taxing the Ledger:** If you enable Stripe Tax on your merchant account *and* plug a tax rate into BandMath, your books will essentially get "double-taxed." BandMath will deduct tax for the VAT Bank, while Stripe will separately deduct tax for its own compliance system.
-* **Debt Settlement Disconnect:** Tax liabilities calculated entirely on Stripe's end will not natively flow back into BandMath's internal debt settlement algorithm.
+* **Transacciones en Efectivo:** Stripe Tax solo supervisa las transacciones digitales procesadas a través del terminal de Stripe. No puede calcular ni rastrear la obligación fiscal de las ventas en efectivo registradas en el puesto de merch.
+* **Doble Imposición en el Libro Mayor:** Si activas Stripe Tax en tu cuenta de comercio *y* configuras un tipo impositivo en BandMath, tus libros sufrirán esencialmente una "doble imposición". BandMath deducirá el impuesto para el Banco de IVA, mientras que Stripe deducirá el impuesto por separado para su propio sistema de cumplimiento.
+* **Desconexión en la Liquidación de Deudas:** Las obligaciones fiscales calculadas íntegramente del lado de Stripe no fluirán de forma nativa al algoritmo interno de liquidación de deudas de BandMath.
 
-**Our Advice:** Choose one system. If you need to track tax liability for cash sales or want everything cleanly tied into your band's internal debt settlement, use the **VAT Bank** (by setting your rate in Band Settings). If you want Stripe to handle complex multi-region compliance and don't care about cash taxes, you can use **Stripe Tax**—but you must set your BandMath tax rate to **0%** to prevent double-counting.
+**Nuestro Consejo:** Elige un solo sistema. Si necesitas rastrear la obligación fiscal de las ventas en efectivo o quieres que todo quede conectado limpiamente con la liquidación interna de deudas de tu banda, usa el **Banco de IVA (`VAT Bank`)** (configurando tu tipo en Band Settings). Si prefieres que Stripe gestione el cumplimiento complejo en múltiples regiones y no te preocupan los impuestos en efectivo, puedes usar **Stripe Tax**, pero debes dejar tu tipo impositivo en BandMath al **0%** para evitar contabilizarlo dos veces.
 
-:::tip Touring Across Borders & Settling With Venues
-Wondering how Ticket VAT vs. Merch VAT works in the EU, how US state sales tax affects flat merch pricing, or how BandMath backs out tax before calculating Venue Merch Cuts? Read our deep-dive guide on [Live Music Touring Tax, Ticket VAT & Nightly Settlements](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
+:::tip De Gira por Varios Países y Liquidando con Salas
+¿Te preguntas cómo funciona el IVA de entradas frente al IVA de merch en la UE, cómo afecta el impuesto estatal sobre las ventas de EE. UU. a los precios redondos del merch o cómo BandMath descuenta el impuesto antes de calcular el porcentaje de merch de la sala? Lee nuestra guía detallada sobre [Impuestos en Giras de Música en Vivo, IVA de Entradas y Liquidaciones Nocturnas](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
 :::

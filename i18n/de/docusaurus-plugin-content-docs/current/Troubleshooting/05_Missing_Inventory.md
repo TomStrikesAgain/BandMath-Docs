@@ -1,16 +1,16 @@
-# Inventory Missing or Showing Zero
+# Fehlender Bestand oder Bestand wird als Null angezeigt
 
-**The Problem:** 
-You are looking at your Merch Stand and an item is showing a much lower quantity than you physically have on hand, or it is reporting `0` inventory entirely—but you know for a fact that you still have some in the merch bin!
+**Das Problem:** 
+Du schaust auf deinen **Merch Stand** und ein Artikel zeigt eine deutlich geringere Stückzahl an, als du physisch vor dir hast – oder es wird sogar ein Bestand von `0` gemeldet, obwohl du genau weißt, dass noch welche in der Merch-Kiste liegen!
 
-**The Cause:** 
-You likely have items sitting in your active shopping cart. 
+**Die Ursache:** 
+Wahrscheinlich befinden sich Artikel in deinem aktiven Warenkorb (**Cart**).
 
-To prevent two band members from accidentally selling the same physical shirt at the exact same time (double-selling), BandMath automatically reserves inventory the moment it is added to a cart. If a shirt is sitting in an active or abandoned cart, it is immediately deducted from the available inventory count, even if the sale hasn't been finalized yet.
+Um zu verhindern, dass zwei Bandmitglieder versehentlich genau dasselbe physische Shirt gleichzeitig verkaufen (Doppelverkauf), reserviert BandMath den Bestand automatisch in dem Moment, in dem ein Artikel in den Warenkorb gelegt wird. Liegt ein Shirt in einem aktiven oder vergessenen Warenkorb, wird es sofort vom verfügbaren Bestand abgezogen, selbst wenn der Verkauf noch nicht abgeschlossen wurde.
 
-**The Solution:**
-1. Navigate to the **Checkout** or **Cart** screen in the BandMath app.
-2. Review the items currently sitting in the cart.
-3. Tap **Clear Cart** (or swipe to remove the individual items).
+**Die Lösung:**
+1. Navigiere in der BandMath-App zum Bildschirm **Checkout** oder **Cart**.
+2. Prüfe die Artikel, die aktuell im Warenkorb liegen.
+3. Tippe auf **Clear Cart** (oder wische, um einzelne Artikel zu entfernen).
 
-As soon as the cart is emptied, the reserved items are instantly released back into your available inventory, and your counts will return to normal!
+Sobald der Warenkorb geleert ist, werden die reservierten Artikel sofort wieder für deinen verfügbaren Bestand freigegeben und deine Stückzahlen stimmen wieder!

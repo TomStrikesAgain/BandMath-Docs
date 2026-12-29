@@ -1,40 +1,40 @@
-# The Penny Catcher Algorithm
+# El Algoritmo Penny Catcher
 
-Accounting software is only as good as its ability to balance a ledger. While most apps handle basic arithmetic fine, they often fall apart when dealing with uneven splits and fractions of a cent, leading to ledgers that are perpetually off by $0.01 or $0.02. 
+Un software de contabilidad es tan bueno como su capacidad para cuadrar un libro mayor. Aunque la mayoría de las aplicaciones manejan bien la aritmética básica, suelen fallar cuando trabajan con repartos desiguales y fracciones de céntimo, lo que provoca libros mayores que siempre están descuadrados por $0.01 o $0.02.
 
-BandMath solves this using our proprietary **Penny Catcher Algorithm**.
+BandMath resuelve esto utilizando nuestro algoritmo propio **Penny Catcher**.
 
-## The Problem with Percentages
+## El Problema con los Porcentajes
 
-Imagine your band has 3 members with an equal 33.33% profit split. 
+Imagina que tu banda tiene 3 miembros con un reparto equitativo de beneficios del 33.33%.
 
-You sell a CD for $10.00. 
-* Member A gets $3.333333...
-* Member B gets $3.333333...
-* Member C gets $3.333333...
+Vendes un CD por $10.00.
+* El Miembro A recibe $3.333333...
+* El Miembro B recibe $3.333333...
+* El Miembro C recibe $3.333333...
 
-Because physical currency cannot be divided into thirds of a cent, traditional spreadsheet formulas will round these numbers down to $3.33 each. 
+Como la moneda física no puede dividirse en tercios de céntimo, las fórmulas tradicionales de las hojas de cálculo redondean estas cifras hacia abajo a $3.33 para cada uno.
 
-However, $3.33 + $3.33 + $3.33 = $9.99. 
+Sin embargo, $3.33 + $3.33 + $3.33 = $9.99.
 
-Where did the remaining $0.01 go? In a standard spreadsheet, that penny is completely lost. Over the course of a 30-date tour with thousands of transactions, these lost pennies snowball, causing the digital ledger to drift away from the actual amount of physical cash in the bank account. 
+¿Adónde fue a parar el $0.01 restante? En una hoja de cálculo estándar, ese céntimo se pierde por completo. A lo largo de una gira de 30 fechas con miles de transacciones, estos céntimos perdidos se acumulan como una bola de nieve, haciendo que el libro mayor digital se desvíe de la cantidad real de efectivo físico en la cuenta bancaria.
 
-## How the Penny Catcher Works
+## Cómo Funciona el Penny Catcher
 
-BandMath never drops remainders. When an uneven split occurs, the Penny Catcher algorithm intercepts the fractional remainder before it can be lost.
+BandMath nunca descarta los restos. Cuando se produce un reparto desigual, el algoritmo Penny Catcher intercepta la fracción sobrante antes de que pueda perderse.
 
-It then algorithmically assigns that stray penny to a band member to ensure the transaction balances perfectly to the exact cent.
+A continuación, asigna algorítmicamente ese céntimo suelto a un miembro de la banda para garantizar que la transacción cuadre a la perfección hasta el último céntimo.
 
-1. **Transaction 1 ($10.00 split 3 ways):**
-   * Member A receives: $3.34 (Penny Catcher awards the extra cent here)
-   * Member B receives: $3.33
-   * Member C receives: $3.33
+1. **Transacción 1 ($10.00 repartidos entre 3):**
+   * El Miembro A recibe: $3.34 (Penny Catcher asigna aquí el céntimo extra)
+   * El Miembro B recibe: $3.33
+   * El Miembro C recibe: $3.33
    * *Total: $10.00*
 
-2. **Transaction 2 ($10.00 split 3 ways):**
-   * Member A receives: $3.33 
-   * Member B receives: $3.34 (Penny Catcher awards the extra cent here)
-   * Member C receives: $3.33
+2. **Transacción 2 ($10.00 repartidos entre 3):**
+   * El Miembro A recibe: $3.33
+   * El Miembro B recibe: $3.34 (Penny Catcher asigna aquí el céntimo extra)
+   * El Miembro C recibe: $3.33
    * *Total: $10.00*
 
-By acting in a round-robin fashion, the algorithm ensures that the ledger remains mathematically perfect, while ensuring that the distribution of those fractional pennies remains completely fair and balanced among the band members over time.
+Al actuar de forma rotatoria (*round-robin*), el algoritmo garantiza que el libro mayor siga siendo matemáticamente perfecto, al tiempo que asegura que la distribución de esos céntimos fraccionarios sea completamente justa y equilibrada entre los miembros de la banda a lo largo del tiempo.

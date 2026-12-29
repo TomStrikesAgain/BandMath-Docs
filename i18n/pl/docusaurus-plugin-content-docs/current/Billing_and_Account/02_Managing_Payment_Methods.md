@@ -1,20 +1,20 @@
-# Managing Payment Methods
+# Zarządzanie metodami płatności
 
-BandMath partners with **Stripe** to securely handle all billing and subscription data. This ensures that your credit card information is never stored directly on BandMath servers.
+BandMath współpracuje ze **Stripe**, aby bezpiecznie obsługiwać wszystkie rozliczenia i dane subskrypcyjne. Dzięki temu dane Twojej karty płatniczej nigdy nie są przechowywane bezpośrednio na serwerach BandMath.
 
-## Updating Your Credit Card
+## Aktualizacja karty płatniczej
 
-If your credit card has expired, or you simply want to switch the billing to a different card, you can do so through the Stripe Customer Portal.
+Jeśli Twoja karta wygasła lub po prostu chcesz przełączyć rozliczenia na inną kartę, możesz to zrobić w portalu klienta Stripe (Stripe Customer Portal).
 
-1. Navigate to **[account.itsbandmath.com](https://account.itsbandmath.com)** in your web browser.
-2. Log in and select **Manage Subscription**.
-3. This will open the secure Stripe Customer Portal.
-4. Under the **Payment Methods** section, you can add a new card, delete an old card, or set a new default payment method.
+1. Otwórz **[account.itsbandmath.com](https://account.itsbandmath.com)** w przeglądarce internetowej.
+2. Zaloguj się i wybierz **Manage Subscription**.
+3. Otworzy się bezpieczny portal Stripe Customer Portal.
+4. W sekcji **Payment Methods** możesz dodać nową kartę, usunąć starą lub ustawić nową domyślną metodę płatności.
 
-![Stripe Customer Portal](./assets/stripe-customer-portal.png)
+![Portal klienta Stripe](./assets/stripe-customer-portal.png)
 
-## Failed Payments
+## Nieudane płatności
 
-If a recurring subscription payment fails, Stripe will automatically attempt to retry the charge a few days later. You will receive an email notification prompting you to update your payment method.
+Jeśli cykliczna płatność za subskrypcję nie powiedzie się, Stripe automatycznie spróbuje ponowić obciążenie za kilka dni. Otrzymasz powiadomienie e-mail z prośbą o aktualizację metody płatności.
 
-If the payment continues to fail after several retries, your band workspace will automatically be downgraded to the free/core tier until the payment issue is resolved.
+Jeśli płatność nadal będzie kończyć się niepowodzeniem po kilku próbach, przestrzeń robocza Twojego zespołu zostanie automatycznie obniżona do darmowego planu podstawowego aż do momentu rozwiązania problemu z płatnością.

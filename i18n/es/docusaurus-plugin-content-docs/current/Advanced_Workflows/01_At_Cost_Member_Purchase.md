@@ -1,21 +1,21 @@
-# The "At-Cost" Member Purchase
+# La Compra de Miembro "A Coste" (`At-Cost`)
 
-**The Scenario:** 
-A band member wants to buy one of the band's shirts for themselves, but they only want to pay the wholesale cost (e.g., the shirt costs $5 to print, but retails for $25). They want to take the shirt, ensure the inventory stays accurate, and properly reimburse the rest of the band for the wholesale cost.
+**El Escenario:**
+Un miembro de la banda quiere comprar una de las camisetas de la banda para sí mismo, pero solo quiere pagar el coste mayorista (por ejemplo, imprimir la camiseta cuesta $5, pero se vende al público por $25). Quiere llevarse la camiseta, asegurarse de que el inventario siga siendo exacto y reembolsar correctamente al resto de la banda el coste mayorista.
 
-**The Nightmare:** 
-In a spreadsheet, you'd have to manually deduct the inventory, calculate the cost basis, and then somehow inject a $5 debt for that specific member without inflating your gross retail sales numbers.
+**La Pesadilla:**
+En una hoja de cálculo, tendrías que descontar manualmente el inventario, calcular la base de coste y luego inyectar de algún modo una deuda de $5 para ese miembro específico sin inflar tus cifras de ventas brutas minoristas.
 
-**The BandMath Solution (The "At Cost" POS Checkout):**
-Because BandMath handles inventory and double-entry routing seamlessly, this is processed exactly like a normal fan sale, but utilizing the built-in "At Cost" toggle.
+**La Solución BandMath (El Cobro POS "At Cost"):**
+Como BandMath gestiona el inventario y el enrutamiento por partida doble sin fisuras, esto se procesa exactamente igual que una venta normal a un fan, pero utilizando el selector integrado "At Cost".
 
-1. Go to the **Point of Sale (POS)** and add the shirt to the cart.
-2. Under the Merch Total, toggle the pricing selector from **Retail** to **At Cost**. This automatically reduces the cart total to match the exact wholesale cost of the items.
-3. Tap **Cash**, ensure the active band member is set to the person taking the shirt, and tap **Go!** to checkout.
-*Note: No physical cash actually needs to change hands.*
+1. Ve al **Punto de Venta (`POS`)** y añade la camiseta al carrito.
+2. Debajo de Merch Total, cambia el selector de precios de **Retail** a **At Cost**. Esto reduce automáticamente el total del carrito para que coincida con el coste mayorista exacto de los artículos.
+3. Pulsa **Cash**, asegúrate de que el miembro de la banda activo sea la persona que se lleva la camiseta y pulsa **Go!** para finalizar el cobro.
+*Nota: No hace falta que cambie de manos ningún efectivo físico.*
 
-![POS At Cost Toggle](./assets/pos-at-cost-toggle.png)
+![Selector POS At Cost](./assets/pos-at-cost-toggle.png)
 
-**Why this works flawlessly:**
-* **Inventory & Analytics:** The POS system automatically deducts the shirt from inventory and logs the sale at $5. This ensures the Sales Analyzer's ROI and profit margins remain 100% accurate (it doesn't look like a shirt was "lost" or stolen).
-* **The Settlement Routing:** The algorithm registers that the band member "collected" $5 in cash. Since no actual cash was put into a lockbox, that member is personally holding the $5. The algorithm will automatically split that $5 revenue among the band, meaning the member will effectively "owe" the rest of the band out of their share, perfectly reimbursing the group for the cost of the shirt!
+**Por qué funciona a la perfección:**
+* **Inventario y Analíticas:** El sistema POS descuenta automáticamente la camiseta del inventario y registra la venta en $5. Esto garantiza que el ROI y los márgenes de beneficio del Analizador de Ventas (`Sales Analyzer`) sigan siendo 100% exactos (no parece que se haya "perdido" ni robado una camiseta).
+* **El Enrutamiento de Liquidación:** El algoritmo registra que el miembro de la banda "recaudó" $5 en efectivo. Como no se metió dinero real en ninguna caja fuerte, ese miembro tiene personalmente los $5. El algoritmo repartirá automáticamente esos $5 de ingresos entre la banda, lo que significa que el miembro pasará a "deber" efectivamente al resto de la banda con cargo a su parte, ¡reembolsando a la perfección al grupo el coste de la camiseta!

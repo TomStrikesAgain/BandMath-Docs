@@ -1,28 +1,28 @@
-# The Retroactive VAT Correction
+# La Corrección Retroactiva de IVA
 
-**The Scenario:** 
-A band records a full night's worth of merch transactions using the Point-of-Sale system. At the end of the night, they realize their band's tax rate was set incorrectly. As a result, the `VAT Bank` has collected either too much or too little of the profit pool across dozens of transactions. 
+**El Escenario:**
+Una banda registra las transacciones de merch de toda una noche usando el sistema de Punto de Venta (POS). Al final de la noche, se dan cuenta de que el tipo impositivo de su banda estaba mal configurado. Como resultado, el `VAT Bank` ha recaudado demasiado o demasiado poco del fondo de beneficios a lo largo de docenas de transacciones.
 
-**The Nightmare:** 
-In a traditional spreadsheet, the band would have to manually edit every single line item and recalculate the split for every band member.
+**La Pesadilla:**
+En una hoja de cálculo tradicional, la banda tendría que editar manualmente cada línea individual y recalcular el reparto para cada miembro de la banda.
 
-**The BandMath Solution ("The Grand Adjustment"):**
-Bands do not need to delete a single transaction or mess with their merch inventory. Because of the double-entry routing algorithm, they can fix the entire night in seconds with a single manual transaction.
+**La Solución BandMath ("El Gran Ajuste"):**
+Las bandas no necesitan eliminar ni una sola transacción ni tocar su inventario de merch. Gracias al algoritmo de enrutamiento por partida doble, pueden arreglar toda la noche en segundos con una única transacción manual.
 
-First, calculate the total discrepancy (e.g., "We collected $100 for tax, but it should have been $150. We are short $50").
+Primero, calcula la discrepancia total (por ejemplo: "Recaudamos $100 de impuestos, pero deberían haber sido $150. Nos faltan $50").
 
-### Scenario A: The VAT was too LOW (Short $50)
-If the band is short $50 in tax, it means the band members accidentally pocketed $50 of profit that rightfully belongs to the government.
-1. Go to the ledger and click **Add Transaction**.
-2. Create a manual **Expense** for **$50** and title it "VAT Correction".
-3. Set the "Paid By" field to the **VAT Bank**.
+### Escenario A: El IVA fue demasiado BAJO (Faltan $50)
+Si a la banda le faltan $50 de impuestos, significa que los miembros de la banda se embolsaron por accidente $50 de beneficio que corresponden legítimamente al gobierno.
+1. Ve al libro mayor y pulsa **Add Transaction**.
+2. Crea un **Gasto (`Expense`)** manual de **$50** y titúlalo "VAT Correction".
+3. Establece el campo "Paid By" en **VAT Bank**.
 
-*Result:* The algorithm instantly registers that the VAT Bank covered a $50 expense for the group. It automatically deducts the respective split from each active member's standings and routes that money directly into the VAT Bank's balance.
+*Resultado:* El algoritmo registra al instante que el VAT Bank cubrió un gasto de $50 para el grupo. Deduce automáticamente la parte correspondiente de los saldos de cada miembro activo y dirige ese dinero directamente al saldo del VAT Bank.
 
-### Scenario B: The VAT was too HIGH (Overpaid $50)
-If the VAT bank accidentally captured $50 too much, it means the VAT Bank is holding $50 of the band's rightful profit.
-1. Go to the ledger and click **Add Transaction**.
-2. Create a manual **Income** for **$50** and title it "VAT Refund".
-3. Set the "Collected By" field to the **VAT Bank**.
+### Escenario B: El IVA fue demasiado ALTO (Se cobraron $50 de más)
+Si el VAT Bank capturó por accidente $50 de más, significa que el VAT Bank está reteniendo $50 del beneficio legítimo de la banda.
+1. Ve al libro mayor y pulsa **Add Transaction**.
+2. Crea un **Ingreso (`Income`)** manual de **$50** y titúlalo "VAT Refund".
+3. Establece el campo "Collected By" en **VAT Bank**.
 
-*Result:* The algorithm sees that the VAT Bank just collected $50 of band income. It instantly forces the VAT Bank to surrender that money and evenly distributes it back into the band members' balances.
+*Resultado:* El algoritmo detecta que el VAT Bank acaba de recaudar $50 de ingresos de la banda. Obliga al instante al VAT Bank a entregar ese dinero y lo distribuye equitativamente de vuelta a los saldos de los miembros de la banda.
