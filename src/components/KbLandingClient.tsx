@@ -105,7 +105,7 @@ export function KbLandingClient({ locale }: KbLandingClientProps) {
               href={locale === "en" ? "/docs/FAQ" : `/${locale}/docs/FAQ`}
               className="inline-flex items-center gap-2 px-5 py-3 bg-[#0A0A0A] hover:bg-[#141414] border border-white/20 text-sm font-display font-semibold text-zinc-200 hover:text-white transition-colors rounded-none"
             >
-              <span>Read Full FAQ</span>
+              <span>{ui.readFullFaqCta}</span>
             </Link>
           </div>
         </div>
@@ -118,7 +118,7 @@ export function KbLandingClient({ locale }: KbLandingClientProps) {
             {ui.categoriesHeading}
           </h2>
           <p className="text-xs sm:text-sm text-zinc-400 mt-1">
-            Every guide includes our Sticky Right-Rail Phone Viewer that automatically crossfades app screens as you scroll.
+            {ui.categoriesSubtitle}
           </p>
         </div>
 

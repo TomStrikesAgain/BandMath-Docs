@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   getDocsTrackEndpoint,
   installDocsErrorListeners,
+  isAutomatedBrowser,
   isPrivacyOptedOut,
   MAX_CLIENT_ERRORS_PER_SESSION,
   sendDocsTelemetryEvent,
@@ -216,4 +217,36 @@ test("/api/t POST from localhost relays to local Supabase :54321 without requiri
       delete process.env.NEXT_PUBLIC_SUPABASE_URL;
     }
   }
+});
+
+test("isAutomatedBrowser detects headless scrapers and short-circuits sendDocsTelemetryEvent", () => {
+  assert.equal(isAutomatedBrowser({ webdriver: true, languages: ["en-US"] }), true);
+  assert.equal(isAutomatedBrowser({ webdriver: false, languages: [] }), true);
+  assert.equal(
+    isAutomatedBrowser({ webdriver: false, languages: ["en-US", "fr"] }),
+    false
+  );
+  assert.equal(isAutomatedBrowser(undefined), false);
+
+  const calls = [];
+  const mockFetch = async (url, init) => {
+    calls.push({ url, init });
+    return { ok: true };
+  };
+
+  assert.equal(
+    sendDocsTelemetryEvent(
+      { event_type: "pageview" },
+      { fetchImpl: mockFetch, navigatorLike: { webdriver: true } }
+    ),
+    false
+  );
+  assert.equal(
+    sendDocsTelemetryEvent(
+      { event_type: "pageview" },
+      { fetchImpl: mockFetch, navigatorLike: { webdriver: false, languages: [] } }
+    ),
+    false
+  );
+  assert.equal(calls.length, 0);
 });

@@ -194,8 +194,10 @@ export interface UILocaleStrings {
   askPlaceholder: string;
   askButton: string;
   browseArchiveCta: string;
+  readFullFaqCta: string;
   starterPills: string[];
   categoriesHeading: string;
+  categoriesSubtitle: string;
   articlesCountLabel: string;
   screensCountLabel: string;
   searchAskButton: string;
@@ -219,6 +221,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
       "Ask about Closing Room, QR terminals, or merch...",
     askButton: "SEARCH GUIDES",
     browseArchiveCta: "Browse the Knowledge Base Archive →",
+    readFullFaqCta: "Read Full FAQ",
     starterPills: [
       "How does the Multi-Band Closing Room settle door tickets & shared expenses?",
       "How do I pair a QR Door Terminal and log a Shift Cash Drop?",
@@ -226,6 +229,8 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
       "How do Venues, Tour Managers, and Bands claim online ticketing?",
     ],
     categoriesHeading: "BROWSE BY WORKFLOW CATEGORY",
+    categoriesSubtitle:
+      "Every guide includes our Sticky Right-Rail Phone Viewer that automatically crossfades app screens as you scroll.",
     articlesCountLabel: "guides",
     screensCountLabel: "interactive screens",
     searchAskButton: "Search / ✨ Ask AI",
@@ -248,6 +253,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
       "Demandez comment clôturer un concert multi-groupes, jumeler un terminal QR ou partager des frais...",
     askButton: "RECHERCHER",
     browseArchiveCta: "Parcourir les guides complets →",
+    readFullFaqCta: "Lire la FAQ complète",
     starterPills: [
       "Comment fonctionne la Salle de Clôture multi-groupes ?",
       "Comment jumeler un terminal de billetterie QR et enregistrer un dépôt d'espèces ?",
@@ -255,6 +261,8 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
       "Comment réclamer la billetterie en ligne d'un concert ?",
     ],
     categoriesHeading: "PARCOURIR PAR CATÉGORIE",
+    categoriesSubtitle:
+      "Chaque guide inclut notre lecteur mobile interactif fixé à droite qui affiche automatiquement les écrans de l'application au fil du défilement.",
     articlesCountLabel: "guides",
     screensCountLabel: "écrans interactifs",
     searchAskButton: "Rechercher / ✨ IA",
@@ -277,6 +285,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
       "Frag nach Multi-Band-Abrechnungen, QR-Terminals, Bouncer-Modus oder Tankkosten-Splits...",
     askButton: "SUCHEN",
     browseArchiveCta: "Zum kompletten Handbuch-Archiv →",
+    readFullFaqCta: "Vollständige FAQ lesen",
     starterPills: [
       "Wie rechnet der Multi-Band Closing Room Abendkasse und Gagen ab?",
       "Wie kopple ich ein QR-Kassenterminal und buche einen Cash Drop?",
@@ -284,6 +293,8 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
       "Wie beanspruchen Bands oder Venues das Online-Ticketing?",
     ],
     categoriesHeading: "NACH KATEGORIE DURCHSUCHEN",
+    categoriesSubtitle:
+      "Jeder Guide enthält unseren fixierten Smartphone-Viewer rechts, der beim Scrollen automatisch die passenden App-Screens einblendet.",
     articlesCountLabel: "Guides",
     screensCountLabel: "Screens",
     searchAskButton: "Suche / ✨ KI fragen",
@@ -306,6 +317,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
       "Pregunta cómo liquidar un concierto multibanda, vincular un terminal QR o dividir gastos...",
     askButton: "BUSCAR",
     browseArchiveCta: "Explorar el archivo de guías →",
+    readFullFaqCta: "Leer las FAQ completas",
     starterPills: [
       "¿Cómo liquida entradas y gastos la Sala de Cierre multibanda?",
       "¿Cómo vinculo un terminal QR de taquilla y registro un retiro de efectivo?",
@@ -313,6 +325,8 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
       "¿Cómo reclaman las bandas o salas la venta de entradas online?",
     ],
     categoriesHeading: "EXPLORAR POR CATEGORÍA",
+    categoriesSubtitle:
+      "Cada guía incluye nuestro visor móvil interactivo fijo a la derecha que cambia automáticamente las pantallas de la app mientras haces scroll.",
     articlesCountLabel: "guías",
     screensCountLabel: "pantallas",
     searchAskButton: "Buscar / ✨ IA",
@@ -335,6 +349,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
       "Zapytaj jak rozliczyć koncert wielu zespołów, sparować terminal QR lub podzielić koszty paliwa...",
     askButton: "SZUKAJ",
     browseArchiveCta: "Przeglądaj archiwum poradników →",
+    readFullFaqCta: "Przeczytaj pełne FAQ",
     starterPills: [
       "Jak Pokój Rozliczeń rozlicza bilety na bramce i wspólne koszty?",
       "Jak sparować terminal QR na bramce i zarejestrować zrzut gotówki?",
@@ -342,6 +357,8 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
       "Jak zespoły i kluby przejmują sprzedaż biletów online?",
     ],
     categoriesHeading: "PRZEGLĄDAJ WEDŁUG KATEGORII",
+    categoriesSubtitle:
+      "Każdy poradnik zawiera przypięty po prawej stronie interaktywny podgląd telefonu, który automatycznie przełącza ekrany aplikacji podczas przewijania.",
     articlesCountLabel: "poradników",
     screensCountLabel: "ekranów",
     searchAskButton: "Szukaj / ✨ Zapytaj AI",
