@@ -8,6 +8,8 @@ export interface PrivacyNavigatorLike {
   doNotTrack?: string | null;
   globalPrivacyControl?: boolean;
   userAgent?: string;
+  webdriver?: boolean;
+  languages?: readonly string[];
 }
 
 export function isPrivacyOptedOut(
@@ -17,6 +19,18 @@ export function isPrivacyOptedOut(
 ): boolean {
   if (!nav) return false;
   return nav.doNotTrack === "1" || nav.globalPrivacyControl === true;
+}
+
+export function isAutomatedBrowser(
+  nav: PrivacyNavigatorLike | undefined = typeof navigator !== "undefined"
+    ? (navigator as PrivacyNavigatorLike)
+    : undefined
+): boolean {
+  if (!nav) return false;
+  return (
+    Boolean(nav.webdriver) ||
+    (Array.isArray(nav.languages) && nav.languages.length === 0)
+  );
 }
 
 export function getDocsTrackEndpoint(
@@ -69,7 +83,7 @@ export function sendDocsTelemetryEvent(
       ? (navigator as PrivacyNavigatorLike)
       : undefined);
 
-  if (isPrivacyOptedOut(nav)) {
+  if (isPrivacyOptedOut(nav) || isAutomatedBrowser(nav)) {
     return false;
   }
 
