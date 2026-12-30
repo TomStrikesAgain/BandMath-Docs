@@ -1,11 +1,58 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { registerHooks } from "node:module";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { buildLocalizedPath, stripLocalePrefix } from "../src/lib/locale.ts";
 import {
   extractAuditShotId,
   resolveDocScreenshotUrl,
   toEnglishDocScreenshotFallback,
 } from "../src/lib/screenshotCdn.ts";
+
+const srcRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../src");
+
+registerHooks({
+  resolve(specifier, context, nextResolve) {
+    if (specifier === "@/data/kb_search_index.json") {
+      return {
+        shortCircuit: true,
+        url: pathToFileURL(path.join(srcRoot, "data/kb_search_index.json")).href,
+      };
+    }
+    if (specifier.startsWith("@/lib/")) {
+      const rel = specifier.slice("@/lib/".length);
+      return {
+        shortCircuit: true,
+        url: pathToFileURL(path.join(srcRoot, "lib", `${rel}.ts`)).href,
+      };
+    }
+    return nextResolve(specifier, context);
+  },
+  load(url, context, nextLoad) {
+    if (url.endsWith(".json")) {
+      return {
+        format: "module",
+        shortCircuit: true,
+        source: `export default ${fs.readFileSync(fileURLToPath(url), "utf8")};`,
+      };
+    }
+    if (url.endsWith("/src/lib/kb.ts")) {
+      const source = fs
+        .readFileSync(fileURLToPath(url), "utf8")
+        .replace("  SupportedLocale,", "  type SupportedLocale,");
+      return {
+        format: "module-typescript",
+        shortCircuit: true,
+        source,
+      };
+    }
+    return nextLoad(url, context);
+  },
+});
+
+const { UI_STRINGS } = await import("../src/lib/kb.ts");
 
 test("stripLocalePrefix collapses repeated locale prefixes", () => {
   assert.deepEqual(stripLocalePrefix("/es/es/docs/Troubleshooting/Retroactive_VAT"), {
@@ -62,4 +109,47 @@ test("extractAuditShotId matches both EN and localized /audit/<lang>/ paths and 
   assert.equal(extractAuditShotId(frUrl), "band_standings");
   assert.equal(toEnglishDocScreenshotFallback(frUrl), enUrl);
   assert.equal(toEnglishDocScreenshotFallback(enUrl), enUrl);
+});
+
+test("UI_STRINGS shares identical non-empty keys across all 5 locales and KbLandingClient has no hardcoded Read Full FAQ", () => {
+  const locales = ["en", "fr", "de", "es", "pl"];
+  const enKeys = Object.keys(UI_STRINGS.en).sort();
+  assert.ok(enKeys.includes("readFullFaqCta"), "Expected readFullFaqCta in UI_STRINGS");
+  assert.ok(
+    enKeys.includes("categoriesSubtitle"),
+    "Expected categoriesSubtitle in UI_STRINGS"
+  );
+
+  for (const locale of locales) {
+    const entry = UI_STRINGS[locale];
+    assert.ok(entry, `Expected UI_STRINGS.${locale}`);
+    assert.deepEqual(
+      Object.keys(entry).sort(),
+      enKeys,
+      `UI_STRINGS.${locale} key mismatch`
+    );
+    for (const key of enKeys) {
+      const val = entry[key];
+      if (Array.isArray(val)) {
+        assert.ok(val.length > 0, `Expected non-empty array UI_STRINGS.${locale}.${key}`);
+        for (const item of val) {
+          assert.equal(typeof item, "string");
+          assert.ok(item.trim().length > 0, `Expected non-empty item in ${locale}.${key}`);
+        }
+      } else {
+        assert.equal(typeof val, "string");
+        assert.ok(val.trim().length > 0, `Expected non-empty string UI_STRINGS.${locale}.${key}`);
+      }
+    }
+  }
+
+  const landingSrc = fs.readFileSync(
+    path.join(srcRoot, "components/KbLandingClient.tsx"),
+    "utf8"
+  );
+  assert.equal(
+    landingSrc.includes("Read Full FAQ"),
+    false,
+    "KbLandingClient.tsx must not contain hardcoded 'Read Full FAQ'"
+  );
 });
