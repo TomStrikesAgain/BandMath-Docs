@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "ticket": "B2-924",
-  "lastVerifiedAt": "2026-12-19",
+  "ticket": "B2-973",
+  "lastVerifiedAt": "2026-12-31",
   "nonKbTickets": [
+    "B2-715",
     "B2-857",
     "B2-863",
     "B2-879",
@@ -19,7 +20,12 @@
     "B2-894",
     "B2-896",
     "B2-903",
-    "B2-912"
+    "B2-912",
+    "B2-931",
+    "B2-939",
+    "B2-953",
+    "B2-956",
+    "B2-967"
   ],
   "repoWatermark": {
     "BandMath-Backend": "ca4efaa",

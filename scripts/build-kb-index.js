@@ -9,7 +9,7 @@ const OUTPUT_FILE = path.join(OUTPUT_DIR, 'kb_search_index.json');
 const BOT_CONFIG_FILE = path.join(OUTPUT_DIR, 'bandmath_bot_config.json');
 const MARKETING_DATA_DIR = path.resolve(
   ROOT,
-  '../BandMath-Backend/BandMath-Marketing/src/data'
+  '../BandMath-Marketing/src/data'
 );
 const MARKETING_OUTPUT_FILE = path.join(
   MARKETING_DATA_DIR,

@@ -35,7 +35,7 @@ Quando si accendono le luci in sala e cinquanta fan si precipitano al banco merc
 
 Nel carrello di cassa gestisci ogni vendita in modo ordinato e senza fogli di calcolo:
 
-* **Pagamenti con Carta (`Tap to Pay`), Contanti e `Pay by QR Code`:** Accetta [Tap to Pay su iPhone e Android](../Accept_Payments/01_Tap_to_Pay.md), [QR Code Stripe](../Accept_Payments/02_Stripe_QR_Codes.md) (ideali per i tour internazionali) o [Contanti](../Accept_Payments/03_Accepting_Cash.md) con selezione esplicita della custodia (`Cashbox` o membro della band).
+* **Pagamenti con Carta (`Tap to Pay`), Contanti e `Pay by QR Code`:** Accetta [Tap to Pay su iPhone e Android](../Accept_Payments/01_Tap_to_Pay.md), [QR Code Stripe](../Accept_Payments/02_Stripe_QR_Codes.md) (ideali per i tour internazionali—con **`Copy Payment Link`** per condividere direttamente il link Stripe Checkout e **`Check Payment Status`** per confermare il pagamento e aprire la **finestra automatica di invio ricevuta email**) o [Contanti](../Accept_Payments/03_Accepting_Cash.md) con selezione esplicita della custodia (`Cashbox` o membro della band).
 * **Acquisti dei Membri al Costo, Mance e Sconti:** Passa tra **Retail** e **At Cost** per gli acquisti dei membri della band, inserisci importi personalizzati per **Discount** o registra facilmente le **Tips** (mance) dei fan al checkout.
 * **Ricevute Email per i Clienti (`Resend Customer Receipt`):** Raccogli l'email del cliente (con opzione **Join Mailing List**) in fase di pagamento, oppure reinvia la ricevuta in seguito direttamente dalla pagina **Transaction Detail** dell'ordine merch.
 
