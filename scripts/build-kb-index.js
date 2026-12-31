@@ -19,7 +19,7 @@ const MARKETING_BOT_CONFIG_FILE = path.join(
   MARKETING_DATA_DIR,
   'bandmath_bot_config.json'
 );
-const LOCALES = ['en', 'fr', 'de', 'es', 'pl'];
+const LOCALES = ['en', 'fr', 'de', 'es', 'pl', 'it'];
 const SYNC_MAP_FILE = path.join(__dirname, 'design-audit-sync-map.json');
 const SCREENSHOTS_BASE = (
   process.env.NEXT_PUBLIC_SCREENSHOTS_BASE_URL ||

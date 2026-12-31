@@ -67,6 +67,10 @@ test("stripLocalePrefix collapses repeated locale prefixes", () => {
     locale: "de",
     rest: "/docs/Features/Sales_Analyzer",
   });
+  assert.deepEqual(stripLocalePrefix("/it/it/docs/Features/Sales_Analyzer"), {
+    locale: "it",
+    rest: "/docs/Features/Sales_Analyzer",
+  });
 });
 
 test("buildLocalizedPath is idempotent and never double-prefixes", () => {
@@ -79,40 +83,52 @@ test("buildLocalizedPath is idempotent and never double-prefixes", () => {
     "/fr/docs/Settings_and_Preferences/Notifications"
   );
   assert.equal(
+    buildLocalizedPath("it", "/it/docs/Features/Sales_Analyzer"),
+    "/it/docs/Features/Sales_Analyzer"
+  );
+  assert.equal(
+    buildLocalizedPath("it", "/docs/Features/Sales_Analyzer"),
+    "/it/docs/Features/Sales_Analyzer"
+  );
+  assert.equal(
     buildLocalizedPath("en", "/es/docs/Accept_Payments/Stripe_QR_Codes"),
     "/docs/Accept_Payments/Stripe_QR_Codes"
   );
 });
 
-test("resolveDocScreenshotUrl routes FR audit shots to /audit/fr/ without doubling and preserves EN & static assets", () => {
+test("resolveDocScreenshotUrl routes FR/ES/DE/PL/IT audit shots to /audit/<locale>/ without doubling and preserves EN & static assets", () => {
   const enUrl =
     "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/standings_home.png";
-  const frUrl =
-    "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/standings_home.png";
 
   assert.equal(resolveDocScreenshotUrl(enUrl, "en"), enUrl);
-  assert.equal(resolveDocScreenshotUrl(enUrl, "fr"), frUrl);
-  assert.equal(resolveDocScreenshotUrl(frUrl, "fr"), frUrl);
-  assert.equal(
-    resolveDocScreenshotUrl("/doc-assets/shared/Billing_and_Account/pricing-tiers-upgrade.png", "fr"),
-    "/doc-assets/shared/Billing_and_Account/pricing-tiers-upgrade.png"
-  );
+  for (const locale of ["fr", "es", "de", "pl", "it"]) {
+    const locUrl =
+      `https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/${locale}/standings_home.png`;
+    assert.equal(resolveDocScreenshotUrl(enUrl, locale), locUrl);
+    assert.equal(resolveDocScreenshotUrl(locUrl, locale), locUrl);
+    assert.equal(
+      resolveDocScreenshotUrl("/doc-assets/shared/Billing_and_Account/pricing-tiers-upgrade.png", locale),
+      "/doc-assets/shared/Billing_and_Account/pricing-tiers-upgrade.png"
+    );
+  }
 });
 
 test("extractAuditShotId matches both EN and localized /audit/<lang>/ paths and toEnglishDocScreenshotFallback strips locale", () => {
   const enUrl =
     "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/band_standings.png";
-  const frUrl =
-    "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/band_standings.png";
 
   assert.equal(extractAuditShotId(enUrl), "band_standings");
-  assert.equal(extractAuditShotId(frUrl), "band_standings");
-  assert.equal(toEnglishDocScreenshotFallback(frUrl), enUrl);
   assert.equal(toEnglishDocScreenshotFallback(enUrl), enUrl);
+  for (const locale of ["fr", "es", "de", "pl", "it"]) {
+    const locUrl =
+      `https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/${locale}/band_standings.png`;
+    assert.equal(extractAuditShotId(locUrl), "band_standings");
+    assert.equal(toEnglishDocScreenshotFallback(locUrl), enUrl);
+  }
 });
 
-test("UI_STRINGS shares identical non-empty keys across all 5 locales and KbLandingClient has no hardcoded Read Full FAQ", () => {
-  const locales = ["en", "fr", "de", "es", "pl"];
+test("UI_STRINGS shares identical non-empty keys across all 6 locales and KbLandingClient has no hardcoded Read Full FAQ", () => {
+  const locales = ["en", "fr", "de", "es", "pl", "it"];
   const enKeys = Object.keys(UI_STRINGS.en).sort();
   assert.ok(enKeys.includes("readFullFaqCta"), "Expected readFullFaqCta in UI_STRINGS");
   assert.ok(

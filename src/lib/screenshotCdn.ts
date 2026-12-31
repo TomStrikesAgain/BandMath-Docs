@@ -3,9 +3,16 @@ const PROD_AUDIT_PREFIX =
 const LOCAL_AUDIT_PREFIX =
   "http://127.0.0.1:54321/storage/v1/object/public/events/screenshots/audit/";
 
+// Locales with uploaded `/audit/<locale>/*.png` assets in Supabase Storage.
+const LOCALIZED_AUDIT_LOCALES = new Set(["fr", "es", "de", "pl", "it"]);
+
 function applyAuditLocale(relativeAuditPath: string, locale?: string): string {
-  if (locale === "fr" && !relativeAuditPath.startsWith("fr/")) {
-    return `fr/${relativeAuditPath}`;
+  if (
+    locale &&
+    LOCALIZED_AUDIT_LOCALES.has(locale) &&
+    !relativeAuditPath.startsWith(`${locale}/`)
+  ) {
+    return `${locale}/${relativeAuditPath}`;
   }
   return relativeAuditPath;
 }

@@ -75,7 +75,7 @@ MARKETING_IGNORED_DATA = {
     "src/data/bandmath_bot_config.json",
 }
 
-ALL_LOCALES = ("fr", "es", "de", "pl")
+ALL_LOCALES = ("fr", "es", "de", "pl", "it")
 PRIMARY_LOCALES = {"fr"}
 
 

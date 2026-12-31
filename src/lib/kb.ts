@@ -372,4 +372,36 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
     privacyCaption:
       "Asystent AI · Pytania są zapisywane anonimowo w celu ulepszania odpowiedzi — prosimy nie podawać wrażliwych danych osobowych.",
   },
+  it: {
+    hubBadge: "BASE DI CONOSCENZA E SUPPORTO IA BANDMATH",
+    hubTitle: "Chiedi qualsiasi cosa a BandMath.",
+    hubSubtitle:
+      "Risposte istantanee basate sulle nostre guide ufficiali: Sala di Chiusura, terminali QR, Tap to Pay e contabilità in tour.",
+    askPlaceholder:
+      "Chiedi della Sala di Chiusura, terminali QR o merch...",
+    askButton: "CERCA NELLE GUIDE",
+    browseArchiveCta: "Sfoglia l'archivio delle guide →",
+    readFullFaqCta: "Leggi tutte le FAQ",
+    starterPills: [
+      "Come funziona la Sala di Chiusura multi-band per biglietti e spese condivise?",
+      "Come abbino un terminale QR all'ingresso e registro un deposito di contanti?",
+      "In che modo il saldo automatico dei debiti riduce i bonifici tra membri?",
+      "Come fanno locali, tour manager e band a gestire la biglietteria online?",
+    ],
+    categoriesHeading: "SFOGLIA PER CATEGORIA",
+    categoriesSubtitle:
+      "Ogni guida include il nostro visualizzatore mobile interattivo fissato a destra che cambia automaticamente le schermate dell'app mentre scorri.",
+    articlesCountLabel: "guide",
+    screensCountLabel: "schermate interattive",
+    searchAskButton: "Cerca / ✨ Chiedi all'IA",
+    interactivePhoneTitle: "ANTEPRIMA INTERATTIVA",
+    interactivePhoneSubtitle: "Scorri la guida o clicca un passaggio qui sotto per vedere la schermata.",
+    noScreensNote: "Guida concettuale — seleziona qualsiasi passaggio a sinistra per saltare alle sezioni.",
+    viewScreenMobile: "📱 Vedi schermata",
+    MarketingSiteLink: "itsbandmath.com",
+    FounderBlogLink: "Blog del Fondatore",
+    BootstrappersLink: "Bootstrapper's Club",
+    privacyCaption:
+      "Assistente IA · Le domande vengono registrate in forma anonima per migliorare le risposte—evita di condividere dati personali sensibili.",
+  },
 };
