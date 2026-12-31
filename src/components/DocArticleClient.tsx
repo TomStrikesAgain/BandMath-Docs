@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
   ChevronRight,
@@ -85,14 +85,17 @@ function getPhoneBottomNavConfig(src: string): PhoneBottomNavConfig | null {
   return null;
 }
 
-function handleScreenshotError(e: React.SyntheticEvent<HTMLImageElement>) {
-  const img = e.currentTarget;
+function applyScreenshotFallback(img: HTMLImageElement) {
   if (img.dataset.enFallbackApplied === "1") return;
   img.dataset.enFallbackApplied = "1";
   const fallback = toEnglishDocScreenshotFallback(img.src);
   if (fallback && fallback !== img.src) {
     img.src = fallback;
   }
+}
+
+function handleScreenshotError(e: React.SyntheticEvent<HTMLImageElement>) {
+  applyScreenshotFallback(e.currentTarget);
 }
 
 interface DocArticleClientProps {
@@ -125,6 +128,15 @@ export function DocArticleClient({
     null
   );
   const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
+  const activeScreenshotImgRef = useRef<HTMLImageElement | null>(null);
+
+  // Recover from SSR pre-hydration image load failures that happened before React attached onError
+  useEffect(() => {
+    const img = activeScreenshotImgRef.current;
+    if (img && img.complete && img.naturalWidth === 0) {
+      applyScreenshotFallback(img);
+    }
+  }, [activeScreenshot?.src, locale]);
 
   // Reset active section and screenshot when article changes
   useEffect(() => {
@@ -482,6 +494,7 @@ export function DocArticleClient({
                             }`}
                           >
                             <img
+                              ref={activeScreenshotImgRef}
                               key={activeScreenshot.src}
                               src={resolveDocScreenshotUrl(activeScreenshot.src, locale)}
                               onError={handleScreenshotError}
