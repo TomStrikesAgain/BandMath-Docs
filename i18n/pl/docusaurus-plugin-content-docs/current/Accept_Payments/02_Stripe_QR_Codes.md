@@ -7,19 +7,19 @@
 Podczas nabijania zamówienia merchowego lub biletu na bramce w **`SHOPPING CART`**:
 1. Zbuduj zamówienie w **Merch Store** (lub **Door Ticket POS**) i otwórz **`SHOPPING CART`**.
 2. Stuknij przycisk **`Pay by QR Code`** tuż poniżej metod płatności **`Card`** i **`Cash`**.
-3. BandMath wygeneruje bezpośrednio na Twoim ekranie unikalny kod QR płatności ważny przez 30 minut.
-4. Fan skanuje kod QR aparatem swojego smartfona i opłaca zamówienie na stronie Stripe Hosted Checkout za pomocą **Apple Pay**, **Google Pay** lub wpisania danych karty.
+3. BandMath wygeneruje bezpośrednio na Twoim ekranie unikalny kod QR płatności ważny przez 30 minut (wraz z opcją **`Copy Payment Link`**, jeśli chcesz wysłać fanowi link do płatności SMS-em lub w wiadomości).
+4. Fan skanuje kod QR aparatem swojego smartfona (lub otwiera skopiowany link) i opłaca zamówienie na stronie Stripe Hosted Checkout za pomocą **Apple Pay**, **Google Pay** lub wpisania danych karty.
 
 ![Pay by QR Code in Shopping Cart](./assets/pos-checkout-cart.png)
 
 ## Synchronizacja w czasie rzeczywistym i realizacja zamówienia
 
 Aplikacja BandMath nasłuchuje potwierdzeń z webhooków Stripe na żywo:
-* Gdy tylko fan sfinalizuje płatność na swoim telefonie, BandMath automatycznie zamyka okno z kodem QR, zdejmuje pozycje ze stanu magazynu (lub wystawia/odbija bilety), uznaje **`Band Bank`** oraz **`VAT RES.`** i otwiera ekran paragonu.
+* Gdy tylko fan sfinalizuje płatność na swoim telefonie, BandMath automatycznie zamyka okno z kodem QR, zdejmuje pozycje ze stanu magazynu (lub wystawia/odbija bilety), uznaje **`Band Bank`** oraz **`VAT RES.`** i otwiera **automatyczne okno wysyłki paragonu e-mail**, abyś mógł od razu wysłać potwierdzenie.
 
 ### Ręczne sprawdzenie statusu płatności (zapasowe)
 
-W podziemnych klubach lub piwnicach ze słabym zasięgiem Wi-Fi zdarzenie socketowe na żywo może czasem dotrzeć z opóźnieniem względem ekranu potwierdzenia u fana. Jeśli fan pokazuje Ci ekran opłaconej transakcji, wystarczy stuknąć **Check Payment Status** w oknie QR, aby pobrać status zamówienia bezpośrednio z API.
+W podziemnych klubach lub piwnicach ze słabym zasięgiem Wi-Fi zdarzenie socketowe na żywo może czasem dotrzeć z opóźnieniem względem ekranu potwierdzenia u fana. Jeśli fan pokazuje Ci ekran opłaconej transakcji, wystarczy stuknąć **Check Payment Status** w oknie QR, aby pobrać status zamówienia bezpośrednio z API—po potwierdzeniu BandMath zamyka sprzedaż i otwiera **automatyczne okno wysyłki paragonu e-mail**.
 
 ## Anulowanie zamówienia
 

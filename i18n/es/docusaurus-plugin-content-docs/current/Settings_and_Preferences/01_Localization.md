@@ -4,7 +4,7 @@ Como BandMath está creado para bandas y organizadores de gira por todo el mundo
 
 ## Configurar y Cambiar tu Moneda Base (`Base Currency` / `Home Currency`)
 
-BandMath admite 12 monedas decimales (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `AUD A$`, `NZD NZ$`, `CHF`, `PLN zł`, `CZK Kč`, `SEK`, `NOK`, `DKK`):
+BandMath admite 13 monedas decimales (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `MXN MX$`, `AUD A$`, `NZD NZ$`, `CHF`, `PLN zł`, `CZK Kč`, `SEK`, `NOK`, `DKK`):
 * **Espacios de Banda (`Artist / Band`):** Elige tu **Moneda Local (`Home Currency`)** al [crear tu espacio de banda](../Getting_Started/01_Creating_a_Band.md) o ajústala en **`Menu (≡)` → `Settings` → `BAND SETTINGS`**.
 * **Espacios de `Promoter`, `Venue` y `Tour Manager`:** Los nuevos espacios de `Promoter`, `Venue` y `Tour Manager` usan **`EUR (€)`** por defecto al registrarse. Para cambiar tu **`Base Currency`**, abre **`Menu (≡)` → `Settings` → `PROMOTER SETTINGS` / `VENUE SETTINGS`** y selecciona tu moneda antes de registrar el primer evento o transacción.
 
@@ -27,3 +27,9 @@ Abre el **Menú Lateral (`≡`)** arriba a la derecha:
 * **Settings → `BAND SETTINGS` / `VENUE SETTINGS`:** Gestiona datos de la organización (incluido tu **Band Logo** opcional para los PDFs de Setlist), **`Current Roster`**, **`Financial Settings`** (**`Base Currency`** y **`DEFAULT TAX RATE (%)`**—disponible para **todas las bandas en el plan Free** además de las Cuentas de Comercio de pago), **Stripe Payouts** *(Merchant Account)* y exportaciones **`Ledger CSV` / `Fan Emails`**.
 * **Settings → `USER SETTINGS`:** Consulta **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`)**, gestiona tu correo electrónico, lee los **Terms of Service** y **Privacy Policy**, vuelve a ver la **App Orientation Guide** o inicia **Delete Account**.
 * **Support:** Envía mensajes y adjunta capturas de pantalla directamente a nuestro equipo desde dentro de la app.
+
+## Idiomas y Países con Cobertura Completa
+
+La aplicación, los portales web, el checkout para fans y la Base de Conocimientos de BandMath están totalmente localizados en **6 idiomas**: **English (`EN`)**, **Français (`FR`)**, **Español (`ES`)**, **Deutsch (`DE`)**, **Polski (`PL`)** e **Italiano (`IT`)**.
+
+Las cuentas comerciales completas de Stripe (Tap to Pay, códigos QR de Stripe y venta de entradas online) son compatibles en **37 países**: **Estados Unidos (`US`)**, **Canadá (`CA`)**, **México (`MX`)**, los **29 países de la UE/EEE**, **Reino Unido (`UK`)**, **Suiza (`CH`)**, **Australia (`AU`)** y **Nueva Zelanda (`NZ`)** *(Brasil, Chile y Argentina no están disponibles actualmente)*.

@@ -35,7 +35,7 @@ When the house lights come up and fifty fans rush the merch table at once, switc
 
 Inside the checkout cart, ring up every sale cleanly without spreadsheets:
 
-* **Card (`Tap to Pay`), Cash & `Pay by QR Code` Checkout:** Accept [Tap to Pay on iPhone & Android](../Accept_Payments/01_Tap_to_Pay.md), [Stripe QR Codes](../Accept_Payments/02_Stripe_QR_Codes.md) (ideal for international tours), or [Physical Cash](../Accept_Payments/03_Accepting_Cash.md) with explicit custody selection (`Cashbox` or band member).
+* **Card (`Tap to Pay`), Cash & `Pay by QR Code` Checkout:** Accept [Tap to Pay on iPhone & Android](../Accept_Payments/01_Tap_to_Pay.md), [Stripe QR Codes](../Accept_Payments/02_Stripe_QR_Codes.md) (ideal for international tours—with **`Copy Payment Link`** to share the Stripe Checkout URL directly and **`Check Payment Status`** to confirm payment and open the **auto email receipt dialog**), or [Physical Cash](../Accept_Payments/03_Accepting_Cash.md) with explicit custody selection (`Cashbox` or band member).
 * **At-Cost Member Purchases, Tips & Discounts:** Toggle between **Retail** and **At Cost** for band member purchases, enter custom **Discount** amounts, or log fan **Tips** cleanly on checkout.
 * **Customer Email Receipts (`Resend Customer Receipt`):** Collect customer emails (plus optional **Join Mailing List** opt-in) on checkout, or resend a receipt later straight from the merch order's **Transaction Detail** page.
 

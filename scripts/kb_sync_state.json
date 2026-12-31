@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "ticket": "B2-924",
-  "lastVerifiedAt": "2026-12-19",
+  "ticket": "B2-973",
+  "lastVerifiedAt": "2026-12-31",
   "nonKbTickets": [
+    "B2-715",
     "B2-857",
     "B2-863",
     "B2-879",
@@ -19,14 +20,19 @@
     "B2-894",
     "B2-896",
     "B2-903",
-    "B2-912"
+    "B2-912",
+    "B2-931",
+    "B2-939",
+    "B2-953",
+    "B2-956",
+    "B2-967"
   ],
   "repoWatermark": {
-    "BandMath-Backend": "ca4efaa",
-    "BandMathApp": "97e84ce",
-    "BandMath-Docs": "1a0aabe",
-    "BandMath-Marketing": "0390625",
-    "BandMath-WebCheckout": "987510d"
+    "BandMath-Backend": "0dba0ca",
+    "BandMathApp": "f34822b",
+    "BandMath-Docs": "066c67f",
+    "BandMath-Marketing": "9375021",
+    "BandMath-WebCheckout": "8afcc70"
   },
   "summary": {
     "totalEnArticles": 45,

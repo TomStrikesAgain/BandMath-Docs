@@ -4,7 +4,7 @@ Ponieważ BandMath powstał z myślą o koncertujących zespołach i organizator
 
 ## Ustawianie i zmiana waluty bazowej (`Base Currency` / `Home Currency`)
 
-BandMath obsługuje 12 walut dziesiętnych (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `AUD A$`, `NZD NZ$`, `CHF`, `PLN zł`, `CZK Kč`, `SEK`, `NOK`, `DKK`):
+BandMath obsługuje 13 walut dziesiętnych (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `MXN MX$`, `AUD A$`, `NZD NZ$`, `CHF`, `PLN zł`, `CZK Kč`, `SEK`, `NOK`, `DKK`):
 * **Przestrzenie Zespołu (`Artist / Band`):** Wybierz swoją **walutę domową (`Home Currency`)** przy [tworzeniu przestrzeni zespołu](../Getting_Started/01_Creating_a_Band.md) albo zmień ją w **`Menu (≡)` → `Settings` → `BAND SETTINGS`**.
 * **Przestrzenie `Promoter`, `Venue` i `Tour Manager`:** Nowe przestrzenie `Promoter`, `Venue` i `Tour Manager` domyślnie startują w **`EUR (€)`** podczas początkowego onboardingu. Aby zmienić **`Base Currency`**, otwórz **`Menu (≡)` → `Settings` → `PROMOTER SETTINGS` / `VENUE SETTINGS`** i wybierz docelową walutę przed zapisaniem pierwszego wydarzenia lub transakcji.
 
@@ -27,3 +27,9 @@ Otwórz **Menu Drawer (`≡`)** w prawym górnym rogu:
 * **Settings → `BAND SETTINGS` / `VENUE SETTINGS`:** Zarządzaj danymi organizacji (w tym opcjonalnym **logo zespołu (`Band Logo`)** dla Setlist PDF), listą **`Current Roster`**, sekcją **`Financial Settings`** (**`Base Currency`** i **`DEFAULT TAX RATE (%)`** — dostępnymi dla **wszystkich zespołów w planie Free**, jak i płatnych kont Merchant Account), kontem **Stripe Payouts** *(Merchant Account)* oraz eksportami **`Ledger CSV` / `Fan Emails`**.
 * **Settings → `USER SETTINGS`:** Sprawdzaj sekcję **`STAFF / DOOR DEVICE ASSIGNMENT` (`JOIN ORGANIZATION WITH TILL CODE`)**, zarządzaj adresem e-mail, przeczytaj **Terms of Service** i **Privacy Policy**, uruchom ponownie **App Orientation Guide** albo wywołaj **Delete Account**.
 * **Support:** Wysyłaj wiadomości i załączaj zrzuty ekranu bezpośrednio do naszego zespołu prosto z aplikacji.
+
+## Obsługiwane języki i kraje z pełną funkcjonalnością
+
+Aplikacja BandMath, portale webowe, kasa biletowa dla fanów oraz Baza Wiedzy są w pełni zlokalizowane w **6 językach**: **English (`EN`)**, **Français (`FR`)**, **Español (`ES`)**, **Deutsch (`DE`)**, **Polski (`PL`)** i **Italiano (`IT`)**.
+
+Pełne konta handlowe Stripe (Tap to Pay, kody QR Stripe i sprzedaż biletów online) są obsługiwane w **37 krajach**: **USA (`US`)**, **Kanadzie (`CA`)**, **Meksyku (`MX`)**, **29 krajach UE/EOG**, **Wielkiej Brytanii (`UK`)**, **Szwajcarii (`CH`)**, **Australii (`AU`)** i **Nowej Zelandii (`NZ`)** *(Brazylia, Chile i Argentyna nie są obecnie obsługiwane)*.

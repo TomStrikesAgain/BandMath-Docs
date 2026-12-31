@@ -35,7 +35,7 @@ Quand les lumières de la salle se rallument et que cinquante fans affluent vers
 
 Dans le panier d'encaissement, finalisez chaque vente proprement sans tableur :
 
-* **Paiement par Carte (`Tap to Pay`), Espèces (`Cash`) & `Pay by QR Code` :** Acceptez [Tap to Pay sur iPhone & Android](../Accept_Payments/01_Tap_to_Pay.md), les [Stripe QR Codes](../Accept_Payments/02_Stripe_QR_Codes.md) (idéal pour les tournées internationales) ou les [Espèces physiques](../Accept_Payments/03_Accepting_Cash.md) avec sélection explicite de garde (`Cashbox` ou membre du groupe).
+* **Paiement par Carte (`Tap to Pay`), Espèces (`Cash`) & `Pay by QR Code` :** Acceptez [Tap to Pay sur iPhone & Android](../Accept_Payments/01_Tap_to_Pay.md), les [Stripe QR Codes](../Accept_Payments/02_Stripe_QR_Codes.md) (idéal pour les tournées internationales—avec **`Copy Payment Link`** pour partager directement le lien Stripe Checkout et **`Check Payment Status`** pour confirmer le paiement et ouvrir la **fenêtre de reçu par e-mail automatique**) ou les [Espèces physiques](../Accept_Payments/03_Accepting_Cash.md) avec sélection explicite de garde (`Cashbox` ou membre du groupe).
 * **Achats Membres au Prix Coûtant (`At Cost`), Pourboires (`Tips`) & Remises (`Discount`) :** Basculez entre **Retail** et **`At Cost`** pour les achats d'un membre du groupe, saisissez des montants de **`Discount`** personnalisés ou enregistrez les pourboires (**`Tip`**) des fans directement au paiement.
 * **Reçus Clients par E-mail (`Resend Customer Receipt`) :** Collectez les e-mails des clients (avec option facultative **`Join Mailing List`**) lors de l'encaissement, ou renvoyez un reçu plus tard directement depuis la page **Transaction Detail** de la commande merch.
 

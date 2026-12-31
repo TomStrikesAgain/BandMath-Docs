@@ -35,7 +35,7 @@ Gdy gasną światła na sali i pod stoisko z merchem podchodzi pięćdziesięciu
 
 W koszyku kasowym rozliczysz każdą sprzedaż bez arkuszy kalkulacyjnych:
 
-* **Płatność kartą (`Tap to Pay`), gotówką (`Cash`) i `Pay by QR Code`:** Przyjmuj płatności przez [Tap to Pay na iPhone i Androida](../Accept_Payments/01_Tap_to_Pay.md), [Kody QR Stripe](../Accept_Payments/02_Stripe_QR_Codes.md) (idealne na trasy zagraniczne) lub [Fizyczną gotówkę](../Accept_Payments/03_Accepting_Cash.md) z jawnym wskazaniem opiekuna gotówki (`Cashbox` lub konkretny członek zespołu).
+* **Płatność kartą (`Tap to Pay`), gotówką (`Cash`) i `Pay by QR Code`:** Przyjmuj płatności przez [Tap to Pay na iPhone i Androida](../Accept_Payments/01_Tap_to_Pay.md), [Kody QR Stripe](../Accept_Payments/02_Stripe_QR_Codes.md) (idealne na trasy zagraniczne—z opcją **`Copy Payment Link`** do bezpośredniego udostępnienia linku Stripe Checkout oraz **`Check Payment Status`** do potwierdzenia płatności i otwarcia **automatycznego okna wysyłki paragonu e-mail**) lub [Fizyczną gotówkę](../Accept_Payments/03_Accepting_Cash.md) z jawnym wskazaniem opiekuna gotówki (`Cashbox` lub konkretny członek zespołu).
 * **Zakupy członków po kosztach, napiwki i rabaty:** Przełączaj między ceną detaliczną (**Retail**) a kosztem zakupu (**At Cost**) przy zakupach członków zespołu, wpisuj własne rabaty (**Discount**) lub dopisuj napiwki od fanów (**Tips**) przy kasie.
 * **Paragony e-mail dla klientów (`Resend Customer Receipt`):** Zbieraj adresy e-mail klientów przy kasie (wraz z opcjonalną zgodą **Join Mailing List**) albo wyślij paragon ponownie później bezpośrednio ze strony **Transaction Detail** danego zamówienia merchowego.
 

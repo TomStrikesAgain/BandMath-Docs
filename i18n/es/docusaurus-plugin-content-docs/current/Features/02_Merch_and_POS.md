@@ -35,7 +35,7 @@ Cuando se encienden las luces de la sala y cincuenta fans se acercan al puesto a
 
 Dentro del carrito de cobro, registra cada venta limpiamente sin hojas de cálculo:
 
-* **Cobro con Tarjeta (`Tap to Pay`), Efectivo (`Cash`) y `Pay by QR Code`:** Acepta [Tap to Pay en iPhone y Android](../Accept_Payments/01_Tap_to_Pay.md), [Códigos QR de Stripe](../Accept_Payments/02_Stripe_QR_Codes.md) (ideal en giras internacionales) o [Efectivo Físico](../Accept_Payments/03_Accepting_Cash.md) con selección explícita de custodia (`Cashbox` o miembro de la banda).
+* **Cobro con Tarjeta (`Tap to Pay`), Efectivo (`Cash`) y `Pay by QR Code`:** Acepta [Tap to Pay en iPhone y Android](../Accept_Payments/01_Tap_to_Pay.md), [Códigos QR de Stripe](../Accept_Payments/02_Stripe_QR_Codes.md) (ideal en giras internacionales—con **`Copy Payment Link`** para compartir directamente el enlace de Stripe Checkout y **`Check Payment Status`** para confirmar el pago y abrir el **diálogo automático de recibo por email**) o [Efectivo Físico](../Accept_Payments/03_Accepting_Cash.md) con selección explícita de custodia (`Cashbox` o miembro de la banda).
 * **Compras a Precio de Coste, Propinas y Descuentos:** Alterna entre **Retail** y **At Cost** para compras de miembros, aplica importes de **Discount** personalizados o registra propinas (**Tips**) en el cobro.
 * **Recibos por Email al Cliente (`Resend Customer Receipt`):** Recoge el email del comprador (con casilla opcional de **Join Mailing List**) al finalizar el pago, o reenvía el recibo más tarde desde la página **Transaction Detail** del pedido.
 

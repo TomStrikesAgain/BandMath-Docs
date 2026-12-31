@@ -35,7 +35,7 @@ Wenn das Saallicht angeht und fünfzig Fans gleichzeitig zum Merch-Stand ströme
 
 Im Checkout-Warenkorb verbuchst du jeden Verkauf sauber und ohne Tabellenkalkulation:
 
-* **Checkout per Karte (`Tap to Pay`), Bargeld (`Cash`) & `Pay by QR Code`:** Akzeptiere [Tap to Pay auf iPhone & Android](../Accept_Payments/01_Tap_to_Pay.md), [Stripe QR Codes](../Accept_Payments/02_Stripe_QR_Codes.md) (ideal für internationale Touren) oder [physisches Bargeld](../Accept_Payments/03_Accepting_Cash.md) mit klarer Kassenverwahrung (`Cashbox` oder Bandmitglied).
+* **Checkout per Karte (`Tap to Pay`), Bargeld (`Cash`) & `Pay by QR Code`:** Akzeptiere [Tap to Pay auf iPhone & Android](../Accept_Payments/01_Tap_to_Pay.md), [Stripe QR Codes](../Accept_Payments/02_Stripe_QR_Codes.md) (ideal für internationale Touren—mit **`Copy Payment Link`** zum direkten Teilen des Stripe-Checkout-Links und **`Check Payment Status`** zur Zahlungsbestätigung und zum Öffnen des **automatischen E-Mail-Belegdialogs**) oder [physisches Bargeld](../Accept_Payments/03_Accepting_Cash.md) mit klarer Kassenverwahrung (`Cashbox` oder Bandmitglied).
 * **Einkäufe zum Selbstkostenpreis, Trinkgeld & Rabatte:** Schalte für Käufe von Bandmitgliedern zwischen **Retail** und **At Cost** um, gib individuelle **Discount**-Beträge ein oder erfasse Fan-**Tips** sauber direkt im Checkout.
 * **Kundenbelege per E-Mail (`Resend Customer Receipt`):** Erfasse E-Mail-Adressen beim Checkout (inklusive optionalem **Join Mailing List**-Opt-in) oder sende einen Beleg später direkt über die **Transaction Detail**-Seite der Merch-Bestellung erneut zu.
 
