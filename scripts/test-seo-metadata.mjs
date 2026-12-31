@@ -71,6 +71,7 @@ test("EN article generates unique title, description, canonical, 5-locale hrefla
     "de",
     "es",
     "pl",
+    "it",
   ]);
 
   assert.equal(meta.title, `${enArticle.title} | BandMath Knowledge Base`);
@@ -113,6 +114,7 @@ test("FR article generates localized canonical, hreflang, and TechArticle JSON-L
     "de",
     "es",
     "pl",
+    "it",
   ]);
   assert.equal(meta.title, `${frArticle.title} | BandMath Knowledge Base`);
   assert.equal(
@@ -138,11 +140,12 @@ test("FAQ article emits FAQPage JSON-LD alongside TechArticle and BreadcrumbList
   assert.ok(Array.isArray(schemas[2].mainEntity) && schemas[2].mainEntity.length > 5);
 });
 
-test("Home metadata emits 5-locale hreflang + x-default", () => {
+test("Home metadata emits 6-locale hreflang + x-default", () => {
   const meta = buildHomeMetadata("fr", "Centre d'aide BandMath", "Guides et support.");
   assert.equal(meta.alternates?.canonical, "https://learn.itsbandmath.com/fr");
   assert.equal(meta.alternates?.languages?.["x-default"], "https://learn.itsbandmath.com/");
   assert.equal(meta.alternates?.languages?.pl, "https://learn.itsbandmath.com/pl");
+  assert.equal(meta.alternates?.languages?.it, "https://learn.itsbandmath.com/it");
 });
 
 test("B2-837 SEO guides wire Sticky Phone Viewer audit screenshots in EN and FR", () => {
@@ -207,7 +210,7 @@ test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are i
     assert.match(showsGuide.plainText, /House Tech Specs/);
   }
 
-  for (const locale of ["en", "fr", "es", "de", "pl"]) {
+  for (const locale of ["en", "fr", "es", "de", "pl", "it"]) {
     const closingRoom = kbIndex.locales[locale].articles.find(
       (a) => a.slug === "Multi_Band_Closing_Room"
     );
@@ -218,13 +221,13 @@ test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are i
   }
 });
 
-test("All 5 locales reach 45/45 parity and EN/FR document B2-861 claim gate + checkout organizer logo", () => {
+test("All 6 locales reach 45/45 parity and EN/FR document B2-861 claim gate + checkout organizer logo", () => {
   const paritySlugs = [
     "The_Band_Charter",
     "Multi_Band_Show_Deal_Sheet",
     "Zero_Commission_Concert_Ticketing",
   ];
-  for (const locale of ["en", "fr", "es", "de", "pl"]) {
+  for (const locale of ["en", "fr", "es", "de", "pl", "it"]) {
     for (const slug of paritySlugs) {
       const article = kbIndex.locales[locale].articles.find((a) => a.slug === slug);
       assert.ok(article, `Expected ${locale} article ${slug}`);
@@ -242,7 +245,7 @@ test("All 5 locales reach 45/45 parity and EN/FR document B2-861 claim gate + ch
   }
 });
 
-test("Unified Merch_and_POS wires 6 sequential screenshots across all 5 locales and removes Inventory_Analyzer with 301 redirects", () => {
+test("Unified Merch_and_POS wires 6 sequential screenshots across all 6 locales and removes Inventory_Analyzer with 301 redirects", () => {
   const expectedShots = [
     "band_merch_warehouse_catalog",
     "band_merch_warehouse_add_stock",
@@ -252,7 +255,7 @@ test("Unified Merch_and_POS wires 6 sequential screenshots across all 5 locales 
     "sheet_update_qty",
   ];
 
-  for (const locale of ["en", "fr", "de", "es", "pl"]) {
+  for (const locale of ["en", "fr", "de", "es", "pl", "it"]) {
     const legacy = kbIndex.locales[locale].articles.find(
       (a) => a.slug === "Inventory_Analyzer"
     );
@@ -278,21 +281,21 @@ test("Unified Merch_and_POS wires 6 sequential screenshots across all 5 locales 
   assert.match(nextConfigSrc, /source:\s*"\/docs\/Features\/Inventory_Analyzer"/);
   assert.match(
     nextConfigSrc,
-    /source:\s*"\/:locale\(fr\|de\|es\|pl\)\/docs\/Features\/Inventory_Analyzer"/
+    /source:\s*"\/:locale\(fr\|de\|es\|pl\|it\)\/docs\/Features\/Inventory_Analyzer"/
   );
   assert.match(nextConfigSrc, /destination:\s*"\/docs\/Features\/Merch_and_POS"/);
   assert.match(nextConfigSrc, /destination:\s*"\/:locale\/docs\/Features\/Merch_and_POS"/);
 });
 
-test("sitemap omits redirecting /docs index and emits root, locale roots, and all 5-locale articles", () => {
+test("sitemap omits redirecting /docs index and emits root, locale roots, and all 6-locale articles", () => {
   const entries = sitemap();
   const urls = entries.map((entry) => entry.url);
 
   assert.equal(new Set(urls).size, urls.length, "Expected zero duplicate sitemap URLs");
-  assert.equal(urls.length, 5 + 5 * 45, "Expected 5 locale roots + 5 * 45 articles");
+  assert.equal(urls.length, 6 + 6 * 45, "Expected 6 locale roots + 6 * 45 articles");
 
   assert.ok(urls.includes("https://learn.itsbandmath.com/"));
-  for (const locale of ["fr", "de", "es", "pl"]) {
+  for (const locale of ["fr", "de", "es", "pl", "it"]) {
     assert.ok(urls.includes(`https://learn.itsbandmath.com/${locale}`));
     assert.ok(!urls.includes(`https://learn.itsbandmath.com/${locale}/docs`));
   }
@@ -302,5 +305,8 @@ test("sitemap omits redirecting /docs index and emits root, locale roots, and al
   );
   assert.ok(
     urls.includes("https://learn.itsbandmath.com/fr/docs/Getting_Started/The_First_Tour")
+  );
+  assert.ok(
+    urls.includes("https://learn.itsbandmath.com/it/docs/Getting_Started/The_First_Tour")
   );
 });

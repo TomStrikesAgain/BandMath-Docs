@@ -1,0 +1,42 @@
+{
+  "version.label": {
+    "message": "Successivo",
+    "description": "The label for version current"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started": {
+    "message": "Primi Passi",
+    "description": "The label for category 'Getting Started' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Features": {
+    "message": "Funzionalità",
+    "description": "The label for category 'Features' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Events & The Closing Room": {
+    "message": "Eventi e Sala di Chiusura",
+    "description": "The label for category 'Events & The Closing Room' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Accept Payments": {
+    "message": "Accettare Pagamenti",
+    "description": "The label for category 'Accept Payments' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Team Management": {
+    "message": "Gestione del Team",
+    "description": "The label for category 'Team Management' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Billing & Account": {
+    "message": "Fatturazione e Account",
+    "description": "The label for category 'Billing & Account' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Settings & Preferences": {
+    "message": "Impostazioni e Preferenze",
+    "description": "The label for category 'Settings & Preferences' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Advanced Workflows": {
+    "message": "Flussi Avanzati",
+    "description": "The label for category 'Advanced Workflows' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Troubleshooting": {
+    "message": "Risoluzione dei Problemi",
+    "description": "The label for category 'Troubleshooting' in sidebar 'tutorialSidebar'"
+  }
+}

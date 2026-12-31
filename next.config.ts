@@ -28,7 +28,7 @@ const nextConfig: NextConfig = {
         statusCode: 301,
       },
       {
-        source: "/:locale(fr|de|es|pl)/docs/Features/Inventory_Analyzer",
+        source: "/:locale(fr|de|es|pl|it)/docs/Features/Inventory_Analyzer",
         destination: "/:locale/docs/Features/Merch_and_POS",
         statusCode: 301,
       },

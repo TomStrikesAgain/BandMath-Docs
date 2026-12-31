@@ -70,7 +70,7 @@ export function proxy(request: NextRequest) {
     return res;
   }
 
-  // 3. Already on a non-English localized path (fr, de, es, pl)
+  // 3. Already on a non-English localized path (fr, de, es, pl, it)
   if (pathLocale !== null) {
     return NextResponse.next();
   }
@@ -129,5 +129,7 @@ export const config = {
     "/es/:path*",
     "/pl",
     "/pl/:path*",
+    "/it",
+    "/it/:path*",
   ],
 };

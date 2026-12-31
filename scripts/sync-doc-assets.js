@@ -6,7 +6,7 @@ const DOCS_DIR = path.join(ROOT, 'docs');
 const I18N_DIR = path.join(ROOT, 'i18n');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const STATIC_DIR = path.join(ROOT, 'static');
-const LOCALES = ['fr', 'de', 'es', 'pl'];
+const LOCALES = ['fr', 'de', 'es', 'pl', 'it'];
 const SYNC_MAP_FILE = path.join(__dirname, 'design-audit-sync-map.json');
 
 function loadMappedCdnTargets() {

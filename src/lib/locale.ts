@@ -1,4 +1,4 @@
-export type SupportedLocale = "en" | "fr" | "de" | "es" | "pl";
+export type SupportedLocale = "en" | "fr" | "de" | "es" | "pl" | "it";
 
 export const SUPPORTED_LOCALES: SupportedLocale[] = [
   "en",
@@ -6,6 +6,7 @@ export const SUPPORTED_LOCALES: SupportedLocale[] = [
   "de",
   "es",
   "pl",
+  "it",
 ];
 
 export const DEFAULT_LOCALE: SupportedLocale = "en";
@@ -19,6 +20,7 @@ export const LOCALE_LABELS: Record<SupportedLocale, string> = {
   de: "DE",
   es: "ES",
   pl: "PL",
+  it: "IT",
 };
 
 export function isSupportedLocale(
