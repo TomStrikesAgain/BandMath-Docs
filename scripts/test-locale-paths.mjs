@@ -84,19 +84,16 @@ test("buildLocalizedPath is idempotent and never double-prefixes", () => {
   );
 });
 
-test("resolveDocScreenshotUrl routes FR audit shots to /audit/fr/, keeps ES/DE/PL on EN fallback until uploaded, and preserves static assets", () => {
+test("resolveDocScreenshotUrl routes FR/ES/DE/PL audit shots to /audit/<locale>/ without doubling and preserves EN & static assets", () => {
   const enUrl =
     "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/standings_home.png";
-  const frUrl =
-    "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/standings_home.png";
 
   assert.equal(resolveDocScreenshotUrl(enUrl, "en"), enUrl);
-  assert.equal(resolveDocScreenshotUrl(enUrl, "fr"), frUrl);
-  assert.equal(resolveDocScreenshotUrl(frUrl, "fr"), frUrl);
-  for (const locale of ["es", "de", "pl"]) {
-    assert.equal(resolveDocScreenshotUrl(enUrl, locale), enUrl);
-  }
   for (const locale of ["fr", "es", "de", "pl"]) {
+    const locUrl =
+      `https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/${locale}/standings_home.png`;
+    assert.equal(resolveDocScreenshotUrl(enUrl, locale), locUrl);
+    assert.equal(resolveDocScreenshotUrl(locUrl, locale), locUrl);
     assert.equal(
       resolveDocScreenshotUrl("/doc-assets/shared/Billing_and_Account/pricing-tiers-upgrade.png", locale),
       "/doc-assets/shared/Billing_and_Account/pricing-tiers-upgrade.png"
