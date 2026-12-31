@@ -4,8 +4,7 @@ const LOCAL_AUDIT_PREFIX =
   "http://127.0.0.1:54321/storage/v1/object/public/events/screenshots/audit/";
 
 // Locales with uploaded `/audit/<locale>/*.png` assets in Supabase Storage.
-// Add "it" here once its localized audit screenshots are uploaded.
-const LOCALIZED_AUDIT_LOCALES = new Set(["fr", "es", "de", "pl"]);
+const LOCALIZED_AUDIT_LOCALES = new Set(["fr", "es", "de", "pl", "it"]);
 
 function applyAuditLocale(relativeAuditPath: string, locale?: string): string {
   if (

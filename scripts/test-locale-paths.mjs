@@ -96,19 +96,16 @@ test("buildLocalizedPath is idempotent and never double-prefixes", () => {
   );
 });
 
-test("resolveDocScreenshotUrl routes FR/ES/DE/PL audit shots to /audit/<locale>/, keeps IT on EN fallback until uploaded, and preserves EN & static assets", () => {
+test("resolveDocScreenshotUrl routes FR/ES/DE/PL/IT audit shots to /audit/<locale>/ without doubling and preserves EN & static assets", () => {
   const enUrl =
     "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/standings_home.png";
 
   assert.equal(resolveDocScreenshotUrl(enUrl, "en"), enUrl);
-  assert.equal(resolveDocScreenshotUrl(enUrl, "it"), enUrl);
-  for (const locale of ["fr", "es", "de", "pl"]) {
+  for (const locale of ["fr", "es", "de", "pl", "it"]) {
     const locUrl =
       `https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/${locale}/standings_home.png`;
     assert.equal(resolveDocScreenshotUrl(enUrl, locale), locUrl);
     assert.equal(resolveDocScreenshotUrl(locUrl, locale), locUrl);
-  }
-  for (const locale of ["fr", "es", "de", "pl", "it"]) {
     assert.equal(
       resolveDocScreenshotUrl("/doc-assets/shared/Billing_and_Account/pricing-tiers-upgrade.png", locale),
       "/doc-assets/shared/Billing_and_Account/pricing-tiers-upgrade.png"
