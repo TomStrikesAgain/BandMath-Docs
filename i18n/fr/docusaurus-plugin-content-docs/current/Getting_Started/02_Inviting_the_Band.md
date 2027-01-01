@@ -32,6 +32,6 @@ Lorsque votre camarade installe BandMath et crée son compte personnel avec son 
 
 Tout le monde dans le groupe n'a pas envie d'installer une nouvelle application sur son téléphone — et BandMath ne vous ralentit jamais lorsque quelqu'un ne l'installe pas.
 
-Chaque membre nouvellement ajouté à l'équipe démarre comme un **[Profil Fantôme (`Shadow Profile`)](../Team_Management/02_Shadow_Profiles.md)**. Il fonctionne à l'identique dans **The Ledger** afin que vous puissiez suivre ses paiements d'essence, ses partages d'hôtel, ses parts de merch et ses cachets dès le premier jour. S'il décide plus tard de télécharger l'application et de saisir son code à 6 caractères, son compte récupère instantanément ce Profil Fantôme historique sans aucune perte de transactions.
+Chaque membre nouvellement ajouté à l'équipe démarre comme un **[Profil Fantôme (`Shadow Profile`)](/fr/docs/Team_Management/Shadow_Profiles)**. Il fonctionne à l'identique dans **The Ledger** afin que vous puissiez suivre ses paiements d'essence, ses partages d'hôtel, ses parts de merch et ses cachets dès le premier jour. S'il décide plus tard de télécharger l'application et de saisir son code à 6 caractères, son compte récupère instantanément ce Profil Fantôme historique sans aucune perte de transactions.
 
-Pour plus de détails sur les permissions et sur le retrait ou le départ d'un membre, consultez [Admins vs. Membres](../Team_Management/01_Admins_vs_Members.md).
+Pour plus de détails sur les permissions et sur le retrait ou le départ d'un membre, consultez [Admins vs. Membres](/fr/docs/Team_Management/Admins_vs_Members).

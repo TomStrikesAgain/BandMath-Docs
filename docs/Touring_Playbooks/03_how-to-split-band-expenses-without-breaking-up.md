@@ -11,6 +11,8 @@ target_keywords:
   - band cash box
 title: "How to Split Band Expenses Without Breaking Up (The Cashbox + Band Bank System)"
 seo_description: "Stop fighting over van gas, rehearsal rent, and merch money. Learn how working bands split tour expenses, upload receipt photos, and settle up in minimal transfers."
+sidebar_position: 3
+sidebar_label: "Splitting Band Expenses"
 ---
 
 # How to Split Band Expenses Without Breaking Up (The Cashbox + Band Bank System)

@@ -60,8 +60,8 @@ Częste pytanie nowych zespołów brzmi: *„Czy nie powinniśmy po prostu zrzuc
 W praktyce zbieranie gotówki z góry tworzy więcej tarcia niż rozwiązuje problemów. **Czekanie z zakupem do momentu potrzeby—i pozwolenie jednej osobie zapłacić i zapisać wydatek—usuwa cały etap oporu:**
 
 1. **Zero Przedwczesnego Tarcia:** Przy wspólnym funduszu każdy musi zgodzić się oddać gotówkę, *zanim* w ogóle wie, na co zostanie wydana. Gdy muzycy mają z tygodnia na tydzień różną sytuację finansową w pracy, wymuszone comiesięczne zrzutki rodzą wahanie i cichy stres.
-2. **Naturalne Wyrównywanie w Czasie:** W BandMath czekacie, aż zespół naprawdę musi wynająć busa lub wydrukować koszulki. Jedna osoba płaci, robi zdjęcie paragonu w **[The Ledger](../Features/01_The_Ledger.md)**, a udziały wszystkich aktualizują się automatycznie. W kolejnym tygodniu ktoś inny płaci za paliwo i zaliczkę za hotel—dzięki czemu salda często wyrównują się naturalnie bez ciągłego przekazywania gotówki.
-3. **Rzadsze Rozliczenia:** Ponieważ BandMath pilnuje każdego grosza co do centa (poprzez **[Algorytm Penny Catcher](../Features/06_The_Penny_Catcher.md)**), nie musicie rozliczać się po każdej próbie. W Karcie Zespołu możecie zapisać, że zespół rozlicza **[Standings](../Features/01_The_Ledger.md#automated-debt-settlement)** raz w miesiącu, na koniec trasy albo gdy saldo dowolnej osoby przekroczy ustalony próg (np. `±€150`).
+2. **Naturalne Wyrównywanie w Czasie:** W BandMath czekacie, aż zespół naprawdę musi wynająć busa lub wydrukować koszulki. Jedna osoba płaci, robi zdjęcie paragonu w **[The Ledger](/pl/docs/Ledger_and_Treasury/The_Ledger)**, a udziały wszystkich aktualizują się automatycznie. W kolejnym tygodniu ktoś inny płaci za paliwo i zaliczkę za hotel—dzięki czemu salda często wyrównują się naturalnie bez ciągłego przekazywania gotówki.
+3. **Rzadsze Rozliczenia:** Ponieważ BandMath pilnuje każdego grosza co do centa (poprzez **[Algorytm Penny Catcher](/pl/docs/Ledger_and_Treasury/The_Penny_Catcher)**), nie musicie rozliczać się po każdej próbie. W Karcie Zespołu możecie zapisać, że zespół rozlicza **[Standings](/pl/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** raz w miesiącu, na koniec trasy albo gdy saldo dowolnej osoby przekroczy ustalony próg (np. `±€150`).
 
 :::tip Planowany Materiał Dodatkowy: Szablon Karty Zespołu do Skopiowania
 Chcecie punkt startowy, który powielicie w 60 sekund? Przygotowujemy darmowy, gotowy do skopiowania **Szablon Karty Zespołu** (z zasadami wydatków, progami autonomii, wykluczeniami merchu i harmonogramem rozliczeń), który zespół będzie mógł łatwo dostosować przed trasą.
@@ -74,13 +74,13 @@ Chcecie punkt startowy, który powielicie w 60 sekund? Przygotowujemy darmowy, g
 Nikt nie chce „kolejnej aplikacji” tylko po to, by mieć następną ikonkę na telefonie. Jeśli arkusz wydaje się wystarczający, po co przechodzić na BandMath?
 
 1. **Zdejmuje Napięcie z Relacji w Zespole:** Arkusze zawodzą w trasie. Paragony gniotą się w kieszeniach, formuły psują o 2 w nocy, jedna osoba zostaje darmowym księgowym zespołu, a drobne błędy zamieniają się w niezręczne rozmowy. BandMath automatyzuje wewnętrzną księgowość—paragony, koszty własne magazynu merchu (COGS), rezerwy podatkowe i minimalną liczbę przelewów przy rozliczeniu—więc pieniądze stają się nudne, a przyjaźnie zostają nienaruszone.
-2. **Ten Sam Schemat Skaluje się na Kluby, Promotorów i Tour Managerów:** BandMath nie kończy się na wewnętrznym funduszu busa. Gdy wchodzicie do klubu po koncercie, **[The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)** stosuje dokładnie tę samą przejrzystą filozofię między *zewnętrznymi* organizacjami—pozwalając Klubowi, Promotorowi, Tour Managerowi i każdemu Zespołowi na liście dzielić pule biletowe, gotówkę z bramki i koszty koncertu bez żadnych arkuszy.
+2. **Ten Sam Schemat Skaluje się na Kluby, Promotorów i Tour Managerów:** BandMath nie kończy się na wewnętrznym funduszu busa. Gdy wchodzicie do klubu po koncercie, **[The Closing Room](/pl/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)** stosuje dokładnie tę samą przejrzystą filozofię między *zewnętrznymi* organizacjami—pozwalając Klubowi, Promotorowi, Tour Managerowi i każdemu Zespołowi na liście dzielić pule biletowe, gotówkę z bramki i koszty koncertu bez żadnych arkuszy.
 
 ---
 
 ## Gotowi na Konfigurację Przestrzeni Roboczej?
 
 Gdy zespół ustali już swoją kartę, w pięć minut przejdziecie do działania:
-1. **[Utwórzcie Przestrzeń Zespołu](./01_Creating_a_Band.md)** i zablokujcie swoją Walutę Bazową (*Home Currency*).
-2. **[Zaproście Członków Zespołu](./02_Inviting_the_Band.md)** (lub utwórzcie Profile Cienie dla osób, które jeszcze nie pobrały aplikacji).
-3. Przejdźcie **[Pierwszą Trasę: Szybki Przewodnik](./00_The_First_Tour.md)**, aby zapisać pierwszy wydatek, uzupełnić Merch Warehouse i rozliczyć koncert.
+1. **[Utwórzcie Przestrzeń Zespołu](/pl/docs/Getting_Started/Creating_a_Band)** i zablokujcie swoją Walutę Bazową (*Home Currency*).
+2. **[Zaproście Członków Zespołu](/pl/docs/Getting_Started/Inviting_the_Band)** (lub utwórzcie Profile Cienie dla osób, które jeszcze nie pobrały aplikacji).
+3. Przejdźcie **[Pierwszą Trasę: Szybki Przewodnik](/pl/docs/Getting_Started/The_First_Tour)**, aby zapisać pierwszy wydatek, uzupełnić Merch Warehouse i rozliczyć koncert.

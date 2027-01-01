@@ -6,11 +6,11 @@ sidebar_position: 1
 Ready to hit the road? Here is a quick 5-minute walkthrough of the core BandMath loop to get you started on your first tour.
 
 :::note Just Forming Your Band? Start with a Band Charter
-Before logging your first expense, take 20 minutes to align on what counts as a shared expense, spending autonomy limits, and when to settle up: **[Before You Hit the Road: The Band Charter](./00_The_Band_Charter.md)**.
+Before logging your first expense, take 20 minutes to align on what counts as a shared expense, spending autonomy limits, and when to settle up: **[Before You Hit the Road: The Band Charter](/docs/Getting_Started/The_Band_Charter)**.
 :::
 
 :::tip Playing as a Promoter, Venue, or Tour Manager?
-If you promote shows, manage a venue, or tour-manage multiple artists, BandMath has a dedicated 3-tab settlement & box office workspace built specifically for your calendar, multi-show ledger, staff box-office tills, QR door terminals, and nightly multi-band settlements. Jump straight to the [Promoters, Venues & Tour Managers Quickstart](./03_Venues_and_Tour_Managers.md).
+If you promote shows, manage a venue, or tour-manage multiple artists, BandMath has a dedicated 3-tab settlement & box office workspace built specifically for your calendar, multi-show ledger, staff box-office tills, QR door terminals, and nightly multi-band settlements. Jump straight to the [Promoters, Venues & Tour Managers Quickstart](/docs/Getting_Started/Venues_and_Tour_Managers).
 :::
 
 ## 1. Navigate the 5-Tab Band Workspace & Menu Drawer
@@ -42,7 +42,7 @@ Did someone buy gas for the van?
 2. Stay on the **`EXPENSE`** tab (or switch to **`INCOME`** / **`TRANSFER`**).
 3. Set the **Date**, choose **Paid by** (a band member, **Band Bank**, or **Cashbox**), enter a **Title** (e.g., `Gas`) and **Amount**, and select which band members owe under **`WHO OWES?`**.
 4. Tap **`+ Add Receipt (optional)`** → **`ATTACH`** to save a photo of the paper receipt.
-5. Tap **`SAVE EXPENSE`**. BandMath automatically splits the expense (catching uneven pennies via [The Penny Catcher](../Features/06_The_Penny_Catcher.md)) and updates everyone's standings.
+5. Tap **`SAVE EXPENSE`**. BandMath automatically splits the expense (catching uneven pennies via [The Penny Catcher](/docs/Ledger_and_Treasury/The_Penny_Catcher)) and updates everyone's standings.
 6. Verify the entry in the **Transaction Feed** tab and on **Standings**.
 
 ![Log Expense](./assets/log-expense.png)
@@ -82,7 +82,7 @@ BandMath atomically deducts the items from your inventory, sets aside any config
 ## 5. Settle the Show & Check Standings
 
 At the end of the night:
-* Head to the **Events** tab and open your show to settle door tickets, shared show expenses, and venue merch cuts in [The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md).
-* Open the **Standings** tab to reconcile physical cash (`RECONCILE` on the Cashbox card) or tap any member/bank row for **`Settle Up`** and **`Make a payment`**—Powered by [Automated Debt Settlement](../Features/01_The_Ledger.md#automated-debt-settlement) so everyone gets square in the fewest possible transfers.
+* Head to the **Events** tab and open your show to settle door tickets, shared show expenses, and venue merch cuts in [The Closing Room](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room).
+* Open the **Standings** tab to reconcile physical cash (`RECONCILE` on the Cashbox card) or tap any member/bank row for **`Settle Up`** and **`Make a payment`**—Powered by [Automated Debt Settlement](/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement) so everyone gets square in the fewest possible transfers.
 
 ![Standings Summary](./assets/standings-summary.png)

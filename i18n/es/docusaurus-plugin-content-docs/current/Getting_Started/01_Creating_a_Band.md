@@ -25,14 +25,14 @@ BandMath admite cuatro roles organizativos de espacio de trabajo, además de acc
 * **Tour Manager:** Desbloquea el espacio de 3 pestañas para liquidación y producción (*advancing*), gestionando el bote común del concierto (*Shared Show Pot*) en carteles multibanda y verificando los pagos.
 
 :::tip Cambia de Espacio de Trabajo en Cualquier Momento (`Switch Workspace`)
-¿Desempeñas varios papeles en tu escena musical local, como tocar el bajo en dos bandas y promocionar noches en salas los fines de semana? Abre el **Menú Lateral (`≡`)** arriba a la derecha y pulsa **`Switch Workspace`** para alternar al instante entre tus perfiles de **Artist**, **Promoter**, **Venue** y **Tour Manager** bajo una sola cuenta. Consulta la [Guía Rápida para Promotores, Salas y Tour Managers](./03_Venues_and_Tour_Managers.md) para flujos de organizaciones externas.
+¿Desempeñas varios papeles en tu escena musical local, como tocar el bajo en dos bandas y promocionar noches en salas los fines de semana? Abre el **Menú Lateral (`≡`)** arriba a la derecha y pulsa **`Switch Workspace`** para alternar al instante entre tus perfiles de **Artist**, **Promoter**, **Venue** y **Tour Manager** bajo una sola cuenta. Consulta la [Guía Rápida para Promotores, Salas y Tour Managers](/es/docs/Getting_Started/Venues_and_Tour_Managers) para flujos de organizaciones externas.
 :::
 
 ## 3. Configurar el Perfil de tu Banda (Alta en 2 Pasos y Logo de la Banda)
 
 Al crear un nuevo espacio de **Banda** (durante el registro o mediante **Create new band**), BandMath te guía por un rápido **asistente de alta en 2 pasos**:
 1. **Datos de la Banda y Logo Opcional (`Band Details`):** Introduce el nombre de la banda, tu nombre visible como miembro, elige tu **Moneda Base (`Base Currency`)** (`EUR €`, `USD $`, `GBP £`, etc.) y, opcionalmente, sube un **Logo de la Banda** (`PNG`, `JPG` o `WebP`). Tu logo aparece automáticamente en la parte superior de los **PDFs de Setlist** imprimibles de 1 página de tu banda—y puedes subirlo, cambiarlo o eliminarlo en cualquier momento después desde **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.
-2. **Plantilla y Estatuto de la Banda:** Añade de inmediato a tus compañeros de banda como [Perfiles Sombra](../Team_Management/02_Shadow_Profiles.md) (cada uno con un código de invitación de 6 caracteres) y revisa las reglas de tu [Band Charter](./00_The_Band_Charter.md)—incluido si determinados miembros participan en el reparto de merch.
+2. **Plantilla y Estatuto de la Banda:** Añade de inmediato a tus compañeros de banda como [Perfiles Sombra](/es/docs/Team_Management/Shadow_Profiles) (cada uno con un código de invitación de 6 caracteres) y revisa las reglas de tu [Band Charter](/es/docs/Getting_Started/The_Band_Charter)—incluido si determinados miembros participan en el reparto de merch.
 
 ![Alta de Banda y Logo](./assets/onboarding-new-band.png)
 
@@ -45,9 +45,9 @@ BandMath opera todos los libros contables `1:1` en céntimos enteros exactos en 
 ## 4. Las Cuentas del Sistema Predeterminadas
 
 Cada nuevo espacio de Banda aprovisiona automáticamente tres cuentas de sistema integradas en tu plantilla para hacer posible la contabilidad de partida doble:
-1. **[The Band Bank](../Team_Management/04_The_Band_Bank.md):** Representa el dinero común guardado en la cuenta bancaria compartida de la banda.
-2. **[The Cash Box (`Cashbox`)](../Team_Management/05_The_Cash_Box.md):** Registra los billetes físicos en tu caja de merch o bolsa de liquidación antes de ingresarlos o cuadrarlos.
-3. **[The VAT Bank (`VAT RES.`)](../Team_Management/06_The_VAT_Bank.md):** Aparta automáticamente el IVA o impuesto sobre ventas recaudado a los fans para que nunca gastes por error dinero de impuestos.
+1. **[The Band Bank](/es/docs/Ledger_and_Treasury/The_Band_Bank):** Representa el dinero común guardado en la cuenta bancaria compartida de la banda.
+2. **[The Cash Box (`Cashbox`)](/es/docs/Ledger_and_Treasury/The_Cash_Box):** Registra los billetes físicos en tu caja de merch o bolsa de liquidación antes de ingresarlos o cuadrarlos.
+3. **[The VAT Bank (`VAT RES.`)](/es/docs/Ledger_and_Treasury/The_VAT_Bank):** Aparta automáticamente el IVA o impuesto sobre ventas recaudado a los fans para que nunca gastes por error dinero de impuestos.
 
 Estas cuentas del sistema no se pueden eliminar y quedan excluidas automáticamente del reparto de gastos entre miembros.
 
@@ -64,4 +64,4 @@ Para cambiar de espacio de trabajo activo en cualquier momento:
 
 ## Próximos Pasos
 
-Una vez creado tu espacio de banda, quedas asignado automáticamente como **Admin**. A continuación, arma tu plantilla [invitando a los miembros de tu banda](./02_Inviting_the_Band.md).
+Una vez creado tu espacio de banda, quedas asignado automáticamente como **Admin**. A continuación, arma tu plantilla [invitando a los miembros de tu banda](/es/docs/Getting_Started/Inviting_the_Band).

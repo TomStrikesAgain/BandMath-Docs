@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 3
 sidebar_label: Créer & Rejoindre des Concerts
 ---
 # Créer & Rejoindre des Concerts Multi-Groupes
@@ -51,7 +51,7 @@ BandMath dissocie **l'heure à laquelle un groupe joue sur scène** de **la plag
 
 | Fenêtre Horaire | Fonctionnement |
 | :--- | :--- |
-| **Créneau Scène (`Run-of-Show Stage Slot`)** (`8:15 PM · 45 min`) | Horaire de passage facultatif affiché sur la **`Show Call Sheet` (`BILL & INFO`)** et couplé proprement avec votre [`Setlist Organizer`](../Features/05_Setlist_Organizer.md) et la carte **`TONIGHT'S SETLIST`** (où les groupes peuvent choisir la setlist du soir et appuyer sur **`Download Setlist`**, **`Copy Setlist Link`** sur le Web ou **`Send Setlist`** sur mobile pour obtenir un PDF imprimable en 1 page). |
+| **Créneau Scène (`Run-of-Show Stage Slot`)** (`8:15 PM · 45 min`) | Horaire de passage facultatif affiché sur la **`Show Call Sheet` (`BILL & INFO`)** et couplé proprement avec votre [`Setlist Organizer`](/fr/docs/Events_and_Closing_Room/Setlist_Organizer) et la carte **`TONIGHT'S SETLIST`** (où les groupes peuvent choisir la setlist du soir et appuyer sur **`Download Setlist`**, **`Copy Setlist Link`** sur le Web ou **`Send Setlist`** sur mobile pour obtenir un PDF imprimable en 1 page). |
 | **Fenêtre de Vente Merch (`MERCH WINDOW`)** | Détermine quelles ventes **`Merch Store`** & Tap to Pay sont attribuées automatiquement à ce concert dans **`DEAL SHEET`**. Choisissez les préréglages rapides (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`** ou **`Weekend Festival (48h)`**) ou définissez n'importe quelle date et heure de début/fin personnalisée. |
 
 ![Merch Sales Time Window Sheet](./assets/event-merch-window.png)
@@ -73,5 +73,5 @@ Juste sous la **`Show Call Sheet`** dans **`Event Details` → `BILL & INFO`**, 
 * Inclut le titre du concert, la date, les horaires d'ouverture des portes / début de concert, l'affiche éventuelle et chaque créneau de passage (rôle, nom et logo/monogramme du groupe, horaire et durée, ou `TBD` si non fixé).
 
 :::tip Étape Suivante : Réclamer la Billetterie en Ligne
-Une fois votre événement créé, lisez [Billetterie en Ligne, Verrouillage 1er Billet & Liens Promo](./02_Online_Ticketing_and_Promoter_Links.md) pour découvrir comment n'importe quel marchand connecté à l'affiche peut lancer les préventes et partager des flyers QR suivis par attribution.
+Une fois votre événement créé, lisez [Billetterie en Ligne, Verrouillage 1er Billet & Liens Promo](/fr/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) pour découvrir comment n'importe quel marchand connecté à l'affiche peut lancer les préventes et partager des flyers QR suivis par attribution.
 :::

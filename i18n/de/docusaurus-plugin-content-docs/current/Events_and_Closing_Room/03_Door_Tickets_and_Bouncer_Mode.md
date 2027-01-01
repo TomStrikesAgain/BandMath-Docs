@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 5
 sidebar_label: Türterminals, Cash Drops & Bouncer Mode
 ---
 # Abendkassen-POS, Box Office Tills & Bouncer Mode
@@ -23,7 +23,7 @@ Bei einer Live-Show ist der Veranstalter, der den Online-Vorverkauf abgewickelt 
 
 ![Sold! Email Receipt with Skip Option](./assets/email-receipt-skip.png)
 
-4. **Automatische Verrechnung am Closing Table:** In [The Closing Room](./04_Multi_Band_Closing_Room.md) trennt BandMath `Web Sales Net` sauber von `Door Sales Net` je Verwahrer und verrechnet bereits eingenommenes Tür-Bargeld automatisch mit den Endauszahlungen.
+4. **Automatische Verrechnung am Closing Table:** In [The Closing Room](/de/docs/Events_and_Closing_Room/Multi_Band_Closing_Room) trennt BandMath `Web Sales Net` sauber von `Door Sales Net` je Verwahrer und verrechnet bereits eingenommenes Tür-Bargeld automatisch mit den Endauszahlungen.
 
 ---
 

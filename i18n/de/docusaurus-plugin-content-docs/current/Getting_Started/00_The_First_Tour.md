@@ -6,11 +6,11 @@ sidebar_position: 1
 Bereit für die Straße? Hier ist ein kurzer 5-Minuten-Rundgang durch den zentralen BandMath-Workflow, damit du auf deiner ersten Tour sofort durchstarten kannst.
 
 :::note Band gerade erst gegründet? Starte mit einer Band-Charta
-Bevor du die erste Ausgabe einträgst, nimm dir 20 Minuten Zeit, um festzulegen, was als gemeinsame Ausgabe zählt, welche Ausgabenlimits gelten und wann abgerechnet wird: **[Before You Hit the Road: The Band Charter](./00_The_Band_Charter.md)**.
+Bevor du die erste Ausgabe einträgst, nimm dir 20 Minuten Zeit, um festzulegen, was als gemeinsame Ausgabe zählt, welche Ausgabenlimits gelten und wann abgerechnet wird: **[Before You Hit the Road: The Band Charter](/de/docs/Getting_Started/The_Band_Charter)**.
 :::
 
 :::tip Als Promoter, Venue oder Tour Manager unterwegs?
-Wenn du Shows veranstaltest, einen Club leitest oder mehrere Künstler auf Tour betreust, bietet dir BandMath einen eigenen 3-Tab-Arbeitsbereich für Abrechnung und Abendkasse – speziell zugeschnitten auf deinen Kalender, ein showübergreifendes Ledger, Kassen für das Einlasspersonal, QR-Türterminals und nächtliche Multi-Band-Abrechnungen. Springe direkt zum [Schnellstart für Promoter, Venues & Tour Manager](./03_Venues_and_Tour_Managers.md).
+Wenn du Shows veranstaltest, einen Club leitest oder mehrere Künstler auf Tour betreust, bietet dir BandMath einen eigenen 3-Tab-Arbeitsbereich für Abrechnung und Abendkasse – speziell zugeschnitten auf deinen Kalender, ein showübergreifendes Ledger, Kassen für das Einlasspersonal, QR-Türterminals und nächtliche Multi-Band-Abrechnungen. Springe direkt zum [Schnellstart für Promoter, Venues & Tour Manager](/de/docs/Getting_Started/Venues_and_Tour_Managers).
 :::
 
 ## 1. Der 5-Tab-Band-Arbeitsbereich & das Menü-Drawer
@@ -38,7 +38,7 @@ Hat jemand Benzin für den Tourbus bezahlt?
 2. Bleibe auf dem Tab **`EXPENSE`** (oder wechsle zu **`INCOME`** / **`TRANSFER`**).
 3. Lege das **Date** (Datum) fest, wähle unter **Paid by** aus, wer bezahlt hat (ein Bandmitglied, **Band Bank** oder **Cashbox**), gib einen **Title** (z. B. `Gas`) sowie den **Amount** (Betrag) ein und wähle unter **`WHO OWES?`** die beteiligten Bandmitglieder aus.
 4. Tippe auf **`+ Add Receipt (optional)`** → **`ATTACH`**, um ein Foto des Papierbelegs zu speichern.
-5. Tippe auf **`SAVE EXPENSE`**. BandMath teilt die Ausgabe automatisch auf (ungerade Cent-Beträge fängt [The Penny Catcher](../Features/06_The_Penny_Catcher.md) sauber auf) und aktualisiert sofort alle Kontostände.
+5. Tippe auf **`SAVE EXPENSE`**. BandMath teilt die Ausgabe automatisch auf (ungerade Cent-Beträge fängt [The Penny Catcher](/de/docs/Ledger_and_Treasury/The_Penny_Catcher) sauber auf) und aktualisiert sofort alle Kontostände.
 6. Überprüfe den Eintrag im Tab **Transaction Feed** und unter **Standings**.
 
 ![Log Expense](./assets/log-expense.png)
@@ -78,7 +78,7 @@ BandMath zieht die verkauften Artikel atomar vom Bestand ab, legt konfigurierte 
 ## 5. Show abrechnen & Standings prüfen
 
 Am Ende des Abends:
-* Gehe in den Tab **Events** und öffne deine Show, um Abendkassen-Tickets, geteilte Show-Kosten und Venue-Merch-Abgaben in [The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md) abzurechnen.
-* Öffne den Tab **Standings**, um physisches Bargeld abzugleichen (`RECONCILE` auf der Cashbox-Karte), oder tippe auf ein Mitglied bzw. Bankkonto für **`Settle Up`** und **`Make a payment`** – gesteuert durch [Automated Debt Settlement](../Features/01_The_Ledger.md#automated-debt-settlement), damit alle mit möglichst wenigen Überweisungen quitt sind.
+* Gehe in den Tab **Events** und öffne deine Show, um Abendkassen-Tickets, geteilte Show-Kosten und Venue-Merch-Abgaben in [The Closing Room](/de/docs/Events_and_Closing_Room/Multi_Band_Closing_Room) abzurechnen.
+* Öffne den Tab **Standings**, um physisches Bargeld abzugleichen (`RECONCILE` auf der Cashbox-Karte), oder tippe auf ein Mitglied bzw. Bankkonto für **`Settle Up`** und **`Make a payment`** – gesteuert durch [Automated Debt Settlement](/de/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement), damit alle mit möglichst wenigen Überweisungen quitt sind.
 
 ![Standings Summary](./assets/standings-summary.png)

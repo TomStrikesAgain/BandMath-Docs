@@ -17,4 +17,4 @@ Ponieważ Profil Cień istnieje w księdze zespołu, możesz od razu przypisywa�
 
 ## Przejście na aktywny profil
 
-Jeśli członek posiadający Profil Cień zdecyduje się jednak pobrać aplikację, może z łatwością przejąć swój profil i natychmiast uzyskać dostęp do całej swojej historii danych. Zobacz [Przejęcie Profilu](./03_Claiming_a_Profile.md), aby dowiedzieć się, jak przebiega ten proces.
+Jeśli członek posiadający Profil Cień zdecyduje się jednak pobrać aplikację, może z łatwością przejąć swój profil i natychmiast uzyskać dostęp do całej swojej historii danych. Zobacz [Przejęcie Profilu](/pl/docs/Team_Management/Claiming_a_Profile), aby dowiedzieć się, jak przebiega ten proces.

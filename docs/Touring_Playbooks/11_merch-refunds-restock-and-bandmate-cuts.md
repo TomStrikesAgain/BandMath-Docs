@@ -10,6 +10,8 @@ target_keywords:
   - touring merch accounting rules
 title: "Hidden Gems: Merch Refunds With Auto-Restock & Bandmate Merch-Cut Exclusions (Hired Guns Solved)"
 seo_description: "How working bands handle merch refunds without wrecking inventory counts, and cleanly exclude hired guns or session players from merch splits."
+sidebar_position: 11
+sidebar_label: "Merch Refunds & Bandmate Cuts"
 ---
 
 # Hidden Gems: Merch Refunds With Auto-Restock & Bandmate Merch-Cut Exclusions (Hired Guns Solved)

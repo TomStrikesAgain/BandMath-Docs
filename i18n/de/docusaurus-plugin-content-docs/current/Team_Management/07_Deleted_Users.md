@@ -24,5 +24,5 @@ Sobald die Band-Eigentümerschaft geklärt ist und du die Löschung bestätigst,
 Da vergangene Ledger-Zeilen die anonymisierte Platzhalter-Referenz behalten, bleibt jede historische Tankquittung, Show-Abrechnung und Ausgleichszahlung aus früheren Touren für deine verbleibenden Bandkollegen zu 100 % ausgeglichen.
 
 :::note Eine Band verlassen vs. dein gesamtes Konto löschen
-Wenn du dich lediglich aus einer Band zurückziehst (oder eine Tour als gebuchter Session-Musiker beendest) und deinen BandMath-Login sowie andere Bands behalten möchtest, tippe ganz unten in `BAND SETTINGS` auf **`Leave This Band`**, statt dein Konto zu löschen. Siehe [Admins vs. Mitglieder](./01_Admins_vs_Members.md).
+Wenn du dich lediglich aus einer Band zurückziehst (oder eine Tour als gebuchter Session-Musiker beendest) und deinen BandMath-Login sowie andere Bands behalten möchtest, tippe ganz unten in `BAND SETTINGS` auf **`Leave This Band`**, statt dein Konto zu löschen. Siehe [Admins vs. Mitglieder](/de/docs/Team_Management/Admins_vs_Members).
 :::

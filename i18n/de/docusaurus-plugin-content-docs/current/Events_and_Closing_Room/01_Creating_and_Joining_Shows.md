@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 3
 sidebar_label: Shows erstellen & beitreten
 ---
 # Multi-Band-Shows erstellen & beitreten
@@ -51,11 +51,11 @@ BandMath trennt sauber, **wann eine Band auf der Bühne spielt** und **wann Merc
 
 | Zeitfenster | Funktionsweise |
 | :--- | :--- |
-| **Run-of-Show-Bühnenslot** (`8:15 PM · 45 min`) | Optionale Bühnenzeit, angezeigt auf dem **`BILL & INFO` Show Call Sheet** und sauber verknüpft mit deinem [Setlist Organizer](../Features/05_Setlist_Organizer.md) sowie der Karte **`TONIGHT'S SETLIST`** (auf der Bands die Setlist für den Abend auswählen und für ein einseitiges druckfertiges PDF auf **`Download Setlist`**, im Web auf **`Copy Setlist Link`** oder mobil auf **`Send Setlist`** tippen können). |
+| **Run-of-Show-Bühnenslot** (`8:15 PM · 45 min`) | Optionale Bühnenzeit, angezeigt auf dem **`BILL & INFO` Show Call Sheet** und sauber verknüpft mit deinem [Setlist Organizer](/de/docs/Events_and_Closing_Room/Setlist_Organizer) sowie der Karte **`TONIGHT'S SETLIST`** (auf der Bands die Setlist für den Abend auswählen und für ein einseitiges druckfertiges PDF auf **`Download Setlist`**, im Web auf **`Copy Setlist Link`** oder mobil auf **`Send Setlist`** tippen können). |
 | **Merch-Verkaufszeitfenster** (`MERCH WINDOW`) | Steuert, welche **Merch Store**- und Tap-to-Pay-Verkäufe automatisch dieser Show in **`DEAL SHEET`** zugeordnet werden. Wähle Schnellvorlagen (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`** oder **`Weekend Festival (48h)`**) oder lege beliebige Start-/Enddaten und Uhrzeiten fest. |
 
 ![Merch Sales Time Window Sheet](./assets/event-merch-window.png)
 
 :::tip Nächster Schritt: Online-Ticketing beanspruchen
-Sobald dein Event steht, lies [Online-Ticketing, First-Sale Lock & Promo-Links](./02_Online_Ticketing_and_Promoter_Links.md), um zu erfahren, wie jeder verbundene Händler auf dem Billing Vorverkäufe starten und getrackte QR-Flyer teilen kann.
+Sobald dein Event steht, lies [Online-Ticketing, First-Sale Lock & Promo-Links](/de/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links), um zu erfahren, wie jeder verbundene Händler auf dem Billing Vorverkäufe starten und getrackte QR-Flyer teilen kann.
 :::

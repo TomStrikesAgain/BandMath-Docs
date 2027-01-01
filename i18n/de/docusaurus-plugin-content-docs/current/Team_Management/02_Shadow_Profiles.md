@@ -17,4 +17,4 @@ Da das Shadow Profile im Ledger eurer Band existiert, kannst du ihm sofort Trans
 
 ## Übergang zu einem Active Profile
 
-Wenn sich ein Mitglied mit einem Shadow Profile doch noch entscheidet, die App herunterzuladen, kann es sein Profil ganz einfach übernehmen und erhält sofort Zugriff auf all seine bisherigen Daten. Eine Anleitung dazu findest du unter [Ein Profil übernehmen](./03_Claiming_a_Profile.md).
+Wenn sich ein Mitglied mit einem Shadow Profile doch noch entscheidet, die App herunterzuladen, kann es sein Profil ganz einfach übernehmen und erhält sofort Zugriff auf all seine bisherigen Daten. Eine Anleitung dazu findest du unter [Ein Profil übernehmen](/de/docs/Team_Management/Claiming_a_Profile).

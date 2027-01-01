@@ -10,6 +10,8 @@ target_keywords:
   - tap to pay stand merch
 title: "Gérer la caisse merch et les frais de tournée d'un groupe sans tableur"
 seo_description: "Comment les groupes indépendants gèrent leurs stocks de merch, encaissent en Tap to Pay sur iPhone et Android, partagent leurs frais de route et équilibrent les comptes sans prise de tête."
+sidebar_position: 6
+sidebar_label: "Caisse Merch & Frais de Tournée"
 ---
 
 # Gérer la caisse merch et les frais de tournée d'un groupe sans tableur

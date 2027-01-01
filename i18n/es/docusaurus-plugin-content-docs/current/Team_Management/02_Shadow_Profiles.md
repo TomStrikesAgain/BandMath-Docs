@@ -17,4 +17,4 @@ Como el Perfil Sombra existe en el libro mayor de tu banda, puedes empezar a asi
 
 ## Pasar a un Perfil Activo
 
-Si un miembro con un Perfil Sombra decide que *sí* quiere descargarse la aplicación, puede reclamar su perfil fácilmente y acceder al instante a todo su historial de datos. Consulta [Reclamar un Perfil (`Claiming a Profile`)](./03_Claiming_a_Profile.md) para ver instrucciones sobre cómo funciona este proceso.
+Si un miembro con un Perfil Sombra decide que *sí* quiere descargarse la aplicación, puede reclamar su perfil fácilmente y acceder al instante a todo su historial de datos. Consulta [Reclamar un Perfil (`Claiming a Profile`)](/es/docs/Team_Management/Claiming_a_Profile) para ver instrucciones sobre cómo funciona este proceso.

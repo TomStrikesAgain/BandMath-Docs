@@ -32,6 +32,6 @@ Gdy członek zespołu zainstaluje BandMath i utworzy swoje konto za pomocą adre
 
 Nie każdy w zespole chce mieć kolejną aplikację na telefonie — a BandMath nigdy nie blokuje pracy, gdy ktoś jej nie zainstaluje.
 
-Każdy nowo dodany członek składu zaczyna jako **[Shadow Profile](../Team_Management/02_Shadow_Profiles.md)**. W **The Ledger** zachowuje się dokładnie tak samo jak zwykły użytkownik, więc od pierwszego dnia możesz rozliczać jego wydatki na paliwo, podziały za hotele, udziały z merchu i wypłaty za koncerty. Jeśli kiedyś zdecyduje się pobrać aplikację i wpisze swój 6-znakowy kod dołączenia, jego konto płynnie przejmie historyczny Shadow Profile bez utraty ani jednej transakcji.
+Każdy nowo dodany członek składu zaczyna jako **[Shadow Profile](/pl/docs/Team_Management/Shadow_Profiles)**. W **The Ledger** zachowuje się dokładnie tak samo jak zwykły użytkownik, więc od pierwszego dnia możesz rozliczać jego wydatki na paliwo, podziały za hotele, udziały z merchu i wypłaty za koncerty. Jeśli kiedyś zdecyduje się pobrać aplikację i wpisze swój 6-znakowy kod dołączenia, jego konto płynnie przejmie historyczny Shadow Profile bez utraty ani jednej transakcji.
 
-Więcej o uprawnieniach, usuwaniu członków oraz opuszczaniu zespołu znajdziesz w artykule [Admini a członkowie zespołu](../Team_Management/01_Admins_vs_Members.md).
+Więcej o uprawnieniach, usuwaniu członków oraz opuszczaniu zespołu znajdziesz w artykule [Admini a członkowie zespołu](/pl/docs/Team_Management/Admins_vs_Members).

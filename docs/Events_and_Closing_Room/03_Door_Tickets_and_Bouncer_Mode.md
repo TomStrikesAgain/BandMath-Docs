@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 5
 sidebar_label: Door Terminals, Cash Drops & Bouncer Mode
 ---
 # Door Ticket POS, Box Office Tills & Bouncer Mode
@@ -23,7 +23,7 @@ Choose quantity and pick whether to check the fan right in at the door (**`Check
 ![Add Door Ticket Sheet](./assets/door-add-ticket.png)
 
 ### Step 3: Ring Up Payment (`SHOPPING CART`)
-Open **`SHOPPING CART`** and ring the fan up via **`Card`** (**Tap to Pay**), **`Cash`**, or **`Pay by QR Code`**. In [The Closing Room](./04_Multi_Band_Closing_Room.md), BandMath separates `Web Sales Net` from `Door Sales Net` by custodian and nets collected door cash against final payouts automatically.
+Open **`SHOPPING CART`** and ring the fan up via **`Card`** (**Tap to Pay**), **`Cash`**, or **`Pay by QR Code`**. In [The Closing Room](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), BandMath separates `Web Sales Net` from `Door Sales Net` by custodian and nets collected door cash against final payouts automatically.
 
 ![Door Ticket Shopping Cart](./assets/door-pos-cart.png)
 

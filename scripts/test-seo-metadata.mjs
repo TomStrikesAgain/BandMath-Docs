@@ -305,8 +305,8 @@ test("Unified Merch_and_POS wires 6 sequential screenshots across all 6 locales 
     nextConfigSrc,
     /source:\s*"\/:locale\(fr\|de\|es\|pl\|it\)\/docs\/Features\/Inventory_Analyzer"/
   );
-  assert.match(nextConfigSrc, /destination:\s*"\/docs\/Features\/Merch_and_POS"/);
-  assert.match(nextConfigSrc, /destination:\s*"\/:locale\/docs\/Features\/Merch_and_POS"/);
+  assert.match(nextConfigSrc, /destination:\s*"\/docs\/Merch_and_Payments\/Merch_and_POS"/);
+  assert.match(nextConfigSrc, /destination:\s*"\/:locale\/docs\/Merch_and_Payments\/Merch_and_POS"/);
 });
 
 test("sitemap omits redirecting /docs index and emits root, locale roots, and all 6-locale articles", () => {
@@ -369,4 +369,50 @@ test("Touring Playbooks (11 EN + 2 FR) are indexed with >=3 screenshots each and
     frOnlyMeta.alternates?.languages?.["x-default"],
     frOnlyMeta.alternates?.canonical
   );
+});
+
+test("Band-first 8-category IA ordering, concise Touring Playbook sidebar labels, and 301 redirects are enforced", () => {
+  const enCategories = kbIndex.locales.en.categories.map((c) => c.id);
+  assert.deepEqual(enCategories, [
+    "Getting_Started",
+    "Ledger_and_Treasury",
+    "Merch_and_Payments",
+    "Events_and_Closing_Room",
+    "Troubleshooting",
+    "Touring_Playbooks",
+    "Team_Management",
+    "Account_and_Settings",
+  ]);
+
+  const enPlaybooksCategory = kbIndex.locales.en.categories.find(
+    (c) => c.id === "Touring_Playbooks"
+  );
+  assert.ok(enPlaybooksCategory, "Expected Touring_Playbooks category");
+  for (const art of enPlaybooksCategory.articles) {
+    assert.ok(
+      art.sidebarLabel.length <= 40,
+      `Expected concise sidebarLabel <= 40 chars on ${art.id}, got "${art.sidebarLabel}"`
+    );
+  }
+  assert.equal(
+    enPlaybooksCategory.articles[enPlaybooksCategory.articles.length - 1].slug,
+    "cross-border-touring-one-home-currency"
+  );
+
+  const nextConfigSrc = fs.readFileSync(
+    new URL("../next.config.ts", import.meta.url),
+    "utf8"
+  );
+  for (const moved of [
+    "Features/The_Ledger",
+    "Team_Management/The_Band_Bank",
+    "Accept_Payments/Tap_to_Pay",
+    "Billing_and_Account/Upgrading_and_Downgrading",
+    "Settings_and_Preferences/Localization",
+  ]) {
+    assert.ok(
+      nextConfigSrc.includes(moved),
+      `Expected 301 redirect entry in next.config.ts for ${moved}`
+    );
+  }
 });

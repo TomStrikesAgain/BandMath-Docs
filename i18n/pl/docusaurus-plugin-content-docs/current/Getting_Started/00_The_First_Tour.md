@@ -6,11 +6,11 @@ sidebar_position: 1
 Gotowi wyruszyć w trasę? Oto szybki, 5-minutowy przewodnik po najważniejszych funkcjach BandMath, który pomoże Wam wystartować przed pierwszym koncertem.
 
 :::note Dopiero zakładacie zespół? Zacznijcie od Karty Zespołu
-Zanim zapiszecie pierwszy wydatek, poświęćcie 20 minut na ustalenie, co uznajecie za wspólne koszty, jakie są limity wydatków bez konsultacji i kiedy się rozliczacie: **[Zanim ruszycie w trasę: Karta Zespołu](./00_The_Band_Charter.md)**.
+Zanim zapiszecie pierwszy wydatek, poświęćcie 20 minut na ustalenie, co uznajecie za wspólne koszty, jakie są limity wydatków bez konsultacji i kiedy się rozliczacie: **[Zanim ruszycie w trasę: Karta Zespołu](/pl/docs/Getting_Started/The_Band_Charter)**.
 :::
 
 :::tip Działasz jako Promoter, Venue (Klub) lub Tour Manager?
-Jeśli organizujesz koncerty, zarządzasz klubem albo prowadzisz trasy dla wielu artystów, BandMath oferuje dedykowaną 3-zakładkową przestrzeń do rozliczeń i obsługi bramki — z własnym kalendarzem, księgą wielu koncertów, kasami personelu, terminalami QR na wejściu oraz nocnymi rozliczeniami wielu zespołów. Przejdź od razu do [Szybkiego startu dla Promoterów, Klubów i Tour Managerów](./03_Venues_and_Tour_Managers.md).
+Jeśli organizujesz koncerty, zarządzasz klubem albo prowadzisz trasy dla wielu artystów, BandMath oferuje dedykowaną 3-zakładkową przestrzeń do rozliczeń i obsługi bramki — z własnym kalendarzem, księgą wielu koncertów, kasami personelu, terminalami QR na wejściu oraz nocnymi rozliczeniami wielu zespołów. Przejdź od razu do [Szybkiego startu dla Promoterów, Klubów i Tour Managerów](/pl/docs/Getting_Started/Venues_and_Tour_Managers).
 :::
 
 ## 1. Nawigacja po 5-zakładkowej przestrzeni zespołu i Menu Drawer
@@ -38,7 +38,7 @@ Ktoś zatankował busa?
 2. Pozostań w zakładce **`EXPENSE`** (lub przełącz się na **`INCOME`** / **`TRANSFER`**).
 3. Ustaw datę (**Date**), wybierz **Paid by** (kto zapłacił: członek zespołu, **Band Bank** lub **Cashbox**), wpisz tytuł (**Title**, np. `Paliwo` / `Gas`) i kwotę (**Amount**), a w sekcji **`WHO OWES?`** zaznacz członków zespołu, którzy dzielą koszt.
 4. Stuknij **`+ Add Receipt (optional)`** → **`ATTACH`**, aby zapisać zdjęcie papierowego paragonu.
-5. Stuknij **`SAVE EXPENSE`**. BandMath automatycznie dzieli wydatek (wyłapując niepodzielne grosze dzięki [Algorytmowi Penny Catcher](../Features/06_The_Penny_Catcher.md)) i aktualizuje salda wszystkich członków.
+5. Stuknij **`SAVE EXPENSE`**. BandMath automatycznie dzieli wydatek (wyłapując niepodzielne grosze dzięki [Algorytmowi Penny Catcher](/pl/docs/Ledger_and_Treasury/The_Penny_Catcher)) i aktualizuje salda wszystkich członków.
 6. Sprawdź wpis w zakładce **Transaction Feed** oraz na ekranie **Standings**.
 
 ![Log Expense](./assets/log-expense.png)
@@ -78,7 +78,7 @@ BandMath atomowo odejmuje sprzedane sztuki z magazynu, odkłada skonfigurowany p
 ## 5. Rozlicz koncert i sprawdź Standings
 
 Na koniec wieczoru:
-* Przejdź do zakładki **Events** i otwórz swój koncert, aby rozliczyć bilety na bramce, wspólne koszty koncertu oraz prowizję klubu od merchu w [Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md).
-* Otwórz zakładkę **Standings**, aby uzgodnić fizyczną gotówkę (**`RECONCILE`** na karcie **Cashbox**) lub stuknij dowolny wiersz członka zespołu albo banku, aby użyć **`Settle Up`** i **`Make a payment`** — wszystko napędza [Automatyczne rozliczanie długów](../Features/01_The_Ledger.md#automatyczne-rozliczanie-długów-standings--settle-up), dzięki czemu każdy wyrówna rachunki w minimalnej liczbie przelewów.
+* Przejdź do zakładki **Events** i otwórz swój koncert, aby rozliczyć bilety na bramce, wspólne koszty koncertu oraz prowizję klubu od merchu w [Closing Room](/pl/docs/Events_and_Closing_Room/Multi_Band_Closing_Room).
+* Otwórz zakładkę **Standings**, aby uzgodnić fizyczną gotówkę (**`RECONCILE`** na karcie **Cashbox**) lub stuknij dowolny wiersz członka zespołu albo banku, aby użyć **`Settle Up`** i **`Make a payment`** — wszystko napędza [Automatyczne rozliczanie długów](/pl/docs/Ledger_and_Treasury/The_Ledger#automatyczne-rozliczanie-długów-standings--settle-up), dzięki czemu każdy wyrówna rachunki w minimalnej liczbie przelewów.
 
 ![Standings Summary](./assets/standings-summary.png)

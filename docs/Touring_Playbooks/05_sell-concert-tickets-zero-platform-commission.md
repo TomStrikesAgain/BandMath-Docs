@@ -10,6 +10,8 @@ target_keywords:
   - zero fee event ticketing for bands
 title: "How to Sell Concert Tickets Directly to Fans With 0% Platform Commission"
 seo_description: "Stop handing 10%–15% of every ticket to middlemen. Learn how indie bands, promoters, and clubs sell direct QR tickets via Stripe Connect with Street Team referral tracking."
+sidebar_position: 5
+sidebar_label: "Zero-Commission Concert Tickets"
 ---
 
 # How to Sell Concert Tickets Directly to Fans With 0% Platform Commission

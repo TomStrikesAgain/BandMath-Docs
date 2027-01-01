@@ -1,6 +1,6 @@
 ---
 sidebar_position: 13
-sidebar_label: Cross-Border Touring & Foreign Cash
+sidebar_label: "Cross-Border Touring & FX"
 slug: cross-border-touring-one-home-currency
 locale: en
 category: Touring Playbooks
@@ -24,13 +24,13 @@ Roughly 90% of modern touring transactions are digital—and **Stripe and your b
 
 Due to international banking and anti-money-laundering regulations, hardware-based **Tap to Pay on iPhone** and **Tap to Pay on Android** are strictly geofenced to the country where your Stripe payout bank account is registered. If you attempt to use Tap to Pay in a foreign country, Stripe will block the hardware tap.
 
-To accept card, Apple Pay, and Google Pay seamlessly abroad, switch to **[Stripe QR Codes](../Accept_Payments/02_Stripe_QR_Codes.md)**:
+To accept card, Apple Pay, and Google Pay seamlessly abroad, switch to **[Stripe QR Codes](/docs/Merch_and_Payments/Stripe_QR_Codes)**:
 
 1. Build the fan's cart in the **Merch Stand** as usual.
 2. Select **Card** and tap **`Pay by QR Code`** (or **`Copy Payment Link`** to share directly; tap **`Check Payment Status`** to confirm and open the automatic email receipt dialog).
 3. The fan scans the QR code with their own smartphone camera and pays via **Apple Pay**, **Google Pay**, or card on a Stripe Checkout page.
 4. Because the transaction originates on the fan's device rather than your NFC hardware, it bypasses Tap to Pay's physical location lock.
-5. **Automatic FX to Your Home Currency:** By default, **Stripe bills the fan's card in your Home Currency** (e.g., `€25.00 EUR`, `£`, or `$`), and the **fan's own card network converts the charge automatically** at checkout (unless you explicitly enable *Stripe Adaptive Pricing* in your Stripe Dashboard). Stripe then deposits the exact **Home Currency** proceeds directly into your **[Band Bank](../Team_Management/04_The_Band_Bank.md)**.
+5. **Automatic FX to Your Home Currency:** By default, **Stripe bills the fan's card in your Home Currency** (e.g., `€25.00 EUR`, `£`, or `$`), and the **fan's own card network converts the charge automatically** at checkout (unless you explicitly enable *Stripe Adaptive Pricing* in your Stripe Dashboard). Stripe then deposits the exact **Home Currency** proceeds directly into your **[Band Bank](/docs/Ledger_and_Treasury/The_Band_Bank)**.
 
 ![Pay by QR Code Cart Checkout](./assets/cross-border-qr-checkout.png)
 
@@ -62,7 +62,7 @@ When fifty fans rush the merch table after your set in a dark club, nobody wants
 ### 1. Check Your Merch Tax Rate Before Doors Open
 
 Before opening your **Merch Stand** in a new country or state, check your **Merch Tax Rate** inside **Band Settings**:
-* If your band is **VAT-exempt abroad** (for example, an EU band playing a non-EU export show in the UK or Switzerland, an indie band operating under the `0%` EU Cross-Border SME exemption, or a US band crossing into a `0%` sales-tax state like Oregon), set your **Merch Tax Rate to `0%`** before doors open so BandMath doesn't accidentally lock 20% domestic tax into your **[VAT Bank](../Team_Management/06_The_VAT_Bank.md)**.
+* If your band is **VAT-exempt abroad** (for example, an EU band playing a non-EU export show in the UK or Switzerland, an indie band operating under the `0%` EU Cross-Border SME exemption, or a US band crossing into a `0%` sales-tax state like Oregon), set your **Merch Tax Rate to `0%`** before doors open so BandMath doesn't accidentally lock 20% domestic tax into your **[VAT Bank](/docs/Ledger_and_Treasury/The_VAT_Bank)**.
 * If you are registered and required to collect local tax in that jurisdiction, set the local rate for that night's show and flip it back when you return home. Changing your tax rate in Band Settings only applies to new sales going forward and never alters historical shows. For a full breakdown of EU & US rules, see **[VAT on Concert Tickets and Band Merch](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe)**.
 
 ### 2. Hang Clean Local Cash Prices on Your Physical Sign
@@ -77,7 +77,7 @@ On your physical cardboard sign at the merch table, write **clean, coin-free loc
 ### 3. Ring Every Cash Sale Normally into the Built-In `Cashbox`
 
 :::danger Never Create a Shadow Profile for Your Cashbox
-Every BandMath workspace already includes a built-in system **[Cash Box (`Cashbox`)](../Team_Management/05_The_Cash_Box.md)** that is automatically excluded from member expense and profit splits. **Never** create a Shadow Profile named *"Merch Cashbox"*—BandMath treats Shadow Profiles as human bandmates, which would charge your metal lockbox a `1/N` share of every tank of gas and give it a share of your merch profits!
+Every BandMath workspace already includes a built-in system **[Cash Box (`Cashbox`)](/docs/Ledger_and_Treasury/The_Cash_Box)** that is automatically excluded from member expense and profit splits. **Never** create a Shadow Profile named *"Merch Cashbox"*—BandMath treats Shadow Profiles as human bandmates, which would charge your metal lockbox a `1/N` share of every tank of gas and give it a share of your merch profits!
 :::
 
 Whenever a fan hands you foreign banknotes (`£20` or `100 PLN`) for a shirt:
@@ -153,7 +153,7 @@ If you tour that country regularly and keep a dedicated envelope of `£ GBP` or 
 
 ### B. Foreign Venue Closing Rooms vs. DIY Headline Shows Abroad
 
-What happens with the **Events** tab and **[The Multi-Band Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)** when you play a show in a foreign currency zone?
+What happens with the **Events** tab and **[The Multi-Band Closing Room](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)** when you play a show in a foreign currency zone?
 
 ![Band Deal Sheet & Closing Statements](./assets/cross-border-closing-statement.png)
 

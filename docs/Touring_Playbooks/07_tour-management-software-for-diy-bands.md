@@ -10,6 +10,8 @@ target_keywords:
   - tour management software for diy bands
 title: "Tour Management Software for DIY Bands: Call Sheets, Setlists & Tour Accounting in One Pocket"
 seo_description: "Why DIY and working bands don't need bloated enterprise tour suites—how to run show sheets, printable setlists, crew contacts, and tour accounting free on your phone."
+sidebar_position: 7
+sidebar_label: "DIY Tour Management Guide"
 ---
 
 # Tour Management Software for DIY Bands: Call Sheets, Setlists & Tour Accounting in One Pocket

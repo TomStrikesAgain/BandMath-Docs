@@ -844,8 +844,8 @@ function synthesizeOfflineKbAnswer(
         : `/${locale}/docs/Team_Management/Deleted_Users`;
     const exportUrl =
       locale === "en"
-        ? "/docs/Features/Data_Exports"
-        : `/${locale}/docs/Features/Data_Exports`;
+        ? "/docs/Ledger_and_Treasury/Data_Exports"
+        : `/${locale}/docs/Ledger_and_Treasury/Data_Exports`;
 
     const reply = [
       `**No — BandMath will never sell your personal data or your fans' data to advertisers or third parties.**`,
@@ -900,12 +900,12 @@ function synthesizeOfflineKbAnswer(
   if (isSubscriptionPricingQuery(q)) {
     const upgradeUrl =
       locale === "en"
-        ? "/docs/Billing_and_Account/Upgrading_and_Downgrading"
-        : `/${locale}/docs/Billing_and_Account/Upgrading_and_Downgrading`;
+        ? "/docs/Account_and_Settings/Upgrading_and_Downgrading"
+        : `/${locale}/docs/Account_and_Settings/Upgrading_and_Downgrading`;
     const cancelUrl =
       locale === "en"
-        ? "/docs/Billing_and_Account/Cancellations_and_Data_Export"
-        : `/${locale}/docs/Billing_and_Account/Cancellations_and_Data_Export`;
+        ? "/docs/Account_and_Settings/Cancellations_and_Data_Export"
+        : `/${locale}/docs/Account_and_Settings/Cancellations_and_Data_Export`;
 
     const reply = [
       botConfig.offlinePricingIntro,

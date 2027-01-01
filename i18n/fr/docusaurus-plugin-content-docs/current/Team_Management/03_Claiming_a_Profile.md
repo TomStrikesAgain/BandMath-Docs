@@ -1,6 +1,6 @@
 # Réclamer un Profil (`Claiming a Profile`)
 
-Les membres peuvent réclamer un [Profil Fantôme (`Shadow Profile`)](./02_Shadow_Profiles.md) à l'aide d'un **Code d'Invitation à 6 caractères** pour consulter leurs soldes en direct, enregistrer des dépenses et vendre du merch — que vous découvriez BandMath ou que vous jouiez déjà dans d'autres groupes.
+Les membres peuvent réclamer un [Profil Fantôme (`Shadow Profile`)](/fr/docs/Team_Management/Shadow_Profiles) à l'aide d'un **Code d'Invitation à 6 caractères** pour consulter leurs soldes en direct, enregistrer des dépenses et vendre du merch — que vous découvriez BandMath ou que vous jouiez déjà dans d'autres groupes.
 
 ## Obtenir le Code d'Invitation à 6 caractères
 

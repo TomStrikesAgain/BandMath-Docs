@@ -10,6 +10,8 @@ target_keywords:
   - feuille de deal concert salle promoteur
 title: "Billetterie concert à 0 % de commission, Mode Bouncer et règlement de fin de soirée"
 seo_description: "Guide pratique pour salles indépendantes, promoteurs et groupes : vendre des billets QR sans commission plateforme, scanner à l'entrée en Mode Bouncer et clôturer un plateau multi-groupes."
+sidebar_position: 9
+sidebar_label: "Billetterie Sans Commission"
 ---
 
 # Billetterie concert à 0 % de commission, Mode Bouncer et règlement de fin de soirée

@@ -32,6 +32,6 @@ Cuando tu compañero instala BandMath y crea su cuenta personal con su correo o 
 
 No todo el mundo en una banda quiere tener otra aplicación en el teléfono, y BandMath nunca te frena cuando alguien no la instala.
 
-Cada miembro recién añadido a la plantilla empieza como un **[Perfil Sombra (Shadow Profile)](../Team_Management/02_Shadow_Profiles.md)**. Funcionan exactamente igual en **El Libro Mayor (The Ledger)** para que puedas registrar sus pagos de gasolina, divisiones de hotel, porcentajes de merch y pagos de conciertos desde el primer día. Si más adelante deciden descargar la app e introducir su código de 6 caracteres, su cuenta reclama ese `Shadow Profile` histórico sin perder ni una sola transacción.
+Cada miembro recién añadido a la plantilla empieza como un **[Perfil Sombra (Shadow Profile)](/es/docs/Team_Management/Shadow_Profiles)**. Funcionan exactamente igual en **El Libro Mayor (The Ledger)** para que puedas registrar sus pagos de gasolina, divisiones de hotel, porcentajes de merch y pagos de conciertos desde el primer día. Si más adelante deciden descargar la app e introducir su código de 6 caracteres, su cuenta reclama ese `Shadow Profile` histórico sin perder ni una sola transacción.
 
-Para detalles sobre permisos, expulsar miembros o abandonar una banda, consulta [Administradores vs. Miembros](../Team_Management/01_Admins_vs_Members.md).
+Para detalles sobre permisos, expulsar miembros o abandonar una banda, consulta [Administradores vs. Miembros](/es/docs/Team_Management/Admins_vs_Members).

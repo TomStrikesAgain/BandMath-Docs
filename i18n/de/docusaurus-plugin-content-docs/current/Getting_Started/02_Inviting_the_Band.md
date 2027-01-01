@@ -32,6 +32,6 @@ Wenn dein Bandmitglied BandMath installiert und ein eigenes Konto per E-Mail ode
 
 Nicht jeder in der Band möchte eine weitere App auf dem Handy haben – und BandMath bremst euch nicht aus, wenn jemand sie nicht installiert.
 
-Jedes neu hinzugefügte Roster-Mitglied startet als **[Shadow Profile](../Team_Management/02_Shadow_Profiles.md)**. Es verhält sich in **The Ledger** exakt gleich, sodass du Tankquittungen, Hotelaufteilungen, Merch-Beteiligungen und Show-Auszahlungen vom ersten Tag an erfassen kannst. Falls sich das Mitglied später doch entscheidet, die App herunterzuladen und seinen 6-stelligen Join-Code einzugeben, übernimmt sein Konto das historische Shadow Profile nahtlos ohne Datenverlust.
+Jedes neu hinzugefügte Roster-Mitglied startet als **[Shadow Profile](/de/docs/Team_Management/Shadow_Profiles)**. Es verhält sich in **The Ledger** exakt gleich, sodass du Tankquittungen, Hotelaufteilungen, Merch-Beteiligungen und Show-Auszahlungen vom ersten Tag an erfassen kannst. Falls sich das Mitglied später doch entscheidet, die App herunterzuladen und seinen 6-stelligen Join-Code einzugeben, übernimmt sein Konto das historische Shadow Profile nahtlos ohne Datenverlust.
 
-Informationen zu Berechtigungen sowie zum Entfernen oder Austreten von Mitgliedern findest du unter [Admins vs. Mitglieder](../Team_Management/01_Admins_vs_Members.md).
+Informationen zu Berechtigungen sowie zum Entfernen oder Austreten von Mitgliedern findest du unter [Admins vs. Mitglieder](/de/docs/Team_Management/Admins_vs_Members).

@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 sidebar_label: Venta Online y Enlaces de Promoción
 ---
 # Venta Online, Bloqueo en Primera Venta y Enlaces de Atribución

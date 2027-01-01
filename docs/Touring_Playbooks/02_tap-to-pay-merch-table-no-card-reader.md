@@ -10,6 +10,8 @@ target_keywords:
   - band tour merch pos
 title: "Tap to Pay at the Merch Table: Taking Cards on Your Phone With Zero Extra Hardware"
 seo_description: "How touring bands accept contactless cards, Apple Pay, and Google Pay directly on iPhone or Android at the merch booth—with live size inventory and 0% BandMath commission."
+sidebar_position: 2
+sidebar_label: "Tap to Pay at the Merch Table"
 ---
 
 # Tap to Pay at the Merch Table: Taking Cards on Your Phone With Zero Extra Hardware

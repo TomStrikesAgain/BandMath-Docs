@@ -10,6 +10,8 @@ target_keywords:
   - venue door staff terminal
 title: "Bouncer Mode: Turn Any Phone or Tablet Into a Club Door QR Scanner (Zero Access to Band Guarantees)"
 seo_description: "How indie venues and promoters pair dedicated door staff phones in Bouncer Mode to scan QR tickets, block duplicates, log walk-up cash tills, and protect sensitive financials."
+sidebar_position: 8
+sidebar_label: "Bouncer Mode Door Scanning"
 ---
 
 # Bouncer Mode: Turn Any Phone or Tablet Into a Club Door QR Scanner (Zero Access to Band Guarantees)

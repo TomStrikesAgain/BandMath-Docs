@@ -70,4 +70,4 @@ Dans l'onglet **`DEAL SHEET`** d'**Event Details** :
 * Ajoutez des cachets fixes **`$ FLAT FEE`** ou des **Pourcentages Merch Salle (Hall Fees)** par catégorie de merch *(le panneau `MERCH CUTS` se déverrouille automatiquement sur les Deal Sheets `Promoter`, `Venue` et `Tour Manager` dès qu'au moins un groupe possédant des catégories de merch rejoint l'affiche)*, personnalisez la **Fenêtre Merch (`Merch Window`)** (`Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.) et enregistrez les paiements via **`Band Bank`** ou **`Cashbox`** (la caisse physique du soir).
 * Appuyez sur **`Email Final Closing Receipts`** pour envoyer des relevés de clôture détaillés et cloisonnés par confidentialité à la Salle (`Venue`), au `Tour Manager`, au Promoteur (`Promoter`) et à chaque groupe à l'affiche.
 
-Pour découvrir tous les mécanismes multi-groupes, poursuivez vers [Créer & Rejoindre des Concerts Multi-Groupes](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).
+Pour découvrir tous les mécanismes multi-groupes, poursuivez vers [Créer & Rejoindre des Concerts Multi-Groupes](/fr/docs/Events_and_Closing_Room/Creating_and_Joining_Shows).

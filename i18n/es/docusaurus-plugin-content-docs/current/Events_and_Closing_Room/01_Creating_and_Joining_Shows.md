@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 3
 sidebar_label: Crear y Unirse a Conciertos
 ---
 # Crear y Unirse a Conciertos Multibanda
@@ -51,11 +51,11 @@ BandMath mantiene separado **cuándo toca una banda sobre el escenario** de **cu
 
 | Franja Horaria | Cómo Funciona |
 | :--- | :--- |
-| **Turno de Escenario (`Run-of-Show Stage Slot`)** (`8:15 PM · 45 min`) | Hora opcional de actuación mostrada en el **`BILL & INFO` Show Call Sheet** y emparejada limpiamente con tu [Organizador de Setlists (Setlist Organizer)](../Features/05_Setlist_Organizer.md) y con la tarjeta **`TONIGHT'S SETLIST`** (donde las bandas pueden elegir el setlist de esta noche y pulsar **`Download Setlist`**, **`Copy Setlist Link`** en Web o **`Send Setlist`** en móvil para obtener un PDF imprimible de 1 página). |
+| **Turno de Escenario (`Run-of-Show Stage Slot`)** (`8:15 PM · 45 min`) | Hora opcional de actuación mostrada en el **`BILL & INFO` Show Call Sheet** y emparejada limpiamente con tu [Organizador de Setlists (Setlist Organizer)](/es/docs/Events_and_Closing_Room/Setlist_Organizer) y con la tarjeta **`TONIGHT'S SETLIST`** (donde las bandas pueden elegir el setlist de esta noche y pulsar **`Download Setlist`**, **`Copy Setlist Link`** en Web o **`Send Setlist`** en móvil para obtener un PDF imprimible de 1 página). |
 | **Ventana Horaria de Ventas de Merch (`MERCH WINDOW`)** | Controla qué ventas de **Merch Store** y Tap to Pay se asignan automáticamente a este concierto en **`DEAL SHEET`**. Elige Preajustes Rápidos (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`** o **`Weekend Festival (48h)`**) o define cualquier fecha y hora de inicio/fin personalizada. |
 
 ![Hoja de Ventana Horaria de Merch](./assets/event-merch-window.png)
 
 :::tip Siguiente Paso: Reclamar Venta Online de Entradas
-Una vez creado tu evento, lee [Venta Online, Bloqueo en Primera Venta y Enlaces de Promoción](./02_Online_Ticketing_and_Promoter_Links.md) para ver cómo cualquier comercio conectado del cartel puede activar venta anticipada y compartir flyers QR con seguimiento.
+Una vez creado tu evento, lee [Venta Online, Bloqueo en Primera Venta y Enlaces de Promoción](/es/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) para ver cómo cualquier comercio conectado del cartel puede activar venta anticipada y compartir flyers QR con seguimiento.
 :::

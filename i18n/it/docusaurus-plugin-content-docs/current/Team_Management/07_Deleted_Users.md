@@ -24,5 +24,5 @@ Una volta risolta la titolarità della band e confermata l'eliminazione, BandMat
 Poiché le righe storiche del registro mantengono il riferimento al segnaposto anonimizzato, ogni ricevuta della benzina, chiusura di show e pagamento dei tour precedenti resta quadrato al 100% per i tuoi ex compagni di band.
 
 :::note Lasciare una band vs. eliminare l'intero account
-Se stai semplicemente lasciando una band (o concludendo un tour come turnista) e vuoi mantenere intatti il tuo login BandMath e le altre band, tocca **`Leave This Band`** in fondo a `BAND SETTINGS` invece di eliminare il tuo account. Consulta [Admin e Membri](./01_Admins_vs_Members.md).
+Se stai semplicemente lasciando una band (o concludendo un tour come turnista) e vuoi mantenere intatti il tuo login BandMath e le altre band, tocca **`Leave This Band`** in fondo a `BAND SETTINGS` invece di eliminare il tuo account. Consulta [Admin e Membri](/it/docs/Team_Management/Admins_vs_Members).
 :::

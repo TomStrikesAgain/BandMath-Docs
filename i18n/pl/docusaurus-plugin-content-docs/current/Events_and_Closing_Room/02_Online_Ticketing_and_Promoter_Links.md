@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 sidebar_label: Bilety online i linki promocyjne
 ---
 # Bilety online, blokada po 1. sprzedaży i linki atrybucyjne

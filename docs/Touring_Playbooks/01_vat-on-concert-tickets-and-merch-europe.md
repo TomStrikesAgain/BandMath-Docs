@@ -10,6 +10,8 @@ target_keywords:
   - touring band tax reserve
 title: "VAT on Concert Tickets and Band Merch: How to Stop Accidentally Spending Tax Money"
 seo_description: "A practical guide for touring bands, venues, and promoters on handling VAT and sales tax on concert tickets and merch tables—without taxing fan tips."
+sidebar_position: 1
+sidebar_label: "VAT on Tickets & Merch"
 ---
 
 # VAT on Concert Tickets and Band Merch: How to Stop Accidentally Spending Tax Money

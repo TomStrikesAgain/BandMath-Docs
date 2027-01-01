@@ -40,4 +40,4 @@ Lineups evolve, and BandMath lets anyone step away cleanly without breaking past
 
 * **Leaving Voluntarily (`Leave This Band`):** Any member can tap **`Leave This Band`** at the bottom of Band Settings. If you have an open balance (money owed to you or by you), BandMath displays an **Unsettled Balance Advisory** reminder before confirming—marking your profile inactive while keeping 100% of historical accounting intact.
 * **The Sole Admin Guard:** Every active band with members requires at least one Admin. If you are the **only Admin**, BandMath blocks leaving or account deletion until you promote another member to Admin (or delete the band).
-* **Leaving vs. Deleting Your Account:** Leaving a band disconnects you from that single workspace while keeping your login and other bands intact. For GDPR/CCPA account deletion, see [Deleted Users](./07_Deleted_Users.md).
+* **Leaving vs. Deleting Your Account:** Leaving a band disconnects you from that single workspace while keeping your login and other bands intact. For GDPR/CCPA account deletion, see [Deleted Users](/docs/Team_Management/Deleted_Users).

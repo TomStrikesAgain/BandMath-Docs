@@ -1,6 +1,6 @@
 # Przejęcie Profilu (`Claiming a Profile`)
 
-Członkowie zespołu mogą przejąć [Profil Cień (`Shadow Profile`)](./02_Shadow_Profiles.md) za pomocą **6-znakowego Kodu Zaproszenia**, aby przeglądać salda na żywo, wpisywać wydatki i sprzedawać merch — niezależnie od tego, czy dopiero zaczynasz z BandMath, czy grasz już w innych zespołach.
+Członkowie zespołu mogą przejąć [Profil Cień (`Shadow Profile`)](/pl/docs/Team_Management/Shadow_Profiles) za pomocą **6-znakowego Kodu Zaproszenia**, aby przeglądać salda na żywo, wpisywać wydatki i sprzedawać merch — niezależnie od tego, czy dopiero zaczynasz z BandMath, czy grasz już w innych zespołach.
 
 ## Jak zdobyć 6-znakowy Kod Zaproszenia
 

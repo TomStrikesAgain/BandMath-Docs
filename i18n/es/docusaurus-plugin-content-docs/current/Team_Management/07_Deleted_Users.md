@@ -24,5 +24,5 @@ Una vez resuelta la titularidad de la banda y confirmado el borrado, BandMath el
 Como las filas históricas del libro conservan la referencia anonimizada, cada recibo de gasolina, liquidación de concierto y pago de giras anteriores permanece 100% cuadrado para tus compañeros restantes.
 
 :::note Salir de Una Banda vs. Eliminar Toda tu Cuenta
-Si simplemente te marchas de una banda (o terminas una gira como músico de sesión contratado) y quieres conservar tu inicio de sesión de BandMath y tus otras bandas intactas, pulsa **`Leave This Band`** al final de `BAND SETTINGS` en lugar de eliminar tu cuenta. Consulta [Administradores vs. Miembros](./01_Admins_vs_Members.md).
+Si simplemente te marchas de una banda (o terminas una gira como músico de sesión contratado) y quieres conservar tu inicio de sesión de BandMath y tus otras bandas intactas, pulsa **`Leave This Band`** al final de `BAND SETTINGS` en lugar de eliminar tu cuenta. Consulta [Administradores vs. Miembros](/es/docs/Team_Management/Admins_vs_Members).
 :::

@@ -6,11 +6,11 @@ sidebar_position: 1
 Pronto a partire? Ecco una guida rapida di 5 minuti attraverso il ciclo principale di BandMath per iniziare al meglio il tuo primo tour.
 
 :::note Stai formando la band adesso? Parti dallo Statuto della Band
-Prima di registrare la prima spesa, prendetevi 20 minuti per allinearvi su cosa rientra nelle spese condivise, sui limiti di autonomia di spesa e su quando saldare i conti: **[Prima di partire in tour: Lo Statuto della Band](./00_The_Band_Charter.md)**.
+Prima di registrare la prima spesa, prendetevi 20 minuti per allinearvi su cosa rientra nelle spese condivise, sui limiti di autonomia di spesa e su quando saldare i conti: **[Prima di partire in tour: Lo Statuto della Band](/it/docs/Getting_Started/The_Band_Charter)**.
 :::
 
 :::tip Operi come Promoter, Venue o Tour Manager?
-Se organizzi concerti, gestisci un locale o segui in tour più artisti, BandMath offre un workspace dedicato a 3 schede per botteghino e chiusure serali, progettato apposta per il tuo calendario, il registro multi-concerto, le casse del botteghino per lo staff, i terminali QR all'ingresso e le chiusure serali multi-band. Vai subito alla [Guida rapida per Promoter, Venue e Tour Manager](./03_Venues_and_Tour_Managers.md).
+Se organizzi concerti, gestisci un locale o segui in tour più artisti, BandMath offre un workspace dedicato a 3 schede per botteghino e chiusure serali, progettato apposta per il tuo calendario, il registro multi-concerto, le casse del botteghino per lo staff, i terminali QR all'ingresso e le chiusure serali multi-band. Vai subito alla [Guida rapida per Promoter, Venue e Tour Manager](/it/docs/Getting_Started/Venues_and_Tour_Managers).
 :::
 
 ## 1. Esplora il Workspace Band a 5 schede e il Menu a scomparsa
@@ -42,7 +42,7 @@ Qualcuno ha fatto benzina per il furgone?
 2. Resta sulla scheda **`EXPENSE`** (o passa a **`INCOME`** / **`TRANSFER`**).
 3. Imposta la **Data**, scegli **Paid by** (un membro della band, **Band Bank** o **Cashbox**), inserisci un **Titolo** (es. `Gas` / Benzina) e l'**Importo**, e seleziona quali membri della band partecipano sotto **`WHO OWES?`**.
 4. Tocca **`+ Add Receipt (optional)`** → **`ATTACH`** per salvare una foto dello scontrino cartaceo.
-5. Tocca **`SAVE EXPENSE`**. BandMath divide automaticamente la spesa (gestendo i centesimi dispari con [Il Penny Catcher](../Features/06_The_Penny_Catcher.md)) e aggiorna i saldi di tutti.
+5. Tocca **`SAVE EXPENSE`**. BandMath divide automaticamente la spesa (gestendo i centesimi dispari con [Il Penny Catcher](/it/docs/Ledger_and_Treasury/The_Penny_Catcher)) e aggiorna i saldi di tutti.
 6. Verifica la voce nella scheda **Transaction Feed** e su **Standings**.
 
 ![Registra una spesa](./assets/log-expense.png)
@@ -82,7 +82,7 @@ BandMath scala atomicamente gli articoli dal tuo inventario, accantona l'eventua
 ## 5. Chiudi i conti della serata e controlla Standings
 
 A fine serata:
-* Vai nella scheda **Events** e apri il tuo concerto per chiudere i conti di biglietti all'ingresso, spese condivise del concerto e percentuali merch del locale in [La Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md).
-* Apri la scheda **Standings** per riconciliare i contanti fisici (`RECONCILE` sulla scheda Cashbox) oppure tocca la riga di qualsiasi membro/conto per **`Settle Up`** e **`Make a payment`** — grazie alla [Compensazione automatica dei debiti](../Features/01_The_Ledger.md#automated-debt-settlement), tutti tornano in pari con il minor numero possibile di trasferimenti.
+* Vai nella scheda **Events** e apri il tuo concerto per chiudere i conti di biglietti all'ingresso, spese condivise del concerto e percentuali merch del locale in [La Closing Room](/it/docs/Events_and_Closing_Room/Multi_Band_Closing_Room).
+* Apri la scheda **Standings** per riconciliare i contanti fisici (`RECONCILE` sulla scheda Cashbox) oppure tocca la riga di qualsiasi membro/conto per **`Settle Up`** e **`Make a payment`** — grazie alla [Compensazione automatica dei debiti](/it/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement), tutti tornano in pari con il minor numero possibile di trasferimenti.
 
 ![Riepilogo Standings](./assets/standings-summary.png)

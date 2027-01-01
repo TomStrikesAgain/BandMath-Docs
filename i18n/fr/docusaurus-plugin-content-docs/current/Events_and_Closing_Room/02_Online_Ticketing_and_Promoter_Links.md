@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 sidebar_label: Billetterie en Ligne & Liens Promo
 ---
 # Billetterie en Ligne, Verrouillage au 1er Billet & Liens d'Attribution Promoteur

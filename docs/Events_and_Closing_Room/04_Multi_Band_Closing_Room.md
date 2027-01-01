@@ -1,5 +1,5 @@
 ---
-sidebar_position: 4
+sidebar_position: 6
 sidebar_label: The Closing Room & Settlement
 ---
 # The Multi-Band Closing Room & Nightly Settlement
@@ -30,8 +30,8 @@ Inside **`DEAL SHEET`**, organizers combine ticket splits, flat fees, shared exp
 
 * **Shared Production Costs (2-Step Workflow):**
   1. Open **`BILL & INFO`** → tap **`+ ADD`** → **`Sound / Crew`** to add the sound engineer, security, or production crew member to the show.
-  2. Open **`DEAL SHEET`** → tap **`SWITCH`** to select that crew member's deal sheet → tap **`FLAT PAY`** → choose **`Shared Across Bands`** to split the production fee evenly across the lineup (with automatic **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** cent rounding and live rebalancing if a band joins mid-night).
-* **Shared Show Pot, `TICKET SPLIT`, `EXTRA PAY` & `Donations` (`1/N`, `%`, Fixed):** Divide shared production expenses or shared incomes—including **`Donations`** (cash/card show tips and pay-what-you-can door collections logged via **`+ INCOME`**)—across the lineup with automatic **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** cent rounding and live rebalancing if a band joins mid-night. Inside **`DEAL SHEET`**, **`TICKET SPLIT`** (always visible right after **`MERCH CUTS`**) and **`EXTRA PAY`** (plus the artist-card bar bonus shortcut) open **`ADD SHOW POT INCOME`** with a live percentage split calculator, slider, and auto-balance.
+  2. Open **`DEAL SHEET`** → tap **`SWITCH`** to select that crew member's deal sheet → tap **`FLAT PAY`** → choose **`Shared Across Bands`** to split the production fee evenly across the lineup (with automatic **[Penny Catcher](/docs/Ledger_and_Treasury/The_Penny_Catcher)** cent rounding and live rebalancing if a band joins mid-night).
+* **Shared Show Pot, `TICKET SPLIT`, `EXTRA PAY` & `Donations` (`1/N`, `%`, Fixed):** Divide shared production expenses or shared incomes—including **`Donations`** (cash/card show tips and pay-what-you-can door collections logged via **`+ INCOME`**)—across the lineup with automatic **[Penny Catcher](/docs/Ledger_and_Treasury/The_Penny_Catcher)** cent rounding and live rebalancing if a band joins mid-night. Inside **`DEAL SHEET`**, **`TICKET SPLIT`** (always visible right after **`MERCH CUTS`**) and **`EXTRA PAY`** (plus the artist-card bar bonus shortcut) open **`ADD SHOW POT INCOME`** with a live percentage split calculator, slider, and auto-balance.
 * **Venue Merch Cuts (Hall Fees) & Breakdowns (`MERCH CUTS`):** Promoters, Venues, and Tour Managers all have full **`MERCH CUTS`** configuration directly inside **`DEAL SHEET`** *(note: the `MERCH CUTS` control automatically unlocks once at least one band with merch categories has joined the bill)*. Configure preset or custom hall percentages (**`10%`**, **`15%`**, **`20%`**, **`25%`**, **`Custom`**), toggle **`Net of Tax`** and **`Less Stripe`**, and select exact participating merch categories per band inside **`VENUE MERCH CUTS (HALL FEES)`**. BandMath aggregates POS merch orders inside the configured **Merch Window** and verifies exact item/COGS/profit totals inside **`MERCH BREAKDOWN`**.
 
 ![Venue Merch Cuts Sheet](./assets/venue-merch-cuts-sheet.png)

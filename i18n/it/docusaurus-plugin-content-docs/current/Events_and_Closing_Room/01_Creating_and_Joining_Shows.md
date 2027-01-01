@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 3
 sidebar_label: Creare e partecipare agli show
 ---
 # Creare e partecipare a show multi-band
@@ -51,7 +51,7 @@ BandMath mantiene separato **quando una band suona sul palco** da **quando le ve
 
 | Finestra oraria | Come funziona |
 | :--- | :--- |
-| **Slot sul palco in scaletta** (`8:15 PM · 45 min`) | Orario opzionale mostrato nel **Foglio di chiamata (`BILL & INFO`)** e abbinato in modo pulito al tuo [Setlist Organizer](../Features/05_Setlist_Organizer.md) e alla scheda **`TONIGHT'S SETLIST`** (dove le band possono scegliere la scaletta di stasera e toccare **`Download Setlist`**, **`Copy Setlist Link`** su Web o **`Send Setlist`** su mobile per ottenere un PDF stampabile di 1 pagina). |
+| **Slot sul palco in scaletta** (`8:15 PM · 45 min`) | Orario opzionale mostrato nel **Foglio di chiamata (`BILL & INFO`)** e abbinato in modo pulito al tuo [Setlist Organizer](/it/docs/Events_and_Closing_Room/Setlist_Organizer) e alla scheda **`TONIGHT'S SETLIST`** (dove le band possono scegliere la scaletta di stasera e toccare **`Download Setlist`**, **`Copy Setlist Link`** su Web o **`Send Setlist`** su mobile per ottenere un PDF stampabile di 1 pagina). |
 | **Finestra oraria vendite merch** (`MERCH WINDOW`) | Determina quali vendite **Merch Store** e Tap to Pay vengono attribuite automaticamente a questo show in **`DEAL SHEET`**. Scegli i preset rapidi (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`** o **`Weekend Festival (48h)`**) oppure imposta qualsiasi data e ora di inizio/fine personalizzata. |
 
 ![Finestra oraria vendite merch](./assets/event-merch-window.png)
@@ -73,5 +73,5 @@ Subito sotto **`SHOW CALL SHEET`** in **`Event Details` → `BILL & INFO`**, la 
 * Include titolo dell'evento, data, orari di apertura porte/inizio show, locandina opzionale dello show e ogni slot della lineup con badge di ruolo, nome della band, logo/monogramma della band, orario del set e durata (`TBD` se non ancora pianificato).
 
 :::tip Prossimo passo: rivendicare la biglietteria online
-Una volta creato il tuo evento, leggi [Biglietteria online, blocco alla prima vendita e link promoter](./02_Online_Ticketing_and_Promoter_Links.md) per scoprire come qualsiasi merchant collegato al cartellone può gestire le prevendite e condividere flyer QR tracciati.
+Una volta creato il tuo evento, leggi [Biglietteria online, blocco alla prima vendita e link promoter](/it/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) per scoprire come qualsiasi merchant collegato al cartellone può gestire le prevendite e condividere flyer QR tracciati.
 :::

@@ -10,6 +10,8 @@ target_keywords:
   - venue cash till sign off
 title: "Hidden Gems: Physical Cashbox Reconciliation, Settlement Lock Guards & The External Settlement Hub"
 seo_description: "Audit-grade financial guardrails for venues, promoters, tour managers, and working bands: 1-tap physical till counts, post-settlement lock guards, and multi-show partner payouts."
+sidebar_position: 12
+sidebar_label: "Cash Tills & Settlement Locks"
 ---
 
 # Hidden Gems: Physical Cashbox Reconciliation, Settlement Lock Guards & The External Settlement Hub

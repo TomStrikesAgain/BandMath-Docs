@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 sidebar_label: Biglietteria online e link promo
 ---
 # Biglietteria online, blocco alla prima vendita e link di attribuzione promoter

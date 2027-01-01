@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 5
 sidebar_label: Terminaux Porte, Remises de Caisse & Mode Bouncer
 ---
 # POS Billetterie Porte, Caisses Guichet (`Box Office Tills`) & Mode Bouncer
@@ -23,7 +23,7 @@ Choisissez la quantité et indiquez s'il faut valider l'entrée immédiatement �
 ![Add Door Ticket Sheet](./assets/door-add-ticket.png)
 
 ### Étape 3 : Encaisser le paiement (`SHOPPING CART`)
-Ouvrez **`SHOPPING CART`** et encaissez le fan via **`Card`** (**Tap to Pay**), **`Cash`** ou **`Pay by QR Code`**. Dans [La Salle de Clôture](./04_Multi_Band_Closing_Room.md), BandMath sépare `Web Sales Net` et `Door Sales Net` par dépositaire et déduit automatiquement les espèces porte déjà encaissées des versements finaux.
+Ouvrez **`SHOPPING CART`** et encaissez le fan via **`Card`** (**Tap to Pay**), **`Cash`** ou **`Pay by QR Code`**. Dans [La Salle de Clôture](/fr/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), BandMath sépare `Web Sales Net` et `Door Sales Net` par dépositaire et déduit automatiquement les espèces porte déjà encaissées des versements finaux.
 
 ![Panier Billetterie Porte](./assets/door-pos-cart.png)
 

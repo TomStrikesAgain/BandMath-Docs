@@ -10,6 +10,8 @@ target_keywords:
   - band guarantee vs door split
 title: "The 1:30 AM Show Settlement Sheet Guide: Guarantees, Door Splits & Merch Cuts Without Napkin Math"
 seo_description: "How promoters, club venues, tour managers, and bands calculate guarantees, uneven % door splits, production costs, and merch cuts cleanly in one Closing Room."
+sidebar_position: 4
+sidebar_label: "1:30 AM Show Settlement Guide"
 ---
 
 # The 1:30 AM Show Settlement Sheet Guide: Guarantees, Door Splits & Merch Cuts Without Napkin Math

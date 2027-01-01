@@ -24,5 +24,5 @@ Gdy kwestia własności zespołu zostanie rozwiązana i potwierdzisz usunięcie,
 Ponieważ archiwalne wiersze księgi zachowują zanonimizowane odniesienie zastępcze, każdy historyczny paragon za paliwo, rozliczenie koncertu i spłata z poprzednich tras pozostają w 100% zbilansowane dla pozostałych członków zespołu.
 
 :::note Opuszczenie jednego zespołu a usunięcie całego konta
-Jeśli po prostu odchodzisz z jednego zespołu (albo kończysz trasę jako wynajęty muzyk sesyjny) i chcesz zachować swój login BandMath oraz inne zespoły, stuknij **`Leave This Band`** na dole `BAND SETTINGS` zamiast usuwać konto. Zobacz [Admini a członkowie zespołu](./01_Admins_vs_Members.md).
+Jeśli po prostu odchodzisz z jednego zespołu (albo kończysz trasę jako wynajęty muzyk sesyjny) i chcesz zachować swój login BandMath oraz inne zespoły, stuknij **`Leave This Band`** na dole `BAND SETTINGS` zamiast usuwać konto. Zobacz [Admini a członkowie zespołu](/pl/docs/Team_Management/Admins_vs_Members).
 :::

@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 5
 sidebar_label: Terminali ingresso, versamenti cassa e Bouncer Mode
 ---
 # POS biglietti all'ingresso, casse del botteghino e Bouncer Mode
@@ -23,7 +23,7 @@ Scegli la quantità e decidi se registrare subito l'ingresso del fan alla porta 
 ![Scheda aggiungi biglietto ingresso](./assets/door-add-ticket.png)
 
 ### Passaggio 3: Incassa il pagamento (`SHOPPING CART`)
-Apri **`SHOPPING CART`** e incassa tramite **`Card`** (**Tap to Pay**), **`Cash`** o **`Pay by QR Code`**. In [The Closing Room](./04_Multi_Band_Closing_Room.md), BandMath separa `Web Sales Net` da `Door Sales Net` per singolo custode e compensa automaticamente i contanti incassati all'ingresso rispetto ai pagamenti finali.
+Apri **`SHOPPING CART`** e incassa tramite **`Card`** (**Tap to Pay**), **`Cash`** o **`Pay by QR Code`**. In [The Closing Room](/it/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), BandMath separa `Web Sales Net` da `Door Sales Net` per singolo custode e compensa automaticamente i contanti incassati all'ingresso rispetto ai pagamenti finali.
 
 ![Carrello POS biglietti ingresso](./assets/door-pos-cart.png)
 

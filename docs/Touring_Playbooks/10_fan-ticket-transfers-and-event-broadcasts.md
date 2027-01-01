@@ -10,6 +10,8 @@ target_keywords:
   - direct fan ticketing experience
 title: "Hidden Gems: Self-Serve Fan Ticket Transfers, Order Portals & Direct Event Broadcasts"
 seo_description: "Eliminate 'I lost my ticket' DMs and last-minute schedule panic. Learn how BandMath's Fan Order Portal, Bulk Ticket Transfer, and Event Broadcasts work out of the box."
+sidebar_position: 10
+sidebar_label: "Fan Ticket Transfers & Broadcasts"
 ---
 
 # Hidden Gems: Self-Serve Fan Ticket Transfers, Order Portals & Direct Event Broadcasts
