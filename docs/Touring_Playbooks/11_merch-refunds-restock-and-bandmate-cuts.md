@@ -30,6 +30,10 @@ In BandMath **Merch POS**:
 * Open the transaction (`Merch Transaction Modify / Refund`) and reverse or adjust the sale cleanly.
 * BandMath automatically **restocks the exact returned item and size** back into your Merch Warehouse inventory, adjusts your sales margin analytics, and updates your Cashbox / VAT Bank balances in sync.
 
+![Modify Merch Transaction & Refund Trigger](./assets/merch-modify-refund.png)
+
+![Process Refund & Auto Restock Sheet](./assets/merch-process-refund.png)
+
 ---
 
 ## 2. Bandmate Merch-Cut Exclusion (`receives_merch_cut`)
@@ -41,6 +45,14 @@ Maybe your touring drummer is a paid hired gun getting a flat €100 per show, o
 Inside BandMath's **Band Charter & Member Settings**:
 * Toggle **`Receives Merch Cut`** off for any hired gun, session player, or non-equity member.
 * They can still be included on shared van gas, hotel splits, and show performance payouts—while **100% of merch profits route exclusively to the eligible bandmates** (or Band Bank) automatically on every single sale.
+
+![Band Settings & Member Merch-Cut Rules](./assets/merch-roster-cut-settings.png)
+
+### Working With Hired Merch Sellers (Without Corrupting Band Splits)
+
+If you hire a local merch seller for the night, **never create a dummy active bandmate profile** (which would charge them `1/N` of shared fuel and hotel expenses). Instead, either:
+* Give a recurring crew member a profile with **`Receives Merch Cut` toggled off** and log their flat wage as a standard Band Bank expense, **or**
+* Ring walk-up cash merch into your built-in **`Cashbox`** (automatically excluded from member expense splits) and log a simple end-of-night cash handoff via **`RECONCILE`** or **Transfer**.
 
 ---
 

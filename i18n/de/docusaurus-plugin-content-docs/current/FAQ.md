@@ -25,7 +25,7 @@ Ja! Du kannst Mitglied in unbegrenzt vielen Bands sein (und Admin für bis zu 5 
 <summary>Unterstützt BandMath mehrere Währungen für internationale Touren?</summary>
 
 
-Ja! Erstelle niemals einen zweiten Band-Arbeitsbereich für eine Auslandstour – deine **Home Currency** sperrt sich, sobald Buchungsaktivität startet (`BASE CURRENCY 🔒 LOCKED`). Nutze für ausländische Kartenzahlungen **`Pay by QR Code`** ([Stripe QR Codes](./Accept_Payments/02_Stripe_QR_Codes.md)), damit Stripe automatisch in die Währung deines Heimat-Bankkontos umrechnet. Bei ausländischem Bargeld sammelst du die Scheine in **`Cashbox`** und gleichst Differenzen mit einem Tipp über **`RECONCILE`** aus ([Multi-Currency Touring](./Advanced_Workflows/02_Multi_Currency_Touring.md)).
+Ja! Erstelle niemals einen zweiten Band-Arbeitsbereich für eine Auslandstour – deine **Home Currency** sperrt sich, sobald Buchungsaktivität startet (`BASE CURRENCY 🔒 LOCKED`). Nutze für ausländische Kartenzahlungen **`Pay by QR Code`** ([Stripe QR Codes](./Accept_Payments/02_Stripe_QR_Codes.md)), damit Stripe automatisch in die Währung deines Heimat-Bankkontos umrechnet. Bei ausländischem Bargeld sammelst du die Scheine in **`Cashbox`** und gleichst Differenzen mit einem Tipp über **`RECONCILE`** aus ([Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)).
 
 </details>
 
@@ -57,7 +57,7 @@ Statt ein unübersichtliches Geflecht aus „Wer schuldet wem“ auf Papier zu f
 <summary>Wie handhaben wir Steuern auf Merch- und Ticketverkäufe?</summary>
 
 
-Lege deine **Default Tax Rate (`%`)** unter **`Band Settings` → `Financial Settings`** fest (verfügbar im **Free**-Tarif ebenso wie bei kostenpflichtigen Merchant Accounts), und BandMath verschiebt den Steueranteil jedes Verkaufs automatisch in **`VAT RES.` (VAT Bank)** unter **Standings**, damit du niemals versehentlich Steuergeld ausgibst. Die Ticketsteuer wird pro Event konfiguriert und vor Multi-Band-Splits herausgerechnet. Siehe [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) und [Touring Tax & Nightly Settlements](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
+Lege deine **Default Tax Rate (`%`)** unter **`Band Settings` → `Financial Settings`** fest (verfügbar im **Free**-Tarif ebenso wie bei kostenpflichtigen Merchant Accounts), und BandMath verschiebt den Steueranteil jedes Verkaufs automatisch in **`VAT RES.` (VAT Bank)** unter **Standings**, damit du niemals versehentlich Steuergeld ausgibst. Die Ticketsteuer wird pro Event konfiguriert und vor Multi-Band-Splits herausgerechnet. Siehe [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) und [Touring Tax & Nightly Settlements](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe).
 
 </details>
 
@@ -89,7 +89,7 @@ Ja! Öffne **`Menu (≡)` → `Settings`** (`BAND SETTINGS`), scrolle zu **`Data
 <summary>Können wir Artikel zum Selbstkostenpreis (At Cost) an Bandmitglieder verkaufen?</summary>
 
 
-Ja! Aktiviere im POS-Warenkorb den Schalter **At Cost** für Käufe durch Bandmitglieder, sodass der Bestand zum Einkaufspreis ausgebucht wird, ohne den Einzelhandelsgewinn oder den ROI im Sales Analyzer zu verzerren. Lies [At Cost Member Purchases](./Advanced_Workflows/01_At_Cost_Member_Purchase.md).
+Ja! Aktiviere im POS-Warenkorb den Schalter **At Cost** für Käufe durch Bandmitglieder, sodass der Bestand zum Einkaufspreis ausgebucht wird, ohne den Einzelhandelsgewinn oder den ROI im Sales Analyzer zu verzerren. Lies [At Cost Member Purchases](./Features/08_At_Cost_Member_Purchase.md).
 
 </details>
 

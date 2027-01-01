@@ -25,7 +25,7 @@ Oui ! Vous pouvez appartenir à un nombre illimité de groupes (en tant qu'Admin
 <summary>BandMath gère-t-il plusieurs devises pour les tournées internationales ?</summary>
 
 
-Oui ! Ne créez jamais un second espace groupe lors d'une tournée à l'étranger — votre **Devise de Base** se verrouille dès que l'activité du grand livre démarre (`BASE CURRENCY 🔒 LOCKED`). Pour les ventes par carte à l'étranger, utilisez **`Pay by QR Code`** ([Stripe QR Codes](./Accept_Payments/02_Stripe_QR_Codes.md)) afin que Stripe convertisse automatiquement vers le compte bancaire de votre Devise de Base. Pour les espèces physiques étrangères, encaissez les billets dans **`Cashbox`** et régularisez l'écart en un clic avec **`RECONCILE`** ([Tournées Multi-Devises](./Advanced_Workflows/02_Multi_Currency_Touring.md)).
+Oui ! Ne créez jamais un second espace groupe lors d'une tournée à l'étranger — votre **Devise de Base** se verrouille dès que l'activité du grand livre démarre (`BASE CURRENCY 🔒 LOCKED`). Pour les ventes par carte à l'étranger, utilisez **`Pay by QR Code`** ([Stripe QR Codes](./Accept_Payments/02_Stripe_QR_Codes.md)) afin que Stripe convertisse automatiquement vers le compte bancaire de votre Devise de Base. Pour les espèces physiques étrangères, encaissez les billets dans **`Cashbox`** et régularisez l'écart en un clic avec **`RECONCILE`** ([Tournées Multi-Devises](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)).
 
 </details>
 
@@ -57,7 +57,7 @@ Au lieu de gérer un écheveau complexe de « qui doit à qui » sur papier, Ban
 <summary>Comment gère-t-on les taxes sur les ventes de merch et de billets ?</summary>
 
 
-Définissez votre **Taux de Taxe par Défaut (`DEFAULT TAX RATE (%)`)** dans **`Band Settings` → `Financial Settings`** (disponible sur le forfait **Free** ainsi que sur les Comptes Marchands payants) et BandMath transfère automatiquement la part de taxe de chaque vente dans **`VAT RES.` (VAT Bank)** sur **`Standings`** afin de ne jamais dépenser l'argent dû à l'État. La taxe billetterie est configurée par événement et déduite avant les répartitions multi-groupes. Consultez [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) et [Fiscalité de Tournée & Clôtures Nocturnes](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
+Définissez votre **Taux de Taxe par Défaut (`DEFAULT TAX RATE (%)`)** dans **`Band Settings` → `Financial Settings`** (disponible sur le forfait **Free** ainsi que sur les Comptes Marchands payants) et BandMath transfère automatiquement la part de taxe de chaque vente dans **`VAT RES.` (VAT Bank)** sur **`Standings`** afin de ne jamais dépenser l'argent dû à l'État. La taxe billetterie est configurée par événement et déduite avant les répartitions multi-groupes. Consultez [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) et [Fiscalité de Tournée & Clôtures Nocturnes](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe).
 
 </details>
 
@@ -89,7 +89,7 @@ Ouvrez l'onglet **`Transaction Feed`**, appuyez sur la transaction pour ouvrir *
 <summary>Pouvons-nous vendre des articles au prix coûtant aux membres du groupe ?</summary>
 
 
-Oui ! Activez le bouton **`At Cost`** dans le panier POS pour les achats d'un membre du groupe afin que le stock soit déduit au coût unitaire d'achat sans fausser les bénéfices publics ni le ROI du Sales Analyzer. Lisez [Achats Membres au Prix Coûtant](./Advanced_Workflows/01_At_Cost_Member_Purchase.md).
+Oui ! Activez le bouton **`At Cost`** dans le panier POS pour les achats d'un membre du groupe afin que le stock soit déduit au coût unitaire d'achat sans fausser les bénéfices publics ni le ROI du Sales Analyzer. Lisez [Achats Membres au Prix Coûtant](./Features/08_At_Cost_Member_Purchase.md).
 
 </details>
 

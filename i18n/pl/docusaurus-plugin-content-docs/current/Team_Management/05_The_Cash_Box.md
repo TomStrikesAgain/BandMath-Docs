@@ -41,5 +41,5 @@ Na koniec nocy (albo po wymianie obcej waluty na trasie zagranicznej) stuknij **
 3. **Dodaj opcjonalną notatkę i zapisz:** BandMath atomowo zapisuje transfer wyjściowy ORAZ ewentualną korektę różnicy kasowej `"FX & Till Reconciliation"` pomiędzy członków z udziałem w merchu jednym stuknięciem!
 
 :::tip Trasa za granicą z obcą gotówką?
-Wbudowany **`Cashbox`** działa również jako koperta na obcą walutę — pozwalając nabijać produkty z katalogu w walucie domowej przy jednoczesnym zbieraniu banknotów `£ GBP`, `CHF` lub `PLN` przy stoisku. Przeczytaj **[Trasy wielowalutowe](../Advanced_Workflows/02_Multi_Currency_Touring.md)**, aby poznać wszystkie 3 ścieżki zamknięcia kasy po trasie!
+Wbudowany **`Cashbox`** działa również jako koperta na obcą walutę — pozwalając nabijać produkty z katalogu w walucie domowej przy jednoczesnym zbieraniu banknotów `£ GBP`, `CHF` lub `PLN` przy stoisku. Przeczytaj **[Trasy wielowalutowe](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**, aby poznać wszystkie 3 ścieżki zamknięcia kasy po trasie!
 :::

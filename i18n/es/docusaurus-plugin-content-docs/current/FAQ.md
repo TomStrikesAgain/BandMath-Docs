@@ -25,7 +25,7 @@ Todas las suscripciones se gestionan de forma segura a través de nuestro portal
 <summary>¿BandMath gestiona múltiples monedas en giras internacionales?</summary>
 
 
-¡Sí! Nunca crees un segundo espacio de banda al salir de gira al extranjero—tu **Moneda Local (`Home Currency`)** se bloquea al empezar la actividad contable (`BASE CURRENCY 🔒 LOCKED`). Para ventas con tarjeta en el extranjero, usa **`Pay by QR Code`** ([Códigos QR de Stripe](./Accept_Payments/02_Stripe_QR_Codes.md)) para que Stripe convierta automáticamente a la cuenta bancaria de tu Moneda Local. Para efectivo extranjero físico, guarda los billetes en **`Cashbox`** y cuadra diferencias en un toque con **`RECONCILE`** ([Giras Multidivisa](./Advanced_Workflows/02_Multi_Currency_Touring.md)).
+¡Sí! Nunca crees un segundo espacio de banda al salir de gira al extranjero—tu **Moneda Local (`Home Currency`)** se bloquea al empezar la actividad contable (`BASE CURRENCY 🔒 LOCKED`). Para ventas con tarjeta en el extranjero, usa **`Pay by QR Code`** ([Códigos QR de Stripe](./Accept_Payments/02_Stripe_QR_Codes.md)) para que Stripe convierta automáticamente a la cuenta bancaria de tu Moneda Local. Para efectivo extranjero físico, guarda los billetes en **`Cashbox`** y cuadra diferencias en un toque con **`RECONCILE`** ([Giras Multidivisa](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)).
 
 </details>
 
@@ -57,7 +57,7 @@ En lugar de gestionar una maraña en papel de "quién debe a quién", BandMath c
 <summary>¿Cómo gestionamos los impuestos en ventas de merch y entradas?</summary>
 
 
-Configura tu **Tipo Impositivo Predeterminado (`DEFAULT TAX RATE (%)`)** en **`Band Settings` → `Financial Settings`** (disponible en el plan **Free** además de en Cuentas de Comercio de pago) y BandMath apartará automáticamente la parte fiscal de cada venta hacia **`VAT RES.` (VAT Bank)** en **Standings** para que nunca gastes dinero debido a Hacienda. El impuesto de entradas se configura por evento y se descuenta antes de los repartos multibanda. Consulta [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) y [Impuestos en Gira y Liquidaciones Nocturnas](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
+Configura tu **Tipo Impositivo Predeterminado (`DEFAULT TAX RATE (%)`)** en **`Band Settings` → `Financial Settings`** (disponible en el plan **Free** además de en Cuentas de Comercio de pago) y BandMath apartará automáticamente la parte fiscal de cada venta hacia **`VAT RES.` (VAT Bank)** en **Standings** para que nunca gastes dinero debido a Hacienda. El impuesto de entradas se configura por evento y se descuenta antes de los repartos multibanda. Consulta [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) y [Impuestos en Gira y Liquidaciones Nocturnas](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe).
 
 </details>
 
@@ -89,7 +89,7 @@ Abre la pestaña **Transaction Feed**, pulsa la transacción para abrir **Transa
 <summary>¿Podemos vender artículos a precio de coste a miembros de la banda?</summary>
 
 
-¡Sí! Activa **At Cost** en el carrito POS para compras de miembros de la banda, de modo que el inventario se descuente al coste unitario mayorista sin inflar beneficios de venta ni el ROI del analizador. Lee [Compras de Miembros a Precio de Coste](./Advanced_Workflows/01_At_Cost_Member_Purchase.md).
+¡Sí! Activa **At Cost** en el carrito POS para compras de miembros de la banda, de modo que el inventario se descuente al coste unitario mayorista sin inflar beneficios de venta ni el ROI del analizador. Lee [Compras de Miembros a Precio de Coste](./Features/08_At_Cost_Member_Purchase.md).
 
 </details>
 

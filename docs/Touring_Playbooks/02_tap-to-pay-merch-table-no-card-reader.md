@@ -31,6 +31,8 @@ There is **zero external card reader** to charge, pair, or lose on load-out. Fan
 
 *(Note: Tap to Pay requires a supported physical iPhone or NFC-enabled Android smartphone—it does not run inside desktop web browsers. Need a backup on a second device? BandMath also includes **Pay by QR Code** so fans can scan a Stripe checkout QR on their own phone and receive an automatic email receipt.)*
 
+![Enable Tap to Pay Sheet](./assets/ttp-enable-sheet.png)
+
 ---
 
 ## 2. Why Linking Card Payments Directly to Merch Stock Changes Everything
@@ -39,7 +41,12 @@ Taking a payment with a generic payment app solves only half the problem. At the
 
 When you ring up a sale through **BandMath Merch POS**:
 1. **Tap items & exact sizes into the cart** (t-shirts, hoodies, vinyl, CDs, stickers—cash or card).
+
+![Band Merch POS Grid](./assets/ttp-merch-pos-grid.png)
+
 2. **Choose Cash, Tap to Pay on iPhone/Android, or Pay by QR Code.**
+
+![Merch Cart Checkout Options](./assets/ttp-merch-cart-checkout.png)
 3. **Stock deducts automatically by exact size** the instant the payment succeeds.
 4. **Unit cost, margin & low-stock alerts update live**, so you see which sizes are about to sell out before the next leg of tour.
 5. **Sales tax & tips separate automatically** (configurable VAT/sales tax flows into your VAT Bank while tips stay 100% untaxed).
@@ -60,6 +67,8 @@ BandMath runs on a flat, transparent rule:
 ## 4. Merch Table Quick Setup Before Doors
 
 1. Load your merch items, unit costs, retail prices, and starting stock counts by size in **Merch Warehouse**.
+
+![Merch Warehouse Stock by Size](./assets/ttp-warehouse-stock.png)
 2. If you want to take cards, connect Stripe Connect once and enable **Tap to Pay** on your iPhone or Android device under Settings (available across 37 supported Stripe countries including the US, Canada, UK, EU/EEA, Switzerland, Mexico, Australia, and New Zealand).
 3. Seed your physical **Cashbox** with your starting change float (`Transfer → Cashbox`) so cash and card totals reconcile cleanly at load-out.
 

@@ -58,7 +58,7 @@ Add bandmates right away as [Shadow Profiles](../Team_Management/02_Shadow_Profi
 ![Band Charter Setup](./assets/band-charter-sheet.png)
 
 :::note Home Currency Permanently Locks After Activity (`BASE CURRENCY 🔒 LOCKED`)
-BandMath operates all ledgers `1:1` in exact integer cents in your chosen **Home Currency**. While an empty new band lets you review currency settings before starting, **once any transaction, merch order, or event is recorded, your Base Currency permanently locks (`LOCKED`)** to preserve historical accounting, inventory cost basis, and Stripe settlements. When touring abroad, see **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
+BandMath operates all ledgers `1:1` in exact integer cents in your chosen **Home Currency**. While an empty new band lets you review currency settings before starting, **once any transaction, merch order, or event is recorded, your Base Currency permanently locks (`LOCKED`)** to preserve historical accounting, inventory cost basis, and Stripe settlements. When touring abroad, see **[Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**.
 :::
 
 ## 4. The Default System Accounts

@@ -25,7 +25,7 @@ Yes! You can belong to unlimited bands (serving as Admin for up to 5 created ban
 <summary>Does BandMath handle multiple currencies for international tours?</summary>
 
 
-Yes! Never create a second band workspace when touring abroad—your **Home Currency** locks once ledger activity starts (`BASE CURRENCY 🔒 LOCKED`). For foreign card sales, use **`Pay by QR Code`** ([Stripe QR Codes](./Accept_Payments/02_Stripe_QR_Codes.md)) so Stripe converts automatically to your Home Currency bank account. For foreign physical cash, collect bills into **`Cashbox`** and settle differences in one tap with **`RECONCILE`** ([Multi-Currency Touring](./Advanced_Workflows/02_Multi_Currency_Touring.md)).
+Yes! Never create a second band workspace when touring abroad—your **Home Currency** locks once ledger activity starts (`BASE CURRENCY 🔒 LOCKED`). For foreign card sales, use **`Pay by QR Code`** ([Stripe QR Codes](./Accept_Payments/02_Stripe_QR_Codes.md)) so Stripe converts automatically to your Home Currency bank account. For foreign physical cash, collect bills into **`Cashbox`** and settle differences in one tap with **`RECONCILE`** ([Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)).
 
 </details>
 
@@ -57,7 +57,7 @@ Instead of managing a messy web of "who owes who" on paper, BandMath calculates 
 <summary>How do we handle taxes on merch and ticket sales?</summary>
 
 
-Set your **Default Tax Rate (`%`)** in **`Band Settings` → `Financial Settings`** (available on the **Free** plan as well as paid Merchant Accounts) and BandMath automatically moves the tax portion of every sale into **`VAT RES.` (VAT Bank)** on **Standings** so you never spend government tax money. Ticket tax is configured per event and backed out before multi-band splits. See [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) and [Touring Tax & Nightly Settlements](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
+Set your **Default Tax Rate (`%`)** in **`Band Settings` → `Financial Settings`** (available on the **Free** plan as well as paid Merchant Accounts) and BandMath automatically moves the tax portion of every sale into **`VAT RES.` (VAT Bank)** on **Standings** so you never spend government tax money. Ticket tax is configured per event and backed out before multi-band splits. See [The VAT Bank](./Team_Management/06_The_VAT_Bank.md) and [Touring Tax & Nightly Settlements](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe).
 
 </details>
 
@@ -89,7 +89,7 @@ Open the **Transaction Feed** tab, tap the transaction to open **Transaction Det
 <summary>Can we sell items at-cost to band members?</summary>
 
 
-Yes! Toggle **At Cost** in the POS cart for band member purchases so inventory deducts at wholesale unit cost without inflating retail profits or Sales Analyzer ROI. Read [At Cost Member Purchases](./Advanced_Workflows/01_At_Cost_Member_Purchase.md).
+Yes! Toggle **At Cost** in the POS cart for band member purchases so inventory deducts at wholesale unit cost without inflating retail profits or Sales Analyzer ROI. Read [At Cost Member Purchases](./Features/08_At_Cost_Member_Purchase.md).
 
 </details>
 

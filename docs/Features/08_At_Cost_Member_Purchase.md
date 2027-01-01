@@ -11,7 +11,7 @@ Because BandMath handles inventory and double-entry routing seamlessly, this is 
 
 1. Go to the **Point of Sale (POS)** and add the shirt to the cart.
 2. Under the Merch Total, toggle the pricing selector from **Retail** to **At Cost**. This automatically reduces the cart total to match the exact wholesale cost of the items.
-3. Tap **Cash**, ensure the active band member is set to the person taking the shirt, and tap **Go!** to checkout.
+3. Tap **Cash**, select the band member taking the shirt under cash custody, and confirm checkout.
 *Note: No physical cash actually needs to change hands.*
 
 ![POS At Cost Toggle](./assets/pos-at-cost-toggle.png)

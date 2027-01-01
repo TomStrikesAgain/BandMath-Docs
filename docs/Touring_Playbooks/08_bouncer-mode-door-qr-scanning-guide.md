@@ -26,9 +26,13 @@ Running the door at a packed club show comes with two headaches:
 
 From your Venue, Promoter, or Band event workspace, generate a **6-character Terminal Pairing Code** (or QR code). Any door worker opens BandMath on their own phone or a spare club tablet and taps **Pair as Door / Bouncer Terminal** (or `Settings → Join Organization with Till Code`).
 
+![Terminal QR Pairing Sheet](./assets/bouncer-qr-pair.png)
+
 What the door device **can** do:
 * Scan advance fan **QR tickets** instantly using the phone camera.
 * Reject already-scanned or invalid QR passes with **instant duplicate-ticket detection** (and handle multi-ticket orders cleanly, including partial arrivals when one friend shows up before the other).
+
+![Bouncer Mode QR Scanner](./assets/bouncer-scanner-live.png)
 * Ring up **walk-up door tickets** and track live door attendance against room capacity.
 * Run a **named operator shift** with opening float, cash drops, and cash voids when someone changes their mind at the window.
 
@@ -43,8 +47,13 @@ When two door workers swap shifts mid-evening, mystery cash shortages usually fo
 
 With **Named Terminal Shifts** in BandMath:
 * Each door operator signs into their own named shift with a recorded opening cash float.
+
+![Promoter Staff & Door Tills](./assets/bouncer-staff-tills.png)
+
 * Walk-up cash sales and any cash door voids stay tied directly to that operator's shift report.
 * At closing, the manager reviews the **Terminal Shift Report**, verifies physical bills in the till, and signs off straight into the **Closing Room**—automatically combining advance Stripe tickets with walk-up door cash.
+
+![Terminal Shift Report & Cash Drop](./assets/bouncer-shift-cash-drop.png)
 
 ---
 

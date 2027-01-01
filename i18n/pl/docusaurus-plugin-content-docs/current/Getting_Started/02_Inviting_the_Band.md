@@ -6,7 +6,7 @@ sidebar_position: 3
 BandMath powstał z myślą o współpracy. Zaproś kolegów i koleżanki z zespołu, aby każdy widział bieżące salda, wrzucał zdjęcia paragonów w trasie i weryfikował wypłaty — albo utwórz **Shadow Profiles (Profile cienia)** dla osób, które wolą nie instalować aplikacji.
 
 :::tip Pracujesz z tymczasowymi lub godzinowymi sprzedawcami merchu?
-Jeśli zatrudniasz lokalnych sprzedawców na godziny przy stoisku z merchem, nie zaśmiecaj głównych podziałów zespołu — skonfiguruj dla nich dedykowane konta Merch Station. Zobacz [Współpraca z najemnymi sprzedawcami merchu](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
+Jeśli zatrudniasz lokalnych sprzedawców na godziny przy stoisku z merchem, nie zaśmiecaj głównych podziałów zespołu — skonfiguruj dla nich dedykowane konta Merch Station. Zobacz [Współpraca z najemnymi sprzedawcami merchu](/docs/Touring_Playbooks/merch-refunds-restock-and-bandmate-cuts).
 :::
 
 ## Jak zaprosić członków zespołu

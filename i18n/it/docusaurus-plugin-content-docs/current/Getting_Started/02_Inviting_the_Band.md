@@ -6,7 +6,7 @@ sidebar_position: 3
 BandMath è progettato per la collaborazione. Invita i tuoi compagni di band così tutti possono vedere i saldi in tempo reale, fotografare gli scontrini in tour e verificare i pagamenti — oppure crea degli **Shadow Profile** per i membri che preferiscono non scaricare l'app.
 
 :::tip Lavori con venditori di merch a ore o temporanei?
-Se ingaggi collaboratori locali a ore per il tavolo del merch, evita di appesantire le ripartizioni principali della band configurando account dedicati per la postazione merch. Consulta [Lavorare con venditori di merch ingaggiati](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
+Se ingaggi collaboratori locali a ore per il tavolo del merch, evita di appesantire le ripartizioni principali della band configurando account dedicati per la postazione merch. Consulta [Lavorare con venditori di merch ingaggiati](/docs/Touring_Playbooks/merch-refunds-restock-and-bandmate-cuts).
 :::
 
 ## Come invitare i membri

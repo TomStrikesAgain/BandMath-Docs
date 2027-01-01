@@ -17,7 +17,7 @@ BandMath handles all of them cleanly with our **3-State Online Ticketing Claim**
 Every event with ticket tiers moves through three states on the **`TICKETS`** tab:
 
 ### State 1: Unclaimed (Free Setup)
-Any free **Band**, **Promoter**, **Venue**, or **Tour Manager** workspace can create an event and set ticket tiers, pricing, capacities, and the [Event Ticket Tax Rate](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) before a ticketing merchant is assigned. While online ticketing is unclaimed, **Cash** door ticket sales remain active below, while online pre-sales and card payments require Stripe Connect.
+Any free **Band**, **Promoter**, **Venue**, or **Tour Manager** workspace can create an event and set ticket tiers, pricing, capacities, and the [Event Ticket Tax Rate](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe) before a ticketing merchant is assigned. While online ticketing is unclaimed, **Cash** door ticket sales remain active below, while online pre-sales and card payments require Stripe Connect.
 
 ### State 2: Claimed & Switchable (`0` Tickets Sold)
 Only the **Event Organizer (Box Office)** with an active Merchant subscription and linked Stripe account—**Promoter**, **Venue**, **Tour Manager**, or **Band**—can tap **`CLAIM TICKETING`** while **`0` tickets have been sold**. As long as zero tickets have sold, ownership can still be reassigned (`SWITCH TO ME`).

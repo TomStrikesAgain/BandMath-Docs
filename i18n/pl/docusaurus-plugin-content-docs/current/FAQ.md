@@ -25,7 +25,7 @@ Tak! Możesz należeć do nielimitowanej liczby zespołów (pełniąc rolę Admi
 <summary>Czy BandMath obsługuje wiele walut podczas tras zagranicznych?</summary>
 
 
-Tak! Nigdy nie twórz drugiej przestrzeni zespołu na trasę zagraniczną — Twoja **Waluta domowa (Home Currency)** blokuje się po pierwszym zapisie w księdze (`BASE CURRENCY 🔒 LOCKED`). Przy zagranicznych płatnościach kartą używaj **`Pay by QR Code`** ([Kody QR Stripe](./Accept_Payments/02_Stripe_QR_Codes.md)), aby Stripe automatycznie przewalutował płatność na konto bankowe w Twojej walucie domowej. W przypadku obcej gotówki zbieraj banknoty do **`Cashbox`** i rozliczaj różnice jednym stuknięciem przez **`RECONCILE`** ([Trasy wielowalutowe](./Advanced_Workflows/02_Multi_Currency_Touring.md)).
+Tak! Nigdy nie twórz drugiej przestrzeni zespołu na trasę zagraniczną — Twoja **Waluta domowa (Home Currency)** blokuje się po pierwszym zapisie w księdze (`BASE CURRENCY 🔒 LOCKED`). Przy zagranicznych płatnościach kartą używaj **`Pay by QR Code`** ([Kody QR Stripe](./Accept_Payments/02_Stripe_QR_Codes.md)), aby Stripe automatycznie przewalutował płatność na konto bankowe w Twojej walucie domowej. W przypadku obcej gotówki zbieraj banknoty do **`Cashbox`** i rozliczaj różnice jednym stuknięciem przez **`RECONCILE`** ([Trasy wielowalutowe](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)).
 
 </details>
 
@@ -57,7 +57,7 @@ Zamiast pilnować splątanej sieci „kto komu ile wisi” na kartkach, BandMath
 <summary>Jak obsługujemy podatki od sprzedaży merchu i biletów?</summary>
 
 
-Ustaw domyślną stawkę podatku **Default Tax Rate (`%`)** w **`Band Settings` → `Financial Settings`** (dostępne zarówno w planie **Free**, jak i na płatnych kontach Merchant Account), a BandMath automatycznie przeniesie część podatkową każdej sprzedaży na konto **`VAT RES.` (VAT Bank)** w **Standings**, abyście nigdy nie wydali pieniędzy należnych fiskusowi. Podatek od biletów konfiguruje się per wydarzenie i jest on odliczany przed podziałem wpływów między zespoły. Zobacz [VAT Bank](./Team_Management/06_The_VAT_Bank.md) oraz [Podatki w trasie i nocne rozliczenia](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
+Ustaw domyślną stawkę podatku **Default Tax Rate (`%`)** w **`Band Settings` → `Financial Settings`** (dostępne zarówno w planie **Free**, jak i na płatnych kontach Merchant Account), a BandMath automatycznie przeniesie część podatkową każdej sprzedaży na konto **`VAT RES.` (VAT Bank)** w **Standings**, abyście nigdy nie wydali pieniędzy należnych fiskusowi. Podatek od biletów konfiguruje się per wydarzenie i jest on odliczany przed podziałem wpływów między zespoły. Zobacz [VAT Bank](./Team_Management/06_The_VAT_Bank.md) oraz [Podatki w trasie i nocne rozliczenia](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe).
 
 </details>
 
@@ -89,7 +89,7 @@ Otwórz zakładkę **Transaction Feed**, stuknij transakcję, aby wejść w **Tr
 <summary>Czy możemy sprzedawać produkty członkom zespołu po kosztach zakupu?</summary>
 
 
-Tak! Włącz przełącznik **At Cost** w koszyku POS przy zakupach członków zespołu, aby magazyn zdjął sztuki po cenie kosztu hurtowego bez zawyżania zysku detalicznego i statystyk ROI w Analizatorze. Przeczytaj [Zakupy członków po kosztach](./Advanced_Workflows/01_At_Cost_Member_Purchase.md).
+Tak! Włącz przełącznik **At Cost** w koszyku POS przy zakupach członków zespołu, aby magazyn zdjął sztuki po cenie kosztu hurtowego bez zawyżania zysku detalicznego i statystyk ROI w Analizatorze. Przeczytaj [Zakupy członków po kosztach](./Features/08_At_Cost_Member_Purchase.md).
 
 </details>
 

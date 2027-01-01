@@ -32,6 +32,10 @@ Depending on where a show happens, live performance tickets and physical merchan
 
 *(Note: Always confirm your exact legal VAT registration threshold and applicable rates with a local accountant—every country and entity type has specific rules.)*
 
+### US Touring Sales Tax & Physical Presence Nexus
+
+In the United States, there is no federal VAT—instead, merch is governed by state, county, and city **Sales Tax**. Selling merch in person at a venue generally creates temporary **physical presence nexus** for the night (e.g., `8.25%` in Austin, TX vs. `0%` in Portland, OR, with clothing exemptions in states like PA, NJ, MA, and NY below `$110`). Working bands keep flat, tax-inclusive table prices (`$30` T-Shirt) and let BandMath back out the exact tax set-aside automatically (`$30 / 1.0825 = $27.71` net, `$2.29` tax reserve).
+
 ---
 
 ## 2. The Classic 1:30 AM Trap: Mixing Gross Revenue With Spendable Profit
@@ -55,9 +59,14 @@ The cleanest fix is structural: **separate tax money at the moment of sale, not 
 Inside BandMath, every workspace can configure tax rates cleanly for both **Event Tickets** and **Merch POS**:
 
 1. **Dedicated VAT Bank (`VAT RES.`):** Every eligible ticket or merch sale automatically calculates the tax portion and parks it inside a separate **VAT Bank** balance on your `Standings` screen—completely separated from your spendable **Band Bank** and physical **Cashbox**.
+
+![Standings VAT Reserve Card](./assets/vat-standings-reserve.png)
+
 2. **Untaxed Tip Jar Protection:** When a fan leaves a tip at the merch table, BandMath keeps 100% of that tip out of the VAT calculation so you never over-reserve tax on tips.
 3. **Zero-Tax Regions Supported Cleanly:** Playing in a 0% tax jurisdiction or operating below a local VAT registration threshold? Set the event or merch tax rate to `0%`—and whenever your VAT Bank balance is `0`, BandMath hides the card automatically so your dashboard stays clutter-free.
 4. **Show-Level Closing Transparency:** When a venue or promoter runs a show deal sheet in the **Closing Room**, ticket tax is carved out before calculating net door splits—so nobody argues over whether a 70/30 split applies to gross or net-of-VAT receipts.
+
+![Closing Room Deal Sheet Net of Tax](./assets/vat-closing-room-deal.png)
 
 ---
 
@@ -65,6 +74,8 @@ Inside BandMath, every workspace can configure tax rates cleanly for both **Even
 
 * Confirm before doors whether your ticket price is **VAT-inclusive** and enter the exact ticket tax % in Event Settings.
 * Check your merch catalog tax rate before ringing up the first t-shirt.
+
+![Band Settings Tax Rate Configuration](./assets/vat-band-settings-rate.png)
 * At load-out, treat your **VAT Bank** figure as untouchable when settling member payouts or paying gas out of the cashbox.
 * Export your clean CSV ledger (`Settings → Data Export`) at quarter-end and hand it straight to your bookkeeper.
 

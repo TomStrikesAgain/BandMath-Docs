@@ -17,7 +17,7 @@ BandMath gestisce tutte queste situazioni in modo pulito grazie alla **rivendica
 Ogni evento con fasce di biglietti attraversa tre stati nella scheda **`TICKETS`**:
 
 ### Stato 1: Non rivendicata (configurazione gratuita)
-Qualsiasi workspace gratuito **Band**, **Promoter**, **Venue** o **Tour Manager** può creare un evento e impostare fasce di biglietti, prezzi, capienze e l'[aliquota fiscale dei biglietti dell'evento](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) prima che venga assegnato un merchant per la biglietteria. Finché la biglietteria online non è rivendicata, le vendite di biglietti in **Contanti (Cash)** all'ingresso restano attive qui sotto, mentre le prevendite online e i pagamenti con carta richiedono Stripe Connect.
+Qualsiasi workspace gratuito **Band**, **Promoter**, **Venue** o **Tour Manager** può creare un evento e impostare fasce di biglietti, prezzi, capienze e l'[aliquota fiscale dei biglietti dell'evento](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe) prima che venga assegnato un merchant per la biglietteria. Finché la biglietteria online non è rivendicata, le vendite di biglietti in **Contanti (Cash)** all'ingresso restano attive qui sotto, mentre le prevendite online e i pagamenti con carta richiedono Stripe Connect.
 
 ### Stato 2: Rivendicata e trasferibile (`0` biglietti venduti)
 Solo l'**Organizzatore dell'evento (Box Office)** con un abbonamento Merchant attivo e un account Stripe collegato — **Promoter**, **Venue**, **Tour Manager** o **Band** — può toccare **`CLAIM TICKETING`** mentre sono stati venduti **`0` biglietti**. Finché risultano zero biglietti venduti, la titolarità può comunque essere riassegnata (`SWITCH TO ME`).

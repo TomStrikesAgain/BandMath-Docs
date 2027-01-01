@@ -58,7 +58,7 @@ Aggiungi subito i compagni di band come [Shadow Profile](../Team_Management/02_S
 ![Configurazione Statuto della Band](./assets/band-charter-sheet.png)
 
 :::note La Valuta principale si blocca permanentemente dopo la prima attività (`BASE CURRENCY 🔒 LOCKED`)
-BandMath gestisce tutti i registri `1:1` in centesimi interi esatti nella **Valuta principale** scelta. Finché una nuova band è vuota puoi rivedere le impostazioni della valuta prima di iniziare, ma **una volta registrata qualsiasi transazione, ordine di merch o evento, la Valuta base si blocca permanentemente (`LOCKED`)** per proteggere la contabilità storica, la base costi dell'inventario e i pagamenti Stripe. Quando vai in tour all'estero, consulta **[Touring multivaluta](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
+BandMath gestisce tutti i registri `1:1` in centesimi interi esatti nella **Valuta principale** scelta. Finché una nuova band è vuota puoi rivedere le impostazioni della valuta prima di iniziare, ma **una volta registrata qualsiasi transazione, ordine di merch o evento, la Valuta base si blocca permanentemente (`LOCKED`)** per proteggere la contabilità storica, la base costi dell'inventario e i pagamenti Stripe. Quando vai in tour all'estero, consulta **[Touring multivaluta](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**.
 :::
 
 ## 4. I conti di sistema predefiniti

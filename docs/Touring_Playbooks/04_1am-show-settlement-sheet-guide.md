@@ -29,6 +29,8 @@ Every club or festival show boils down to one of four deal types (or a mix acros
 3. **Hybrid (Guarantee + Split / Versus):** The band receives a guaranteed floor *plus* a percentage share once the door crosses the break-even point.
 4. **Flat Room Rent:** The promoter or DIY headliner pays the venue a flat room fee and keeps 100% of net ticket revenue after show costs.
 
+![Flat Guarantee Term Sheet](./assets/flat-deal-term.png)
+
 ---
 
 ## 2. Where Napkin Math Always Breaks
@@ -36,6 +38,10 @@ Every club or festival show boils down to one of four deal types (or a mix acros
 Even experienced promoters trip over three hidden variables at closing:
 * **Shared Production Costs:** Sound engineer, lighting tech, security, and backline rental—are they deducted from the shared ticket pot *before* splits, or covered out of the venue's share?
 * **Venue Merch Cuts:** If the house takes 10%–20% of soft goods (t-shirts/hoodies) but 0% on music (vinyl/CDs), mixing all merch into one lump sum overcharges the band.
+
+![Venue Merch Cuts Sheet](./assets/venue-merch-cuts-sheet.png)
+
+![Event Merch Breakdown Sheet](./assets/event-merch-breakdown.png)
 * **Advance Online Tickets vs. Walk-Up Cash Door:** Online Stripe tickets sit in the organizer's bank while walk-up cash sits in the door till. If those two pools aren't reconciled together, someone leaves short-changed.
 
 ---
@@ -45,9 +51,17 @@ Even experienced promoters trip over three hidden variables at closing:
 BandMath separates **Level 2 (Across the Event)** from **Level 1 (Inside Each Band)** so all four roles—**Bands, Venues, Promoters, and Tour Managers**—collaborate on one show without exposing anyone's private finances:
 
 1. **Connect the Bill via 6-Character Codes:** Link every band on the bill (and the venue/promoter/TM) into one shared event hub. *(Note on currencies: Every workspace and event operates in one Home Currency. If an international touring band uses a different Home Currency than the venue, keep them as an offline/unlinked slot on the bill—you still calculate their exact payout and email them the official Closing Statement.)*
+
+![Promoter Master Deal Sheet](./assets/closing-room-deal-sheet.png)
+
 2. **Configure Shared Production Costs:** Add sound, lighting, or crew lines under `Bill & Info` and mark them `Shared Across Bands` on the Deal Sheet so the math updates transparently for everyone.
 3. **Configure Deal Terms & Merch Cuts:** Set flat guarantees, uneven percentage splits (with auto-balancing sliders), show pot / bar bonuses, and per-category merch cuts.
+
+![Promoter Ledger & Settlement Hub](./assets/promoter-ledger-hub.png)
+
 4. **Mark Settled & Lock:** The moment a band's payout is marked **Settled**, BandMath locks those deal terms against accidental edits (`Settled Lock Guards`), automatically posts the income straight to that connected band's private Band Ledger, and emails a clean **Closing Statement** to every party before load-out finishes.
+
+![Band Private Deal Sheet View](./assets/band-deal-sheet.png)
 
 **All Show Settlement & Closing Room Tools Are Free Forever** for bands, venues, promoters, and tour managers.
 

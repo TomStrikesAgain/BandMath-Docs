@@ -39,7 +39,7 @@ Podczas tworzenia nowej przestrzeni **Band** (podczas rejestracji lub przez **Cr
 ![Karta Zespołu (Band Charter)](./assets/band-charter-sheet.png)
 
 :::note Waluta domowa blokuje się trwale po pierwszej aktywności (`BASE CURRENCY 🔒 LOCKED`)
-BandMath prowadzi wszystkie księgi `1:1` w dokładnych centach/groszach całkowitych w wybranej **Walucie domowej (Home Currency)**. W nowym, pustym zespole możesz jeszcze przejrzeć ustawienia waluty przed startem, jednak **z chwilą zapisania jakiejkolwiek transakcji, zamówienia merchu lub wydarzenia Twoja Base Currency zostaje trwale zablokowana (`LOCKED`)**, aby zachować spójność historycznej księgowości, wyceny kosztów magazynu oraz wypłat Stripe. Gdy ruszasz w trasę zagraniczną, przeczytaj **[Trasy wielowalutowe](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
+BandMath prowadzi wszystkie księgi `1:1` w dokładnych centach/groszach całkowitych w wybranej **Walucie domowej (Home Currency)**. W nowym, pustym zespole możesz jeszcze przejrzeć ustawienia waluty przed startem, jednak **z chwilą zapisania jakiejkolwiek transakcji, zamówienia merchu lub wydarzenia Twoja Base Currency zostaje trwale zablokowana (`LOCKED`)**, aby zachować spójność historycznej księgowości, wyceny kosztów magazynu oraz wypłat Stripe. Gdy ruszasz w trasę zagraniczną, przeczytaj **[Trasy wielowalutowe](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**.
 :::
 
 ## 4. Domyślne konta systemowe

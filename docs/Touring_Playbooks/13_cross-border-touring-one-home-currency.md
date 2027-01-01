@@ -1,4 +1,12 @@
-# Multi-Currency Touring
+---
+sidebar_position: 13
+sidebar_label: Cross-Border Touring & Foreign Cash
+slug: cross-border-touring-one-home-currency
+locale: en
+category: Touring Playbooks
+---
+
+# Cross-Border Touring & Foreign Cash (The One Home Currency Law)
 
 When your band crosses an international border—whether a French band (`€ EUR`) heading into the UK (`£ GBP`), Switzerland (`CHF`), or Poland (`PLN`), or a US band (`$ USD`) touring Canada (`CA$`) and Europe—dealing with foreign cash, fluctuating exchange rates, and cross-border card terminals can quickly turn into an accounting headache.
 
@@ -8,21 +16,23 @@ You **never** need to create a second band workspace, change your base currency 
 
 ---
 
-## Channel 1: Digital Money (Cards, Stripe QR & Bank Wires)
+## Channel 1: Digital Money (Cards, `Pay by QR Code` & Bank Wires)
 
 Roughly 90% of modern touring transactions are digital—and **Stripe and your bank already convert every single one of them into exact Home Currency cents for you**. You never need to calculate an exchange rate for digital money.
 
-### 1. Selling Merch by Card Abroad (`Stripe QR Codes`)
+### 1. Selling Merch by Card Abroad (`Pay by QR Code`)
 
 Due to international banking and anti-money-laundering regulations, hardware-based **Tap to Pay on iPhone** and **Tap to Pay on Android** are strictly geofenced to the country where your Stripe payout bank account is registered. If you attempt to use Tap to Pay in a foreign country, Stripe will block the hardware tap.
 
 To accept card, Apple Pay, and Google Pay seamlessly abroad, switch to **[Stripe QR Codes](../Accept_Payments/02_Stripe_QR_Codes.md)**:
 
 1. Build the fan's cart in the **Merch Stand** as usual.
-2. Select **Card** and tap **`Show QR Code`**.
+2. Select **Card** and tap **`Pay by QR Code`** (or **`Copy Payment Link`** to share directly; tap **`Check Payment Status`** to confirm and open the automatic email receipt dialog).
 3. The fan scans the QR code with their own smartphone camera and pays via **Apple Pay**, **Google Pay**, or card on a Stripe Checkout page.
 4. Because the transaction originates on the fan's device rather than your NFC hardware, it bypasses Tap to Pay's physical location lock.
 5. **Automatic FX to Your Home Currency:** By default, **Stripe bills the fan's card in your Home Currency** (e.g., `€25.00 EUR`, `£`, or `$`), and the **fan's own card network converts the charge automatically** at checkout (unless you explicitly enable *Stripe Adaptive Pricing* in your Stripe Dashboard). Stripe then deposits the exact **Home Currency** proceeds directly into your **[Band Bank](../Team_Management/04_The_Band_Bank.md)**.
+
+![Pay by QR Code Cart Checkout](./assets/cross-border-qr-checkout.png)
 
 :::tip Basement Venue Wi-Fi Tip
 Unlike offline cash logging, **Stripe QR Codes require both your phone and the fan's phone to have internet access** (mobile data or Wi-Fi). When playing underground basement clubs abroad where international roaming drops, write the venue's guest Wi-Fi network and password right on your merch sign!
@@ -53,7 +63,7 @@ When fifty fans rush the merch table after your set in a dark club, nobody wants
 
 Before opening your **Merch Stand** in a new country or state, check your **Merch Tax Rate** inside **Band Settings**:
 * If your band is **VAT-exempt abroad** (for example, an EU band playing a non-EU export show in the UK or Switzerland, an indie band operating under the `0%` EU Cross-Border SME exemption, or a US band crossing into a `0%` sales-tax state like Oregon), set your **Merch Tax Rate to `0%`** before doors open so BandMath doesn't accidentally lock 20% domestic tax into your **[VAT Bank](../Team_Management/06_The_VAT_Bank.md)**.
-* If you are registered and required to collect local tax in that jurisdiction, set the local rate for that night's show and flip it back when you return home. Changing your tax rate in Band Settings only applies to new sales going forward and never alters historical shows. For a full breakdown of EU & US rules, see **[Live Music Touring Tax & Nightly Settlements](./04_Touring_Tax_and_Nightly_Settlements.md)**.
+* If you are registered and required to collect local tax in that jurisdiction, set the local rate for that night's show and flip it back when you return home. Changing your tax rate in Band Settings only applies to new sales going forward and never alters historical shows. For a full breakdown of EU & US rules, see **[VAT on Concert Tickets and Band Merch](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe)**.
 
 ### 2. Hang Clean Local Cash Prices on Your Physical Sign
 
@@ -83,6 +93,8 @@ By ringing the normal Home Currency merch item, your **Inventory Matrix** deduct
 
 During the foreign leg of your tour, treat your built-in **`Cashbox`** as a single self-contained envelope for all physical foreign banknotes—covering your starting change (**Merch Float**), cash merch sales, cash show guarantees, and on-the-road cash expenses.
 
+![Standings Cashbox Foreign Cash Envelope](./assets/cross-border-cashbox-standings.png)
+
 ### 1. Seeding Change (`The Merch Float`) & The Non-Negative Till Law
 When you arrive in the foreign country, suppose **Alice** withdraws `£100 GBP` from a local ATM to use as change at the merch table (**Merch Float**). Her banking app shows her personal checking account was charged **`€120.00 EUR`**.
 * **In BandMath:** Log a **Transfer** from **`Alice` → `Cashbox`** for **`€120.00`**.
@@ -105,7 +117,7 @@ Whenever you pull foreign bills out of the pouch to pay a shared band expense (e
 :::tip How Mid-Tour `Cashbox` Estimates Reconcile at End of Tour
 You don't need to stress over exact daily exchange rates when spending shared tour cash out of the `Cashbox`:
 
-* **Any minor estimation gap washes into your end-of-tour `[ COUNT / RECONCILE TILL ]` adjustment:** Suppose a `£50` cash payment was worth `€58.50` and you logged it as **`€60.00`**. Logging `€60.00` reduces your `Cashbox` book balance by `€1.50` more today, which reduces the remaining `"FX & Till Reconciliation"` adjustment at the end of the tour by the exact same `€1.50`.
+* **Any minor estimation gap washes into your end-of-tour `RECONCILE` adjustment:** Suppose a `£50` cash payment was worth `€58.50` and you logged it as **`€60.00`**. Logging `€60.00` reduces your `Cashbox` book balance by `€1.50` more today, which reduces the remaining `"FX & Till Reconciliation"` adjustment at the end of the tour by the exact same `€1.50`.
 * **When to use the quick 3-second Google rate instead of a rough guess:** Because `"FX & Till Reconciliation"` is split across your band's **merch-cut recipients** (`receives_merch_cut = true`), any band where every touring member shares the merch cut sees those minor differences wash out evenly across the same people. However, if you have **non-merch-cut members** on the tour (such as a hired sound tech or session player splitting fuel/hotel expenses) or if a bandmate takes foreign bills out of the pouch for **personal** spending (`Transfer: Cashbox → Member`), check the quick Google rate so every member's split stays exact!
 :::
 
@@ -113,27 +125,29 @@ You don't need to stress over exact daily exchange rates when spending shared to
 
 ## Channel 4: End-of-Tour Till Closeout & Foreign Shows
 
-### A. 1-Tap `[ COUNT / RECONCILE TILL ]` (3 Real-World Exit Paths)
+### A. 1-Tap `RECONCILE` (3 Real-World Exit Paths)
 
-Suppose at the end of your UK tour leg, your BandMath **`Cashbox (Physical Till)`** card on the **Standings** page shows an expected book balance of **`€2,220.00`**, and you are holding physical `£ GBP` banknotes in your pouch. You have three ways to close out the pouch—powered by BandMath's 1-tap **`[ COUNT / RECONCILE TILL ]`** tool:
+Suppose at the end of your UK tour leg, your BandMath **`Cashbox (Physical Till)`** card on the **Standings** page shows an expected book balance of **`€2,220.00`**, and you are holding physical `£ GBP` banknotes in your pouch. You have three ways to close out the pouch—powered by BandMath's 1-tap **`RECONCILE`** tool:
+
+![One-Tap Cashbox Reconcile Sheet](./assets/cross-border-reconcile-till.png)
 
 #### Path 1: Exchange or Deposit Back to Your Home Currency (1-Tap Reconcile)
 1. **Convert the Cash:** You exchange the remaining foreign bills (at a currency desk or bank ATM deposit) and receive **`€2,150.00 EUR`** in actual Home Currency.
-2. **Tap `[ COUNT / RECONCILE TILL ]` on Standings:** Open the **Standings** tab, locate the **`Cashbox (Physical Till)`** card, and tap **`[ COUNT / RECONCILE TILL ]`**:
+2. **Tap `RECONCILE` on Standings:** Open the **Standings** tab, locate the **`Cashbox (Physical Till)`** card, and tap **`RECONCILE`**:
    * **Counted Home Currency Value:** Enter **`€2,150.00`** (what the physical cash actually converted to).
-   * **Optional Deposit / Payout (`[ DEPOSIT ALL ]`):** Tap **`[ DEPOSIT ALL ]`** and choose **`Band Bank`** (if deposited into your business account) or **`Bob`** (if Bob puts the `€2,150.00` cash in his backpack).
+   * **Optional Deposit / Payout (`DEPOSIT ALL`):** Tap **`DEPOSIT ALL`** and choose **`Band Bank`** (if deposited into your business account) or **`Bob`** (if Bob puts the `€2,150.00` cash in his backpack).
 3. **Automatic Atomic True-Up:** BandMath compares the expected book balance (`€2,220.00`) against your actual counted cash (`€2,150.00`) and atomically logs **both** your `€2,150.00` transfer and a **`€70.00` `"FX & Till Reconciliation"`** adjustment (split across your band's merch-cut recipients, since tabletop price rounding like `£20 vs €25` and exchange spreads come from the merch table).
    * Your **`Cashbox` balance drops to exactly `€0.00`** in one tap with zero mental subtraction!
-   * *(If the foreign currency strengthened and you received **more** than the book balance—say `€2,250.00`—`[ COUNT / RECONCILE TILL ]` automatically records the `+€30.00` FX surplus as Income before transferring the full `€2,250.00` out!)*
+   * *(If the foreign currency strengthened and you received **more** than the book balance—say `€2,250.00`—`RECONCILE` automatically records the `+€30.00` FX surplus as Income before transferring the full `€2,250.00` out!)*
 
 #### Path 2: The "Bandmate Buyout" Pro Hack (`0%` Exchange Booth Fees!)
 Before handing 10% of your hard-earned merch cash to an airport exchange booth, ask if anyone in the band is traveling back to that country soon (or wants foreign cash):
 1. Check Google's mid-market rate for the physical foreign bills left in the pouch (say `£500 GBP = €590.00 EUR`).
-2. Tap **`[ COUNT / RECONCILE TILL ]`** on the **`Cashbox (Physical Till)`** card, enter **`€590.00`** as the counted value, and select **`[ DEPOSIT ALL ]` → `Alice`** (who takes the physical `£500` bills).
+2. Tap **`RECONCILE`** on the **`Cashbox (Physical Till)`** card, enter **`€590.00`** as the counted value, and select **`DEPOSIT ALL` → `Alice`** (who takes the physical `£500` bills).
 3. Neither Alice nor the band pays a single cent in bank or airport exchange fees, and BandMath reconciles the remaining tabletop-rounding difference automatically!
 
 #### Path 3: Roll Forward to Next Tour
-If you tour that country regularly and keep a dedicated envelope of `£ GBP` or `CHF` bills in your band safe for next season's run, simply leave the balance in **`Cashbox`** (or tap **`[ COUNT / RECONCILE TILL ]`** with `Deposit: €0` to true-up the book value to the current Google exchange rate while keeping the bills inside the pouch for next tour's **Merch Float**).
+If you tour that country regularly and keep a dedicated envelope of `£ GBP` or `CHF` bills in your band safe for next season's run, simply leave the balance in **`Cashbox`** (or tap **`RECONCILE`** with `Deposit: €0` to true-up the book value to the current Google exchange rate while keeping the bills inside the pouch for next tour's **Merch Float**).
 
 ---
 
@@ -141,20 +155,22 @@ If you tour that country regularly and keep a dedicated envelope of `£ GBP` or 
 
 What happens with the **Events** tab and **[The Multi-Band Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)** when you play a show in a foreign currency zone?
 
+![Band Deal Sheet & Closing Statements](./assets/cross-border-closing-statement.png)
+
 #### 1. Playing a Foreign Venue or Promoter's Show (`Stay as an Unlinked Slot`)
 To prevent cross-currency math from corrupting either party's ledger, **every linked workspace inside a Multi-Band Closing Room must share the same Home Currency**. If your `€ EUR` band (or `€ EUR` tour manager) attempts to enter a 6-character Show Code for a Warsaw venue (`PLN`) or a London venue (`£ GBP`), BandMath blocks account linking and guides you to the clean workflow:
 
 1. **Stay as an Unlinked Band Slot on the Venue's Deal Sheet:** The foreign Venue or Promoter adds your band to their event lineup as a standard **offline/unlinked slot** along with your email address (`contact_email`).
-2. **Receive Your Official Itemized Closing Statement by Email:** At the end of the night, the Venue runs the full Deal Sheet math in `PLN` or `£ GBP` and taps **`[ EMAIL FINAL CLOSING RECEIPTS ]`**. You receive an official, itemized **Event Closing Statement** straight to your inbox showing the full box office breakdown, shared expenses, and your band's final payout in the local currency.
+2. **Receive Your Official Itemized Closing Statement by Email:** At the end of the night, the Venue runs the full Deal Sheet math in `PLN` or `£ GBP` and taps **`EMAIL FINAL CLOSING RECEIPTS`**. You receive an official, itemized **Event Closing Statement** straight to your inbox showing the full box office breakdown, shared expenses, and your band's final payout in the local currency.
 3. **Log the Payout in Your Home Currency:**
    * **If Paid by Bank Wire:** Wait for the wire to land and log the **exact Home Currency deposit** (`Income → Band Bank`).
-   * **If Paid in Physical Foreign Cash:** Drop the bills into your pouch and log an **Income** (`Paid to: Cashbox`, or the bandmate holding the cash) at the rough Google rate—which reconciles automatically the next time you tap **`[ COUNT / RECONCILE TILL ]`**!
+   * **If Paid in Physical Foreign Cash:** Drop the bills into your pouch and log an **Income** (`Paid to: Cashbox`, or the bandmate holding the cash) at the rough Google rate—which reconciles automatically the next time you tap **`RECONCILE`**!
 
 #### 2. Hosting Your Own DIY Headline Show Abroad (`Online & QR Door Tickets`)
 What if your `€ EUR` band rents a basement room in London or Zurich and you are **self-promoting your own standalone show** (with no foreign-currency venue account linked)?
 
-* **Create the Event in Your Own Workspace:** Tap **`[ + CREATE EVENT ]`** in your own Band Workspace as normal and set your ticket tiers in your Home Currency (e.g., `€15.00`).
+* **Create the Event in Your Own Workspace:** Tap **`+ CREATE EVENT`** in your own Band Workspace as normal and set your ticket tiers in your Home Currency (e.g., `€15.00`).
 * **Sell Pre-Sale & QR Door Tickets Seamlessly:** When local fans open your public ticket link or scan your Door Ticket QR code, Stripe displays your `€15.00` ticket price, their card network automatically converts `€15.00` from their local currency (`£ GBP` or `CHF`) at checkout, and Stripe deposits exact `€ EUR` proceeds into your **Band Bank**.
 * **Two Pro Reminders for DIY Foreign Shows:**
   1. **Flyer Clarity:** Write **`"€15 Online / £15 Cash at Door"`** on your show poster and social links so local fans aren't surprised to see `€ EUR` on the web checkout page.
-  2. **Local Admission Tax Rules:** Remember that admission tickets are generally taxed where the venue is physically located. For small DIY club shows below local registration thresholds this is typically `0%`, but for larger commercial shows check **[Live Music Touring Tax & Nightly Settlements](./04_Touring_Tax_and_Nightly_Settlements.md)**.
+  2. **Local Admission Tax Rules:** Remember that admission tickets are generally taxed where the venue is physically located. For small DIY club shows below local registration thresholds this is typically `0%`, but for larger commercial shows check **[VAT on Concert Tickets and Band Merch](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe)**.

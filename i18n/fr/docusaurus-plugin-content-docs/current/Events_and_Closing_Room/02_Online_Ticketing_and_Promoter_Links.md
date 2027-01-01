@@ -17,7 +17,7 @@ BandMath gère chacun de ces cas proprement grâce à la **Réclamation Billette
 Chaque événement doté de tarifs de billets passe par trois états dans l'onglet **`TICKETS`** :
 
 ### État 1 : Non Réclamée (Configuration Gratuite)
-Tout espace gratuit **Band**, **Promoter**, **Venue** ou **Tour Manager** peut créer un événement et configurer les tarifs de billets, prix, jauges et le [Taux de Taxe Billetterie de l'Événement](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) avant qu'un marchand billetterie ne soit désigné. Tant que la billetterie en ligne n'est pas réclamée, **la vente en espèces sur place reste active ci-dessous**, tandis que la prévente en ligne et les paiements par carte nécessitent Stripe Connect.
+Tout espace gratuit **Band**, **Promoter**, **Venue** ou **Tour Manager** peut créer un événement et configurer les tarifs de billets, prix, jauges et le [Taux de Taxe Billetterie de l'Événement](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe) avant qu'un marchand billetterie ne soit désigné. Tant que la billetterie en ligne n'est pas réclamée, **la vente en espèces sur place reste active ci-dessous**, tandis que la prévente en ligne et les paiements par carte nécessitent Stripe Connect.
 
 ### État 2 : Réclamée & Modifiable (`0` Billet Vendu)
 Seul l'**organisateur du concert (Guichet)** disposant d'un abonnement Marchand actif et d'un compte Stripe relié — **`Promoter`**, **`Venue`**, **`Tour Manager`** ou **`Band`** — peut appuyer sur **`ACTIVER LA BILLETTERIE`** tant que **`0` billet a été vendu**. Tant qu'aucun billet n'a été vendu, le titulaire peut encore être réaffecté (`PASSER SUR MON COMPTE`).

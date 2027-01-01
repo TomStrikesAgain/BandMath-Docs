@@ -41,5 +41,5 @@ Am Ende des Abends (oder nach dem Umtauschen von Fremdwährung auf einer Ausland
 3. **Optionale Notiz hinzufügen & speichern:** BandMath bucht mit einem Tipp atomar sowohl die Umbuchung hinaus als auch eine eventuelle `"FX & Till Reconciliation"`-Differenzbuchung anteilig auf alle Merch-Cut-Mitglieder!
 
 :::tip Mit fremder Währung auf Auslandstour?
-Deine integrierte **`Cashbox`** funktioniert gleichzeitig als Fremdwährungs-Umschlag – du kannst Artikel in Heimatwährung abkassieren, während du am Tisch `£ GBP`, `CHF` oder `PLN`-Banknoten entgegennimmst. Lies **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)** für alle 3 Abschlusswege am Ende der Tour!
+Deine integrierte **`Cashbox`** funktioniert gleichzeitig als Fremdwährungs-Umschlag – du kannst Artikel in Heimatwährung abkassieren, während du am Tisch `£ GBP`, `CHF` oder `PLN`-Banknoten entgegennimmst. Lies **[Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)** für alle 3 Abschlusswege am Ende der Tour!
 :::

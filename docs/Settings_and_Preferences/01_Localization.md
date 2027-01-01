@@ -11,7 +11,7 @@ BandMath supports 13 decimal currencies (`EUR €`, `USD $`, `GBP £`, `CAD CA$`
 :::note Permanent Home Currency Lock (`BASE CURRENCY 🔒 LOCKED`)
 Right after creating an empty workspace, you can review your currency in Settings. However, **once your workspace records any transactions, orders, or events, your Home Currency permanently locks (`LOCKED`)** so historical settlements, inventory COGS valuations, and Stripe payouts can never be corrupted by a mid-tour currency flip.
 
-**BandMath does not maintain multi-currency sub-ledgers:** all ledger numbers operate `1:1` in your locked Home Currency. When crossing borders, see **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)**!
+**BandMath does not maintain multi-currency sub-ledgers:** all ledger numbers operate `1:1` in your locked Home Currency. When crossing borders, see **[Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**!
 :::
 
 ## Currency Input Formatting

@@ -11,7 +11,7 @@ BandMath obsługuje 13 walut dziesiętnych (`EUR €`, `USD $`, `GBP £`, `CAD C
 :::note Trwała blokada waluty domowej (`BASE CURRENCY 🔒 LOCKED`)
 Zaraz po utworzeniu pustej przestrzeni roboczej możesz jeszcze przejrzeć ustawienia waluty w Settings. Jednak **z chwilą zapisania jakichkolwiek transakcji, zamówień lub wydarzeń Twoja waluta domowa zostaje trwale zablokowana (`LOCKED`)**, dzięki czemu historyczne rozliczenia, wyceny kosztów magazynu (COGS) i wypłaty Stripe nigdy nie zostaną uszkodzone przez zmianę waluty w połowie trasy.
 
-**BandMath nie prowadzi wielowalutowych subksiąg:** wszystkie wartości w księdze działają `1:1` w zablokowanej walucie domowej. Gdy przekraczasz granice, sprawdź **[Trasy wielowalutowe](../Advanced_Workflows/02_Multi_Currency_Touring.md)**!
+**BandMath nie prowadzi wielowalutowych subksiąg:** wszystkie wartości w księdze działają `1:1` w zablokowanej walucie domowej. Gdy przekraczasz granice, sprawdź **[Trasy wielowalutowe](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**!
 :::
 
 ## Formatowanie pól kwotowych

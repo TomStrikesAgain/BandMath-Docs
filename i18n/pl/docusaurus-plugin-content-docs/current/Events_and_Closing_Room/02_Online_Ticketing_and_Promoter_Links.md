@@ -17,7 +17,7 @@ BandMath obsługuje każdy z tych scenariuszy czysto i bez tarcia dzięki **3-st
 Każde wydarzenie z pulami biletowymi przechodzi w zakładce **`TICKETS`** przez trzy stany:
 
 ### Stan 1: Nieprzejęte (darmowa konfiguracja)
-Dowolna darmowa przestrzeń **Band**, **Promoter**, **Venue** lub **Tour Manager** może utworzyć wydarzenie oraz ustawić pule biletów, ceny, limity pojemności i [Stawkę podatku od biletów koncertowych](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) zanim zostanie przypisany sprzedawca biletów.
+Dowolna darmowa przestrzeń **Band**, **Promoter**, **Venue** lub **Tour Manager** może utworzyć wydarzenie oraz ustawić pule biletów, ceny, limity pojemności i [Stawkę podatku od biletów koncertowych](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe) zanim zostanie przypisany sprzedawca biletów.
 
 ### Stan 2: Przejęte i zmienne (`0` sprzedanych biletów)
 Każdy podpięty uczestnik posiadający aktywną subskrypcję Merchant i połączone konto Stripe — **Promoter**, **Venue**, **Tour Manager** lub **Band** — może przejąć sprzedaż biletów online, dopóki sprzedano **`0` biletów**. Dopóki nie sprzedano ani jednego biletu, własność sprzedaży nadal można przekazać innemu uczestnikowi.

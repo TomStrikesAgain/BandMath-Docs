@@ -30,9 +30,17 @@ Before every gig, the same five questions blow up the band chat:
 
 Inside BandMath **Show Sheets (`Bill & Info`)**, every show keeps one live, structured hub:
 * **Schedule & Stage Call Sheet:** Load-in, soundcheck, changeover, doors, set times, and curfew—live in the app or exported as a **clean, printable PDF** for FOH and backstage walls.
+
+![Event Call Sheet & Schedule](./assets/diy-event-call-sheet.png)
+
 * **Bill & Crew Contact Sheet:** Venue address, promoter, sound/lighting techs, tour manager, and every support act on the bill with **one-tap copy** for phone numbers and emails.
 * **Setlists & Tech Specs:** Build reorderable setlists with song runtimes and tuning notes, download printable stage-ready setlist PDFs, and attach tech riders straight to the show date.
+
+![Setlist Organizer](./assets/diy-setlist-organizer.png)
+
 * **Band Calendar & Unavailability:** Track gigs, rehearsals, and member unavailability dates before confirming new routing.
+
+![Band Events Calendar](./assets/diy-events-calendar.png)
 
 ---
 
@@ -55,6 +63,8 @@ Because your Show Sheet, Merch POS, and Band Ledger all share the same roof:
 * Merch sales deduct stock and feed directly into Cashbox or Band Bank.
 * Road expenses (with receipt photos) split cleanly across the lineup.
 * Settled show payouts drop straight onto the band's ledger the moment the Closing Room locks.
+
+![Band Standings Tour Accounting](./assets/diy-tour-standings.png)
 
 And BandMath speaks **6 languages (`EN`, `FR`, `ES`, `DE`, `IT`, `PL`)** across iOS, Android, and Web—with all core tour management, Show Sheets, setlists, cash merch, and accounting **free forever**.
 

@@ -41,5 +41,5 @@ A fine serata (o dopo aver cambiato contanti esteri durante una tappa internazio
 3. **Aggiungi nota opzionale e salva:** BandMath registra atomicamente il trasferimento in uscita E l'eventuale rettifica di differenza `"FX & Till Reconciliation"` tra i membri con quota merch in un solo tocco!
 
 :::tip In tour all'estero con contanti in valuta estera?
-La tua **`Cashbox`** integrata funge anche da busta per la valuta estera, permettendoti di battere articoli merch nella valuta principale mentre incassi banconote in `£ GBP`, `CHF` o `PLN` al banchetto. Leggi **[Tour multivaluta](../Advanced_Workflows/02_Multi_Currency_Touring.md)** per scoprire tutti e 3 i percorsi di chiusura a fine tour!
+La tua **`Cashbox`** integrata funge anche da busta per la valuta estera, permettendoti di battere articoli merch nella valuta principale mentre incassi banconote in `£ GBP`, `CHF` o `PLN` al banchetto. Leggi **[Tour multivaluta](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)** per scoprire tutti e 3 i percorsi di chiusura a fine tour!
 :::

@@ -6,7 +6,7 @@ sidebar_position: 3
 BandMath está pensado para colaborar. Invita a tus compañeros de banda para que todos puedan consultar balances en vivo, subir fotos de recibos en ruta y verificar pagos—o crea **Perfiles Sombra (Shadow Profiles)** para quienes prefieran no descargarse la aplicación.
 
 :::tip ¿Trabajas con Vendedores de Merch por Horas o Temporales?
-Si contratas personal local por horas en el puesto de merch, evita ensuciar los repartos principales de tu banda configurando cuentas dedicadas de Estación de Merch. Consulta [Trabajar con Vendedores de Merch Contratados](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
+Si contratas personal local por horas en el puesto de merch, evita ensuciar los repartos principales de tu banda configurando cuentas dedicadas de Estación de Merch. Consulta [Trabajar con Vendedores de Merch Contratados](/docs/Touring_Playbooks/merch-refunds-restock-and-bandmate-cuts).
 :::
 
 ## Cómo Invitar Miembros

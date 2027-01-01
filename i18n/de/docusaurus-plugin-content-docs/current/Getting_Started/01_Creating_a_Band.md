@@ -39,7 +39,7 @@ Wenn du einen neuen **Band**-Arbeitsbereich erstellst (bei der Registrierung ode
 ![Band-Charta einrichten](./assets/band-charter-sheet.png)
 
 :::note Basiswährung sperrt sich dauerhaft nach erster Aktivität (`BASE CURRENCY 🔒 LOCKED`)
-BandMath führt alle Konten im Verhältnis `1:1` exakt in ganzzahligen Cents in deiner gewählten **Home Currency**. Solange ein neuer Arbeitsbereich leer ist, kannst du die Währung noch prüfen; **sobald jedoch eine Transaktion, eine Merch-Bestellung oder ein Event erfasst wurde, wird deine Base Currency dauerhaft gesperrt (`LOCKED`)**, um historische Buchhaltung, Lager-Einstandskosten und Stripe-Auszahlungen konsistent zu halten. Tipps für Auslandstourneen findest du unter **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
+BandMath führt alle Konten im Verhältnis `1:1` exakt in ganzzahligen Cents in deiner gewählten **Home Currency**. Solange ein neuer Arbeitsbereich leer ist, kannst du die Währung noch prüfen; **sobald jedoch eine Transaktion, eine Merch-Bestellung oder ein Event erfasst wurde, wird deine Base Currency dauerhaft gesperrt (`LOCKED`)**, um historische Buchhaltung, Lager-Einstandskosten und Stripe-Auszahlungen konsistent zu halten. Tipps für Auslandstourneen findest du unter **[Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**.
 :::
 
 ## 4. Die standardmäßigen Systemkonten

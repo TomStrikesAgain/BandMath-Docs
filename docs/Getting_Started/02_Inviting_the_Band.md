@@ -6,7 +6,7 @@ sidebar_position: 3
 BandMath is built for collaboration. Invite your bandmates so everyone can view live balances, snap receipts on tour, and verify payouts—or create **Shadow Profiles** for members who prefer not to download the app.
 
 :::tip Working with Hourly or Temporary Merch Sellers?
-If you hire local hourly workers at the merch table, avoid cluttering your main band splits by setting up dedicated Merch Station accounts. See [Working with Hired Merch Sellers](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
+If you hire local hourly workers at the merch table, avoid cluttering your main band splits by setting up dedicated Merch Station accounts. See [Working with Hired Merch Sellers](/docs/Touring_Playbooks/merch-refunds-restock-and-bandmate-cuts).
 :::
 
 ## How to Invite Members

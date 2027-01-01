@@ -39,7 +39,7 @@ Al crear un nuevo espacio de **Banda** (durante el registro o mediante **Create 
 ![Estatuto de la Banda (Band Charter)](./assets/band-charter-sheet.png)
 
 :::note La Moneda Local se Bloquea Permanentemente Tras la Primera Actividad (`BASE CURRENCY 🔒 LOCKED`)
-BandMath opera todos los libros contables `1:1` en céntimos enteros exactos en tu **Moneda Local (Home Currency)** elegida. Aunque una banda recién creada y vacía te permite revisar la moneda en Ajustes antes de empezar, **en cuanto se registra cualquier transacción, pedido de merch o evento, tu Moneda Base se bloquea permanentemente (`LOCKED`)** para proteger el historial contable, la base de coste de inventario y las liquidaciones de Stripe. Si sales de gira al extranjero, consulta **[Giras Multidivisa (Multi-Currency Touring)](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
+BandMath opera todos los libros contables `1:1` en céntimos enteros exactos en tu **Moneda Local (Home Currency)** elegida. Aunque una banda recién creada y vacía te permite revisar la moneda en Ajustes antes de empezar, **en cuanto se registra cualquier transacción, pedido de merch o evento, tu Moneda Base se bloquea permanentemente (`LOCKED`)** para proteger el historial contable, la base de coste de inventario y las liquidaciones de Stripe. Si sales de gira al extranjero, consulta **[Giras Multidivisa (Multi-Currency Touring)](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**.
 :::
 
 ## 4. Las Cuentas del Sistema Predeterminadas

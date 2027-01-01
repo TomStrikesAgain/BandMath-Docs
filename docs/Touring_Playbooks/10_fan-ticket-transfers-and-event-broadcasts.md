@@ -28,6 +28,8 @@ Every BandMath ticket confirmation email links straight to the fan's **Order Por
 * Fans can pull up their live QR codes anytime on mobile at the club door.
 * No forgotten passwords, no app download forced on the fan, and far fewer *"Hey, can you resend my ticket?"* messages at soundcheck.
 
+![QR Ticket Email Delivery](./assets/fan-email-qr-tickets.png)
+
 ---
 
 ## 2. Bulk Ticket Transfer (`/t/[ticketId]`) — When One Friend Buys for the Whole Crew
@@ -38,6 +40,8 @@ With **BandMath Ticket Transfers (`/t/[ticketId]`)**:
 * The original buyer opens their Order Portal and transfers one or multiple tickets directly to their friends' emails in seconds.
 * Each friend gets their own valid QR pass, while the original transferred QR automatically invalidates so screenshots can never be double-scanned in **Bouncer Mode**.
 
+![Event Tickets Overview](./assets/fan-event-tickets.png)
+
 ---
 
 ## 3. Direct Event Broadcasts to Ticket Holders
@@ -46,6 +50,8 @@ Doors moved back 30 minutes because the opener's van got stuck in traffic? Venue
 
 Instead of hoping the Instagram algorithm shows your Story to the people who actually bought tickets, use **Event Broadcasts** straight inside BandMath's Event Details screen:
 * Send a direct, clean email announcement to **every ticket holder for that specific show** in one tap.
+
+![Guest List & Event Broadcast Sheet](./assets/fan-guest-list-broadcast.png)
 * Pair that with **automatic Stripe refund handling** (`charge.refunded` webhooks immediately void refunded QR passes at the door so refunded tickets never sneak past Bouncer Mode).
 
 **Related Guides:**

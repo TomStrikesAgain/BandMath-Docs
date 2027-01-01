@@ -148,46 +148,68 @@ test("Home metadata emits 6-locale hreflang + x-default", () => {
   assert.equal(meta.alternates?.languages?.it, "https://learn.itsbandmath.com/it");
 });
 
-test("B2-837 SEO guides wire Sticky Phone Viewer audit screenshots in EN and FR", () => {
-  const expected = [
+test("B2-837 / B2-928 Touring Playbooks wire Sticky Phone Viewer audit screenshots and 301 redirects from retired Advanced_Workflows", () => {
+  const expectedEn = [
     {
-      slug: "Multi_Band_Show_Deal_Sheet",
+      slug: "1am-show-settlement-sheet-guide",
       shotIds: [
-        "promoter_event_details_deal",
         "sheet_flat_deal_term",
         "sheet_merch_cut_term",
         "sheet_event_merch_breakdown",
+        "promoter_event_details_deal",
         "promoter_ledger_hub",
         "band_event_details_deal",
       ],
     },
     {
-      slug: "Zero_Commission_Concert_Ticketing",
+      slug: "sell-concert-tickets-zero-platform-commission",
       shotIds: [
         "band_event_details_tickets",
         "sheet_event_ticket_breakdown",
         "sheet_share_link",
         "terminal_event_tickets",
-        "terminal_shows_pos",
         "terminal_bouncer_scanner",
+        "terminal_shows_pos",
       ],
     },
   ];
 
-  for (const locale of ["en", "fr"]) {
-    const auditPrefix = locale === "fr" ? "/audit/fr/" : "/audit/";
-    for (const { slug, shotIds } of expected) {
-      const article = kbIndex.locales[locale].articles.find((a) => a.slug === slug);
-      assert.ok(article, `Expected ${locale} article ${slug}`);
-      assert.deepEqual(
-        article.screenshots.map((s) => s.src),
-        shotIds.map(
-          (id) =>
-            `https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots${auditPrefix}${id}.png`
-        )
-      );
-    }
+  for (const { slug, shotIds } of expectedEn) {
+    const article = kbIndex.locales.en.articles.find((a) => a.slug === slug);
+    assert.ok(article, `Expected en article ${slug}`);
+    assert.deepEqual(
+      article.screenshots.map((s) => s.src),
+      shotIds.map(
+        (id) =>
+          `https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/${id}.png`
+      )
+    );
   }
+
+  const frTicketing = kbIndex.locales.fr.articles.find(
+    (a) => a.slug === "billetterie-concert-sans-commission-guide"
+  );
+  assert.ok(frTicketing, "Expected FR billetterie-concert-sans-commission-guide");
+  assert.deepEqual(
+    frTicketing.screenshots.map((s) => s.src),
+    [
+      "band_event_details_tickets",
+      "sheet_share_link",
+      "terminal_bouncer_scanner",
+      "promoter_event_details_deal",
+    ].map(
+      (id) =>
+        `https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/${id}.png`
+    )
+  );
+
+  const nextConfigSrc = fs.readFileSync(
+    new URL("../next.config.ts", import.meta.url),
+    "utf8"
+  );
+  assert.match(nextConfigSrc, /source:\s*"\/docs\/Advanced_Workflows\/Multi_Currency_Touring"/);
+  assert.match(nextConfigSrc, /source:\s*"\/docs\/Advanced_Workflows\/At_Cost_Member_Purchase"/);
+  assert.match(nextConfigSrc, /source:\s*"\/fr\/docs\/Advanced_Workflows\/Zero_Commission_Concert_Ticketing"/);
 });
 
 test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are indexed in EN and FR", () => {
@@ -221,11 +243,11 @@ test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are i
   }
 });
 
-test("All 6 locales reach 45/45 parity and EN/FR document B2-861 claim gate + checkout organizer logo", () => {
+test("All 6 locales reach 40/40 core parity and EN/FR document B2-861 claim gate + checkout organizer logo", () => {
   const paritySlugs = [
     "The_Band_Charter",
-    "Multi_Band_Show_Deal_Sheet",
-    "Zero_Commission_Concert_Ticketing",
+    "At_Cost_Member_Purchase",
+    "Online_Ticketing_and_Promoter_Links",
   ];
   for (const locale of ["en", "fr", "es", "de", "pl", "it"]) {
     for (const slug of paritySlugs) {
@@ -294,8 +316,8 @@ test("sitemap omits redirecting /docs index and emits root, locale roots, and al
   assert.equal(new Set(urls).size, urls.length, "Expected zero duplicate sitemap URLs");
   assert.equal(
     urls.length,
-    6 + 6 * 45 + 12,
-    "Expected 6 locale roots + 6 * 45 core articles + 12 Touring Playbooks (10 EN + 2 FR)"
+    6 + 6 * 40 + 13,
+    "Expected 6 locale roots + 6 * 40 core articles + 13 Touring Playbooks (11 EN + 2 FR)"
   );
 
   assert.ok(urls.includes("https://learn.itsbandmath.com/"));
@@ -325,15 +347,22 @@ test("sitemap omits redirecting /docs index and emits root, locale roots, and al
   );
 });
 
-test("Touring Playbooks (10 EN + 2 FR) are indexed and FR-only playbooks set x-default to canonical FR URL", () => {
+test("Touring Playbooks (11 EN + 2 FR) are indexed with >=3 screenshots each and FR-only playbooks set x-default to canonical FR URL", () => {
   const enPlaybooks = kbIndex.locales.en.articles.filter(
     (a) => a.categoryId === "Touring_Playbooks"
   );
   const frPlaybooks = kbIndex.locales.fr.articles.filter(
     (a) => a.categoryId === "Touring_Playbooks"
   );
-  assert.equal(enPlaybooks.length, 10, "Expected 10 EN Touring Playbooks");
+  assert.equal(enPlaybooks.length, 11, "Expected 11 EN Touring Playbooks");
   assert.equal(frPlaybooks.length, 2, "Expected 2 FR Touring Playbooks");
+
+  for (const pb of [...enPlaybooks, ...frPlaybooks]) {
+    assert.ok(
+      pb.screenshots.length >= 3,
+      `Expected >=3 screenshots on ${pb.id}, got ${pb.screenshots.length}`
+    );
+  }
 
   const frOnlyMeta = buildDocArticleMetadata("fr", frPlaybooks[0], ["fr"]);
   assert.equal(

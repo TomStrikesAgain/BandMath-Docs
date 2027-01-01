@@ -11,7 +11,7 @@ BandMath prend en charge 13 devises décimales (`EUR €`, `USD $`, `GBP £`, `C
 :::note Verrouillage Définitif de la Devise de Base (`BASE CURRENCY 🔒 LOCKED`)
 Juste après la création d'un espace vide, vous pouvez vérifier votre devise dans les réglages. Toutefois, **dès que votre espace enregistre une transaction, commande ou événement, votre Devise de Base est définitivement verrouillée (`LOCKED`)** afin que les clôtures passées, la valorisation du stock au coût d'achat et les virements Stripe ne puissent jamais être corrompus par un changement de devise en cours de tournée.
 
-**BandMath ne gère pas de sous-livres multi-devises :** tous les montants du grand livre fonctionnent en `1:1` dans votre Devise de Base verrouillée. Lorsque vous passez les frontières, consultez **[Tournées Multi-Devises](../Advanced_Workflows/02_Multi_Currency_Touring.md)** !
+**BandMath ne gère pas de sous-livres multi-devises :** tous les montants du grand livre fonctionnent en `1:1` dans votre Devise de Base verrouillée. Lorsque vous passez les frontières, consultez **[Tournées Multi-Devises](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)** !
 :::
 
 ## Formatage des Saisies de Devise

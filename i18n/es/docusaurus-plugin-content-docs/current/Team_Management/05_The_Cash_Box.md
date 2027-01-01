@@ -41,5 +41,5 @@ Al terminar la noche (o tras cambiar divisa extranjera en una gira internacional
 3. **Añade una Nota Opcional y Guarda:** BandMath registra atómicamente la transferencia saliente Y cualquier ajuste de varianza `"FX & Till Reconciliation"` entre los miembros con `Merch cut` en un solo toque.
 
 :::tip ¿De Gira por el Extranjero con Efectivo en Otra Divisa?
-Tu **`Cashbox`** integrada actúa también como sobre de moneda extranjera—permitiéndote cobrar artículos en tu Moneda Local mientras recibes billetes en `£ GBP`, `CHF` o `PLN` en el puesto. Lee **[Giras Multidivisa (Multi-Currency Touring)](../Advanced_Workflows/02_Multi_Currency_Touring.md)** para conocer las 3 vías de cierre al final de la gira.
+Tu **`Cashbox`** integrada actúa también como sobre de moneda extranjera—permitiéndote cobrar artículos en tu Moneda Local mientras recibes billetes en `£ GBP`, `CHF` o `PLN` en el puesto. Lee **[Giras Multidivisa (Multi-Currency Touring)](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)** para conocer las 3 vías de cierre al final de la gira.
 :::

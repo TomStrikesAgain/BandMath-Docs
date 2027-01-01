@@ -30,6 +30,10 @@ Instead of sitting in the middle of your money and holding payouts until days af
   * **Bands & Artists:** **€15/month** Merchant Account includes unlimited Merch POS + up to **200 digital tickets per show** (cash door tickets are always unlimited; €99/month Artist Pro unlocks 200+ digital tickets/show).
   * **Venues, Promoters & Tour Managers:** **€99/month** Operator Merchant Account (up to 200 digital tickets/show), or **€249/month** Pro for 200+ capacity rooms and festivals.
 
+![Event Tickets Dashboard](./assets/event-tickets-tab.png)
+
+![Event Ticket Breakdown Sheet](./assets/event-ticket-breakdown.png)
+
 ---
 
 ## 2. Launching a Fan Checkout Page in Under Two Minutes
@@ -50,13 +54,22 @@ With BandMath **Street Teams & Shareable Short Links (`/s/[code]`)**:
 * Watch live referral stats to see exactly which support band or fan ambassador is moving tickets before doors open.
 * Collect optional fan email opt-ins at checkout and export clean CSV lists (`Settings → Data Export`) so you own your audience for the next tour stop—not a ticketing middleman.
 
+![Share Ticket Link & Street Team Sheet](./assets/share-ticket-link.png)
+
 ---
 
 ## 4. Seamless Door Check-In & Settlement
 
 Every advance online ticket flows straight into two places automatically:
 * **Bouncer Mode QR Scanner:** Door staff scan fan QR codes on any phone with instant duplicate detection.
+
+![Door POS Ticket Tiers](./assets/terminal-event-tickets.png)
+
+![Bouncer Mode QR Scanner](./assets/bouncer-scanner-live.png)
+
 * **The Closing Room:** Advance ticket totals combine live with walk-up cash door tills so end-of-night settlement math is already done when the encore ends.
+
+![Terminal Door POS Shift Check-Out](./assets/terminal-shift-checkout.png)
 
 **Related Guides:**
 * [Bouncer Mode: Turn Any Phone Into a Club Door QR Scanner](/docs/Touring_Playbooks/bouncer-mode-door-qr-scanning-guide)

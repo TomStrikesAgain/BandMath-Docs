@@ -11,7 +11,7 @@ BandMath unterstützt 13 Dezimalwährungen (`EUR €`, `USD $`, `GBP £`, `CAD C
 :::note Dauerhafte Sperre der Heimatwährung (`BASE CURRENCY 🔒 LOCKED`)
 Unmittelbar nach dem Erstellen eines leeren Arbeitsbereichs kannst du deine Währung in den Settings prüfen. **Sobald dein Arbeitsbereich jedoch Transaktionen, Bestellungen oder Events erfasst hat, wird deine Home Currency dauerhaft gesperrt (`LOCKED`)**, damit historische Abrechnungen, Lager-COGS-Bewertungen und Stripe-Auszahlungen niemals durch einen Währungswechsel mitten auf Tour verfälscht werden können.
 
-**BandMath führt keine Multi-Währungs-Unterkonten:** Alle Ledger-Zahlen arbeiten `1:1` in deiner gesperrten Home Currency. Wenn du über Grenzen hinweg tourst, lies **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)**!
+**BandMath führt keine Multi-Währungs-Unterkonten:** Alle Ledger-Zahlen arbeiten `1:1` in deiner gesperrten Home Currency. Wenn du über Grenzen hinweg tourst, lies **[Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**!
 :::
 
 ## Währungsformatierung bei Eingaben

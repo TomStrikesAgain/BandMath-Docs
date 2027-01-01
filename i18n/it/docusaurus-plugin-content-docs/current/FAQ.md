@@ -25,7 +25,7 @@ Sì! Puoi far parte di un numero illimitato di band (ricoprendo il ruolo di Admi
 <summary>BandMath gestisce più valute per i tour internazionali?</summary>
 
 
-Sì! Non creare mai un secondo workspace band quando vai in tour all'estero: la tua **Valuta principale** si blocca una volta iniziata l'attività sul registro (`BASE CURRENCY 🔒 LOCKED`). Per le vendite con carta in valuta estera, usa **`Pay by QR Code`** ([Codici QR Stripe](./Accept_Payments/02_Stripe_QR_Codes.md)) in modo che Stripe converta automaticamente sul tuo conto bancario in Valuta principale. Per i contanti fisici in valuta estera, raccogli le banconote in **`Cashbox`** e pareggia le differenze con un tocco usando **`RECONCILE`** ([Touring multivaluta](./Advanced_Workflows/02_Multi_Currency_Touring.md)).
+Sì! Non creare mai un secondo workspace band quando vai in tour all'estero: la tua **Valuta principale** si blocca una volta iniziata l'attività sul registro (`BASE CURRENCY 🔒 LOCKED`). Per le vendite con carta in valuta estera, usa **`Pay by QR Code`** ([Codici QR Stripe](./Accept_Payments/02_Stripe_QR_Codes.md)) in modo che Stripe converta automaticamente sul tuo conto bancario in Valuta principale. Per i contanti fisici in valuta estera, raccogli le banconote in **`Cashbox`** e pareggia le differenze con un tocco usando **`RECONCILE`** ([Touring multivaluta](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)).
 
 </details>
 
@@ -57,7 +57,7 @@ Invece di gestire su carta un intreccio confuso di "chi deve cosa a chi", BandMa
 <summary>Come gestiamo le tasse sulle vendite di merch e biglietti?</summary>
 
 
-Imposta la tua **Aliquota fiscale predefinita (`Default Tax Rate %`)** in **`Band Settings` → `Financial Settings`** (disponibile sul piano **Free** così come sugli account Merchant a pagamento) e BandMath sposta automaticamente la quota fiscale di ogni vendita in **`VAT RES.` (VAT Bank)** su **Standings**, così non spendi mai i soldi delle imposte. La tassa sui biglietti è configurata per singolo evento e viene scorporata prima delle ripartizioni tra più band. Consulta [La VAT Bank](./Team_Management/06_The_VAT_Bank.md) e [Tasse in tour e chiusure serali](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
+Imposta la tua **Aliquota fiscale predefinita (`Default Tax Rate %`)** in **`Band Settings` → `Financial Settings`** (disponibile sul piano **Free** così come sugli account Merchant a pagamento) e BandMath sposta automaticamente la quota fiscale di ogni vendita in **`VAT RES.` (VAT Bank)** su **Standings**, così non spendi mai i soldi delle imposte. La tassa sui biglietti è configurata per singolo evento e viene scorporata prima delle ripartizioni tra più band. Consulta [La VAT Bank](./Team_Management/06_The_VAT_Bank.md) e [Tasse in tour e chiusure serali](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe).
 
 </details>
 
@@ -89,7 +89,7 @@ Apri la scheda **Transaction Feed**, tocca la transazione per aprire **Transacti
 <summary>Possiamo vendere articoli al prezzo di costo ai membri della band?</summary>
 
 
-Sì! Attiva **At Cost** nel carrello POS per gli acquisti dei membri della band, così l'inventario scala al costo unitario all'ingrosso senza gonfiare i profitti al dettaglio o il ROI di Sales Analyzer. Leggi [Acquisti dei membri al costo](./Advanced_Workflows/01_At_Cost_Member_Purchase.md).
+Sì! Attiva **At Cost** nel carrello POS per gli acquisti dei membri della band, così l'inventario scala al costo unitario all'ingrosso senza gonfiare i profitti al dettaglio o il ROI di Sales Analyzer. Leggi [Acquisti dei membri al costo](./Features/08_At_Cost_Member_Purchase.md).
 
 </details>
 

@@ -41,5 +41,5 @@ En fin de soirée (ou après avoir converti des espèces étrangères lors d'une
 3. **Ajouter une Note Facultative & Enregistrer :** BandMath enregistre atomiquement le virement sortant ET toute écriture d'écart `"FX & Till Reconciliation"` répartie entre les membres `Merch cut` en un seul clic !
 
 :::tip Vous Tournez à l'Étranger avec des Espèces Étrangères ?
-Votre **`Cashbox`** intégrée sert aussi d'enveloppe pour devises étrangères — vous permettant d'encaisser des articles libellés en Devise de Base tout en recevant des billets en `£ GBP`, `CHF` ou `PLN` au stand. Lisez **[Tournées Multi-Devises](../Advanced_Workflows/02_Multi_Currency_Touring.md)** pour découvrir les 3 méthodes de clôture de fin de tournée !
+Votre **`Cashbox`** intégrée sert aussi d'enveloppe pour devises étrangères — vous permettant d'encaisser des articles libellés en Devise de Base tout en recevant des billets en `£ GBP`, `CHF` ou `PLN` au stand. Lisez **[Tournées Multi-Devises](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)** pour découvrir les 3 méthodes de clôture de fin de tournée !
 :::

@@ -33,6 +33,8 @@ Most band spreadsheets blow up because they mash three completely different kind
 
 When these three stay separated, you always know **two things at once**: how much money the band actually owns, and exactly who owes whom.
 
+![Band Standings Three-Bucket Treasury](./assets/expenses-standings.png)
+
 ---
 
 ## 2. Log It in 10 Seconds (With Receipt Photos) and Move On
@@ -42,6 +44,8 @@ In a healthy band, nobody should have to play treasurer for four hours on Sunday
 * Log the expense in BandMath (`Paid by` that bandmate or `Cashbox`/`Band Bank`).
 * **Snap and attach the receipt photo** right to the transaction so nobody ever has to dig through crumpled van floor receipts.
 * Split it **equally across the band** or choose a **custom subset** (for instance, splitting a hotel room among the 3 members who stayed over, excluding the local bassist who drove home).
+
+![Add Expense With Receipt & Custom Split](./assets/expenses-add-receipt.png)
 
 ---
 
@@ -61,6 +65,8 @@ With **Shadow Bandmates** in BandMath:
 Instead of 14 tiny repayments back and forth after a weekend tour, BandMath's **Standings** view nets every member's shared income (show guarantees, merch cuts) against every expense they fronted.
 
 When you're ready to settle up—whether weekly, monthly, or at the end of tour—the **Optimized Payback** tool calculates the **fewest possible transfers** to zero everyone out cleanly. Need to deposit cash from the merch box into the bank? Log a **Bank Drop** and watch Cashbox decrease while Band Bank rises in one atomic step.
+
+![Optimized Settle Up Transfers](./assets/expenses-settle-up.png)
 
 **Core Band Accounting Is Free Forever:** Expense splitting, receipt photos, Standings, Cashbox, Band Bank, Shadow Members, and CSV exports are 100% free with zero ads and zero paywalls.
 

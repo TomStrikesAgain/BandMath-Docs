@@ -11,7 +11,7 @@ BandMath admite 13 monedas decimales (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `
 :::note Bloqueo Permanente de Moneda Local (`BASE CURRENCY 🔒 LOCKED`)
 Justo después de crear un espacio vacío, puedes revisar tu moneda en Ajustes. Sin embargo, **en cuanto tu espacio registra cualquier transacción, pedido o evento, tu Moneda Local se bloquea permanentemente (`LOCKED`)** para que liquidaciones históricas, valoraciones de coste de inventario (COGS) y pagos de Stripe nunca se corrompan por un cambio de divisa a mitad de gira.
 
-**BandMath no mantiene sublibros multidivisa:** todas las cifras contables operan `1:1` en tu Moneda Local bloqueada. Cuando cruces fronteras, consulta **[Giras Multidivisa (Multi-Currency Touring)](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
+**BandMath no mantiene sublibros multidivisa:** todas las cifras contables operan `1:1` en tu Moneda Local bloqueada. Cuando cruces fronteras, consulta **[Giras Multidivisa (Multi-Currency Touring)](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**.
 :::
 
 ## Formato de Entrada de Moneda

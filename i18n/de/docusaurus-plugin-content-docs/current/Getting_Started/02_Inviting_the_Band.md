@@ -6,7 +6,7 @@ sidebar_position: 3
 BandMath ist für echte Zusammenarbeit gebaut. Lade deine Bandkollegen ein, damit alle Live-Kontostände sehen, unterwegs Belege fotografieren und Auszahlungen prüfen können – oder erstelle **Shadow Profiles** (Schattenprofile) für Mitglieder, die die App lieber nicht herunterladen möchten.
 
 :::tip Arbeitest du mit stundenweise bezahlten oder temporären Merch-Helfern?
-Wenn du vor Ort Aushilfen für den Merch-Stand engagierst, vermeide Durcheinander bei euren regulären Band-Splits, indem du eigene Merch-Station-Konten einrichtest. Siehe [Working with Hired Merch Sellers](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
+Wenn du vor Ort Aushilfen für den Merch-Stand engagierst, vermeide Durcheinander bei euren regulären Band-Splits, indem du eigene Merch-Station-Konten einrichtest. Siehe [Working with Hired Merch Sellers](/docs/Touring_Playbooks/merch-refunds-restock-and-bandmate-cuts).
 :::
 
 ## So lädst du Mitglieder ein

@@ -11,7 +11,7 @@ BandMath supporta 13 valute decimali (`EUR €`, `USD $`, `GBP £`, `CAD CA$`, `
 :::note Blocco permanente della Valuta principale (`BASE CURRENCY 🔒 LOCKED`)
 Subito dopo aver creato un workspace vuoto, puoi rivedere la tua valuta nelle Impostazioni. Tuttavia, **una volta che il workspace registra qualsiasi transazione, ordine o evento, la tua Valuta principale si blocca permanentemente (`LOCKED`)**, in modo che i conteggi storici, le valutazioni dei costi di inventario (COGS) e i pagamenti Stripe non possano mai essere corrotti da un cambio di valuta a metà tour.
 
-**BandMath non mantiene sottoregistri multivaluta:** tutti i numeri del registro operano `1:1` nella tua Valuta principale bloccata. Quando attraversi i confini, consulta **[Touring multivaluta](../Advanced_Workflows/02_Multi_Currency_Touring.md)**!
+**BandMath non mantiene sottoregistri multivaluta:** tutti i numeri del registro operano `1:1` nella tua Valuta principale bloccata. Quando attraversi i confini, consulta **[Touring multivaluta](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**!
 :::
 
 ## Formattazione dell'inserimento valuta

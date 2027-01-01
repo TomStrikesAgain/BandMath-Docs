@@ -31,10 +31,6 @@
     "message": "Ajustes y Preferencias",
     "description": "The label for category 'Settings & Preferences' in sidebar 'tutorialSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Advanced Workflows": {
-    "message": "Flujos Avanzados",
-    "description": "The label for category 'Advanced Workflows' in sidebar 'tutorialSidebar'"
-  },
   "sidebar.tutorialSidebar.category.Troubleshooting": {
     "message": "Solución de Problemas",
     "description": "The label for category 'Troubleshooting' in sidebar 'tutorialSidebar'"
