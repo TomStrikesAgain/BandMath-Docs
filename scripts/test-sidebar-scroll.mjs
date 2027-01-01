@@ -104,3 +104,18 @@ test("DocArticleClient wires desktopSidebarScrollRef, data-sidebar-active, useIs
   assert.ok(source.includes("useIsomorphicLayoutEffect"));
   assert.ok(source.includes("writeSavedSidebarScrollTop"));
 });
+
+test("DocArticleClient renders left-rail full-height zoom lightbox controls without Design Audit Quick Tag/Compare", () => {
+  const source = fs.readFileSync(DOC_ARTICLE_CLIENT_PATH, "utf8");
+  for (const token of [
+    "lightboxZoom",
+    "lightboxFullscreen",
+    "lightboxNaturalWidth",
+    "FULLSCREEN",
+    "150%",
+    "ArrowLeft",
+  ]) {
+    assert.ok(source.includes(token), `Expected ${token} in DocArticleClient.tsx`);
+  }
+  assert.ok(!source.includes("Quick Tag"));
+});
