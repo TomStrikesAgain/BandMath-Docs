@@ -77,6 +77,7 @@ MARKETING_IGNORED_DATA = {
 
 ALL_LOCALES = ("fr", "es", "de", "pl", "it")
 PRIMARY_LOCALES = {"fr"}
+LOCALE_PARITY_EXEMPT_PREFIXES = ("Touring_Playbooks/",)
 
 
 def run_git(repo_dir: Path, args: List[str]) -> Tuple[int, str, str]:
@@ -272,6 +273,10 @@ def scan_locale_parity(docs_root: Path, strict_all: bool = False) -> Dict[str, A
     en_files = sorted(
         p.relative_to(en_root).as_posix()
         for p in en_root.rglob("*.md")
+        if not any(
+            p.relative_to(en_root).as_posix().startswith(prefix)
+            for prefix in LOCALE_PARITY_EXEMPT_PREFIXES
+        )
     )
     en_set = set(en_files)
     total_en = len(en_files)
@@ -293,6 +298,10 @@ def scan_locale_parity(docs_root: Path, strict_all: bool = False) -> Dict[str, A
             loc_set = set(
                 p.relative_to(loc_root).as_posix()
                 for p in loc_root.rglob("*.md")
+                if not any(
+                    p.relative_to(loc_root).as_posix().startswith(prefix)
+                    for prefix in LOCALE_PARITY_EXEMPT_PREFIXES
+                )
             )
         else:
             loc_set = set()

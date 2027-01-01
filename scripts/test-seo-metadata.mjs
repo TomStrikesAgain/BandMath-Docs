@@ -292,7 +292,11 @@ test("sitemap omits redirecting /docs index and emits root, locale roots, and al
   const urls = entries.map((entry) => entry.url);
 
   assert.equal(new Set(urls).size, urls.length, "Expected zero duplicate sitemap URLs");
-  assert.equal(urls.length, 6 + 6 * 45, "Expected 6 locale roots + 6 * 45 articles");
+  assert.equal(
+    urls.length,
+    6 + 6 * 45 + 12,
+    "Expected 6 locale roots + 6 * 45 core articles + 12 Touring Playbooks (10 EN + 2 FR)"
+  );
 
   assert.ok(urls.includes("https://learn.itsbandmath.com/"));
   for (const locale of ["fr", "de", "es", "pl", "it"]) {
@@ -308,5 +312,32 @@ test("sitemap omits redirecting /docs index and emits root, locale roots, and al
   );
   assert.ok(
     urls.includes("https://learn.itsbandmath.com/it/docs/Getting_Started/The_First_Tour")
+  );
+  assert.ok(
+    urls.includes(
+      "https://learn.itsbandmath.com/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe"
+    )
+  );
+  assert.ok(
+    urls.includes(
+      "https://learn.itsbandmath.com/fr/docs/Touring_Playbooks/gerer-caisse-merch-et-frais-de-tournee"
+    )
+  );
+});
+
+test("Touring Playbooks (10 EN + 2 FR) are indexed and FR-only playbooks set x-default to canonical FR URL", () => {
+  const enPlaybooks = kbIndex.locales.en.articles.filter(
+    (a) => a.categoryId === "Touring_Playbooks"
+  );
+  const frPlaybooks = kbIndex.locales.fr.articles.filter(
+    (a) => a.categoryId === "Touring_Playbooks"
+  );
+  assert.equal(enPlaybooks.length, 10, "Expected 10 EN Touring Playbooks");
+  assert.equal(frPlaybooks.length, 2, "Expected 2 FR Touring Playbooks");
+
+  const frOnlyMeta = buildDocArticleMetadata("fr", frPlaybooks[0], ["fr"]);
+  assert.equal(
+    frOnlyMeta.alternates?.languages?.["x-default"],
+    frOnlyMeta.alternates?.canonical
   );
 });

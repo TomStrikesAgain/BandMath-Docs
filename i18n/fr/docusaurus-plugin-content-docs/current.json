@@ -38,5 +38,9 @@
   "sidebar.tutorialSidebar.category.Troubleshooting": {
     "message": "Dépannage",
     "description": "The label for category 'Troubleshooting' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Touring Playbooks": {
+    "message": "Guides de Tournée",
+    "description": "The label for category 'Touring Playbooks' in sidebar 'tutorialSidebar'"
   }
 }
