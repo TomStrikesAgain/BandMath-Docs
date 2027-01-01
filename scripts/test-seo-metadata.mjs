@@ -240,6 +240,11 @@ test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are i
     assert.match(closingRoom.plainText, /Sound \/ Crew/);
     assert.match(closingRoom.plainText, /FLAT PAY/);
     assert.match(closingRoom.plainText, /Shared Across Bands/);
+    assert.match(closingRoom.plainText, /TICKET SPLIT/);
+    assert.match(closingRoom.plainText, /100% Own Links/);
+    assert.match(closingRoom.plainText, /Pro-Rata by Sales/);
+    assert.match(closingRoom.plainText, /Deduct Stripe/);
+    assert.match(closingRoom.plainText, /APPLY DEALS/);
   }
 });
 

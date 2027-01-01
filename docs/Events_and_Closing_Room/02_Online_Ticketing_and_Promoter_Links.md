@@ -46,6 +46,7 @@ When four bands and a promoter share a bill, everyone wants transparent pre-sale
 3. Pick your **`ATTRIBUTION LINK TARGET`** (`My Link`, or generate a link on behalf of the connected **Promoter**, **Tour Manager**, or **Venue**).
 4. Tap **`Copy Link`**, **`Share Black QR Code`** *(dark ink for bright/light posters)*, or **`Share White QR Code`** *(white ink with transparent background for dark gig flyers)*!
 5. Every sale completed through that link credits the matching party directly under **`WEB TICKET LINK ATTRIBUTION`** on the **`TICKETS`** tab—no duplicate ticket tiers needed. The hosted **`tix.itsbandmath.com`** fan checkout page also automatically displays the organizer's uploaded logo in the checkout header above the **`BandMath Ticketing`** footer.
+6. Those per-link sales counts also power the **`100% Own Links`** and **`Pro-Rata by Sales`** presets inside **`DEAL SHEET` → `TICKET SPLIT`** in **[The Closing Room & Settlement](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)**, so organizers can apportion Web and Door ticket pots cleanly at closeout.
 
 ---
 
