@@ -208,6 +208,7 @@ export interface UILocaleStrings {
   MarketingSiteLink: string;
   FounderBlogLink: string;
   BootstrappersLink: string;
+  getAppFreeCta: string;
   privacyCaption: string;
 }
 
@@ -241,6 +242,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
     MarketingSiteLink: "itsbandmath.com",
     FounderBlogLink: "Founder's Blog",
     BootstrappersLink: "Bootstrapper's Club",
+    getAppFreeCta: "Get BandMath Free",
     privacyCaption:
       "AI assistant · Questions are logged anonymously to improve answers—please avoid sharing sensitive personal info.",
   },
@@ -273,6 +275,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
     MarketingSiteLink: "itsbandmath.com",
     FounderBlogLink: "Blog du Fondateur",
     BootstrappersLink: "Bootstrapper's Club",
+    getAppFreeCta: "Obtenir BandMath gratuitement",
     privacyCaption:
       "Assistant IA · Questions enregistrées anonymement pour améliorer les réponses—évitez les données personnelles sensibles.",
   },
@@ -305,6 +308,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
     MarketingSiteLink: "itsbandmath.com",
     FounderBlogLink: "Gründer-Blog",
     BootstrappersLink: "Bootstrapper's Club",
+    getAppFreeCta: "BandMath kostenlos holen",
     privacyCaption:
       "KI-Assistent · Fragen werden anonym protokolliert, um Antworten zu verbessern – bitte keine sensiblen persönlichen Daten eingeben.",
   },
@@ -337,6 +341,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
     MarketingSiteLink: "itsbandmath.com",
     FounderBlogLink: "Blog del Fundador",
     BootstrappersLink: "Bootstrapper's Club",
+    getAppFreeCta: "Obtén BandMath gratis",
     privacyCaption:
       "Asistente IA · Las preguntas se registran de forma anónima para mejorar las respuestas; evite compartir datos personales sensibles.",
   },
@@ -369,6 +374,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
     MarketingSiteLink: "itsbandmath.com",
     FounderBlogLink: "Blog Założyciela",
     BootstrappersLink: "Bootstrapper's Club",
+    getAppFreeCta: "Pobierz BandMath za darmo",
     privacyCaption:
       "Asystent AI · Pytania są zapisywane anonimowo w celu ulepszania odpowiedzi — prosimy nie podawać wrażliwych danych osobowych.",
   },
@@ -401,6 +407,7 @@ export const UI_STRINGS: Record<SupportedLocale, UILocaleStrings> = {
     MarketingSiteLink: "itsbandmath.com",
     FounderBlogLink: "Blog del Fondatore",
     BootstrappersLink: "Bootstrapper's Club",
+    getAppFreeCta: "Ottieni BandMath gratis",
     privacyCaption:
       "Assistente IA · Le domande vengono registrate in forma anonima per migliorare le risposte—evita di condividere dati personali sensibili.",
   },

@@ -18,6 +18,8 @@ import {
   SupportedLocale,
   UI_STRINGS,
 } from "@/lib/kb";
+import { getSmartAppLaunchUrl, WEB_APP_URL } from "@/lib/smartAppLaunch";
+import { trackDocsCtaClick } from "@/lib/docsTelemetry";
 import { AskBandMathModal } from "./AskBandMathModal";
 
 interface KbShellProps {
@@ -39,7 +41,13 @@ export function KbShell({
   const [askModalOpen, setAskModalOpen] = useState(false);
   const [initialModalQuery, setInitialModalQuery] = useState("");
   const [localeMenuOpen, setLocaleMenuOpen] = useState(false);
+  const [smartAppLaunchUrl, setSmartAppLaunchUrl] = useState<string>(WEB_APP_URL);
   const localeMenuRef = useRef<HTMLDivElement>(null);
+
+  // Resolve device-aware launch URL on the client after hydration
+  useEffect(() => {
+    setSmartAppLaunchUrl(getSmartAppLaunchUrl());
+  }, []);
 
   // Sync <html lang> with active route locale
   useEffect(() => {
@@ -289,12 +297,20 @@ export function KbShell({
               Founder&apos;s Blog & Chronicle (blog.itsbandmath.com)
             </a>
             <a
-              href="https://account.itsbandmath.com/joinbootstrappers"
+              href={smartAppLaunchUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#E5FE00] font-medium hover:underline"
+              onClick={() =>
+                trackDocsCtaClick({
+                  ctaTarget: smartAppLaunchUrl,
+                  ctaId: "kb_footer_get_app",
+                  locale,
+                })
+              }
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#E5FE00] hover:bg-[#d4eb00] text-black font-mono font-bold text-xs tracking-wide transition-colors rounded-none"
             >
-              Join Bootstrapper&apos;s Club (€100 Lifetime)
+              <span>{ui.getAppFreeCta}</span>
+              <ExternalLink className="w-3 h-3" />
             </a>
             <Link
               href={

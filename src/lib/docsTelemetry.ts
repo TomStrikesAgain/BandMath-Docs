@@ -1,7 +1,7 @@
 export const MAX_CLIENT_ERRORS_PER_SESSION = 5;
 
 export type DocsTelemetryPayload = Record<string, unknown> & {
-  event_type: "pageview" | "client_error" | string;
+  event_type: "pageview" | "cta_click" | "client_error" | string;
 };
 
 export interface PrivacyNavigatorLike {
@@ -142,6 +142,23 @@ export function sendDocsTelemetryEvent(
   } catch {
     return false;
   }
+}
+
+export function trackDocsCtaClick(
+  params: { ctaTarget: string; ctaId: string; locale?: string },
+  opts: SendTelemetryOptions = {}
+): boolean {
+  return sendDocsTelemetryEvent(
+    {
+      event_type: "cta_click",
+      cta_target: params.ctaTarget,
+      slide_id: params.ctaId,
+    },
+    {
+      ...opts,
+      locale: params.locale ?? opts.locale,
+    }
+  );
 }
 
 export function installDocsErrorListeners(

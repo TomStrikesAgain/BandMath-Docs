@@ -1,5 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import {
   getDocsTrackEndpoint,
   installDocsErrorListeners,
@@ -7,7 +10,14 @@ import {
   isPrivacyOptedOut,
   MAX_CLIENT_ERRORS_PER_SESSION,
   sendDocsTelemetryEvent,
+  trackDocsCtaClick,
 } from "../src/lib/docsTelemetry.ts";
+import {
+  APP_STORE_URL,
+  getSmartAppLaunchUrl,
+  PLAY_STORE_URL,
+  WEB_APP_URL,
+} from "../src/lib/smartAppLaunch.ts";
 import { OPTIONS, POST } from "../src/app/api/t/route.ts";
 
 test("getDocsTrackEndpoint routes both localhost and prod through same-origin /api/t", () => {
@@ -249,4 +259,104 @@ test("isAutomatedBrowser detects headless scrapers and short-circuits sendDocsTe
     false
   );
   assert.equal(calls.length, 0);
+});
+
+test("getSmartAppLaunchUrl routes iOS, iPadOS, Android, and desktop/SSR cleanly", () => {
+  assert.equal(getSmartAppLaunchUrl(undefined), WEB_APP_URL);
+  assert.equal(
+    getSmartAppLaunchUrl({ userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)" }),
+    APP_STORE_URL
+  );
+  assert.equal(
+    getSmartAppLaunchUrl({ userAgent: "Mozilla/5.0 (iPad; CPU OS 18_0 like Mac OS X)" }),
+    APP_STORE_URL
+  );
+  assert.equal(
+    getSmartAppLaunchUrl({
+      userAgent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",
+      platform: "MacIntel",
+      maxTouchPoints: 5,
+    }),
+    APP_STORE_URL
+  );
+  assert.equal(
+    getSmartAppLaunchUrl({ userAgent: "Mozilla/5.0 (Linux; Android 15; Pixel 9)" }),
+    PLAY_STORE_URL
+  );
+  assert.equal(
+    getSmartAppLaunchUrl({
+      userAgent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",
+      platform: "MacIntel",
+      maxTouchPoints: 0,
+    }),
+    WEB_APP_URL
+  );
+  assert.equal(
+    getSmartAppLaunchUrl({ userAgent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" }),
+    WEB_APP_URL
+  );
+});
+
+test("trackDocsCtaClick emits cta_click with cta_target and slide_id and honors privacy/bot guards", () => {
+  const calls = [];
+  const mockFetch = async (url, init) => {
+    calls.push({ url, init });
+    return { ok: true };
+  };
+
+  const sent = trackDocsCtaClick(
+    { ctaTarget: APP_STORE_URL, ctaId: "kb_footer_get_app", locale: "fr" },
+    {
+      fetchImpl: mockFetch,
+      navigatorLike: { doNotTrack: "0", userAgent: "Mozilla/5.0", languages: ["fr-FR"] },
+      hostname: "learn.itsbandmath.com",
+      pathname: "/fr/docs/Features/The_Ledger",
+    }
+  );
+  assert.equal(sent, true);
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].url, "/api/t");
+  assert.equal(calls[0].init.credentials, "omit");
+  assert.equal(calls[0].init.keepalive, true);
+  const body = JSON.parse(calls[0].init.body);
+  assert.equal(body.event_type, "cta_click");
+  assert.equal(body.cta_target, APP_STORE_URL);
+  assert.equal(body.slide_id, "kb_footer_get_app");
+  assert.equal(body.locale, "fr");
+
+  assert.equal(
+    trackDocsCtaClick(
+      { ctaTarget: WEB_APP_URL, ctaId: "kb_footer_get_app" },
+      { fetchImpl: mockFetch, navigatorLike: { doNotTrack: "1" } }
+    ),
+    false
+  );
+  assert.equal(
+    trackDocsCtaClick(
+      { ctaTarget: WEB_APP_URL, ctaId: "kb_footer_get_app" },
+      { fetchImpl: mockFetch, navigatorLike: { globalPrivacyControl: true } }
+    ),
+    false
+  );
+  assert.equal(
+    trackDocsCtaClick(
+      { ctaTarget: WEB_APP_URL, ctaId: "kb_footer_get_app" },
+      { fetchImpl: mockFetch, navigatorLike: { webdriver: true } }
+    ),
+    false
+  );
+  assert.equal(calls.length, 1);
+});
+
+test("KbShell footer replaces Bootstrapper link with Get BandMath Free CTA and telemetry", () => {
+  const kbShellPath = path.resolve(
+    path.dirname(fileURLToPath(import.meta.url)),
+    "../src/components/KbShell.tsx"
+  );
+  const src = fs.readFileSync(kbShellPath, "utf8");
+  assert.equal(src.includes("joinbootstrappers"), false);
+  assert.equal(src.includes("account.itsbandmath.com"), false);
+  assert.equal(src.includes("getSmartAppLaunchUrl"), true);
+  assert.equal(src.includes("trackDocsCtaClick"), true);
+  assert.equal(src.includes('"kb_footer_get_app"'), true);
 });
