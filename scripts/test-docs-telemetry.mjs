@@ -363,6 +363,12 @@ test("KbShell footer replaces Bootstrapper link with Get BandMath Free CTA and t
   assert.equal(src.includes("Zero spreadsheet chaos"), false);
   assert.equal(src.includes("FAQ"), true);
   assert.equal(src.includes("Search"), true);
+  assert.equal(src.includes("!showMobileSidebarTrigger"), true);
+  assert.equal(src.includes("Guides"), true);
+  const footerStart = src.indexOf("<footer");
+  const footerEnd = src.indexOf("</footer>");
+  assert.ok(footerStart !== -1 && footerEnd > footerStart);
+  assert.equal(src.slice(footerStart, footerEnd).includes("BANDMATH KNOWLEDGE BASE"), false);
 });
 
 test("MarkdownRenderer avoids nested vertical bars and neon-yellow inline code boxes", () => {

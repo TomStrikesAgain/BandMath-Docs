@@ -121,6 +121,10 @@ export function KbShell({
   };
 
   const homeHref = locale === "en" ? "/" : `/${locale}`;
+  const firstGuideHref =
+    locale === "en"
+      ? "/docs/Getting_Started/The_First_Tour"
+      : `/${locale}/docs/Getting_Started/The_First_Tour`;
   const faqHref = locale === "en" ? "/docs/FAQ" : `/${locale}/docs/FAQ`;
 
   return (
@@ -161,6 +165,14 @@ export function KbShell({
             </Link>
 
             <nav className="hidden md:flex items-center gap-1 ml-4 pl-4 border-l border-white/15 text-xs font-medium">
+              {!showMobileSidebarTrigger && (
+                <Link
+                  href={firstGuideHref}
+                  className="px-3 py-1.5 text-zinc-300 hover:text-[#E5FE00] transition-colors"
+                >
+                  Guides
+                </Link>
+              )}
               <Link
                 href={faqHref}
                 className="px-3 py-1.5 text-zinc-300 hover:text-[#E5FE00] transition-colors"
@@ -236,18 +248,7 @@ export function KbShell({
 
       {/* Brutalist-Glass Footer with Consolidated Links */}
       <footer className="bg-[#0A0A0A] border-t border-white/15 py-6 px-4 sm:px-6">
-        <div className="max-w-[1600px] mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-          <div className="flex items-center gap-2 shrink-0">
-            <img
-              src="/img/logo.png"
-              alt="BandMath"
-              className="w-6 h-6 object-contain"
-            />
-            <span className="font-display font-bold text-sm text-white">
-              BANDMATH KNOWLEDGE BASE
-            </span>
-          </div>
-
+        <div className="max-w-[1600px] mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-zinc-400">
             <a
               href="https://itsbandmath.com"
@@ -296,23 +297,24 @@ export function KbShell({
             >
               Support
             </Link>
-            <a
-              href={smartAppLaunchUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() =>
-                trackDocsCtaClick({
-                  ctaTarget: smartAppLaunchUrl,
-                  ctaId: "kb_footer_get_app",
-                  locale,
-                })
-              }
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#E5FE00] hover:bg-[#d4eb00] text-black font-mono font-bold text-xs tracking-wide transition-colors rounded-none"
-            >
-              <span>{ui.getAppFreeCta}</span>
-              <ExternalLink className="w-3 h-3" />
-            </a>
           </div>
+
+          <a
+            href={smartAppLaunchUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() =>
+              trackDocsCtaClick({
+                ctaTarget: smartAppLaunchUrl,
+                ctaId: "kb_footer_get_app",
+                locale,
+              })
+            }
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#E5FE00] hover:bg-[#d4eb00] text-black font-mono font-bold text-xs tracking-wide transition-colors rounded-none shrink-0"
+          >
+            <span>{ui.getAppFreeCta}</span>
+            <ExternalLink className="w-3 h-3" />
+          </a>
         </div>
       </footer>
 
