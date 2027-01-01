@@ -222,6 +222,14 @@ test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are i
   assert.ok(enCharter, "Expected EN The_Band_Charter");
   assert.ok(frCharter, "Expected FR The_Band_Charter");
   assert.equal(frCharter.url, "/fr/docs/Getting_Started/The_Band_Charter");
+  assert.ok(
+    enCharter.screenshots.some((s) => s.src.endsWith("/sheet_band_charter.png")),
+    "Expected EN The_Band_Charter to wire sheet_band_charter.png"
+  );
+  assert.ok(
+    frCharter.screenshots.some((s) => s.src.endsWith("/sheet_band_charter.png")),
+    "Expected FR The_Band_Charter to wire sheet_band_charter.png"
+  );
 
   for (const locale of ["en", "fr"]) {
     const showsGuide = kbIndex.locales[locale].articles.find(

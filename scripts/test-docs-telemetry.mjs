@@ -380,4 +380,6 @@ test("MarkdownRenderer avoids nested vertical bars and neon-yellow inline code b
   assert.equal(src.includes("border-l-4"), false);
   assert.equal(src.includes("border-l-2 border-[#E5FE00]"), false);
   assert.equal(src.includes("bg-[#1C1C1C] border border-white/15 px-1.5 py-0.5 text-[0.85em] font-mono text-[#E5FE00]"), false);
+  assert.equal(src.includes("bg-white/[0.06]"), false);
+  assert.equal(src.includes('className="font-semibold text-white"'), true);
 });
