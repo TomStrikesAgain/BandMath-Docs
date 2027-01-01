@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
   ChevronRight,
@@ -34,6 +34,14 @@ import {
   resolveDocScreenshotUrl,
   toEnglishDocScreenshotFallback,
 } from "@/lib/screenshotCdn";
+import {
+  computeNextSidebarScrollTop,
+  readSavedSidebarScrollTop,
+  writeSavedSidebarScrollTop,
+} from "@/lib/sidebarScroll";
+
+const useIsomorphicLayoutEffect =
+  typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
 type PhoneBottomNavConfig = {
   mode: "band" | "external";
@@ -129,6 +137,8 @@ export function DocArticleClient({
   );
   const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
   const activeScreenshotImgRef = useRef<HTMLImageElement | null>(null);
+  const desktopSidebarScrollRef = useRef<HTMLDivElement | null>(null);
+  const mobileSidebarScrollRef = useRef<HTMLDivElement | null>(null);
 
   // Recover from SSR pre-hydration image load failures that happened before React attached onError
   useEffect(() => {
@@ -145,6 +155,67 @@ export function DocArticleClient({
     setMobileSidebarOpen(false);
     setMobilePeekScreen(null);
   }, [article.id, article.sections, article.screenshots]);
+
+  // Restore desktop sidebar scroll position and ensure active item is visible
+  useIsomorphicLayoutEffect(() => {
+    const container = desktopSidebarScrollRef.current;
+    if (!container) return;
+
+    const savedTop = readSavedSidebarScrollTop(locale);
+    if (savedTop !== null) {
+      container.scrollTop = savedTop;
+    }
+
+    const activeEl = container.querySelector<HTMLElement>(
+      '[data-sidebar-active="true"]'
+    );
+    if (!activeEl || container.clientHeight <= 0) return;
+
+    const containerRect = container.getBoundingClientRect();
+    const activeRect = activeEl.getBoundingClientRect();
+    const nextTop = computeNextSidebarScrollTop({
+      currentScrollTop: container.scrollTop,
+      containerTop: containerRect.top,
+      containerBottom: containerRect.bottom,
+      containerHeight: container.clientHeight,
+      activeTop: activeRect.top,
+      activeBottom: activeRect.bottom,
+      activeHeight: activeRect.height,
+    });
+
+    if (nextTop !== null) {
+      container.scrollTop = nextTop;
+      writeSavedSidebarScrollTop(locale, nextTop);
+    }
+  }, [article.id, locale]);
+
+  // Center active item inside mobile sidebar drawer when opened
+  useIsomorphicLayoutEffect(() => {
+    if (!mobileSidebarOpen) return;
+    const mobileContainer = mobileSidebarScrollRef.current;
+    if (!mobileContainer) return;
+
+    const activeEl = mobileContainer.querySelector<HTMLElement>(
+      '[data-sidebar-active="true"]'
+    );
+    if (!activeEl || mobileContainer.clientHeight <= 0) return;
+
+    const containerRect = mobileContainer.getBoundingClientRect();
+    const activeRect = activeEl.getBoundingClientRect();
+    const nextTop = computeNextSidebarScrollTop({
+      currentScrollTop: mobileContainer.scrollTop,
+      containerTop: containerRect.top,
+      containerBottom: containerRect.bottom,
+      containerHeight: mobileContainer.clientHeight,
+      activeTop: activeRect.top,
+      activeBottom: activeRect.bottom,
+      activeHeight: activeRect.height,
+    });
+
+    if (nextTop !== null) {
+      mobileContainer.scrollTop = nextTop;
+    }
+  }, [mobileSidebarOpen, article.id, locale]);
 
   // Center-of-viewport scroll pinning to sync active step & right-rail phone screen
   useEffect(() => {
@@ -243,6 +314,15 @@ export function DocArticleClient({
                 <li key={item.id}>
                   <Link
                     href={item.url}
+                    data-sidebar-active={isActive ? "true" : undefined}
+                    onClick={() => {
+                      if (desktopSidebarScrollRef.current) {
+                        writeSavedSidebarScrollTop(
+                          locale,
+                          desktopSidebarScrollRef.current.scrollTop
+                        );
+                      }
+                    }}
                     className={`flex items-center justify-between pl-3 pr-2.5 py-2 text-xs transition-colors rounded-none -ml-px border-l-2 ${
                       isActive
                         ? "border-l-[#E5FE00] bg-[#141414] text-[#E5FE00] font-semibold"
@@ -283,6 +363,15 @@ export function DocArticleClient({
                 <li key={item.id}>
                   <Link
                     href={item.url}
+                    data-sidebar-active={isActive ? "true" : undefined}
+                    onClick={() => {
+                      if (desktopSidebarScrollRef.current) {
+                        writeSavedSidebarScrollTop(
+                          locale,
+                          desktopSidebarScrollRef.current.scrollTop
+                        );
+                      }
+                    }}
                     className={`flex items-center justify-between pl-3 pr-2.5 py-2 text-xs transition-colors rounded-none -ml-px border-l-2 ${
                       isActive
                         ? "border-l-[#E5FE00] bg-[#141414] text-[#E5FE00] font-semibold"
@@ -313,7 +402,10 @@ export function DocArticleClient({
             className="fixed inset-0 bg-black/80"
             onClick={() => setMobileSidebarOpen(false)}
           />
-          <div className="relative z-10 w-80 max-w-[85vw] bg-[#0A0A0A] border-r border-white/15 h-full overflow-y-auto p-4">
+          <div
+            ref={mobileSidebarScrollRef}
+            className="relative z-10 w-80 max-w-[85vw] bg-[#0A0A0A] border-r border-white/15 h-full overflow-y-auto p-4"
+          >
             <div className="flex items-center justify-between pb-4 mb-4 border-b border-white/15">
               <span className="font-display font-bold text-sm text-[#E5FE00]">
                 KNOWLEDGE BASE GUIDES
@@ -336,7 +428,13 @@ export function DocArticleClient({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* LEFT COLUMN: Category Navigation Sidebar (3 cols on lg) */}
           <aside className="hidden lg:block lg:col-span-3 py-8 pr-4 border-r border-white/12">
-            <div className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pr-2">
+            <div
+              ref={desktopSidebarScrollRef}
+              onScroll={(e) =>
+                writeSavedSidebarScrollTop(locale, e.currentTarget.scrollTop)
+              }
+              className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pr-2"
+            >
               {SidebarContent}
             </div>
           </aside>
