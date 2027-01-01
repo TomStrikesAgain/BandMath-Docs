@@ -504,6 +504,12 @@
       "targets": [
         "Ledger_and_Treasury/assets/stop-repeating-transaction.png"
       ]
+    },
+    {
+      "shotId": "sheet_ticket_split",
+      "targets": [
+        "Events_and_Closing_Room/assets/ticket-split-sheet.png"
+      ]
     }
   ],
   "externalManualAssets": [

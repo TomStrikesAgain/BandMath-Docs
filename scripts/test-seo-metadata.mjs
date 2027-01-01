@@ -245,6 +245,10 @@ test("B2-859 FR Band Charter parity and B2-445/B2-818 Show Call Sheet docs are i
     assert.match(closingRoom.plainText, /Pro-Rata by Sales/);
     assert.match(closingRoom.plainText, /Deduct Stripe/);
     assert.match(closingRoom.plainText, /APPLY DEALS/);
+    assert.ok(
+      closingRoom.screenshots.some((s) => s.src.endsWith("/sheet_ticket_split.png")),
+      `Expected ${locale} Multi_Band_Closing_Room to wire sheet_ticket_split.png`
+    );
   }
 });
 

@@ -41,6 +41,8 @@ Inside **`DEAL SHEET`**, organizers combine ticket splits, flat fees, shared exp
     * **`Pro-Rata by Sales`**: Weights each checked participant's share proportionally to their attribution-link ticket sales (falling back to an even split while 0 link sales are recorded).
     * **`Custom`**: Enter exact percentages per act, Venue House Cut, Promoter, or Tour Manager; if total allocations exceed 100%, the footer button switches to **`BALANCE`** to auto-balance back to 100%.
   * **`House Remainder` & `✓ APPLY DEALS`:** Toggle participants on or off, watch **`Assigned`** vs. **`House Remainder`** update live, and tap **`✓ APPLY DEALS`** to write the split terms across every Deal Sheet at once.
+
+![Ticket Split Sheet](./assets/ticket-split-sheet.png)
 * **Venue Merch Cuts (Hall Fees) & Breakdowns (`MERCH CUTS`):** Promoters, Venues, and Tour Managers all have full **`MERCH CUTS`** configuration directly inside **`DEAL SHEET`** *(note: the `MERCH CUTS` control automatically unlocks once at least one band with merch categories has joined the bill)*. Configure preset or custom hall percentages (**`10%`**, **`15%`**, **`20%`**, **`25%`**, **`Custom`**), toggle **`Net of Tax`** and **`Less Stripe`**, and select exact participating merch categories per band inside **`VENUE MERCH CUTS (HALL FEES)`**. BandMath aggregates POS merch orders inside the configured **Merch Window** and verifies exact item/COGS/profit totals inside **`MERCH BREAKDOWN`**.
 
 ![Venue Merch Cuts Sheet](./assets/venue-merch-cuts-sheet.png)

@@ -46,6 +46,9 @@ Lorsque quatre groupes et un promoteur partagent une affiche, tout le monde veut
 3. Choisissez votre **`ATTRIBUTION LINK TARGET`** (`My Link`, ou générez un lien au nom du **`Promoter`**, **`Tour Manager`** ou de la **`Venue`** connectés).
 4. Appuyez sur **`Copy Link`**, **`Share Black QR Code`** *(encre foncée pour affiches claires)* ou **`Share White QR Code`** *(encre blanche sur fond transparent pour flyers sombres)* !
 5. Chaque vente finalisée via ce lien crédite directement le participant correspondant sous **`WEB TICKET LINK ATTRIBUTION`** dans l'onglet **`TICKETS`** — sans avoir besoin de créer des tarifs en double. La page de billetterie fan **`tix.itsbandmath.com`** affiche également automatiquement le logo de l'organisateur dans l'en-tête au-dessus du pied de page **`BandMath Ticketing`**.
+6. Ces ventes par lien alimentent également les préréglages **`100% Own Links`** et **`Pro-Rata by Sales`** dans **`DEAL SHEET` → `TICKET SPLIT`** au sein de **[La Closing Room & Règlements](/fr/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)**.
+
+![Feuille Ticket Split](./assets/ticket-split-sheet.png)
 
 ---
 

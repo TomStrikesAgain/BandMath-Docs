@@ -45,6 +45,9 @@ Cuando cuatro bandas y un promotor comparten cartel, todos quieren cifras claras
 2. Elige tu **`ATTRIBUTION LINK TARGET`** (`My Link`, o genera un enlace en nombre del **Promoter**, **Tour Manager** o **Venue** conectado).
 3. Pulsa **`Copy Link`**, **`Share Black QR Code`** *(tinta oscura para carteles claros)* o **`Share White QR Code`** *(tinta blanca sobre fondo transparente para flyers oscuros)*.
 4. Cada venta completada a través de ese enlace acredita directamente a la parte correspondiente en **`WEB TICKET LINK ATTRIBUTION`** dentro de la pestaña **`TICKETS`**—sin necesidad de duplicar tipos de entrada.
+5. Estas ventas por enlace alimentan directamente los preajustes **`100% Own Links`** y **`Pro-Rata by Sales`** dentro de **`DEAL SHEET` → `TICKET SPLIT`** en **[The Closing Room y Liquidación](/es/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)**.
+
+![Hoja Ticket Split](./assets/ticket-split-sheet.png)
 
 ---
 

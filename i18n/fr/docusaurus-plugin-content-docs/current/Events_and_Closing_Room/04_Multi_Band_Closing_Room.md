@@ -41,6 +41,8 @@ Dans **`DEAL SHEET`**, les organisateurs combinent proprement partages de billet
     * **`Pro-Rata by Sales`** : Pondère la part de chaque participant au prorata de ses ventes via lien d'attribution (avec repli sur un partage égal tant qu'aucune vente par lien n'est enregistrée).
     * **`Custom`** : Définissez un pourcentage exact par groupe, `Venue House Cut`, `Promoter` ou `Tour Manager` ; si le total dépasse 100 %, le bouton passe à **`BALANCE`** pour rééquilibrer à 100 %.
   * **`House Remainder` & `✓ APPLY DEALS` :** Cochez/décochez les participants, suivez **`Assigned`** vs. **`House Remainder`** en direct et appuyez sur **`✓ APPLY DEALS`** pour appliquer ces termes sur chaque feuille de deal.
+
+![Feuille Ticket Split](./assets/ticket-split-sheet.png)
 * **Pourcentages Merch de Salle (`Venue Merch Cuts` / Hall Fees) & Détails (`MERCH CUTS`) :** Les **`Promoters`**, **`Venues`** et **`Tour Managers`** disposent tous de la configuration complète **`MERCH CUTS`** directement dans **`DEAL SHEET`** *(note : le contrôle `MERCH CUTS` se déverrouille automatiquement dès qu'au moins un groupe possédant des catégories de merch a rejoint l'affiche)*. Configurez des pourcentages de salle prédéfinis ou personnalisés (**`10%`**, **`15%`**, **`20%`**, **`25%`**, **`Custom`**), activez/désactivez **`Net of Tax`** et **`Less Stripe`**, et sélectionnez exactement les catégories de merch concernées par groupe dans **`VENUE MERCH CUTS (HALL FEES)`**. BandMath agrège les commandes merch POS enregistrées dans la **Merch Window** configurée et vérifie les totaux exacts article/coût d'achat/bénéfice dans **`MERCH BREAKDOWN`**.
 
 ![Venue Merch Cuts Sheet](./assets/venue-merch-cuts-sheet.png)

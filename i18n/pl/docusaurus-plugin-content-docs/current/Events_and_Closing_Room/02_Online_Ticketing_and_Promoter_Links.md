@@ -45,6 +45,9 @@ Gdy na jednym koncercie grają cztery zespoły z promoterem, wszyscy chcą przej
 2. Wybierz **`ATTRIBUTION LINK TARGET`** (`My Link`, albo wygeneruj link w imieniu podpiętego **Promotera**, **Tour Managera** lub **Klubu (Venue)**).
 3. Stuknij **`Copy Link`**, **`Share Black QR Code`** *(ciemny kod na jasne plakaty)* lub **`Share White QR Code`** *(biały kod z przezroczystym tłem na ciemne grafiki koncertowe)*!
 4. Każda sprzedaż zrealizowana przez ten link zalicza się bezpośrednio na konto właściwej strony w sekcji **`WEB TICKET LINK ATTRIBUTION`** w zakładce **`TICKETS`** — bez potrzeby dublowania pul biletowych.
+5. Te liczby sprzedaży z linków zasilają bezpośrednio presety **`100% Own Links`** i **`Pro-Rata by Sales`** w **`DEAL SHEET` → `TICKET SPLIT`** w **[Closing Room i rozliczenie](/pl/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)**.
+
+![Arkusz Ticket Split](./assets/ticket-split-sheet.png)
 
 ---
 

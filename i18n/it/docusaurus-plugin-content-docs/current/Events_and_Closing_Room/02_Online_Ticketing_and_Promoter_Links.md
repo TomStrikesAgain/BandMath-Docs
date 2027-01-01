@@ -46,6 +46,9 @@ Quando quattro band e un promoter condividono un cartellone, tutti vogliono nume
 3. Scegli il tuo **`ATTRIBUTION LINK TARGET`** (`My Link`, oppure genera un link per conto del **Promoter**, **Tour Manager** o **Locale** collegato).
 4. Tocca **`Copy Link`**, **`Share Black QR Code`** *(inchiostro scuro per poster chiari/luminosi)* oppure **`Share White QR Code`** *(inchiostro bianco con sfondo trasparente per flyer scuri)*!
 5. Ogni vendita completata tramite quel link accredita direttamente la parte corrispondente sotto **`WEB TICKET LINK ATTRIBUTION`** nella scheda **`TICKETS`**, senza bisogno di duplicare le fasce di biglietti. La pagina ospitata di checkout per i fan **`tix.itsbandmath.com`** mostra inoltre automaticamente il logo caricato dall'organizzatore nell'intestazione sopra il piè di pagina **`BandMath Ticketing`**.
+6. Questi conteggi delle vendite per link alimentano anche i preset **`100% Own Links`** e **`Pro-Rata by Sales`** dentro **`DEAL SHEET` → `TICKET SPLIT`** in **[Closing Room e chiusura conti](/it/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)**.
+
+![Scheda Ticket Split](./assets/ticket-split-sheet.png)
 
 ---
 

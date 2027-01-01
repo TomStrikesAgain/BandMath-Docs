@@ -45,6 +45,9 @@ Wenn sich vier Bands und ein Promoter ein Billing teilen, wünschen sich alle tr
 2. Wähle dein **`ATTRIBUTION LINK TARGET`** (`My Link`, oder erstelle einen Link im Namen des verbundenen **Promoters**, **Tour Managers** oder **Venues**).
 3. Tippe auf **`Copy Link`**, **`Share Black QR Code`** *(dunkle Linien für helle Poster)* oder **`Share White QR Code`** *(weiße Linien mit transparentem Hintergrund für dunkle Gig-Flyer)*!
 4. Jeder über diesen Link abgeschlossene Kauf wird direkt unter **`WEB TICKET LINK ATTRIBUTION`** im Tab **`TICKETS`** dem jeweiligen Beteiligten gutgeschrieben – ganz ohne doppelte Ticketstufen.
+5. Diese Link-Verkaufszahlen speisen direkt die Presets **`100% Own Links`** und **`Pro-Rata by Sales`** unter **`DEAL SHEET` → `TICKET SPLIT`** in **[The Closing Room & Abrechnung](/de/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)**.
+
+![Ticket Split Sheet](./assets/ticket-split-sheet.png)
 
 ---
 
