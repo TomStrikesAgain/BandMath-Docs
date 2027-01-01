@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:49:42.055Z",
+  "generatedAt": "2027-01-01T20:54:23.687Z",
   "locales": {
     "en": {
       "categories": [
@@ -157,8 +157,8 @@
               "slug": "Stripe_QR_Codes",
               "rawFileSlug": "03_Stripe_QR_Codes",
               "url": "/docs/Merch_and_Payments/Stripe_QR_Codes",
-              "title": "Stripe QR Codes (`Pay by QR Code`)",
-              "sidebarLabel": "Stripe QR Codes (`Pay by QR Code`)",
+              "title": "Stripe QR Codes (Pay by QR Code)",
+              "sidebarLabel": "Stripe QR Codes (Pay by QR Code)",
               "position": 3,
               "screenshotCount": 1
             },
@@ -1780,8 +1780,8 @@
           "title": "Before You Start: The Band Charter",
           "sidebarLabel": "Before You Start: The Band Charter",
           "position": 0,
-          "body": "\nBandMath keeps shared band money clear without needing a 20-page contract. The app handles the math—your only job as a band is to stick to a few simple bookkeeping habits.\n\n![Band Charter Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n---\n\n## The 3 Rules in Your Band Charter\n\n1. **`01 // Ask First on Shared Spend`:** Always check with your bandmates before putting a shared purchase on the band ledger. Personal consumables (strings, sticks, coffees) stay off the ledger.\n2. **`02 // Log Everything as It Happens`:** Put shared expenses in right away with a receipt photo (fuel, tolls, rehearsal room, merch runs) so balances stay accurate and nobody has to chase receipts later. Shared expenses and gig payouts split evenly by default, and any single receipt can be split between specific members whenever needed.\n3. **`03 // Transparent Merch & Settle-Ups`:** Merch sales split automatically among members opted into the **Merch Cut**, and **[Settle Up](/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** clears balances in the fewest possible transfers.\n\n---\n\n## Ready to Set Up Your Workspace?\n\n1. **[Create Your Band Workspace](/docs/Getting_Started/Creating_a_Band)** and lock in your Home Currency.\n2. **[Invite Your Bandmates](/docs/Getting_Started/Inviting_the_Band)** (or set up Shadow Profiles for members who haven't downloaded the app yet).\n3. Run through **[The First Tour: A Quick Walkthrough](/docs/Getting_Started/The_First_Tour)** to log your first expense, stock your Merch Warehouse, and settle a show.\n",
-          "plainText": "Before You Start: The Band Charter\n\nBandMath keeps shared band money clear without needing a 20-page contract. The app handles the math—your only job as a band is to stick to a few simple bookkeeping habits.\n\n---\n\n The 3 Rules in Your Band Charter\n\n1. 01 // Ask First on Shared Spend: Always check with your bandmates before putting a shared purchase on the band ledger. Personal consumables (strings, sticks, coffees) stay off the ledger.\n2. 02 // Log Everything as It Happens: Put shared expenses in right away with a receipt photo (fuel, tolls, rehearsal room, merch runs) so balances stay accurate and nobody has to chase receipts later. Shared expenses and gig payouts split evenly by default, and any single receipt can be split between specific members whenever needed.\n3. 03 // Transparent Merch & Settle-Ups: Merch sales split automatically among members opted into the Merch Cut, and Settle Up clears balances in the fewest possible transfers.\n\n---\n\n Ready to Set Up Your Workspace?\n\n1. Create Your Band Workspace and lock in your Home Currency.\n2. Invite Your Bandmates (or set up Shadow Profiles for members who haven't downloaded the app yet).\n3. Run through The First Tour: A Quick Walkthrough to log your first expense, stock your Merch Warehouse, and settle a show.",
+          "body": "\nBandMath keeps shared band money clear without needing a 20-page contract. The app handles the math—your only job as a band is to stick to a few simple bookkeeping habits.\n\n![Band Charter Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n---\n\n## The 3 Rules in Your Band Charter\n\n1. **Ask First on Shared Spend:** Always check with your bandmates before putting a shared purchase on the band ledger. Personal consumables (strings, sticks, coffees) stay off the ledger.\n2. **Log Everything as It Happens:** Put shared expenses in right away with a receipt photo (fuel, tolls, rehearsal room, merch runs) so balances stay accurate and nobody has to chase receipts later. Shared expenses and gig payouts split evenly by default, and any single receipt can be split between specific members whenever needed.\n3. **Transparent Merch & Settle-Ups:** Merch sales split automatically among members opted into the **Merch Cut**, and **[Settle Up](/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** clears balances in the fewest possible transfers.\n\n---\n\n## Ready to Set Up Your Workspace?\n\n1. **[Create Your Band Workspace](/docs/Getting_Started/Creating_a_Band)** and lock in your Home Currency.\n2. **[Invite Your Bandmates](/docs/Getting_Started/Inviting_the_Band)** (or set up Shadow Profiles for members who haven't downloaded the app yet).\n3. Run through **[The First Tour: A Quick Walkthrough](/docs/Getting_Started/The_First_Tour)** to log your first expense, stock your Merch Warehouse, and settle a show.\n",
+          "plainText": "Before You Start: The Band Charter\n\nBandMath keeps shared band money clear without needing a 20-page contract. The app handles the math—your only job as a band is to stick to a few simple bookkeeping habits.\n\n---\n\n The 3 Rules in Your Band Charter\n\n1. Ask First on Shared Spend: Always check with your bandmates before putting a shared purchase on the band ledger. Personal consumables (strings, sticks, coffees) stay off the ledger.\n2. Log Everything as It Happens: Put shared expenses in right away with a receipt photo (fuel, tolls, rehearsal room, merch runs) so balances stay accurate and nobody has to chase receipts later. Shared expenses and gig payouts split evenly by default, and any single receipt can be split between specific members whenever needed.\n3. Transparent Merch & Settle-Ups: Merch sales split automatically among members opted into the Merch Cut, and Settle Up clears balances in the fewest possible transfers.\n\n---\n\n Ready to Set Up Your Workspace?\n\n1. Create Your Band Workspace and lock in your Home Currency.\n2. Invite Your Bandmates (or set up Shadow Profiles for members who haven't downloaded the app yet).\n3. Run through The First Tour: A Quick Walkthrough to log your first expense, stock your Merch Warehouse, and settle a show.",
           "sections": [
             {
               "id": "overview",
@@ -1800,7 +1800,7 @@
             {
               "id": "the-3-rules-in-your-band-charter",
               "heading": "The 3 Rules in Your Band Charter",
-              "content": "1. **`01 // Ask First on Shared Spend`:** Always check with your bandmates before putting a shared purchase on the band ledger. Personal consumables (strings, sticks, coffees) stay off the ledger.\n2. **`02 // Log Everything as It Happens`:** Put shared expenses in right away with a receipt photo (fuel, tolls, rehearsal room, merch runs) so balances stay accurate and nobody has to chase receipts later. Shared expenses and gig payouts split evenly by default, and any single receipt can be split between specific members whenever needed.\n3. **`03 // Transparent Merch & Settle-Ups`:** Merch sales split automatically among members opted into the **Merch Cut**, and **[Settle Up](/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** clears balances in the fewest possible transfers.\n\n---",
+              "content": "1. **Ask First on Shared Spend:** Always check with your bandmates before putting a shared purchase on the band ledger. Personal consumables (strings, sticks, coffees) stay off the ledger.\n2. **Log Everything as It Happens:** Put shared expenses in right away with a receipt photo (fuel, tolls, rehearsal room, merch runs) so balances stay accurate and nobody has to chase receipts later. Shared expenses and gig payouts split evenly by default, and any single receipt can be split between specific members whenever needed.\n3. **Transparent Merch & Settle-Ups:** Merch sales split automatically among members opted into the **Merch Cut**, and **[Settle Up](/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** clears balances in the fewest possible transfers.\n\n---",
               "screenshots": []
             },
             {
@@ -3304,15 +3304,15 @@
             "Stripe_QR_Codes"
           ],
           "url": "/docs/Merch_and_Payments/Stripe_QR_Codes",
-          "title": "Stripe QR Codes (`Pay by QR Code`)",
-          "sidebarLabel": "Stripe QR Codes (`Pay by QR Code`)",
+          "title": "Stripe QR Codes (Pay by QR Code)",
+          "sidebarLabel": "Stripe QR Codes (Pay by QR Code)",
           "position": 3,
           "body": "\nBandMath's **Stripe QR Code Checkout** provides a fast, reliable way to accept card, Apple Pay, and Google Pay payments from fans on their own phone without contactless NFC hardware. It is also the required card workflow for [Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency) when your band plays outside your home country, since Tap to Pay is restricted to your domestic Stripe bank country.\n\n## How It Works\n\nWhen ringing up a merch order or door ticket in **`SHOPPING CART`**:\n1. Build the order in **Merch Store** (or **Door Ticket POS**) and open **`SHOPPING CART`**.\n2. Tap the **`Pay by QR Code`** button right below the **`Card`** and **`Cash`** payment methods.\n3. BandMath generates a unique, 30-minute expiring checkout QR code directly on your screen (along with **`Copy Payment Link`** if you want to send the checkout link to a fan via text or message).\n4. The fan scans the QR code with their smartphone camera (or opens the copied link) and completes payment on Stripe Hosted Checkout via **Apple Pay**, **Google Pay**, or card entry.\n\n![Pay by QR Code in Shopping Cart](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_cart_review_merch.png)\n\n## Real-Time Sync & Fulfillment\n\nThe BandMath app listens for live Stripe webhook confirmations:\n* As soon as the fan finishes paying on their phone, BandMath automatically dismisses the QR modal, deducts inventory (or checks in/emits tickets), credits **`Band Bank`** and **`VAT RES.`**, and opens the **auto email receipt dialog** so you can send the fan's receipt immediately.\n\n### Check Payment Status (Fallback)\n\nIn basement venues or clubs with weak Wi-Fi, the live socket event can occasionally lag behind the fan's confirmation. If the fan shows you a completed payment screen, simply tap **Check Payment Status** inside the QR modal to fetch the order status directly—once confirmed, BandMath completes the sale and opens the **auto email receipt dialog**.\n\n## Canceling an Order\n\nIf a fan changes their mind or leaves the line before paying, dismiss the QR code modal. BandMath immediately calls the Stripe API to **explicitly invalidate that checkout session** so the fan cannot pay an expired/abandoned QR link later after walking away.\n",
           "plainText": "Stripe QR Codes (Pay by QR Code)\n\nBandMath's Stripe QR Code Checkout provides a fast, reliable way to accept card, Apple Pay, and Google Pay payments from fans on their own phone without contactless NFC hardware. It is also the required card workflow for Multi-Currency Touring when your band plays outside your home country, since Tap to Pay is restricted to your domestic Stripe bank country.\n\n How It Works\n\nWhen ringing up a merch order or door ticket in SHOPPING CART:\n1. Build the order in Merch Store (or Door Ticket POS) and open SHOPPING CART.\n2. Tap the Pay by QR Code button right below the Card and Cash payment methods.\n3. BandMath generates a unique, 30-minute expiring checkout QR code directly on your screen (along with Copy Payment Link if you want to send the checkout link to a fan via text or message).\n4. The fan scans the QR code with their smartphone camera (or opens the copied link) and completes payment on Stripe Hosted Checkout via Apple Pay, Google Pay, or card entry.\n\n Real-Time Sync & Fulfillment\n\nThe BandMath app listens for live Stripe webhook confirmations:\n As soon as the fan finishes paying on their phone, BandMath automatically dismisses the QR modal, deducts inventory (or checks in/emits tickets), credits Band Bank and VAT RES., and opens the auto email receipt dialog so you can send the fan's receipt immediately.\n\n Check Payment Status (Fallback)\n\nIn basement venues or clubs with weak Wi-Fi, the live socket event can occasionally lag behind the fan's confirmation. If the fan shows you a completed payment screen, simply tap Check Payment Status inside the QR modal to fetch the order status directly—once confirmed, BandMath completes the sale and opens the auto email receipt dialog.\n\n Canceling an Order\n\nIf a fan changes their mind or leaves the line before paying, dismiss the QR code modal. BandMath immediately calls the Stripe API to explicitly invalidate that checkout session so the fan cannot pay an expired/abandoned QR link later after walking away.",
           "sections": [
             {
               "id": "overview",
-              "heading": "Stripe QR Codes (`Pay by QR Code`)",
+              "heading": "Stripe QR Codes (Pay by QR Code)",
               "content": "BandMath's **Stripe QR Code Checkout** provides a fast, reliable way to accept card, Apple Pay, and Google Pay payments from fans on their own phone without contactless NFC hardware. It is also the required card workflow for [Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency) when your band plays outside your home country, since Tap to Pay is restricted to your domestic Stripe bank country.",
               "screenshots": []
             },
@@ -6449,7 +6449,7 @@
           "insert": 3.4275,
           "timed": 3.9383,
           "break": 2.6391,
-          "01": 3.091,
+          "01": 3.4275,
           "00": 2.0925,
           "tuning": 3.4275,
           "banter": 3.9383,
@@ -7136,7 +7136,6 @@
           "strings": 3.091,
           "sticks": 3.9383,
           "coffees": 3.9383,
-          "02": 3.4275,
           "everything": 2.8397,
           "happens": 2.472,
           "put": 2.8397,
@@ -7146,7 +7145,6 @@
           "tolls": 3.091,
           "balances": 1.603,
           "chase": 3.9383,
-          "03": 3.9383,
           "settle-ups": 3.9383,
           "among": 2.6391,
           "opted": 3.4275,
@@ -7669,6 +7667,7 @@
           "leading": 3.9383,
           "perpetually": 3.9383,
           "$0": 3.9383,
+          "02": 3.9383,
           "solves": 2.6391,
           "imagine": 3.9383,
           "equal": 3.9383,
@@ -9332,8 +9331,8 @@
               "slug": "Stripe_QR_Codes",
               "rawFileSlug": "03_Stripe_QR_Codes",
               "url": "/fr/docs/Merch_and_Payments/Stripe_QR_Codes",
-              "title": "Stripe QR Codes (`Pay by QR Code`)",
-              "sidebarLabel": "Stripe QR Codes (`Pay by QR Code`)",
+              "title": "Stripe QR Codes (Pay by QR Code)",
+              "sidebarLabel": "Stripe QR Codes (Pay by QR Code)",
               "position": 3,
               "screenshotCount": 1
             },
@@ -10798,8 +10797,8 @@
           "title": "Avant de partir : La Charte du Groupe",
           "sidebarLabel": "Avant de partir : La Charte du Groupe",
           "position": 0,
-          "body": "\nBandMath garde les comptes du groupe limpides sans avoir besoin d'un contrat de 20 pages. L'application gère les calculs — votre seul rôle consiste à suivre quelques réflexes simples d'hygiène comptable.\n\n![Feuille Band Charter](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_band_charter.png)\n\n---\n\n## Les 3 Règles de Votre Charte du Groupe\n\n1. **`01 // Ask First on Shared Spend` :** Demandez toujours l'accord du groupe avant de passer un achat commun sur le grand livre. Les consommables personnels (cordes, baguettes, cafés) restent hors du grand livre.\n2. **`02 // Log Everything as It Happens` :** Enregistrez vos dépenses communes sur-le-champ avec une photo du reçu (carburant, péages, local de répétition, tirages merch) pour garder des soldes exacts sans courir après les justificatifs. Les frais communs et cachets se répartissent à parts égales par défaut, et chaque reçu peut être attribué à des membres précis au besoin.\n3. **`03 // Transparent Merch & Settle-Ups` :** Les ventes merch se répartissent automatiquement entre les membres inclus dans le **Merch Cut**, et **[Settle Up](/fr/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** solde les balances en un minimum de virements.\n\n---\n\n## Prêt à configurer votre espace ?\n\n1. **[Créer votre espace Groupe](/fr/docs/Getting_Started/Creating_a_Band)** et verrouiller votre Devise de Base.\n2. **[Inviter vos membres](/fr/docs/Getting_Started/Inviting_the_Band)** (ou créer des Shadow Profiles pour ceux qui n'ont pas encore l'application).\n3. Parcourir **[La Première Tournée : Guide Rapide](/fr/docs/Getting_Started/The_First_Tour)** pour enregistrer une première dépense, alimenter le Merch Warehouse et clôturer un concert.\n",
-          "plainText": "Avant de partir : La Charte du Groupe\n\nBandMath garde les comptes du groupe limpides sans avoir besoin d'un contrat de 20 pages. L'application gère les calculs — votre seul rôle consiste à suivre quelques réflexes simples d'hygiène comptable.\n\n---\n\n Les 3 Règles de Votre Charte du Groupe\n\n1. 01 // Ask First on Shared Spend : Demandez toujours l'accord du groupe avant de passer un achat commun sur le grand livre. Les consommables personnels (cordes, baguettes, cafés) restent hors du grand livre.\n2. 02 // Log Everything as It Happens : Enregistrez vos dépenses communes sur-le-champ avec une photo du reçu (carburant, péages, local de répétition, tirages merch) pour garder des soldes exacts sans courir après les justificatifs. Les frais communs et cachets se répartissent à parts égales par défaut, et chaque reçu peut être attribué à des membres précis au besoin.\n3. 03 // Transparent Merch & Settle-Ups : Les ventes merch se répartissent automatiquement entre les membres inclus dans le Merch Cut, et Settle Up solde les balances en un minimum de virements.\n\n---\n\n Prêt à configurer votre espace ?\n\n1. Créer votre espace Groupe et verrouiller votre Devise de Base.\n2. Inviter vos membres (ou créer des Shadow Profiles pour ceux qui n'ont pas encore l'application).\n3. Parcourir La Première Tournée : Guide Rapide pour enregistrer une première dépense, alimenter le Merch Warehouse et clôturer un concert.",
+          "body": "\nBandMath garde les comptes du groupe limpides sans avoir besoin d'un contrat de 20 pages. L'application gère les calculs — votre seul rôle consiste à suivre quelques réflexes simples d'hygiène comptable.\n\n![Feuille Band Charter](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_band_charter.png)\n\n---\n\n## Les 3 Règles de Votre Charte du Groupe\n\n1. **Ask First on Shared Spend :** Demandez toujours l'accord du groupe avant de passer un achat commun sur le grand livre. Les consommables personnels (cordes, baguettes, cafés) restent hors du grand livre.\n2. **Log Everything as It Happens :** Enregistrez vos dépenses communes sur-le-champ avec une photo du reçu (carburant, péages, local de répétition, tirages merch) pour garder des soldes exacts sans courir après les justificatifs. Les frais communs et cachets se répartissent à parts égales par défaut, et chaque reçu peut être attribué à des membres précis au besoin.\n3. **Transparent Merch & Settle-Ups :** Les ventes merch se répartissent automatiquement entre les membres inclus dans le **Merch Cut**, et **[Settle Up](/fr/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** solde les balances en un minimum de virements.\n\n---\n\n## Prêt à configurer votre espace ?\n\n1. **[Créer votre espace Groupe](/fr/docs/Getting_Started/Creating_a_Band)** et verrouiller votre Devise de Base.\n2. **[Inviter vos membres](/fr/docs/Getting_Started/Inviting_the_Band)** (ou créer des Shadow Profiles pour ceux qui n'ont pas encore l'application).\n3. Parcourir **[La Première Tournée : Guide Rapide](/fr/docs/Getting_Started/The_First_Tour)** pour enregistrer une première dépense, alimenter le Merch Warehouse et clôturer un concert.\n",
+          "plainText": "Avant de partir : La Charte du Groupe\n\nBandMath garde les comptes du groupe limpides sans avoir besoin d'un contrat de 20 pages. L'application gère les calculs — votre seul rôle consiste à suivre quelques réflexes simples d'hygiène comptable.\n\n---\n\n Les 3 Règles de Votre Charte du Groupe\n\n1. Ask First on Shared Spend : Demandez toujours l'accord du groupe avant de passer un achat commun sur le grand livre. Les consommables personnels (cordes, baguettes, cafés) restent hors du grand livre.\n2. Log Everything as It Happens : Enregistrez vos dépenses communes sur-le-champ avec une photo du reçu (carburant, péages, local de répétition, tirages merch) pour garder des soldes exacts sans courir après les justificatifs. Les frais communs et cachets se répartissent à parts égales par défaut, et chaque reçu peut être attribué à des membres précis au besoin.\n3. Transparent Merch & Settle-Ups : Les ventes merch se répartissent automatiquement entre les membres inclus dans le Merch Cut, et Settle Up solde les balances en un minimum de virements.\n\n---\n\n Prêt à configurer votre espace ?\n\n1. Créer votre espace Groupe et verrouiller votre Devise de Base.\n2. Inviter vos membres (ou créer des Shadow Profiles pour ceux qui n'ont pas encore l'application).\n3. Parcourir La Première Tournée : Guide Rapide pour enregistrer une première dépense, alimenter le Merch Warehouse et clôturer un concert.",
           "sections": [
             {
               "id": "overview",
@@ -10818,7 +10817,7 @@
             {
               "id": "les-3-rgles-de-votre-charte-du-groupe",
               "heading": "Les 3 Règles de Votre Charte du Groupe",
-              "content": "1. **`01 // Ask First on Shared Spend` :** Demandez toujours l'accord du groupe avant de passer un achat commun sur le grand livre. Les consommables personnels (cordes, baguettes, cafés) restent hors du grand livre.\n2. **`02 // Log Everything as It Happens` :** Enregistrez vos dépenses communes sur-le-champ avec une photo du reçu (carburant, péages, local de répétition, tirages merch) pour garder des soldes exacts sans courir après les justificatifs. Les frais communs et cachets se répartissent à parts égales par défaut, et chaque reçu peut être attribué à des membres précis au besoin.\n3. **`03 // Transparent Merch & Settle-Ups` :** Les ventes merch se répartissent automatiquement entre les membres inclus dans le **Merch Cut**, et **[Settle Up](/fr/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** solde les balances en un minimum de virements.\n\n---",
+              "content": "1. **Ask First on Shared Spend :** Demandez toujours l'accord du groupe avant de passer un achat commun sur le grand livre. Les consommables personnels (cordes, baguettes, cafés) restent hors du grand livre.\n2. **Log Everything as It Happens :** Enregistrez vos dépenses communes sur-le-champ avec une photo du reçu (carburant, péages, local de répétition, tirages merch) pour garder des soldes exacts sans courir après les justificatifs. Les frais communs et cachets se répartissent à parts égales par défaut, et chaque reçu peut être attribué à des membres précis au besoin.\n3. **Transparent Merch & Settle-Ups :** Les ventes merch se répartissent automatiquement entre les membres inclus dans le **Merch Cut**, et **[Settle Up](/fr/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** solde les balances en un minimum de virements.\n\n---",
               "screenshots": []
             },
             {
@@ -12322,15 +12321,15 @@
             "Stripe_QR_Codes"
           ],
           "url": "/fr/docs/Merch_and_Payments/Stripe_QR_Codes",
-          "title": "Stripe QR Codes (`Pay by QR Code`)",
-          "sidebarLabel": "Stripe QR Codes (`Pay by QR Code`)",
+          "title": "Stripe QR Codes (Pay by QR Code)",
+          "sidebarLabel": "Stripe QR Codes (Pay by QR Code)",
           "position": 3,
           "body": "\nLe paiement par **Stripe QR Code** de BandMath offre un moyen rapide et fiable d'accepter les paiements par carte, Apple Pay et Google Pay directement depuis le téléphone du fan, sans matériel NFC sans contact. C'est également le mode de paiement par carte requis pour les [Tournées Multi-Devises](/docs/Touring_Playbooks/cross-border-touring-one-home-currency) lorsque votre groupe joue hors de son pays d'origine, puisque Tap to Pay est limité au pays de votre compte bancaire Stripe.\n\n## Comment ça Marche\n\nLors de l'encaissement d'une commande merch ou d'un billet à la porte dans **`SHOPPING CART`** :\n1. Préparez la commande dans **`Merch Store`** (ou le POS Billetterie Porte) et ouvrez **`SHOPPING CART`**.\n2. Appuyez sur le bouton **`Pay by QR Code`** juste en dessous des moyens de paiement **`Card`** et **`Cash`**.\n3. BandMath génère un QR code de paiement unique, valable 30 minutes, directement sur votre écran (avec **`Copy Payment Link`** si vous souhaitez envoyer le lien de paiement au fan par SMS ou messagerie).\n4. Le fan scanne le QR code avec l'appareil photo de son smartphone (ou ouvre le lien copié) et règle sur Stripe Hosted Checkout via **Apple Pay**, **Google Pay** ou carte bancaire.\n\n![Pay by QR Code in Shopping Cart](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/fr/sheet_cart_review_merch.png)\n\n## Synchronisation en Temps Réel & Validation\n\nL'application BandMath écoute les confirmations webhook Stripe en direct :\n* Dès que le fan termine son paiement sur son téléphone, BandMath ferme automatiquement la fenêtre QR, déduit le stock (ou valide/émet les billets), crédite **`Band Bank`** et **`VAT RES.`**, et ouvre la **fenêtre de reçu par e-mail automatique** pour envoyer le reçu immédiatement.\n\n### Vérifier le Statut du Paiement (`Check Payment Status`)\nDans les salles en sous-sol ou clubs avec un Wi-Fi faible, l'événement en direct peut parfois avoir un léger retard par rapport à la confirmation sur l'écran du fan. Si le fan vous montre un écran de paiement validé, appuyez simplement sur **`Check Payment Status`** dans la fenêtre QR pour interroger directement le statut de la commande—une fois confirmé, BandMath finalise la vente et ouvre la **fenêtre de reçu par e-mail automatique**.\n\n## Annuler une Commande\n\nSi un fan change d'avis ou quitte la file avant de payer, fermez la fenêtre QR code. BandMath appelle immédiatement l'API Stripe pour **invalider explicitement cette session de paiement** afin que le fan ne puisse pas payer plus tard un lien QR expiré ou abandonné après être parti.\n",
           "plainText": "Stripe QR Codes (Pay by QR Code)\n\nLe paiement par Stripe QR Code de BandMath offre un moyen rapide et fiable d'accepter les paiements par carte, Apple Pay et Google Pay directement depuis le téléphone du fan, sans matériel NFC sans contact. C'est également le mode de paiement par carte requis pour les Tournées Multi-Devises lorsque votre groupe joue hors de son pays d'origine, puisque Tap to Pay est limité au pays de votre compte bancaire Stripe.\n\n Comment ça Marche\n\nLors de l'encaissement d'une commande merch ou d'un billet à la porte dans SHOPPING CART :\n1. Préparez la commande dans Merch Store (ou le POS Billetterie Porte) et ouvrez SHOPPING CART.\n2. Appuyez sur le bouton Pay by QR Code juste en dessous des moyens de paiement Card et Cash.\n3. BandMath génère un QR code de paiement unique, valable 30 minutes, directement sur votre écran (avec Copy Payment Link si vous souhaitez envoyer le lien de paiement au fan par SMS ou messagerie).\n4. Le fan scanne le QR code avec l'appareil photo de son smartphone (ou ouvre le lien copié) et règle sur Stripe Hosted Checkout via Apple Pay, Google Pay ou carte bancaire.\n\n Synchronisation en Temps Réel & Validation\n\nL'application BandMath écoute les confirmations webhook Stripe en direct :\n Dès que le fan termine son paiement sur son téléphone, BandMath ferme automatiquement la fenêtre QR, déduit le stock (ou valide/émet les billets), crédite Band Bank et VAT RES., et ouvre la fenêtre de reçu par e-mail automatique pour envoyer le reçu immédiatement.\n\n Vérifier le Statut du Paiement (Check Payment Status)\nDans les salles en sous-sol ou clubs avec un Wi-Fi faible, l'événement en direct peut parfois avoir un léger retard par rapport à la confirmation sur l'écran du fan. Si le fan vous montre un écran de paiement validé, appuyez simplement sur Check Payment Status dans la fenêtre QR pour interroger directement le statut de la commande—une fois confirmé, BandMath finalise la vente et ouvre la fenêtre de reçu par e-mail automatique.\n\n Annuler une Commande\n\nSi un fan change d'avis ou quitte la file avant de payer, fermez la fenêtre QR code. BandMath appelle immédiatement l'API Stripe pour invalider explicitement cette session de paiement afin que le fan ne puisse pas payer plus tard un lien QR expiré ou abandonné après être parti.",
           "sections": [
             {
               "id": "overview",
-              "heading": "Stripe QR Codes (`Pay by QR Code`)",
+              "heading": "Stripe QR Codes (Pay by QR Code)",
               "content": "Le paiement par **Stripe QR Code** de BandMath offre un moyen rapide et fiable d'accepter les paiements par carte, Apple Pay et Google Pay directement depuis le téléphone du fan, sans matériel NFC sans contact. C'est également le mode de paiement par carte requis pour les [Tournées Multi-Devises](/docs/Touring_Playbooks/cross-border-touring-one-home-currency) lorsque votre groupe joue hors de son pays d'origine, puisque Tap to Pay est limité au pays de votre compte bancaire Stripe.",
               "screenshots": []
             },
@@ -14452,7 +14451,7 @@
           "explicites": 3.814,
           "ex": 1.9682,
           "break": 3.814,
-          "01": 2.9667,
+          "01": 3.3032,
           "00": 2.0794,
           "accordage": 3.814,
           "prise": 3.814,
@@ -15323,7 +15322,6 @@
           "cordes": 3.3032,
           "baguettes": 3.814,
           "cafés": 3.814,
-          "02": 3.3032,
           "log": 3.814,
           "everything": 3.814,
           "happens": 3.814,
@@ -15340,7 +15338,6 @@
           "communs": 2.9667,
           "répartissent": 3.814,
           "précis": 2.5148,
-          "03": 3.814,
           "settle-ups": 3.814,
           "inclus": 3.814,
           "solde": 1.8681,
@@ -16012,6 +16009,7 @@
           "aboutit": 3.814,
           "perpétuellement": 3.814,
           "décalés": 3.814,
+          "02": 3.814,
           "résout": 3.3032,
           "imaginez": 3.814,
           "cd": 3.814,
@@ -17239,8 +17237,8 @@
               "slug": "Stripe_QR_Codes",
               "rawFileSlug": "03_Stripe_QR_Codes",
               "url": "/de/docs/Merch_and_Payments/Stripe_QR_Codes",
-              "title": "Stripe QR Codes (`Pay by QR Code`)",
-              "sidebarLabel": "Stripe QR Codes (`Pay by QR Code`)",
+              "title": "Stripe QR Codes (Pay by QR Code)",
+              "sidebarLabel": "Stripe QR Codes (Pay by QR Code)",
               "position": 3,
               "screenshotCount": 1
             },
@@ -18576,8 +18574,8 @@
           "title": "Bevor du startest: Die Band-Charta",
           "sidebarLabel": "Bevor du startest: Die Band-Charta",
           "position": 0,
-          "body": "\nBandMath hält gemeinsame Bandfinanzen klar, ganz ohne 20-seitigen Vertrag. Die App übernimmt die Mathematik – eure einzige Aufgabe als Band sind ein paar einfache Buchhaltungs-Gewohnheiten.\n\n![Band Charter Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n---\n\n## Die 3 Regeln eurer Band-Charta\n\n1. **`01 // Ask First on Shared Spend`:** Stimmt euch immer mit der Band ab, bevor ein gemeinsamer Kauf im Band-Ledger landet. Persönliche Verbrauchsmaterialien (Saiten, Sticks, Kaffee) bleiben privat.\n2. **`02 // Log Everything as It Happens`:** Tragt gemeinsame Ausgaben sofort mit Belegfoto ein (Sprit, Maut, Proberaum, Merch-Produktion), damit Kontostände stimmen und niemand Belegen hinterherlaufen muss. Gemeinsame Ausgaben und Gagen teilen sich standardmäßig gleichmäßig auf, und jeder einzelne Beleg lässt sich bei Bedarf gezielt einzelnen Mitgliedern zuordnen.\n3. **`03 // Transparent Merch & Settle-Ups`:** Merch-Verkäufe teilen sich automatisch unter den Mitgliedern auf, die am **Merch Cut** beteiligt sind, und **[Settle Up](/de/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** gleicht Salden mit den wenigstmöglichen Überweisungen aus.\n\n---\n\n## Bereit für euren Workspace?\n\n1. **[Band-Workspace erstellen](/de/docs/Getting_Started/Creating_a_Band)** und eure Heimatwährung festlegen.\n2. **[Bandmitglieder einladen](/de/docs/Getting_Started/Inviting_the_Band)** (oder Shadow Profiles für Mitglieder anlegen, die die App noch nicht installiert haben).\n3. **[Die erste Tour: Schnelleinstieg](/de/docs/Getting_Started/The_First_Tour)** durchgehen, um die erste Ausgabe einzutragen, Merch anzulegen und eine Show abzurechnen.\n",
-          "plainText": "Bevor du startest: Die Band-Charta\n\nBandMath hält gemeinsame Bandfinanzen klar, ganz ohne 20-seitigen Vertrag. Die App übernimmt die Mathematik – eure einzige Aufgabe als Band sind ein paar einfache Buchhaltungs-Gewohnheiten.\n\n---\n\n Die 3 Regeln eurer Band-Charta\n\n1. 01 // Ask First on Shared Spend: Stimmt euch immer mit der Band ab, bevor ein gemeinsamer Kauf im Band-Ledger landet. Persönliche Verbrauchsmaterialien (Saiten, Sticks, Kaffee) bleiben privat.\n2. 02 // Log Everything as It Happens: Tragt gemeinsame Ausgaben sofort mit Belegfoto ein (Sprit, Maut, Proberaum, Merch-Produktion), damit Kontostände stimmen und niemand Belegen hinterherlaufen muss. Gemeinsame Ausgaben und Gagen teilen sich standardmäßig gleichmäßig auf, und jeder einzelne Beleg lässt sich bei Bedarf gezielt einzelnen Mitgliedern zuordnen.\n3. 03 // Transparent Merch & Settle-Ups: Merch-Verkäufe teilen sich automatisch unter den Mitgliedern auf, die am Merch Cut beteiligt sind, und Settle Up gleicht Salden mit den wenigstmöglichen Überweisungen aus.\n\n---\n\n Bereit für euren Workspace?\n\n1. Band-Workspace erstellen und eure Heimatwährung festlegen.\n2. Bandmitglieder einladen (oder Shadow Profiles für Mitglieder anlegen, die die App noch nicht installiert haben).\n3. Die erste Tour: Schnelleinstieg durchgehen, um die erste Ausgabe einzutragen, Merch anzulegen und eine Show abzurechnen.",
+          "body": "\nBandMath hält gemeinsame Bandfinanzen klar, ganz ohne 20-seitigen Vertrag. Die App übernimmt die Mathematik – eure einzige Aufgabe als Band sind ein paar einfache Buchhaltungs-Gewohnheiten.\n\n![Band Charter Sheet](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n---\n\n## Die 3 Regeln eurer Band-Charta\n\n1. **Ask First on Shared Spend:** Stimmt euch immer mit der Band ab, bevor ein gemeinsamer Kauf im Band-Ledger landet. Persönliche Verbrauchsmaterialien (Saiten, Sticks, Kaffee) bleiben privat.\n2. **Log Everything as It Happens:** Tragt gemeinsame Ausgaben sofort mit Belegfoto ein (Sprit, Maut, Proberaum, Merch-Produktion), damit Kontostände stimmen und niemand Belegen hinterherlaufen muss. Gemeinsame Ausgaben und Gagen teilen sich standardmäßig gleichmäßig auf, und jeder einzelne Beleg lässt sich bei Bedarf gezielt einzelnen Mitgliedern zuordnen.\n3. **Transparent Merch & Settle-Ups:** Merch-Verkäufe teilen sich automatisch unter den Mitgliedern auf, die am **Merch Cut** beteiligt sind, und **[Settle Up](/de/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** gleicht Salden mit den wenigstmöglichen Überweisungen aus.\n\n---\n\n## Bereit für euren Workspace?\n\n1. **[Band-Workspace erstellen](/de/docs/Getting_Started/Creating_a_Band)** und eure Heimatwährung festlegen.\n2. **[Bandmitglieder einladen](/de/docs/Getting_Started/Inviting_the_Band)** (oder Shadow Profiles für Mitglieder anlegen, die die App noch nicht installiert haben).\n3. **[Die erste Tour: Schnelleinstieg](/de/docs/Getting_Started/The_First_Tour)** durchgehen, um die erste Ausgabe einzutragen, Merch anzulegen und eine Show abzurechnen.\n",
+          "plainText": "Bevor du startest: Die Band-Charta\n\nBandMath hält gemeinsame Bandfinanzen klar, ganz ohne 20-seitigen Vertrag. Die App übernimmt die Mathematik – eure einzige Aufgabe als Band sind ein paar einfache Buchhaltungs-Gewohnheiten.\n\n---\n\n Die 3 Regeln eurer Band-Charta\n\n1. Ask First on Shared Spend: Stimmt euch immer mit der Band ab, bevor ein gemeinsamer Kauf im Band-Ledger landet. Persönliche Verbrauchsmaterialien (Saiten, Sticks, Kaffee) bleiben privat.\n2. Log Everything as It Happens: Tragt gemeinsame Ausgaben sofort mit Belegfoto ein (Sprit, Maut, Proberaum, Merch-Produktion), damit Kontostände stimmen und niemand Belegen hinterherlaufen muss. Gemeinsame Ausgaben und Gagen teilen sich standardmäßig gleichmäßig auf, und jeder einzelne Beleg lässt sich bei Bedarf gezielt einzelnen Mitgliedern zuordnen.\n3. Transparent Merch & Settle-Ups: Merch-Verkäufe teilen sich automatisch unter den Mitgliedern auf, die am Merch Cut beteiligt sind, und Settle Up gleicht Salden mit den wenigstmöglichen Überweisungen aus.\n\n---\n\n Bereit für euren Workspace?\n\n1. Band-Workspace erstellen und eure Heimatwährung festlegen.\n2. Bandmitglieder einladen (oder Shadow Profiles für Mitglieder anlegen, die die App noch nicht installiert haben).\n3. Die erste Tour: Schnelleinstieg durchgehen, um die erste Ausgabe einzutragen, Merch anzulegen und eine Show abzurechnen.",
           "sections": [
             {
               "id": "overview",
@@ -18596,7 +18594,7 @@
             {
               "id": "die-3-regeln-eurer-band-charta",
               "heading": "Die 3 Regeln eurer Band-Charta",
-              "content": "1. **`01 // Ask First on Shared Spend`:** Stimmt euch immer mit der Band ab, bevor ein gemeinsamer Kauf im Band-Ledger landet. Persönliche Verbrauchsmaterialien (Saiten, Sticks, Kaffee) bleiben privat.\n2. **`02 // Log Everything as It Happens`:** Tragt gemeinsame Ausgaben sofort mit Belegfoto ein (Sprit, Maut, Proberaum, Merch-Produktion), damit Kontostände stimmen und niemand Belegen hinterherlaufen muss. Gemeinsame Ausgaben und Gagen teilen sich standardmäßig gleichmäßig auf, und jeder einzelne Beleg lässt sich bei Bedarf gezielt einzelnen Mitgliedern zuordnen.\n3. **`03 // Transparent Merch & Settle-Ups`:** Merch-Verkäufe teilen sich automatisch unter den Mitgliedern auf, die am **Merch Cut** beteiligt sind, und **[Settle Up](/de/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** gleicht Salden mit den wenigstmöglichen Überweisungen aus.\n\n---",
+              "content": "1. **Ask First on Shared Spend:** Stimmt euch immer mit der Band ab, bevor ein gemeinsamer Kauf im Band-Ledger landet. Persönliche Verbrauchsmaterialien (Saiten, Sticks, Kaffee) bleiben privat.\n2. **Log Everything as It Happens:** Tragt gemeinsame Ausgaben sofort mit Belegfoto ein (Sprit, Maut, Proberaum, Merch-Produktion), damit Kontostände stimmen und niemand Belegen hinterherlaufen muss. Gemeinsame Ausgaben und Gagen teilen sich standardmäßig gleichmäßig auf, und jeder einzelne Beleg lässt sich bei Bedarf gezielt einzelnen Mitgliedern zuordnen.\n3. **Transparent Merch & Settle-Ups:** Merch-Verkäufe teilen sich automatisch unter den Mitgliedern auf, die am **Merch Cut** beteiligt sind, und **[Settle Up](/de/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** gleicht Salden mit den wenigstmöglichen Überweisungen aus.\n\n---",
               "screenshots": []
             },
             {
@@ -19955,15 +19953,15 @@
             "Stripe_QR_Codes"
           ],
           "url": "/de/docs/Merch_and_Payments/Stripe_QR_Codes",
-          "title": "Stripe QR Codes (`Pay by QR Code`)",
-          "sidebarLabel": "Stripe QR Codes (`Pay by QR Code`)",
+          "title": "Stripe QR Codes (Pay by QR Code)",
+          "sidebarLabel": "Stripe QR Codes (Pay by QR Code)",
           "position": 3,
           "body": "\nDer **Stripe QR Code Checkout** von BandMath bietet eine schnelle, zuverlässige Möglichkeit, Karten-, Apple-Pay- und Google-Pay-Zahlungen direkt über das Smartphone des Fans anzunehmen – ganz ohne NFC-Kartenleser. Außerdem ist dies der erforderliche Karten-Workflow für **[Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**, wenn deine Band außerhalb ihres Heimatlandes spielt, da Tap to Pay auf das Heimatland deines Stripe-Kontos beschränkt ist.\n\n## So funktioniert's\n\nWenn du eine Merch-Bestellung oder ein Abendkassen-Ticket in **`SHOPPING CART`** abrechnest:\n1. Stelle die Bestellung im **Merch Store** (oder **Door Ticket POS**) zusammen und öffne **`SHOPPING CART`**.\n2. Tippe direkt unter den Zahlungsarten **`Card`** und **`Cash`** auf den Button **`Pay by QR Code`**.\n3. BandMath erzeugt sofort einen eindeutigen, 30 Minuten gültigen Checkout-QR-Code direkt auf deinem Bildschirm (zusammen mit **`Copy Payment Link`**, falls du den Checkout-Link per SMS oder Chat an den Fan senden möchtest).\n4. Der Fan scannt den QR-Code mit der Smartphone-Kamera (oder öffnet den kopierten Link) und schließt die Zahlung im Stripe Hosted Checkout per **Apple Pay**, **Google Pay** oder Karteneingabe ab.\n\n![Pay by QR Code in Shopping Cart](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_cart_review_merch.png)\n\n## Echtzeit-Abgleich & Bestätigung\n\nDie BandMath-App wartet auf Live-Webhook-Bestätigungen von Stripe:\n* Sobald der Fan auf seinem Handy bezahlt hat, schließt BandMath automatisch das QR-Fenster, bucht den Bestand ab (bzw. checkt die Tickets ein / stellt sie aus), schreibt die Beträge **`Band Bank`** und **`VAT RES.`** gut und öffnet den **automatischen E-Mail-Belegdialog**, damit du den Beleg sofort senden kannst.\n\n### Zahlungsstatus prüfen (Fallback)\n\nIn Kellerräumen oder Clubs mit schwachem WLAN kann die Live-Benachrichtigung gelegentlich hinter der Bestätigung auf dem Handy des Fans zurückbleiben. Wenn dir der Fan einen abgeschlossenen Zahlungsbildschirm zeigt, tippe im QR-Fenster einfach auf **Check Payment Status**, um den Bestellstatus direkt abzurufen—sobald bestätigt, schließt BandMath den Verkauf ab und öffnet den **automatischen E-Mail-Belegdialog**.\n\n## Eine Bestellung abbrechen\n\nWenn ein Fan es sich anders überlegt oder vor dem Bezahlen die Schlange verlässt, schließe das QR-Code-Fenster. BandMath ruft sofort die Stripe-API auf, um **diese Checkout-Sitzung ausdrücklich ungültig zu machen**, damit der Fan später keinen abgelaufenen oder verworfenen QR-Link mehr bezahlen kann.\n",
           "plainText": "Stripe QR Codes (Pay by QR Code)\n\nDer Stripe QR Code Checkout von BandMath bietet eine schnelle, zuverlässige Möglichkeit, Karten-, Apple-Pay- und Google-Pay-Zahlungen direkt über das Smartphone des Fans anzunehmen – ganz ohne NFC-Kartenleser. Außerdem ist dies der erforderliche Karten-Workflow für Multi-Currency Touring, wenn deine Band außerhalb ihres Heimatlandes spielt, da Tap to Pay auf das Heimatland deines Stripe-Kontos beschränkt ist.\n\n So funktioniert's\n\nWenn du eine Merch-Bestellung oder ein Abendkassen-Ticket in SHOPPING CART abrechnest:\n1. Stelle die Bestellung im Merch Store (oder Door Ticket POS) zusammen und öffne SHOPPING CART.\n2. Tippe direkt unter den Zahlungsarten Card und Cash auf den Button Pay by QR Code.\n3. BandMath erzeugt sofort einen eindeutigen, 30 Minuten gültigen Checkout-QR-Code direkt auf deinem Bildschirm (zusammen mit Copy Payment Link, falls du den Checkout-Link per SMS oder Chat an den Fan senden möchtest).\n4. Der Fan scannt den QR-Code mit der Smartphone-Kamera (oder öffnet den kopierten Link) und schließt die Zahlung im Stripe Hosted Checkout per Apple Pay, Google Pay oder Karteneingabe ab.\n\n Echtzeit-Abgleich & Bestätigung\n\nDie BandMath-App wartet auf Live-Webhook-Bestätigungen von Stripe:\n Sobald der Fan auf seinem Handy bezahlt hat, schließt BandMath automatisch das QR-Fenster, bucht den Bestand ab (bzw. checkt die Tickets ein / stellt sie aus), schreibt die Beträge Band Bank und VAT RES. gut und öffnet den automatischen E-Mail-Belegdialog, damit du den Beleg sofort senden kannst.\n\n Zahlungsstatus prüfen (Fallback)\n\nIn Kellerräumen oder Clubs mit schwachem WLAN kann die Live-Benachrichtigung gelegentlich hinter der Bestätigung auf dem Handy des Fans zurückbleiben. Wenn dir der Fan einen abgeschlossenen Zahlungsbildschirm zeigt, tippe im QR-Fenster einfach auf Check Payment Status, um den Bestellstatus direkt abzurufen—sobald bestätigt, schließt BandMath den Verkauf ab und öffnet den automatischen E-Mail-Belegdialog.\n\n Eine Bestellung abbrechen\n\nWenn ein Fan es sich anders überlegt oder vor dem Bezahlen die Schlange verlässt, schließe das QR-Code-Fenster. BandMath ruft sofort die Stripe-API auf, um diese Checkout-Sitzung ausdrücklich ungültig zu machen, damit der Fan später keinen abgelaufenen oder verworfenen QR-Link mehr bezahlen kann.",
           "sections": [
             {
               "id": "overview",
-              "heading": "Stripe QR Codes (`Pay by QR Code`)",
+              "heading": "Stripe QR Codes (Pay by QR Code)",
               "content": "Der **Stripe QR Code Checkout** von BandMath bietet eine schnelle, zuverlässige Möglichkeit, Karten-, Apple-Pay- und Google-Pay-Zahlungen direkt über das Smartphone des Fans anzunehmen – ganz ohne NFC-Kartenleser. Außerdem ist dies der erforderliche Karten-Workflow für **[Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**, wenn deine Band außerhalb ihres Heimatlandes spielt, da Tap to Pay auf das Heimatland deines Stripe-Kontos beschränkt ist.",
               "screenshots": []
             },
@@ -21915,7 +21913,7 @@
           "hinzu": 2.6856,
           "zeitpuffer": 3.7842,
           "break": 3.7842,
-          "01": 2.9369,
+          "01": 3.2734,
           "00": 2.1748,
           "stimmen": 2.4849,
           "ansagen": 3.7842,
@@ -22877,7 +22875,6 @@
           "saiten": 3.7842,
           "sticks": 3.7842,
           "kaffee": 3.7842,
-          "02": 3.2734,
           "log": 3.7842,
           "everything": 3.7842,
           "happens": 3.7842,
@@ -22897,7 +22894,6 @@
           "einzelnen": 2.3179,
           "mitgliedern": 2.1748,
           "zuordnen": 3.2734,
-          "03": 3.7842,
           "transparent": 3.2734,
           "settle-ups": 3.7842,
           "beteiligt": 2.4849,
@@ -23897,6 +23893,7 @@
           "aufteilungen": 3.7842,
           "cent-bruchteilen": 2.9369,
           "büchern": 3.7842,
+          "02": 3.7842,
           "danebenliegen": 3.7842,
           "proprietären": 3.7842,
           "prozentwerten": 3.7842,
@@ -25340,8 +25337,8 @@
               "slug": "Stripe_QR_Codes",
               "rawFileSlug": "03_Stripe_QR_Codes",
               "url": "/es/docs/Merch_and_Payments/Stripe_QR_Codes",
-              "title": "Códigos QR de Stripe (`Pay by QR Code`)",
-              "sidebarLabel": "Códigos QR de Stripe (`Pay by QR Code`)",
+              "title": "Códigos QR de Stripe (Pay by QR Code)",
+              "sidebarLabel": "Códigos QR de Stripe (Pay by QR Code)",
               "position": 3,
               "screenshotCount": 1
             },
@@ -26677,8 +26674,8 @@
           "title": "Antes de Empezar: El Estatuto de la Banda",
           "sidebarLabel": "Antes de Empezar: El Estatuto de la Banda",
           "position": 0,
-          "body": "\nBandMath mantiene claras las cuentas compartidas sin necesidad de un contrato de 20 páginas. La app se encarga de las matemáticas—vuestro único trabajo como banda es seguir unos pocos hábitos básicos de orden.\n\n![Hoja Band Charter](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n---\n\n## Las 3 Reglas de Vuestro Band Charter\n\n1. **`01 // Ask First on Shared Spend`:** Consulta siempre con tus compañeros antes de cargar una compra compartida al libro de la banda. Los consumibles personales (cuerdas, baquetas, cafés) quedan fuera del libro.\n2. **`02 // Log Everything as It Happens`:** Registra los gastos compartidos al momento con foto del recibo (gasolina, peajes, local de ensayo, tiradas de merch) para que los saldos sean exactos y nadie tenga que perseguir tickets después. Los gastos y pagos de conciertos se dividen a partes iguales por defecto, y cualquier recibo individual puede dividirse entre miembros concretos cuando haga falta.\n3. **`03 // Transparent Merch & Settle-Ups`:** Las ventas de merch se reparten automáticamente entre los miembros incluidos en el **Merch Cut**, y **[Settle Up](/es/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** liquida los saldos con el mínimo número de transferencias.\n\n---\n\n## ¿Listos para configurar vuestro espacio?\n\n1. **[Crea el Espacio de tu Banda](/es/docs/Getting_Started/Creating_a_Band)** y fija vuestra Moneda Principal.\n2. **[Invita a tus Compañeros](/es/docs/Getting_Started/Inviting_the_Band)** (o crea Shadow Profiles para quienes aún no tengan la app).\n3. Sigue **[La Primera Gira: Guía Rápida](/es/docs/Getting_Started/The_First_Tour)** para registrar tu primer gasto, cargar el Merch Warehouse y liquidar un concierto.\n",
-          "plainText": "Antes de Empezar: El Estatuto de la Banda\n\nBandMath mantiene claras las cuentas compartidas sin necesidad de un contrato de 20 páginas. La app se encarga de las matemáticas—vuestro único trabajo como banda es seguir unos pocos hábitos básicos de orden.\n\n---\n\n Las 3 Reglas de Vuestro Band Charter\n\n1. 01 // Ask First on Shared Spend: Consulta siempre con tus compañeros antes de cargar una compra compartida al libro de la banda. Los consumibles personales (cuerdas, baquetas, cafés) quedan fuera del libro.\n2. 02 // Log Everything as It Happens: Registra los gastos compartidos al momento con foto del recibo (gasolina, peajes, local de ensayo, tiradas de merch) para que los saldos sean exactos y nadie tenga que perseguir tickets después. Los gastos y pagos de conciertos se dividen a partes iguales por defecto, y cualquier recibo individual puede dividirse entre miembros concretos cuando haga falta.\n3. 03 // Transparent Merch & Settle-Ups: Las ventas de merch se reparten automáticamente entre los miembros incluidos en el Merch Cut, y Settle Up liquida los saldos con el mínimo número de transferencias.\n\n---\n\n ¿Listos para configurar vuestro espacio?\n\n1. Crea el Espacio de tu Banda y fija vuestra Moneda Principal.\n2. Invita a tus Compañeros (o crea Shadow Profiles para quienes aún no tengan la app).\n3. Sigue La Primera Gira: Guía Rápida para registrar tu primer gasto, cargar el Merch Warehouse y liquidar un concierto.",
+          "body": "\nBandMath mantiene claras las cuentas compartidas sin necesidad de un contrato de 20 páginas. La app se encarga de las matemáticas—vuestro único trabajo como banda es seguir unos pocos hábitos básicos de orden.\n\n![Hoja Band Charter](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n---\n\n## Las 3 Reglas de Vuestro Band Charter\n\n1. **Ask First on Shared Spend:** Consulta siempre con tus compañeros antes de cargar una compra compartida al libro de la banda. Los consumibles personales (cuerdas, baquetas, cafés) quedan fuera del libro.\n2. **Log Everything as It Happens:** Registra los gastos compartidos al momento con foto del recibo (gasolina, peajes, local de ensayo, tiradas de merch) para que los saldos sean exactos y nadie tenga que perseguir tickets después. Los gastos y pagos de conciertos se dividen a partes iguales por defecto, y cualquier recibo individual puede dividirse entre miembros concretos cuando haga falta.\n3. **Transparent Merch & Settle-Ups:** Las ventas de merch se reparten automáticamente entre los miembros incluidos en el **Merch Cut**, y **[Settle Up](/es/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** liquida los saldos con el mínimo número de transferencias.\n\n---\n\n## ¿Listos para configurar vuestro espacio?\n\n1. **[Crea el Espacio de tu Banda](/es/docs/Getting_Started/Creating_a_Band)** y fija vuestra Moneda Principal.\n2. **[Invita a tus Compañeros](/es/docs/Getting_Started/Inviting_the_Band)** (o crea Shadow Profiles para quienes aún no tengan la app).\n3. Sigue **[La Primera Gira: Guía Rápida](/es/docs/Getting_Started/The_First_Tour)** para registrar tu primer gasto, cargar el Merch Warehouse y liquidar un concierto.\n",
+          "plainText": "Antes de Empezar: El Estatuto de la Banda\n\nBandMath mantiene claras las cuentas compartidas sin necesidad de un contrato de 20 páginas. La app se encarga de las matemáticas—vuestro único trabajo como banda es seguir unos pocos hábitos básicos de orden.\n\n---\n\n Las 3 Reglas de Vuestro Band Charter\n\n1. Ask First on Shared Spend: Consulta siempre con tus compañeros antes de cargar una compra compartida al libro de la banda. Los consumibles personales (cuerdas, baquetas, cafés) quedan fuera del libro.\n2. Log Everything as It Happens: Registra los gastos compartidos al momento con foto del recibo (gasolina, peajes, local de ensayo, tiradas de merch) para que los saldos sean exactos y nadie tenga que perseguir tickets después. Los gastos y pagos de conciertos se dividen a partes iguales por defecto, y cualquier recibo individual puede dividirse entre miembros concretos cuando haga falta.\n3. Transparent Merch & Settle-Ups: Las ventas de merch se reparten automáticamente entre los miembros incluidos en el Merch Cut, y Settle Up liquida los saldos con el mínimo número de transferencias.\n\n---\n\n ¿Listos para configurar vuestro espacio?\n\n1. Crea el Espacio de tu Banda y fija vuestra Moneda Principal.\n2. Invita a tus Compañeros (o crea Shadow Profiles para quienes aún no tengan la app).\n3. Sigue La Primera Gira: Guía Rápida para registrar tu primer gasto, cargar el Merch Warehouse y liquidar un concierto.",
           "sections": [
             {
               "id": "overview",
@@ -26697,7 +26694,7 @@
             {
               "id": "las-3-reglas-de-vuestro-band-charter",
               "heading": "Las 3 Reglas de Vuestro Band Charter",
-              "content": "1. **`01 // Ask First on Shared Spend`:** Consulta siempre con tus compañeros antes de cargar una compra compartida al libro de la banda. Los consumibles personales (cuerdas, baquetas, cafés) quedan fuera del libro.\n2. **`02 // Log Everything as It Happens`:** Registra los gastos compartidos al momento con foto del recibo (gasolina, peajes, local de ensayo, tiradas de merch) para que los saldos sean exactos y nadie tenga que perseguir tickets después. Los gastos y pagos de conciertos se dividen a partes iguales por defecto, y cualquier recibo individual puede dividirse entre miembros concretos cuando haga falta.\n3. **`03 // Transparent Merch & Settle-Ups`:** Las ventas de merch se reparten automáticamente entre los miembros incluidos en el **Merch Cut**, y **[Settle Up](/es/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** liquida los saldos con el mínimo número de transferencias.\n\n---",
+              "content": "1. **Ask First on Shared Spend:** Consulta siempre con tus compañeros antes de cargar una compra compartida al libro de la banda. Los consumibles personales (cuerdas, baquetas, cafés) quedan fuera del libro.\n2. **Log Everything as It Happens:** Registra los gastos compartidos al momento con foto del recibo (gasolina, peajes, local de ensayo, tiradas de merch) para que los saldos sean exactos y nadie tenga que perseguir tickets después. Los gastos y pagos de conciertos se dividen a partes iguales por defecto, y cualquier recibo individual puede dividirse entre miembros concretos cuando haga falta.\n3. **Transparent Merch & Settle-Ups:** Las ventas de merch se reparten automáticamente entre los miembros incluidos en el **Merch Cut**, y **[Settle Up](/es/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** liquida los saldos con el mínimo número de transferencias.\n\n---",
               "screenshots": []
             },
             {
@@ -28056,15 +28053,15 @@
             "Stripe_QR_Codes"
           ],
           "url": "/es/docs/Merch_and_Payments/Stripe_QR_Codes",
-          "title": "Códigos QR de Stripe (`Pay by QR Code`)",
-          "sidebarLabel": "Códigos QR de Stripe (`Pay by QR Code`)",
+          "title": "Códigos QR de Stripe (Pay by QR Code)",
+          "sidebarLabel": "Códigos QR de Stripe (Pay by QR Code)",
           "position": 3,
           "body": "\nEl **Pago por Código QR de Stripe (`Stripe QR Code Checkout`)** de BandMath ofrece una forma rápida y fiable de aceptar pagos con tarjeta, Apple Pay y Google Pay desde el propio teléfono del fan sin depender de hardware NFC sin contacto. También es el método obligatorio con tarjeta para [Giras Multidivisa](/docs/Touring_Playbooks/cross-border-touring-one-home-currency) cuando tu banda toca fuera de su país de origen, ya que Tap to Pay está restringido al país de tu banco en Stripe.\n\n## Cómo Funciona\n\nAl cobrar un pedido de merch o una entrada en puerta dentro de **`SHOPPING CART`**:\n1. Prepara el pedido en **Merch Store** (o en el POS de **Door Ticket**) y abre **`SHOPPING CART`**.\n2. Pulsa el botón **`Pay by QR Code`** justo debajo de los métodos de pago **`Card`** y **`Cash`**.\n3. BandMath genera un código QR de pago único con validez de 30 minutos directamente en tu pantalla (junto con **`Copy Payment Link`** si quieres enviar el enlace de pago al fan por SMS o mensaje).\n4. El fan escanea el código QR con la cámara de su móvil (o abre el enlace copiado) y completa el pago en Stripe Hosted Checkout con **Apple Pay**, **Google Pay** o tarjeta.\n\n![Pay by QR Code en Shopping Cart](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_cart_review_merch.png)\n\n## Sincronización en Tiempo Real y Confirmación\n\nLa app BandMath escucha confirmaciones en directo mediante webhooks de Stripe:\n* En cuanto el fan termina de pagar en su móvil, BandMath cierra automáticamente el modal del QR, descuenta el inventario (o valida/emite las entradas), abona en **`Band Bank`** y **`VAT RES.`** y abre el **diálogo automático de recibo por email** para enviar el recibo al instante.\n\n### Comprobar Estado del Pago (`Check Payment Status` como Respaldo)\n\nEn sótanos o clubes con mala cobertura Wi-Fi, el evento en vivo puede llegar con algo de retraso respecto a la confirmación del fan. Si el fan te muestra la pantalla de pago completado, pulsa **`Check Payment Status`** dentro del modal del QR para consultar el estado del pedido directamente; al confirmarse, BandMath completa la venta y abre el **diálogo automático de recibo por email**.\n\n## Cancelar un Pedido\n\nSi un fan cambia de opinión o abandona la cola antes de pagar, cierra el modal del código QR. BandMath llama inmediatamente a la API de Stripe para **invalidar explícitamente esa sesión de cobro**, evitando que el fan pueda pagar un enlace QR caducado o abandonado después de marcharse.\n",
           "plainText": "Códigos QR de Stripe (Pay by QR Code)\n\nEl Pago por Código QR de Stripe (Stripe QR Code Checkout) de BandMath ofrece una forma rápida y fiable de aceptar pagos con tarjeta, Apple Pay y Google Pay desde el propio teléfono del fan sin depender de hardware NFC sin contacto. También es el método obligatorio con tarjeta para Giras Multidivisa cuando tu banda toca fuera de su país de origen, ya que Tap to Pay está restringido al país de tu banco en Stripe.\n\n Cómo Funciona\n\nAl cobrar un pedido de merch o una entrada en puerta dentro de SHOPPING CART:\n1. Prepara el pedido en Merch Store (o en el POS de Door Ticket) y abre SHOPPING CART.\n2. Pulsa el botón Pay by QR Code justo debajo de los métodos de pago Card y Cash.\n3. BandMath genera un código QR de pago único con validez de 30 minutos directamente en tu pantalla (junto con Copy Payment Link si quieres enviar el enlace de pago al fan por SMS o mensaje).\n4. El fan escanea el código QR con la cámara de su móvil (o abre el enlace copiado) y completa el pago en Stripe Hosted Checkout con Apple Pay, Google Pay o tarjeta.\n\n Sincronización en Tiempo Real y Confirmación\n\nLa app BandMath escucha confirmaciones en directo mediante webhooks de Stripe:\n En cuanto el fan termina de pagar en su móvil, BandMath cierra automáticamente el modal del QR, descuenta el inventario (o valida/emite las entradas), abona en Band Bank y VAT RES. y abre el diálogo automático de recibo por email para enviar el recibo al instante.\n\n Comprobar Estado del Pago (Check Payment Status como Respaldo)\n\nEn sótanos o clubes con mala cobertura Wi-Fi, el evento en vivo puede llegar con algo de retraso respecto a la confirmación del fan. Si el fan te muestra la pantalla de pago completado, pulsa Check Payment Status dentro del modal del QR para consultar el estado del pedido directamente; al confirmarse, BandMath completa la venta y abre el diálogo automático de recibo por email.\n\n Cancelar un Pedido\n\nSi un fan cambia de opinión o abandona la cola antes de pagar, cierra el modal del código QR. BandMath llama inmediatamente a la API de Stripe para invalidar explícitamente esa sesión de cobro, evitando que el fan pueda pagar un enlace QR caducado o abandonado después de marcharse.",
           "sections": [
             {
               "id": "overview",
-              "heading": "Códigos QR de Stripe (`Pay by QR Code`)",
+              "heading": "Códigos QR de Stripe (Pay by QR Code)",
               "content": "El **Pago por Código QR de Stripe (`Stripe QR Code Checkout`)** de BandMath ofrece una forma rápida y fiable de aceptar pagos con tarjeta, Apple Pay y Google Pay desde el propio teléfono del fan sin depender de hardware NFC sin contacto. También es el método obligatorio con tarjeta para [Giras Multidivisa](/docs/Touring_Playbooks/cross-border-touring-one-home-currency) cuando tu banda toca fuera de su país de origen, ya que Tap to Pay está restringido al país de tu banco en Stripe.",
               "screenshots": []
             },
@@ -29962,7 +29959,7 @@
           "explícitas": 3.7842,
           "ej": 1.8383,
           "break": 3.7842,
-          "01": 2.9369,
+          "01": 3.2734,
           "00": 2.1748,
           "afinación": 3.7842,
           "charla": 3.7842,
@@ -30766,7 +30763,6 @@
           "baquetas": 3.7842,
           "cafés": 3.7842,
           "quedan": 2.6856,
-          "02": 3.2734,
           "log": 3.7842,
           "everything": 3.7842,
           "happens": 3.7842,
@@ -30782,7 +30778,6 @@
           "concretos": 3.7842,
           "haga": 3.7842,
           "falta": 3.2734,
-          "03": 3.7842,
           "transparent": 3.2734,
           "settle-ups": 3.7842,
           "reparten": 3.7842,
@@ -31507,6 +31502,7 @@
           "mayores": 3.7842,
           "descuadrados": 3.7842,
           "$0": 3.7842,
+          "02": 3.7842,
           "utilizando": 3.2734,
           "imagina": 3.7842,
           "33%": 3.7842,
@@ -32689,8 +32685,8 @@
               "slug": "Stripe_QR_Codes",
               "rawFileSlug": "03_Stripe_QR_Codes",
               "url": "/pl/docs/Merch_and_Payments/Stripe_QR_Codes",
-              "title": "Kody QR Stripe (`Pay by QR Code`)",
-              "sidebarLabel": "Kody QR Stripe (`Pay by QR Code`)",
+              "title": "Kody QR Stripe (Pay by QR Code)",
+              "sidebarLabel": "Kody QR Stripe (Pay by QR Code)",
               "position": 3,
               "screenshotCount": 1
             },
@@ -34026,8 +34022,8 @@
           "title": "Zanim Zaczniesz: Karta Zespołu",
           "sidebarLabel": "Zanim Zaczniesz: Karta Zespołu",
           "position": 0,
-          "body": "\nBandMath utrzymuje wspólne finanse w pełnej przejrzystości bez potrzeby pisania 20-stronicowych umów. Aplikacja liczy wszystko za Was — jedyne, czego potrzeba ze strony zespołu, to kilka prostych nawyków księgowych.\n\n![Arkusz Band Charter](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n---\n\n## 3 Zasady w Waszym Band Charter\n\n1. **`01 // Ask First on Shared Spend`:** Zawsze uzgadniaj z zespołem wspólny zakup, zanim wrzucisz go do księgi zespołu. Osobiste zużywalne rzeczy (struny, pałki, kawa) nie trafiają do księgi.\n2. **`02 // Log Everything as It Happens`:** Wpisuj wspólne wydatki od razu ze zdjęciem paragonu (paliwo, bramki, salka prób, produkcja merchu), żeby salda były zawsze aktualne i nikt nie musiał później gonić za rachunkami. Wspólne wydatki i gaże dzielą się domyślnie po równo, a każdy pojedynczy paragon można w razie potrzeby podzielić między wybrane osoby.\n3. **`03 // Transparent Merch & Settle-Ups`:** Sprzedaż merchu dzieli się automatycznie między członków objętych **Merch Cut**, a **[Settle Up](/pl/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** wyrównuje salda w najmniejszej liczbie przelewów.\n\n---\n\n## Gotowi na konfigurację przestrzeni zespołu?\n\n1. **[Utwórz przestrzeń zespołu](/pl/docs/Getting_Started/Creating_a_Band)** i ustaw swoją walutę domową.\n2. **[Zaproś członków zespołu](/pl/docs/Getting_Started/Inviting_the_Band)** (albo załóż Shadow Profiles dla osób, które nie pobrały jeszcze aplikacji).\n3. Przejdź przez **[Pierwszą Trasę: Szybki Przewodnik](/pl/docs/Getting_Started/The_First_Tour)**, aby zapisać pierwszy wydatek, dodać merch i rozliczyć koncert.\n",
-          "plainText": "Zanim Zaczniesz: Karta Zespołu\n\nBandMath utrzymuje wspólne finanse w pełnej przejrzystości bez potrzeby pisania 20-stronicowych umów. Aplikacja liczy wszystko za Was — jedyne, czego potrzeba ze strony zespołu, to kilka prostych nawyków księgowych.\n\n---\n\n 3 Zasady w Waszym Band Charter\n\n1. 01 // Ask First on Shared Spend: Zawsze uzgadniaj z zespołem wspólny zakup, zanim wrzucisz go do księgi zespołu. Osobiste zużywalne rzeczy (struny, pałki, kawa) nie trafiają do księgi.\n2. 02 // Log Everything as It Happens: Wpisuj wspólne wydatki od razu ze zdjęciem paragonu (paliwo, bramki, salka prób, produkcja merchu), żeby salda były zawsze aktualne i nikt nie musiał później gonić za rachunkami. Wspólne wydatki i gaże dzielą się domyślnie po równo, a każdy pojedynczy paragon można w razie potrzeby podzielić między wybrane osoby.\n3. 03 // Transparent Merch & Settle-Ups: Sprzedaż merchu dzieli się automatycznie między członków objętych Merch Cut, a Settle Up wyrównuje salda w najmniejszej liczbie przelewów.\n\n---\n\n Gotowi na konfigurację przestrzeni zespołu?\n\n1. Utwórz przestrzeń zespołu i ustaw swoją walutę domową.\n2. Zaproś członków zespołu (albo załóż Shadow Profiles dla osób, które nie pobrały jeszcze aplikacji).\n3. Przejdź przez Pierwszą Trasę: Szybki Przewodnik, aby zapisać pierwszy wydatek, dodać merch i rozliczyć koncert.",
+          "body": "\nBandMath utrzymuje wspólne finanse w pełnej przejrzystości bez potrzeby pisania 20-stronicowych umów. Aplikacja liczy wszystko za Was — jedyne, czego potrzeba ze strony zespołu, to kilka prostych nawyków księgowych.\n\n![Arkusz Band Charter](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n---\n\n## 3 Zasady w Waszym Band Charter\n\n1. **Ask First on Shared Spend:** Zawsze uzgadniaj z zespołem wspólny zakup, zanim wrzucisz go do księgi zespołu. Osobiste zużywalne rzeczy (struny, pałki, kawa) nie trafiają do księgi.\n2. **Log Everything as It Happens:** Wpisuj wspólne wydatki od razu ze zdjęciem paragonu (paliwo, bramki, salka prób, produkcja merchu), żeby salda były zawsze aktualne i nikt nie musiał później gonić za rachunkami. Wspólne wydatki i gaże dzielą się domyślnie po równo, a każdy pojedynczy paragon można w razie potrzeby podzielić między wybrane osoby.\n3. **Transparent Merch & Settle-Ups:** Sprzedaż merchu dzieli się automatycznie między członków objętych **Merch Cut**, a **[Settle Up](/pl/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** wyrównuje salda w najmniejszej liczbie przelewów.\n\n---\n\n## Gotowi na konfigurację przestrzeni zespołu?\n\n1. **[Utwórz przestrzeń zespołu](/pl/docs/Getting_Started/Creating_a_Band)** i ustaw swoją walutę domową.\n2. **[Zaproś członków zespołu](/pl/docs/Getting_Started/Inviting_the_Band)** (albo załóż Shadow Profiles dla osób, które nie pobrały jeszcze aplikacji).\n3. Przejdź przez **[Pierwszą Trasę: Szybki Przewodnik](/pl/docs/Getting_Started/The_First_Tour)**, aby zapisać pierwszy wydatek, dodać merch i rozliczyć koncert.\n",
+          "plainText": "Zanim Zaczniesz: Karta Zespołu\n\nBandMath utrzymuje wspólne finanse w pełnej przejrzystości bez potrzeby pisania 20-stronicowych umów. Aplikacja liczy wszystko za Was — jedyne, czego potrzeba ze strony zespołu, to kilka prostych nawyków księgowych.\n\n---\n\n 3 Zasady w Waszym Band Charter\n\n1. Ask First on Shared Spend: Zawsze uzgadniaj z zespołem wspólny zakup, zanim wrzucisz go do księgi zespołu. Osobiste zużywalne rzeczy (struny, pałki, kawa) nie trafiają do księgi.\n2. Log Everything as It Happens: Wpisuj wspólne wydatki od razu ze zdjęciem paragonu (paliwo, bramki, salka prób, produkcja merchu), żeby salda były zawsze aktualne i nikt nie musiał później gonić za rachunkami. Wspólne wydatki i gaże dzielą się domyślnie po równo, a każdy pojedynczy paragon można w razie potrzeby podzielić między wybrane osoby.\n3. Transparent Merch & Settle-Ups: Sprzedaż merchu dzieli się automatycznie między członków objętych Merch Cut, a Settle Up wyrównuje salda w najmniejszej liczbie przelewów.\n\n---\n\n Gotowi na konfigurację przestrzeni zespołu?\n\n1. Utwórz przestrzeń zespołu i ustaw swoją walutę domową.\n2. Zaproś członków zespołu (albo załóż Shadow Profiles dla osób, które nie pobrały jeszcze aplikacji).\n3. Przejdź przez Pierwszą Trasę: Szybki Przewodnik, aby zapisać pierwszy wydatek, dodać merch i rozliczyć koncert.",
           "sections": [
             {
               "id": "overview",
@@ -34046,7 +34042,7 @@
             {
               "id": "3-zasady-w-waszym-band-charter",
               "heading": "3 Zasady w Waszym Band Charter",
-              "content": "1. **`01 // Ask First on Shared Spend`:** Zawsze uzgadniaj z zespołem wspólny zakup, zanim wrzucisz go do księgi zespołu. Osobiste zużywalne rzeczy (struny, pałki, kawa) nie trafiają do księgi.\n2. **`02 // Log Everything as It Happens`:** Wpisuj wspólne wydatki od razu ze zdjęciem paragonu (paliwo, bramki, salka prób, produkcja merchu), żeby salda były zawsze aktualne i nikt nie musiał później gonić za rachunkami. Wspólne wydatki i gaże dzielą się domyślnie po równo, a każdy pojedynczy paragon można w razie potrzeby podzielić między wybrane osoby.\n3. **`03 // Transparent Merch & Settle-Ups`:** Sprzedaż merchu dzieli się automatycznie między członków objętych **Merch Cut**, a **[Settle Up](/pl/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** wyrównuje salda w najmniejszej liczbie przelewów.\n\n---",
+              "content": "1. **Ask First on Shared Spend:** Zawsze uzgadniaj z zespołem wspólny zakup, zanim wrzucisz go do księgi zespołu. Osobiste zużywalne rzeczy (struny, pałki, kawa) nie trafiają do księgi.\n2. **Log Everything as It Happens:** Wpisuj wspólne wydatki od razu ze zdjęciem paragonu (paliwo, bramki, salka prób, produkcja merchu), żeby salda były zawsze aktualne i nikt nie musiał później gonić za rachunkami. Wspólne wydatki i gaże dzielą się domyślnie po równo, a każdy pojedynczy paragon można w razie potrzeby podzielić między wybrane osoby.\n3. **Transparent Merch & Settle-Ups:** Sprzedaż merchu dzieli się automatycznie między członków objętych **Merch Cut**, a **[Settle Up](/pl/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** wyrównuje salda w najmniejszej liczbie przelewów.\n\n---",
               "screenshots": []
             },
             {
@@ -35405,15 +35401,15 @@
             "Stripe_QR_Codes"
           ],
           "url": "/pl/docs/Merch_and_Payments/Stripe_QR_Codes",
-          "title": "Kody QR Stripe (`Pay by QR Code`)",
-          "sidebarLabel": "Kody QR Stripe (`Pay by QR Code`)",
+          "title": "Kody QR Stripe (Pay by QR Code)",
+          "sidebarLabel": "Kody QR Stripe (Pay by QR Code)",
           "position": 3,
           "body": "\n**Stripe QR Code Checkout** w BandMath to szybki i niezawodny sposób przyjmowania płatności kartą, Apple Pay i Google Pay na własnym telefonie fana — bez konieczności posiadania sprzętu z NFC. Jest to również obowiązkowy sposób przyjmowania kart podczas [Tras wielowalutowych](/docs/Touring_Playbooks/cross-border-touring-one-home-currency), gdy Twój zespół gra poza krajem rejestracji konta, ponieważ Tap to Pay działa wyłącznie w kraju Twojego banku Stripe.\n\n## Jak to działa\n\nPodczas nabijania zamówienia merchowego lub biletu na bramce w **`SHOPPING CART`**:\n1. Zbuduj zamówienie w **Merch Store** (lub **Door Ticket POS**) i otwórz **`SHOPPING CART`**.\n2. Stuknij przycisk **`Pay by QR Code`** tuż poniżej metod płatności **`Card`** i **`Cash`**.\n3. BandMath wygeneruje bezpośrednio na Twoim ekranie unikalny kod QR płatności ważny przez 30 minut (wraz z opcją **`Copy Payment Link`**, jeśli chcesz wysłać fanowi link do płatności SMS-em lub w wiadomości).\n4. Fan skanuje kod QR aparatem swojego smartfona (lub otwiera skopiowany link) i opłaca zamówienie na stronie Stripe Hosted Checkout za pomocą **Apple Pay**, **Google Pay** lub wpisania danych karty.\n\n![Pay by QR Code in Shopping Cart](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_cart_review_merch.png)\n\n## Synchronizacja w czasie rzeczywistym i realizacja zamówienia\n\nAplikacja BandMath nasłuchuje potwierdzeń z webhooków Stripe na żywo:\n* Gdy tylko fan sfinalizuje płatność na swoim telefonie, BandMath automatycznie zamyka okno z kodem QR, zdejmuje pozycje ze stanu magazynu (lub wystawia/odbija bilety), uznaje **`Band Bank`** oraz **`VAT RES.`** i otwiera **automatyczne okno wysyłki paragonu e-mail**, abyś mógł od razu wysłać potwierdzenie.\n\n### Ręczne sprawdzenie statusu płatności (zapasowe)\n\nW podziemnych klubach lub piwnicach ze słabym zasięgiem Wi-Fi zdarzenie socketowe na żywo może czasem dotrzeć z opóźnieniem względem ekranu potwierdzenia u fana. Jeśli fan pokazuje Ci ekran opłaconej transakcji, wystarczy stuknąć **Check Payment Status** w oknie QR, aby pobrać status zamówienia bezpośrednio z API—po potwierdzeniu BandMath zamyka sprzedaż i otwiera **automatyczne okno wysyłki paragonu e-mail**.\n\n## Anulowanie zamówienia\n\nJeśli fan zmieni zdanie lub odejdzie od stoiska przed zapłatą, zamknij okno z kodem QR. BandMath natychmiast wywoła API Stripe, aby **wyraźnie unieważnić tę sesję płatności**, dzięki czemu nikt nie opłaci porzuconego lub przeterminowanego linku QR po odejściu od stolika.\n",
           "plainText": "Kody QR Stripe (Pay by QR Code)\n\nStripe QR Code Checkout w BandMath to szybki i niezawodny sposób przyjmowania płatności kartą, Apple Pay i Google Pay na własnym telefonie fana — bez konieczności posiadania sprzętu z NFC. Jest to również obowiązkowy sposób przyjmowania kart podczas Tras wielowalutowych, gdy Twój zespół gra poza krajem rejestracji konta, ponieważ Tap to Pay działa wyłącznie w kraju Twojego banku Stripe.\n\n Jak to działa\n\nPodczas nabijania zamówienia merchowego lub biletu na bramce w SHOPPING CART:\n1. Zbuduj zamówienie w Merch Store (lub Door Ticket POS) i otwórz SHOPPING CART.\n2. Stuknij przycisk Pay by QR Code tuż poniżej metod płatności Card i Cash.\n3. BandMath wygeneruje bezpośrednio na Twoim ekranie unikalny kod QR płatności ważny przez 30 minut (wraz z opcją Copy Payment Link, jeśli chcesz wysłać fanowi link do płatności SMS-em lub w wiadomości).\n4. Fan skanuje kod QR aparatem swojego smartfona (lub otwiera skopiowany link) i opłaca zamówienie na stronie Stripe Hosted Checkout za pomocą Apple Pay, Google Pay lub wpisania danych karty.\n\n Synchronizacja w czasie rzeczywistym i realizacja zamówienia\n\nAplikacja BandMath nasłuchuje potwierdzeń z webhooków Stripe na żywo:\n Gdy tylko fan sfinalizuje płatność na swoim telefonie, BandMath automatycznie zamyka okno z kodem QR, zdejmuje pozycje ze stanu magazynu (lub wystawia/odbija bilety), uznaje Band Bank oraz VAT RES. i otwiera automatyczne okno wysyłki paragonu e-mail, abyś mógł od razu wysłać potwierdzenie.\n\n Ręczne sprawdzenie statusu płatności (zapasowe)\n\nW podziemnych klubach lub piwnicach ze słabym zasięgiem Wi-Fi zdarzenie socketowe na żywo może czasem dotrzeć z opóźnieniem względem ekranu potwierdzenia u fana. Jeśli fan pokazuje Ci ekran opłaconej transakcji, wystarczy stuknąć Check Payment Status w oknie QR, aby pobrać status zamówienia bezpośrednio z API—po potwierdzeniu BandMath zamyka sprzedaż i otwiera automatyczne okno wysyłki paragonu e-mail.\n\n Anulowanie zamówienia\n\nJeśli fan zmieni zdanie lub odejdzie od stoiska przed zapłatą, zamknij okno z kodem QR. BandMath natychmiast wywoła API Stripe, aby wyraźnie unieważnić tę sesję płatności, dzięki czemu nikt nie opłaci porzuconego lub przeterminowanego linku QR po odejściu od stolika.",
           "sections": [
             {
               "id": "overview",
-              "heading": "Kody QR Stripe (`Pay by QR Code`)",
+              "heading": "Kody QR Stripe (Pay by QR Code)",
               "content": "**Stripe QR Code Checkout** w BandMath to szybki i niezawodny sposób przyjmowania płatności kartą, Apple Pay i Google Pay na własnym telefonie fana — bez konieczności posiadania sprzętu z NFC. Jest to również obowiązkowy sposób przyjmowania kart podczas [Tras wielowalutowych](/docs/Touring_Playbooks/cross-border-touring-one-home-currency), gdy Twój zespół gra poza krajem rejestracji konta, ponieważ Tap to Pay działa wyłącznie w kraju Twojego banku Stripe.",
               "screenshots": []
             },
@@ -37458,7 +37454,7 @@
           "jawne": 3.7842,
           "czasowe": 3.7842,
           "break": 3.7842,
-          "01": 2.9369,
+          "01": 3.2734,
           "00": 2.1748,
           "strojenie": 3.7842,
           "konferansjerkę": 3.7842,
@@ -38614,7 +38610,6 @@
           "struny": 3.7842,
           "pałki": 3.7842,
           "kawa": 3.7842,
-          "02": 3.2734,
           "log": 3.7842,
           "everything": 3.7842,
           "happens": 3.7842,
@@ -38638,7 +38633,6 @@
           "razie": 3.7842,
           "wybrane": 3.7842,
           "osoby": 2.3179,
-          "03": 3.7842,
           "transparent": 3.2734,
           "settle-ups": 3.7842,
           "dzieli": 2.6856,
@@ -39761,6 +39755,7 @@
           "stale": 3.7842,
           "rozjechanych": 3.7842,
           "$0": 3.7842,
+          "02": 3.7842,
           "rozwiązuje": 3.2734,
           "naszemu": 3.7842,
           "autorskiemu": 3.7842,
@@ -41358,8 +41353,8 @@
               "slug": "Stripe_QR_Codes",
               "rawFileSlug": "03_Stripe_QR_Codes",
               "url": "/it/docs/Merch_and_Payments/Stripe_QR_Codes",
-              "title": "Codici QR Stripe (`Pay by QR Code`)",
-              "sidebarLabel": "Codici QR Stripe (`Pay by QR Code`)",
+              "title": "Codici QR Stripe (Pay by QR Code)",
+              "sidebarLabel": "Codici QR Stripe (Pay by QR Code)",
               "position": 3,
               "screenshotCount": 1
             },
@@ -42864,8 +42859,8 @@
           "title": "Prima di iniziare: Lo Statuto della Band",
           "sidebarLabel": "Prima di iniziare: Lo Statuto della Band",
           "position": 0,
-          "body": "\nBandMath mantiene chiari i conti condivisi della band senza bisogno di un contratto di 20 pagine. L'app gestisce i calcoli—il vostro unico compito come band è seguire poche semplici abitudini di ordine.\n\n![Scheda Band Charter](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n---\n\n## Le 3 Regole nel Vostro Band Charter\n\n1. **`01 // Ask First on Shared Spend`:** Chiedi sempre conferma ai tuoi compagni prima di mettere una spesa condivisa sul registro della band. I materiali personali (corde, bacchette, caffè) restano fuori dal registro.\n2. **`02 // Log Everything as It Happens`:** Inserisci subito le spese condivise con la foto dello scontrino (carburante, pedaggi, sala prove, stampe merch) così i saldi restano precisi e nessuno deve rincorrere ricevute più tardi. Spese condivise e compensi dei concerti si dividono equamente per impostazione predefinita, e ogni singolo scontrino può essere diviso tra membri specifici quando serve.\n3. **`03 // Transparent Merch & Settle-Ups`:** Le vendite del merch si dividono automaticamente tra i membri inclusi nel **Merch Cut**, e **[Settle Up](/it/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** chiude i saldi con il minor numero possibile di trasferimenti.\n\n---\n\n## Pronti a configurare lo spazio della band?\n\n1. **[Crea il Workspace della tua Band](/it/docs/Getting_Started/Creating_a_Band)** e blocca la Valuta Principale.\n2. **[Invita i membri della band](/it/docs/Getting_Started/Inviting_the_Band)** (o crea Shadow Profiles per chi non ha ancora scaricato l'app).\n3. Segui **[Il Primo Tour: Guida Rapida](/it/docs/Getting_Started/The_First_Tour)** per registrare la prima spesa, caricare il Merch Warehouse e chiudere i conti di uno show.\n",
-          "plainText": "Prima di iniziare: Lo Statuto della Band\n\nBandMath mantiene chiari i conti condivisi della band senza bisogno di un contratto di 20 pagine. L'app gestisce i calcoli—il vostro unico compito come band è seguire poche semplici abitudini di ordine.\n\n---\n\n Le 3 Regole nel Vostro Band Charter\n\n1. 01 // Ask First on Shared Spend: Chiedi sempre conferma ai tuoi compagni prima di mettere una spesa condivisa sul registro della band. I materiali personali (corde, bacchette, caffè) restano fuori dal registro.\n2. 02 // Log Everything as It Happens: Inserisci subito le spese condivise con la foto dello scontrino (carburante, pedaggi, sala prove, stampe merch) così i saldi restano precisi e nessuno deve rincorrere ricevute più tardi. Spese condivise e compensi dei concerti si dividono equamente per impostazione predefinita, e ogni singolo scontrino può essere diviso tra membri specifici quando serve.\n3. 03 // Transparent Merch & Settle-Ups: Le vendite del merch si dividono automaticamente tra i membri inclusi nel Merch Cut, e Settle Up chiude i saldi con il minor numero possibile di trasferimenti.\n\n---\n\n Pronti a configurare lo spazio della band?\n\n1. Crea il Workspace della tua Band e blocca la Valuta Principale.\n2. Invita i membri della band (o crea Shadow Profiles per chi non ha ancora scaricato l'app).\n3. Segui Il Primo Tour: Guida Rapida per registrare la prima spesa, caricare il Merch Warehouse e chiudere i conti di uno show.",
+          "body": "\nBandMath mantiene chiari i conti condivisi della band senza bisogno di un contratto di 20 pagine. L'app gestisce i calcoli—il vostro unico compito come band è seguire poche semplici abitudini di ordine.\n\n![Scheda Band Charter](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_band_charter.png)\n\n---\n\n## Le 3 Regole nel Vostro Band Charter\n\n1. **Ask First on Shared Spend:** Chiedi sempre conferma ai tuoi compagni prima di mettere una spesa condivisa sul registro della band. I materiali personali (corde, bacchette, caffè) restano fuori dal registro.\n2. **Log Everything as It Happens:** Inserisci subito le spese condivise con la foto dello scontrino (carburante, pedaggi, sala prove, stampe merch) così i saldi restano precisi e nessuno deve rincorrere ricevute più tardi. Spese condivise e compensi dei concerti si dividono equamente per impostazione predefinita, e ogni singolo scontrino può essere diviso tra membri specifici quando serve.\n3. **Transparent Merch & Settle-Ups:** Le vendite del merch si dividono automaticamente tra i membri inclusi nel **Merch Cut**, e **[Settle Up](/it/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** chiude i saldi con il minor numero possibile di trasferimenti.\n\n---\n\n## Pronti a configurare lo spazio della band?\n\n1. **[Crea il Workspace della tua Band](/it/docs/Getting_Started/Creating_a_Band)** e blocca la Valuta Principale.\n2. **[Invita i membri della band](/it/docs/Getting_Started/Inviting_the_Band)** (o crea Shadow Profiles per chi non ha ancora scaricato l'app).\n3. Segui **[Il Primo Tour: Guida Rapida](/it/docs/Getting_Started/The_First_Tour)** per registrare la prima spesa, caricare il Merch Warehouse e chiudere i conti di uno show.\n",
+          "plainText": "Prima di iniziare: Lo Statuto della Band\n\nBandMath mantiene chiari i conti condivisi della band senza bisogno di un contratto di 20 pagine. L'app gestisce i calcoli—il vostro unico compito come band è seguire poche semplici abitudini di ordine.\n\n---\n\n Le 3 Regole nel Vostro Band Charter\n\n1. Ask First on Shared Spend: Chiedi sempre conferma ai tuoi compagni prima di mettere una spesa condivisa sul registro della band. I materiali personali (corde, bacchette, caffè) restano fuori dal registro.\n2. Log Everything as It Happens: Inserisci subito le spese condivise con la foto dello scontrino (carburante, pedaggi, sala prove, stampe merch) così i saldi restano precisi e nessuno deve rincorrere ricevute più tardi. Spese condivise e compensi dei concerti si dividono equamente per impostazione predefinita, e ogni singolo scontrino può essere diviso tra membri specifici quando serve.\n3. Transparent Merch & Settle-Ups: Le vendite del merch si dividono automaticamente tra i membri inclusi nel Merch Cut, e Settle Up chiude i saldi con il minor numero possibile di trasferimenti.\n\n---\n\n Pronti a configurare lo spazio della band?\n\n1. Crea il Workspace della tua Band e blocca la Valuta Principale.\n2. Invita i membri della band (o crea Shadow Profiles per chi non ha ancora scaricato l'app).\n3. Segui Il Primo Tour: Guida Rapida per registrare la prima spesa, caricare il Merch Warehouse e chiudere i conti di uno show.",
           "sections": [
             {
               "id": "overview",
@@ -42884,7 +42879,7 @@
             {
               "id": "le-3-regole-nel-vostro-band-charter",
               "heading": "Le 3 Regole nel Vostro Band Charter",
-              "content": "1. **`01 // Ask First on Shared Spend`:** Chiedi sempre conferma ai tuoi compagni prima di mettere una spesa condivisa sul registro della band. I materiali personali (corde, bacchette, caffè) restano fuori dal registro.\n2. **`02 // Log Everything as It Happens`:** Inserisci subito le spese condivise con la foto dello scontrino (carburante, pedaggi, sala prove, stampe merch) così i saldi restano precisi e nessuno deve rincorrere ricevute più tardi. Spese condivise e compensi dei concerti si dividono equamente per impostazione predefinita, e ogni singolo scontrino può essere diviso tra membri specifici quando serve.\n3. **`03 // Transparent Merch & Settle-Ups`:** Le vendite del merch si dividono automaticamente tra i membri inclusi nel **Merch Cut**, e **[Settle Up](/it/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** chiude i saldi con il minor numero possibile di trasferimenti.\n\n---",
+              "content": "1. **Ask First on Shared Spend:** Chiedi sempre conferma ai tuoi compagni prima di mettere una spesa condivisa sul registro della band. I materiali personali (corde, bacchette, caffè) restano fuori dal registro.\n2. **Log Everything as It Happens:** Inserisci subito le spese condivise con la foto dello scontrino (carburante, pedaggi, sala prove, stampe merch) così i saldi restano precisi e nessuno deve rincorrere ricevute più tardi. Spese condivise e compensi dei concerti si dividono equamente per impostazione predefinita, e ogni singolo scontrino può essere diviso tra membri specifici quando serve.\n3. **Transparent Merch & Settle-Ups:** Le vendite del merch si dividono automaticamente tra i membri inclusi nel **Merch Cut**, e **[Settle Up](/it/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** chiude i saldi con il minor numero possibile di trasferimenti.\n\n---",
               "screenshots": []
             },
             {
@@ -44388,15 +44383,15 @@
             "Stripe_QR_Codes"
           ],
           "url": "/it/docs/Merch_and_Payments/Stripe_QR_Codes",
-          "title": "Codici QR Stripe (`Pay by QR Code`)",
-          "sidebarLabel": "Codici QR Stripe (`Pay by QR Code`)",
+          "title": "Codici QR Stripe (Pay by QR Code)",
+          "sidebarLabel": "Codici QR Stripe (Pay by QR Code)",
           "position": 3,
           "body": "\nIl **Checkout con Codice QR Stripe** di BandMath offre un modo rapido e affidabile per accettare pagamenti con carta, Apple Pay e Google Pay dai fan direttamente dal loro telefono, senza bisogno di hardware NFC contactless. È anche il flusso di pagamento con carta richiesto per il [Touring multivaluta](/docs/Touring_Playbooks/cross-border-touring-one-home-currency) quando la tua band suona fuori dal proprio Paese di residenza, poiché Tap to Pay è limitato al Paese del tuo conto bancario Stripe.\n\n## Come funziona\n\nQuando registri un ordine di merch o un biglietto all'ingresso in **`SHOPPING CART`**:\n1. Prepara l'ordine in **Merch Store** (o **Door Ticket POS**) e apri **`SHOPPING CART`**.\n2. Tocca il pulsante **`Pay by QR Code`** subito sotto i metodi di pagamento **`Card`** e **`Cash`**.\n3. BandMath genera direttamente sul tuo schermo un codice QR di checkout univoco con scadenza a 30 minuti (insieme a **`Copy Payment Link`** se vuoi inviare al fan il link di pagamento via SMS o messaggio).\n4. Il fan inquadra il codice QR con la fotocamera dello smartphone (o apre il link copiato) e completa il pagamento su Stripe Hosted Checkout tramite **Apple Pay**, **Google Pay** o inserimento carta.\n\n![Pay by QR Code nel Carrello](https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/sheet_cart_review_merch.png)\n\n## Sincronizzazione in tempo reale ed evasione dell'ordine\n\nL'app BandMath resta in ascolto delle conferme webhook di Stripe in tempo reale:\n* Appena il fan completa il pagamento sul proprio telefono, BandMath chiude automaticamente la finestra del QR, scala l'inventario (o registra/emette i biglietti), accredita **`Band Bank`** e **`VAT RES.`** e apre la **finestra automatica di invio ricevuta email** per inviare subito la ricevuta al fan.\n\n### Verifica stato pagamento (Fallback)\n\nNei locali interrati o nei club con Wi-Fi debole, l'evento socket in tempo reale può occasionalmente arrivare in ritardo rispetto alla conferma del fan. Se il fan ti mostra la schermata di pagamento completato, tocca semplicemente **Check Payment Status** dentro la finestra del QR per recuperare direttamente lo stato dell'ordine: una volta confermato, BandMath completa la vendita e apre la **finestra automatica di invio ricevuta email**.\n\n## Annullare un ordine\n\nSe un fan cambia idea o lascia la fila prima di pagare, chiudi la finestra del codice QR. BandMath chiama immediatamente le API di Stripe per **invalidare esplicitamente quella sessione di checkout**, così il fan non potrà pagare più tardi un link QR scaduto o abbandonato dopo essersi allontanato.",
           "plainText": "Codici QR Stripe (Pay by QR Code)\n\nIl Checkout con Codice QR Stripe di BandMath offre un modo rapido e affidabile per accettare pagamenti con carta, Apple Pay e Google Pay dai fan direttamente dal loro telefono, senza bisogno di hardware NFC contactless. È anche il flusso di pagamento con carta richiesto per il Touring multivaluta quando la tua band suona fuori dal proprio Paese di residenza, poiché Tap to Pay è limitato al Paese del tuo conto bancario Stripe.\n\n Come funziona\n\nQuando registri un ordine di merch o un biglietto all'ingresso in SHOPPING CART:\n1. Prepara l'ordine in Merch Store (o Door Ticket POS) e apri SHOPPING CART.\n2. Tocca il pulsante Pay by QR Code subito sotto i metodi di pagamento Card e Cash.\n3. BandMath genera direttamente sul tuo schermo un codice QR di checkout univoco con scadenza a 30 minuti (insieme a Copy Payment Link se vuoi inviare al fan il link di pagamento via SMS o messaggio).\n4. Il fan inquadra il codice QR con la fotocamera dello smartphone (o apre il link copiato) e completa il pagamento su Stripe Hosted Checkout tramite Apple Pay, Google Pay o inserimento carta.\n\n Sincronizzazione in tempo reale ed evasione dell'ordine\n\nL'app BandMath resta in ascolto delle conferme webhook di Stripe in tempo reale:\n Appena il fan completa il pagamento sul proprio telefono, BandMath chiude automaticamente la finestra del QR, scala l'inventario (o registra/emette i biglietti), accredita Band Bank e VAT RES. e apre la finestra automatica di invio ricevuta email per inviare subito la ricevuta al fan.\n\n Verifica stato pagamento (Fallback)\n\nNei locali interrati o nei club con Wi-Fi debole, l'evento socket in tempo reale può occasionalmente arrivare in ritardo rispetto alla conferma del fan. Se il fan ti mostra la schermata di pagamento completato, tocca semplicemente Check Payment Status dentro la finestra del QR per recuperare direttamente lo stato dell'ordine: una volta confermato, BandMath completa la vendita e apre la finestra automatica di invio ricevuta email.\n\n Annullare un ordine\n\nSe un fan cambia idea o lascia la fila prima di pagare, chiudi la finestra del codice QR. BandMath chiama immediatamente le API di Stripe per invalidare esplicitamente quella sessione di checkout, così il fan non potrà pagare più tardi un link QR scaduto o abbandonato dopo essersi allontanato.",
           "sections": [
             {
               "id": "overview",
-              "heading": "Codici QR Stripe (`Pay by QR Code`)",
+              "heading": "Codici QR Stripe (Pay by QR Code)",
               "content": "Il **Checkout con Codice QR Stripe** di BandMath offre un modo rapido e affidabile per accettare pagamenti con carta, Apple Pay e Google Pay dai fan direttamente dal loro telefono, senza bisogno di hardware NFC contactless. È anche il flusso di pagamento con carta richiesto per il [Touring multivaluta](/docs/Touring_Playbooks/cross-border-touring-one-home-currency) quando la tua band suona fuori dal proprio Paese di residenza, poiché Tap to Pay è limitato al Paese del tuo conto bancario Stripe.",
               "screenshots": []
             },
@@ -46361,7 +46356,7 @@
           "ss": 3.7842,
           "esplicite": 3.7842,
           "break": 3.7842,
-          "01": 2.9369,
+          "01": 3.2734,
           "00": 2.0496,
           "accordatura": 3.7842,
           "interventi": 3.7842,
@@ -47194,7 +47189,6 @@
           "corde": 3.7842,
           "bacchette": 3.7842,
           "caffè": 3.7842,
-          "02": 3.2734,
           "log": 3.7842,
           "everything": 3.7842,
           "happens": 3.7842,
@@ -47211,7 +47205,6 @@
           "diviso": 2.6856,
           "specifici": 2.9369,
           "serve": 2.9369,
-          "03": 3.7842,
           "transparent": 3.7842,
           "settle-ups": 3.7842,
           "chiude": 3.2734,
@@ -47925,6 +47918,7 @@
           "perennemente": 3.7842,
           "sballati": 3.7842,
           "$0": 3.7842,
+          "02": 3.7842,
           "risolve": 3.2734,
           "immagina": 3.7842,
           "33%": 3.7842,

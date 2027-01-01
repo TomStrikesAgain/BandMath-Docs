@@ -12,9 +12,9 @@ BandMath utrzymuje wspólne finanse w pełnej przejrzystości bez potrzeby pisan
 
 ## 3 Zasady w Waszym Band Charter
 
-1. **`01 // Ask First on Shared Spend`:** Zawsze uzgadniaj z zespołem wspólny zakup, zanim wrzucisz go do księgi zespołu. Osobiste zużywalne rzeczy (struny, pałki, kawa) nie trafiają do księgi.
-2. **`02 // Log Everything as It Happens`:** Wpisuj wspólne wydatki od razu ze zdjęciem paragonu (paliwo, bramki, salka prób, produkcja merchu), żeby salda były zawsze aktualne i nikt nie musiał później gonić za rachunkami. Wspólne wydatki i gaże dzielą się domyślnie po równo, a każdy pojedynczy paragon można w razie potrzeby podzielić między wybrane osoby.
-3. **`03 // Transparent Merch & Settle-Ups`:** Sprzedaż merchu dzieli się automatycznie między członków objętych **Merch Cut**, a **[Settle Up](/pl/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** wyrównuje salda w najmniejszej liczbie przelewów.
+1. **Ask First on Shared Spend:** Zawsze uzgadniaj z zespołem wspólny zakup, zanim wrzucisz go do księgi zespołu. Osobiste zużywalne rzeczy (struny, pałki, kawa) nie trafiają do księgi.
+2. **Log Everything as It Happens:** Wpisuj wspólne wydatki od razu ze zdjęciem paragonu (paliwo, bramki, salka prób, produkcja merchu), żeby salda były zawsze aktualne i nikt nie musiał później gonić za rachunkami. Wspólne wydatki i gaże dzielą się domyślnie po równo, a każdy pojedynczy paragon można w razie potrzeby podzielić między wybrane osoby.
+3. **Transparent Merch & Settle-Ups:** Sprzedaż merchu dzieli się automatycznie między członków objętych **Merch Cut**, a **[Settle Up](/pl/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** wyrównuje salda w najmniejszej liczbie przelewów.
 
 ---
 

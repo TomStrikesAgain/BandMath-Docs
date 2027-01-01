@@ -81,7 +81,7 @@ export function renderInlineMarkdown(text: string): React.ReactNode[] {
       return (
         <code
           key={idx}
-          className="bg-white/[0.06] px-1.5 py-0.5 text-[0.86em] font-mono font-normal text-zinc-200 rounded-none"
+          className="font-semibold text-white"
         >
           {part.slice(1, -1)}
         </code>

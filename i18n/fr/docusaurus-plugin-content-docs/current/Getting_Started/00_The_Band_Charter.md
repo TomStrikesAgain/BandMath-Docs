@@ -12,9 +12,9 @@ BandMath garde les comptes du groupe limpides sans avoir besoin d'un contrat de 
 
 ## Les 3 Règles de Votre Charte du Groupe
 
-1. **`01 // Ask First on Shared Spend` :** Demandez toujours l'accord du groupe avant de passer un achat commun sur le grand livre. Les consommables personnels (cordes, baguettes, cafés) restent hors du grand livre.
-2. **`02 // Log Everything as It Happens` :** Enregistrez vos dépenses communes sur-le-champ avec une photo du reçu (carburant, péages, local de répétition, tirages merch) pour garder des soldes exacts sans courir après les justificatifs. Les frais communs et cachets se répartissent à parts égales par défaut, et chaque reçu peut être attribué à des membres précis au besoin.
-3. **`03 // Transparent Merch & Settle-Ups` :** Les ventes merch se répartissent automatiquement entre les membres inclus dans le **Merch Cut**, et **[Settle Up](/fr/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** solde les balances en un minimum de virements.
+1. **Ask First on Shared Spend :** Demandez toujours l'accord du groupe avant de passer un achat commun sur le grand livre. Les consommables personnels (cordes, baguettes, cafés) restent hors du grand livre.
+2. **Log Everything as It Happens :** Enregistrez vos dépenses communes sur-le-champ avec une photo du reçu (carburant, péages, local de répétition, tirages merch) pour garder des soldes exacts sans courir après les justificatifs. Les frais communs et cachets se répartissent à parts égales par défaut, et chaque reçu peut être attribué à des membres précis au besoin.
+3. **Transparent Merch & Settle-Ups :** Les ventes merch se répartissent automatiquement entre les membres inclus dans le **Merch Cut**, et **[Settle Up](/fr/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** solde les balances en un minimum de virements.
 
 ---
 

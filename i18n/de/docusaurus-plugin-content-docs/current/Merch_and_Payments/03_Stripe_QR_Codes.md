@@ -1,4 +1,4 @@
-# Stripe QR Codes (`Pay by QR Code`)
+# Stripe QR Codes (Pay by QR Code)
 
 Der **Stripe QR Code Checkout** von BandMath bietet eine schnelle, zuverlässige Möglichkeit, Karten-, Apple-Pay- und Google-Pay-Zahlungen direkt über das Smartphone des Fans anzunehmen – ganz ohne NFC-Kartenleser. Außerdem ist dies der erforderliche Karten-Workflow für **[Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**, wenn deine Band außerhalb ihres Heimatlandes spielt, da Tap to Pay auf das Heimatland deines Stripe-Kontos beschränkt ist.
 

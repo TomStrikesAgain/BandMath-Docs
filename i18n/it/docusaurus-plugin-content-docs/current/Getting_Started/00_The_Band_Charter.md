@@ -12,9 +12,9 @@ BandMath mantiene chiari i conti condivisi della band senza bisogno di un contra
 
 ## Le 3 Regole nel Vostro Band Charter
 
-1. **`01 // Ask First on Shared Spend`:** Chiedi sempre conferma ai tuoi compagni prima di mettere una spesa condivisa sul registro della band. I materiali personali (corde, bacchette, caffè) restano fuori dal registro.
-2. **`02 // Log Everything as It Happens`:** Inserisci subito le spese condivise con la foto dello scontrino (carburante, pedaggi, sala prove, stampe merch) così i saldi restano precisi e nessuno deve rincorrere ricevute più tardi. Spese condivise e compensi dei concerti si dividono equamente per impostazione predefinita, e ogni singolo scontrino può essere diviso tra membri specifici quando serve.
-3. **`03 // Transparent Merch & Settle-Ups`:** Le vendite del merch si dividono automaticamente tra i membri inclusi nel **Merch Cut**, e **[Settle Up](/it/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** chiude i saldi con il minor numero possibile di trasferimenti.
+1. **Ask First on Shared Spend:** Chiedi sempre conferma ai tuoi compagni prima di mettere una spesa condivisa sul registro della band. I materiali personali (corde, bacchette, caffè) restano fuori dal registro.
+2. **Log Everything as It Happens:** Inserisci subito le spese condivise con la foto dello scontrino (carburante, pedaggi, sala prove, stampe merch) così i saldi restano precisi e nessuno deve rincorrere ricevute più tardi. Spese condivise e compensi dei concerti si dividono equamente per impostazione predefinita, e ogni singolo scontrino può essere diviso tra membri specifici quando serve.
+3. **Transparent Merch & Settle-Ups:** Le vendite del merch si dividono automaticamente tra i membri inclusi nel **Merch Cut**, e **[Settle Up](/it/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** chiude i saldi con il minor numero possibile di trasferimenti.
 
 ---
 
