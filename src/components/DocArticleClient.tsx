@@ -352,7 +352,7 @@ export function DocArticleClient({
                 KB Hub
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-zinc-600" />
-              <span className="text-[#E5FE00]">{article.categoryLabel}</span>
+              <span className="text-zinc-300">{article.categoryLabel}</span>
             </div>
 
             {/* Article Title */}
@@ -371,7 +371,7 @@ export function DocArticleClient({
                     data-section-id={sec.id}
                     className={`scroll-mt-24 transition-colors p-4 -mx-4 border-l-2 ${
                       isActiveSec
-                        ? "border-l-[#E5FE00] bg-[#141414]/40"
+                        ? "border-l-[#E5FE00] bg-[#141414]/35"
                         : "border-l-transparent hover:border-l-white/20"
                     }`}
                   >
@@ -382,7 +382,7 @@ export function DocArticleClient({
                       >
                         <span>{renderInlineMarkdown(sec.heading)}</span>
                         {sec.screenshots.length > 0 && (
-                          <span className="hidden lg:inline-flex items-center gap-1 px-2 py-0.5 text-[10px] font-mono bg-[#141414] border border-white/15 text-[#E5FE00] rounded-none shrink-0">
+                          <span className="hidden lg:inline-flex items-center gap-1 px-2 py-0.5 text-[10px] font-mono bg-[#141414] border border-white/15 text-zinc-400 rounded-none shrink-0">
                             <Smartphone className="w-3 h-3" />
                             <span>
                               {sec.screenshots.length}{" "}
@@ -555,7 +555,7 @@ export function DocArticleClient({
                   /* Conceptual / Legal Article Fallback Outline Viewer */
                   <div className="w-full h-full flex flex-col justify-between p-5 bg-[#0A0A0A] border border-white/12 rounded-none">
                     <div>
-                      <div className="flex items-center gap-2 text-xs font-mono text-[#E5FE00] mb-2">
+                      <div className="flex items-center gap-2 text-xs font-mono text-zinc-400 mb-2">
                         <Layers className="w-4 h-4" />
                         <span>GUIDE SECTION OUTLINE</span>
                       </div>

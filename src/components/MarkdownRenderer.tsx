@@ -30,7 +30,7 @@ function SupportEmailCopySpan() {
     <button
       type="button"
       onClick={handleCopy}
-      className="inline-flex items-center gap-1.5 font-semibold text-[#E5FE00] underline decoration-[#E5FE00]/60 underline-offset-4 hover:text-white cursor-pointer"
+      className="inline-flex items-center gap-1.5 font-medium text-white underline decoration-white/30 underline-offset-4 hover:text-[#E5FE00] hover:decoration-[#E5FE00] transition-colors cursor-pointer"
       title="Click to copy support@itsbandmath.com"
     >
       <span>{copied ? "Copied!" : "support@itsbandmath.com"}</span>
@@ -81,7 +81,7 @@ export function renderInlineMarkdown(text: string): React.ReactNode[] {
       return (
         <code
           key={idx}
-          className="bg-[#1C1C1C] border border-white/15 px-1.5 py-0.5 text-[0.85em] font-mono text-[#E5FE00] rounded-none"
+          className="bg-white/[0.06] px-1.5 py-0.5 text-[0.86em] font-mono font-normal text-zinc-200 rounded-none"
         >
           {part.slice(1, -1)}
         </code>
@@ -98,7 +98,7 @@ export function renderInlineMarkdown(text: string): React.ReactNode[] {
             href={href}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-medium text-[#E5FE00] underline decoration-[#E5FE00]/50 underline-offset-4 hover:decoration-[#E5FE00]"
+            className="font-medium text-white underline decoration-white/30 underline-offset-4 hover:text-[#E5FE00] hover:decoration-[#E5FE00] transition-colors"
           >
             {renderInlineMarkdown(label)}
           </a>
@@ -108,7 +108,7 @@ export function renderInlineMarkdown(text: string): React.ReactNode[] {
         <Link
           key={idx}
           href={href}
-          className="font-medium text-[#E5FE00] underline decoration-[#E5FE00]/50 underline-offset-4 hover:decoration-[#E5FE00]"
+          className="font-medium text-white underline decoration-white/30 underline-offset-4 hover:text-[#E5FE00] hover:decoration-[#E5FE00] transition-colors"
         >
           {renderInlineMarkdown(label)}
         </Link>
@@ -194,44 +194,44 @@ export function MarkdownBlocks({
         { border: string; bg: string; badge: string; label: string; Icon: React.ComponentType<{ className?: string }> }
       > = {
         note: {
-          border: "border-l-4 border-l-zinc-300 border border-white/12",
-          bg: "bg-[#141414]",
-          badge: "text-zinc-200",
+          border: "border border-white/12",
+          bg: "bg-[#121212]",
+          badge: "text-zinc-300",
           label: customTitle || "NOTE",
           Icon: Info,
         },
         info: {
-          border: "border-l-4 border-l-sky-400 border border-white/12",
-          bg: "bg-[#141414]",
-          badge: "text-sky-400",
+          border: "border border-white/12",
+          bg: "bg-[#121212]",
+          badge: "text-zinc-200",
           label: customTitle || "INFO",
           Icon: Info,
         },
         tip: {
-          border: "border-l-4 border-l-[#E5FE00] border border-white/12",
-          bg: "bg-[#141414]",
-          badge: "text-[#E5FE00]",
+          border: "border border-white/15",
+          bg: "bg-[#121212]",
+          badge: "text-zinc-200",
           label: customTitle || "PRO TIP",
           Icon: Lightbulb,
         },
         warning: {
-          border: "border-l-4 border-l-amber-400 border border-white/12",
-          bg: "bg-[#141414]",
-          badge: "text-amber-400",
+          border: "border border-amber-400/25",
+          bg: "bg-[#121212]",
+          badge: "text-amber-300/90",
           label: customTitle || "WARNING",
           Icon: AlertTriangle,
         },
         caution: {
-          border: "border-l-4 border-l-amber-400 border border-white/12",
-          bg: "bg-[#141414]",
-          badge: "text-amber-400",
+          border: "border border-amber-400/25",
+          bg: "bg-[#121212]",
+          badge: "text-amber-300/90",
           label: customTitle || "CAUTION",
           Icon: AlertTriangle,
         },
         danger: {
-          border: "border-l-4 border-l-red-500 border border-white/12",
-          bg: "bg-[#141414]",
-          badge: "text-red-400",
+          border: "border border-red-500/25",
+          bg: "bg-[#121212]",
+          badge: "text-red-300/90",
           label: customTitle || "IMPORTANT",
           Icon: ShieldAlert,
         },
@@ -245,8 +245,8 @@ export function MarkdownBlocks({
           key={`adm-${i}`}
           className={`my-5 p-4 rounded-none ${st.bg} ${st.border}`}
         >
-          <div className={`flex items-center gap-2 text-xs font-bold uppercase tracking-wider mb-2 ${st.badge}`}>
-            <IconComp className="w-4 h-4 shrink-0" />
+          <div className={`flex items-center gap-2 text-[11px] font-mono font-semibold uppercase tracking-wider mb-2 ${st.badge}`}>
+            <IconComp className="w-3.5 h-3.5 shrink-0" />
             <span>{renderInlineMarkdown(st.label)}</span>
           </div>
           <div className="text-sm text-zinc-300 leading-relaxed space-y-2">
@@ -318,9 +318,9 @@ export function MarkdownBlocks({
           <button
             type="button"
             onClick={() => onSelectScreenshot?.(matchedScreen)}
-            className="hidden lg:inline-flex items-center gap-2 px-3 py-1.5 bg-[#141414] hover:bg-[#1C1C1C] border border-white/15 hover:border-[#E5FE00] text-xs font-mono text-zinc-300 hover:text-[#E5FE00] transition-colors cursor-pointer rounded-none"
+            className="group hidden lg:inline-flex items-center gap-2 px-3 py-1.5 bg-[#141414] hover:bg-[#1C1C1C] border border-white/15 hover:border-[#E5FE00] text-xs font-mono text-zinc-300 hover:text-[#E5FE00] transition-colors cursor-pointer rounded-none"
           >
-            <Smartphone className="w-3.5 h-3.5 text-[#E5FE00]" />
+            <Smartphone className="w-3.5 h-3.5 text-zinc-400 group-hover:text-[#E5FE00] transition-colors" />
             <span>{matchedScreen.alt || "Inspect in Right-Rail Phone Viewer"}</span>
           </button>
 
@@ -328,7 +328,7 @@ export function MarkdownBlocks({
           <button
             type="button"
             onClick={() => onOpenMobilePeek?.(matchedScreen)}
-            className="inline-flex lg:hidden items-center gap-2 px-3.5 py-2 bg-[#141414] active:bg-[#1C1C1C] border border-[#E5FE00]/60 text-xs font-mono font-semibold text-[#E5FE00] rounded-none"
+            className="inline-flex lg:hidden items-center gap-2 px-3.5 py-2 bg-[#141414] active:bg-[#1C1C1C] border border-white/20 text-xs font-mono font-semibold text-zinc-200 rounded-none"
           >
             <span>{mobileButtonLabel}:</span>
             <span className="text-white font-sans font-normal">
@@ -429,7 +429,7 @@ export function MarkdownBlocks({
         i++;
       }
       elements.push(
-        <ul key={`ul-${i}`} className="my-3 space-y-2 pl-5 list-disc marker:text-[#E5FE00]">
+        <ul key={`ul-${i}`} className="my-3 space-y-2 pl-5 list-disc marker:text-zinc-500">
           {items.map((item, idx) => (
             <li key={idx} className="text-zinc-300 leading-relaxed text-[15px]">
               {renderInlineMarkdown(item)}
@@ -454,7 +454,7 @@ export function MarkdownBlocks({
         <ol key={`ol-${i}`} className="my-3 space-y-2.5">
           {items.map((item, idx) => (
             <li key={idx} className="flex items-start gap-3 text-zinc-300 leading-relaxed text-[15px]">
-              <span className="inline-flex items-center justify-center w-6 h-6 shrink-0 bg-[#141414] border border-white/15 font-mono text-xs font-bold text-[#E5FE00] mt-0.5 rounded-none">
+              <span className="inline-flex items-center justify-center w-6 h-6 shrink-0 bg-[#141414] border border-white/12 font-mono text-xs font-medium text-zinc-400 mt-0.5 rounded-none">
                 {item.num}
               </span>
               <div className="flex-1">{renderInlineMarkdown(item.text)}</div>
@@ -482,7 +482,7 @@ export function MarkdownBlocks({
       elements.push(
         <blockquote
           key={`bq-${i}`}
-          className="my-4 pl-4 border-l-2 border-[#E5FE00] italic text-zinc-300 text-sm"
+          className="my-4 p-4 bg-[#121212] border border-white/10 italic text-zinc-300 text-sm rounded-none"
         >
           {renderInlineMarkdown(quoteLines.join(" "))}
         </blockquote>

@@ -359,4 +359,19 @@ test("KbShell footer replaces Bootstrapper link with Get BandMath Free CTA and t
   assert.equal(src.includes("getSmartAppLaunchUrl"), true);
   assert.equal(src.includes("trackDocsCtaClick"), true);
   assert.equal(src.includes('"kb_footer_get_app"'), true);
+  assert.equal(src.includes("AI Hub"), false);
+  assert.equal(src.includes("Zero spreadsheet chaos"), false);
+  assert.equal(src.includes("FAQ"), true);
+  assert.equal(src.includes("Search"), true);
+});
+
+test("MarkdownRenderer avoids nested vertical bars and neon-yellow inline code boxes", () => {
+  const mdPath = path.resolve(
+    path.dirname(fileURLToPath(import.meta.url)),
+    "../src/components/MarkdownRenderer.tsx"
+  );
+  const src = fs.readFileSync(mdPath, "utf8");
+  assert.equal(src.includes("border-l-4"), false);
+  assert.equal(src.includes("border-l-2 border-[#E5FE00]"), false);
+  assert.equal(src.includes("bg-[#1C1C1C] border border-white/15 px-1.5 py-0.5 text-[0.85em] font-mono text-[#E5FE00]"), false);
 });
