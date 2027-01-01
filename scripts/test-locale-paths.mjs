@@ -135,6 +135,10 @@ test("UI_STRINGS shares identical non-empty keys across all 6 locales and KbLand
     enKeys.includes("categoriesSubtitle"),
     "Expected categoriesSubtitle in UI_STRINGS"
   );
+  assert.ok(
+    enKeys.includes("getAppFreeCta"),
+    "Expected getAppFreeCta in UI_STRINGS"
+  );
 
   for (const locale of locales) {
     const entry = UI_STRINGS[locale];

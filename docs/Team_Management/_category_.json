@@ -1,4 +1,8 @@
 {
-  "label": "Team Management",
-  "position": 3
+  "label": "Team & Roles",
+  "position": 7,
+  "link": {
+    "type": "generated-index",
+    "description": "Team & Roles"
+  }
 }

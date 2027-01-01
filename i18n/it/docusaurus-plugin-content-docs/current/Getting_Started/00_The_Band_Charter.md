@@ -60,8 +60,8 @@ Una domanda frequente delle nuove band è: *"Non dovremmo far versare a tutti `�
 In pratica, raccogliere contanti in anticipo crea più attrito di quanto ne risolva. **Aspettare di comprare solo quando serve davvero — e lasciare che una persona paghi e registri la spesa — elimina un intero livello di resistenza:**
 
 1. **Zero attriti prematuri:** Con una cassa comune anticipata, tutti devono accettare di tirar fuori soldi *prima* ancora di sapere per cosa verranno spesi. Quando i membri della band hanno disponibilità economiche diverse di settimana in settimana, i versamenti mensili forzati generano esitazione e stress silenzioso.
-2. **Equilibrio naturale nel tempo:** Su BandMath aspetti finché la band non ha davvero bisogno di noleggiare il furgone o stampare le magliette. Una persona paga, fotografa lo scontrino in **[Il Registro (The Ledger)](../Features/01_The_Ledger.md)** e la quota di ciascuno si aggiorna automaticamente. La settimana dopo, un altro membro copre carburante e caparre degli hotel — così i saldi spesso si bilanciano naturalmente senza continui passaggi di contanti.
-3. **Saldare i conti meno spesso:** Poiché BandMath traccia ogni centesimo fino all'ultimo penny (tramite **[L'algoritmo Penny Catcher](../Features/06_The_Penny_Catcher.md)**), non devi fare i conti dopo ogni singola prova. Il vostro Statuto può stabilire che la band pareggia **[Standings](../Features/01_The_Ledger.md#automated-debt-settlement)** una volta al mese, alla fine di ogni tour, oppure ogni volta che il saldo di un singolo membro supera una soglia concordata (ad esempio `±€150`).
+2. **Equilibrio naturale nel tempo:** Su BandMath aspetti finché la band non ha davvero bisogno di noleggiare il furgone o stampare le magliette. Una persona paga, fotografa lo scontrino in **[Il Registro (The Ledger)](/it/docs/Ledger_and_Treasury/The_Ledger)** e la quota di ciascuno si aggiorna automaticamente. La settimana dopo, un altro membro copre carburante e caparre degli hotel — così i saldi spesso si bilanciano naturalmente senza continui passaggi di contanti.
+3. **Saldare i conti meno spesso:** Poiché BandMath traccia ogni centesimo fino all'ultimo penny (tramite **[L'algoritmo Penny Catcher](/it/docs/Ledger_and_Treasury/The_Penny_Catcher)**), non devi fare i conti dopo ogni singola prova. Il vostro Statuto può stabilire che la band pareggia **[Standings](/it/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** una volta al mese, alla fine di ogni tour, oppure ogni volta che il saldo di un singolo membro supera una soglia concordata (ad esempio `±€150`).
 
 :::tip Risorsa prevista: Modello di Statuto della Band copiabile
 Vuoi una base pronta da duplicare in 60 secondi? Stiamo preparando un **Modello di Statuto della Band** gratuito e copiabile (con regole sulle spese, limiti di autonomia, esclusioni dalla ripartizione merch e calendario dei saldi) che la tua band può copiare e personalizzare prima di partire.
@@ -74,13 +74,13 @@ Vuoi una base pronta da duplicare in 60 secondi? Stiamo preparando un **Modello 
 Nessuno vuole "un'altra app" sul telefono solo per averne una in più. Se un foglio di calcolo ti sembra già sufficiente, perché passare a BandMath?
 
 1. **Toglie pressione alle dinamiche di gruppo:** I fogli di calcolo falliscono in tour. Gli scontrini si stropicciano in tasca, le formule si rompono alle 2 di notte, una sola persona finisce a fare il contabile non pagato della band e i piccoli errori diventano conversazioni imbarazzanti. BandMath automatizza la contabilità interna — scontrini, costo del venduto dell'inventario merch, accantonamenti fiscali e compensazione dei debiti con il minimo numero di trasferimenti — così i soldi restano noiosi e le amicizie restano intatte.
-2. **Lo stesso schema scala su Venue, Promoter e Tour Manager:** BandMath non si ferma alla cassa interna del furgone. Quando entri in un club a fine serata, **[La Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)** applica esattamente la stessa filosofia trasparente tra organizzazioni *esterne*, permettendo a Venue, Promoter, Tour Manager e a ogni Band in cartellone di dividere incassi dei biglietti, contanti all'ingresso e spese del concerto in modo pulito e senza fogli di calcolo.
+2. **Lo stesso schema scala su Venue, Promoter e Tour Manager:** BandMath non si ferma alla cassa interna del furgone. Quando entri in un club a fine serata, **[La Closing Room](/it/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)** applica esattamente la stessa filosofia trasparente tra organizzazioni *esterne*, permettendo a Venue, Promoter, Tour Manager e a ogni Band in cartellone di dividere incassi dei biglietti, contanti all'ingresso e spese del concerto in modo pulito e senza fogli di calcolo.
 
 ---
 
 ## Pronto a configurare il tuo workspace?
 
 Una volta che la band ha concordato il proprio statuto, siete pronti a metterlo in pratica in cinque minuti:
-1. **[Crea il workspace della tua band](./01_Creating_a_Band.md)** e blocca la tua Valuta principale.
-2. **[Invita i membri della band](./02_Inviting_the_Band.md)** (o crea gli Shadow Profile per chi non ha ancora scaricato l'app).
-3. Segui **[Il Primo Tour: Guida rapida](./00_The_First_Tour.md)** per registrare la prima spesa, caricare il Merch Warehouse e chiudere i conti di un concerto.
+1. **[Crea il workspace della tua band](/it/docs/Getting_Started/Creating_a_Band)** e blocca la tua Valuta principale.
+2. **[Invita i membri della band](/it/docs/Getting_Started/Inviting_the_Band)** (o crea gli Shadow Profile per chi non ha ancora scaricato l'app).
+3. Segui **[Il Primo Tour: Guida rapida](/it/docs/Getting_Started/The_First_Tour)** per registrare la prima spesa, caricare il Merch Warehouse e chiudere i conti di un concerto.

@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 5
 sidebar_label: Terminales de Puerta, Entregas de Caja y Modo Bouncer
 ---
 # POS de Entradas en Puerta, Cajas de Taquilla y Modo Bouncer
@@ -23,7 +23,7 @@ En un concierto en vivo, el organizador que gestionó la preventa online no siem
 
 ![Sold! Email Receipt con Opción Skip](./assets/email-receipt-skip.png)
 
-4. **Compensación Automática en Mesa de Cierre:** En [The Closing Room](./04_Multi_Band_Closing_Room.md), BandMath separa `Web Sales Net` de `Door Sales Net` por custodio y descuenta automáticamente el efectivo ya cobrado en puerta frente a los pagos finales.
+4. **Compensación Automática en Mesa de Cierre:** En [The Closing Room](/es/docs/Events_and_Closing_Room/Multi_Band_Closing_Room), BandMath separa `Web Sales Net` de `Door Sales Net` por custodio y descuenta automáticamente el efectivo ya cobrado en puerta frente a los pagos finales.
 
 ---
 

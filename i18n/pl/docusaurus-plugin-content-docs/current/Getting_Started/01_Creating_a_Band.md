@@ -25,29 +25,29 @@ BandMath obsługuje cztery organizacyjne role przestrzeni roboczej — oraz wydz
 * **Tour Manager:** Odblokowuje 3-zakładkową przestrzeń rozliczeń i produkcji trasową stworzoną do advance'owania koncertów, zarządzania wspólną pulą koncertową (Shared Show Pot) przy wielozespołowych składach oraz weryfikacji wypłat.
 
 :::tip Przełączaj przestrzenie robocze w dowolnej chwili (`Switch Workspace`)
-Łączysz kilka ról na lokalnej scenie — na przykład grasz na basie w dwóch zespołach, a w weekendy organizujesz koncerty klubowe? Otwórz **Menu Drawer (`≡`)** w prawym górnym rogu i stuknij **`Switch Workspace`**, aby płynnie przeskakiwać między profilami **Artist**, **Promoter**, **Venue** i **Tour Manager** na jednym koncie. Zobacz [Szybki start dla Promoterów, Klubów i Tour Managerów](./03_Venues_and_Tour_Managers.md), aby poznać scenariusze pracy organizacji zewnętrznych.
+Łączysz kilka ról na lokalnej scenie — na przykład grasz na basie w dwóch zespołach, a w weekendy organizujesz koncerty klubowe? Otwórz **Menu Drawer (`≡`)** w prawym górnym rogu i stuknij **`Switch Workspace`**, aby płynnie przeskakiwać między profilami **Artist**, **Promoter**, **Venue** i **Tour Manager** na jednym koncie. Zobacz [Szybki start dla Promoterów, Klubów i Tour Managerów](/pl/docs/Getting_Started/Venues_and_Tour_Managers), aby poznać scenariusze pracy organizacji zewnętrznych.
 :::
 
 ## 3. Konfiguracja profilu zespołu (2-etapowy onboarding i logo zespołu)
 
 Podczas tworzenia nowej przestrzeni **Band** (podczas rejestracji lub przez **Create new band**) BandMath prowadzi Cię przez szybki **2-etapowy kreator wdrożenia**:
 1. **Dane zespołu i opcjonalne logo zespołu (Band Logo):** Wpisz nazwę zespołu, swoją nazwę członka w zespole, wybierz **Walutę bazową (`Base Currency`)** (`EUR €`, `USD $`, `GBP £` itd.) i opcjonalnie wgraj **Band Logo** (`PNG`, `JPG` lub `WebP`). Twoje logo pojawi się automatycznie na górze 1-stronicowych plików **Setlist PDF** do druku — a później w każdej chwili możesz je wgrać, podmienić lub usunąć w **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`**.
-2. **Skład i Karta Zespołu (Roster & Band Charter):** Od razu dodaj kolegów i koleżanki z zespołu jako [Shadow Profiles](../Team_Management/02_Shadow_Profiles.md) (każda osoba z 6-znakowym kodem zaproszenia) i przejrzyj zasady swojej [Karty Zespołu](./00_The_Band_Charter.md) — w tym to, czy poszczególni członkowie uczestniczą w podziale przychodów z merchu.
+2. **Skład i Karta Zespołu (Roster & Band Charter):** Od razu dodaj kolegów i koleżanki z zespołu jako [Shadow Profiles](/pl/docs/Team_Management/Shadow_Profiles) (każda osoba z 6-znakowym kodem zaproszenia) i przejrzyj zasady swojej [Karty Zespołu](/pl/docs/Getting_Started/The_Band_Charter) — w tym to, czy poszczególni członkowie uczestniczą w podziale przychodów z merchu.
 
 ![Onboarding zespołu i logo](./assets/onboarding-new-band.png)
 
 ![Karta Zespołu (Band Charter)](./assets/band-charter-sheet.png)
 
 :::note Waluta domowa blokuje się trwale po pierwszej aktywności (`BASE CURRENCY 🔒 LOCKED`)
-BandMath prowadzi wszystkie księgi `1:1` w dokładnych centach/groszach całkowitych w wybranej **Walucie domowej (Home Currency)**. W nowym, pustym zespole możesz jeszcze przejrzeć ustawienia waluty przed startem, jednak **z chwilą zapisania jakiejkolwiek transakcji, zamówienia merchu lub wydarzenia Twoja Base Currency zostaje trwale zablokowana (`LOCKED`)**, aby zachować spójność historycznej księgowości, wyceny kosztów magazynu oraz wypłat Stripe. Gdy ruszasz w trasę zagraniczną, przeczytaj **[Trasy wielowalutowe](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
+BandMath prowadzi wszystkie księgi `1:1` w dokładnych centach/groszach całkowitych w wybranej **Walucie domowej (Home Currency)**. W nowym, pustym zespole możesz jeszcze przejrzeć ustawienia waluty przed startem, jednak **z chwilą zapisania jakiejkolwiek transakcji, zamówienia merchu lub wydarzenia Twoja Base Currency zostaje trwale zablokowana (`LOCKED`)**, aby zachować spójność historycznej księgowości, wyceny kosztów magazynu oraz wypłat Stripe. Gdy ruszasz w trasę zagraniczną, przeczytaj **[Trasy wielowalutowe](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**.
 :::
 
 ## 4. Domyślne konta systemowe
 
 Każda nowa przestrzeń zespołu automatycznie tworzy trzy wbudowane konta systemowe w składzie zespołu, które zasilają księgowość podwójnego zapisu:
-1. **[The Band Bank](../Team_Management/04_The_Band_Bank.md):** Reprezentuje wspólne środki zgromadzone na firmowym koncie bankowym zespołu.
-2. **[The Cash Box (`Cashbox`)](../Team_Management/05_The_Cash_Box.md):** Śledzi fizyczne banknoty leżące w kasetce przy stoisku z merchem lub w saszetce z rozliczeń koncertowych przed wpłatą lub uzgodnieniem.
-3. **[The VAT Bank (`VAT RES.`)](../Team_Management/06_The_VAT_Bank.md):** Automatycznie odkłada podatek VAT lub podatek od sprzedaży pobrany od fanów, abyście nigdy przypadkowo nie wydali pieniędzy należnych urzędowi skarbowemu.
+1. **[The Band Bank](/pl/docs/Ledger_and_Treasury/The_Band_Bank):** Reprezentuje wspólne środki zgromadzone na firmowym koncie bankowym zespołu.
+2. **[The Cash Box (`Cashbox`)](/pl/docs/Ledger_and_Treasury/The_Cash_Box):** Śledzi fizyczne banknoty leżące w kasetce przy stoisku z merchem lub w saszetce z rozliczeń koncertowych przed wpłatą lub uzgodnieniem.
+3. **[The VAT Bank (`VAT RES.`)](/pl/docs/Ledger_and_Treasury/The_VAT_Bank):** Automatycznie odkłada podatek VAT lub podatek od sprzedaży pobrany od fanów, abyście nigdy przypadkowo nie wydali pieniędzy należnych urzędowi skarbowemu.
 
 Tych kont systemowych nie można usunąć i są one automatycznie wykluczane z podziału kosztów między członkami zespołu.
 
@@ -64,4 +64,4 @@ Aby przełączyć aktywną przestrzeń roboczą w dowolnym momencie:
 
 ## Kolejne kroki
 
-Po utworzeniu przestrzeni zespołu automatycznie otrzymujesz rolę **Admin**. Następnie uzupełnij skład zespołu, [zapraszając członków zespołu](./02_Inviting_the_Band.md).
+Po utworzeniu przestrzeni zespołu automatycznie otrzymujesz rolę **Admin**. Następnie uzupełnij skład zespołu, [zapraszając członków zespołu](/pl/docs/Getting_Started/Inviting_the_Band).

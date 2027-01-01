@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
   ChevronRight,
@@ -34,6 +34,14 @@ import {
   resolveDocScreenshotUrl,
   toEnglishDocScreenshotFallback,
 } from "@/lib/screenshotCdn";
+import {
+  computeNextSidebarScrollTop,
+  readSavedSidebarScrollTop,
+  writeSavedSidebarScrollTop,
+} from "@/lib/sidebarScroll";
+
+const useIsomorphicLayoutEffect =
+  typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
 type PhoneBottomNavConfig = {
   mode: "band" | "external";
@@ -124,11 +132,18 @@ export function DocArticleClient({
     article.screenshots[0] || null
   );
   const [lightboxScreen, setLightboxScreen] = useState<DocScreenshot | null>(null);
+  const [lightboxZoom, setLightboxZoom] = useState<"fit" | "100" | "150">("fit");
+  const [lightboxFullscreen, setLightboxFullscreen] = useState(false);
+  const [lightboxNaturalWidth, setLightboxNaturalWidth] = useState<number | null>(
+    null
+  );
   const [mobilePeekScreen, setMobilePeekScreen] = useState<DocScreenshot | null>(
     null
   );
   const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
   const activeScreenshotImgRef = useRef<HTMLImageElement | null>(null);
+  const desktopSidebarScrollRef = useRef<HTMLDivElement | null>(null);
+  const mobileSidebarScrollRef = useRef<HTMLDivElement | null>(null);
 
   // Recover from SSR pre-hydration image load failures that happened before React attached onError
   useEffect(() => {
@@ -145,6 +160,110 @@ export function DocArticleClient({
     setMobileSidebarOpen(false);
     setMobilePeekScreen(null);
   }, [article.id, article.sections, article.screenshots]);
+
+  // Reset lightbox zoom/naturalWidth on screenshot change, and fullscreen when closed
+  useEffect(() => {
+    setLightboxZoom("fit");
+    setLightboxNaturalWidth(null);
+    if (!lightboxScreen) {
+      setLightboxFullscreen(false);
+    }
+  }, [lightboxScreen]);
+
+  // Keyboard navigation & controls while desktop lightbox is open
+  useEffect(() => {
+    if (!lightboxScreen) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setLightboxScreen(null);
+      } else if (e.key === "ArrowLeft" && article.screenshots.length > 1) {
+        const idx = article.screenshots.findIndex(
+          (s) => s.id === lightboxScreen.id
+        );
+        const prevIdx =
+          idx >= 0
+            ? (idx - 1 + article.screenshots.length) % article.screenshots.length
+            : article.screenshots.length - 1;
+        setLightboxScreen(article.screenshots[prevIdx]);
+      } else if (e.key === "ArrowRight" && article.screenshots.length > 1) {
+        const idx = article.screenshots.findIndex(
+          (s) => s.id === lightboxScreen.id
+        );
+        const nextIdx =
+          idx >= 0 ? (idx + 1) % article.screenshots.length : 0;
+        setLightboxScreen(article.screenshots[nextIdx]);
+      } else if (e.key === "z" || e.key === "Z") {
+        setLightboxZoom((z) =>
+          z === "fit" ? "100" : z === "100" ? "150" : "fit"
+        );
+      } else if (e.key === "f" || e.key === "F") {
+        setLightboxFullscreen((prev) => !prev);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [lightboxScreen, article.screenshots]);
+
+  // Restore desktop sidebar scroll position and ensure active item is visible
+  useIsomorphicLayoutEffect(() => {
+    const container = desktopSidebarScrollRef.current;
+    if (!container) return;
+
+    const savedTop = readSavedSidebarScrollTop(locale);
+    if (savedTop !== null) {
+      container.scrollTop = savedTop;
+    }
+
+    const activeEl = container.querySelector<HTMLElement>(
+      '[data-sidebar-active="true"]'
+    );
+    if (!activeEl || container.clientHeight <= 0) return;
+
+    const containerRect = container.getBoundingClientRect();
+    const activeRect = activeEl.getBoundingClientRect();
+    const nextTop = computeNextSidebarScrollTop({
+      currentScrollTop: container.scrollTop,
+      containerTop: containerRect.top,
+      containerBottom: containerRect.bottom,
+      containerHeight: container.clientHeight,
+      activeTop: activeRect.top,
+      activeBottom: activeRect.bottom,
+      activeHeight: activeRect.height,
+    });
+
+    if (nextTop !== null) {
+      container.scrollTop = nextTop;
+      writeSavedSidebarScrollTop(locale, nextTop);
+    }
+  }, [article.id, locale]);
+
+  // Center active item inside mobile sidebar drawer when opened
+  useIsomorphicLayoutEffect(() => {
+    if (!mobileSidebarOpen) return;
+    const mobileContainer = mobileSidebarScrollRef.current;
+    if (!mobileContainer) return;
+
+    const activeEl = mobileContainer.querySelector<HTMLElement>(
+      '[data-sidebar-active="true"]'
+    );
+    if (!activeEl || mobileContainer.clientHeight <= 0) return;
+
+    const containerRect = mobileContainer.getBoundingClientRect();
+    const activeRect = activeEl.getBoundingClientRect();
+    const nextTop = computeNextSidebarScrollTop({
+      currentScrollTop: mobileContainer.scrollTop,
+      containerTop: containerRect.top,
+      containerBottom: containerRect.bottom,
+      containerHeight: mobileContainer.clientHeight,
+      activeTop: activeRect.top,
+      activeBottom: activeRect.bottom,
+      activeHeight: activeRect.height,
+    });
+
+    if (nextTop !== null) {
+      mobileContainer.scrollTop = nextTop;
+    }
+  }, [mobileSidebarOpen, article.id, locale]);
 
   // Center-of-viewport scroll pinning to sync active step & right-rail phone screen
   useEffect(() => {
@@ -243,6 +362,15 @@ export function DocArticleClient({
                 <li key={item.id}>
                   <Link
                     href={item.url}
+                    data-sidebar-active={isActive ? "true" : undefined}
+                    onClick={() => {
+                      if (desktopSidebarScrollRef.current) {
+                        writeSavedSidebarScrollTop(
+                          locale,
+                          desktopSidebarScrollRef.current.scrollTop
+                        );
+                      }
+                    }}
                     className={`flex items-center justify-between pl-3 pr-2.5 py-2 text-xs transition-colors rounded-none -ml-px border-l-2 ${
                       isActive
                         ? "border-l-[#E5FE00] bg-[#141414] text-[#E5FE00] font-semibold"
@@ -283,6 +411,15 @@ export function DocArticleClient({
                 <li key={item.id}>
                   <Link
                     href={item.url}
+                    data-sidebar-active={isActive ? "true" : undefined}
+                    onClick={() => {
+                      if (desktopSidebarScrollRef.current) {
+                        writeSavedSidebarScrollTop(
+                          locale,
+                          desktopSidebarScrollRef.current.scrollTop
+                        );
+                      }
+                    }}
                     className={`flex items-center justify-between pl-3 pr-2.5 py-2 text-xs transition-colors rounded-none -ml-px border-l-2 ${
                       isActive
                         ? "border-l-[#E5FE00] bg-[#141414] text-[#E5FE00] font-semibold"
@@ -313,7 +450,10 @@ export function DocArticleClient({
             className="fixed inset-0 bg-black/80"
             onClick={() => setMobileSidebarOpen(false)}
           />
-          <div className="relative z-10 w-80 max-w-[85vw] bg-[#0A0A0A] border-r border-white/15 h-full overflow-y-auto p-4">
+          <div
+            ref={mobileSidebarScrollRef}
+            className="relative z-10 w-80 max-w-[85vw] bg-[#0A0A0A] border-r border-white/15 h-full overflow-y-auto p-4"
+          >
             <div className="flex items-center justify-between pb-4 mb-4 border-b border-white/15">
               <span className="font-display font-bold text-sm text-[#E5FE00]">
                 KNOWLEDGE BASE GUIDES
@@ -336,7 +476,13 @@ export function DocArticleClient({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* LEFT COLUMN: Category Navigation Sidebar (3 cols on lg) */}
           <aside className="hidden lg:block lg:col-span-3 py-8 pr-4 border-r border-white/12">
-            <div className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pr-2">
+            <div
+              ref={desktopSidebarScrollRef}
+              onScroll={(e) =>
+                writeSavedSidebarScrollTop(locale, e.currentTarget.scrollTop)
+              }
+              className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pr-2"
+            >
               {SidebarContent}
             </div>
           </aside>
@@ -352,7 +498,7 @@ export function DocArticleClient({
                 KB Hub
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-zinc-600" />
-              <span className="text-[#E5FE00]">{article.categoryLabel}</span>
+              <span className="text-zinc-300">{article.categoryLabel}</span>
             </div>
 
             {/* Article Title */}
@@ -371,7 +517,7 @@ export function DocArticleClient({
                     data-section-id={sec.id}
                     className={`scroll-mt-24 transition-colors p-4 -mx-4 border-l-2 ${
                       isActiveSec
-                        ? "border-l-[#E5FE00] bg-[#141414]/40"
+                        ? "border-l-[#E5FE00] bg-[#141414]/35"
                         : "border-l-transparent hover:border-l-white/20"
                     }`}
                   >
@@ -382,7 +528,7 @@ export function DocArticleClient({
                       >
                         <span>{renderInlineMarkdown(sec.heading)}</span>
                         {sec.screenshots.length > 0 && (
-                          <span className="hidden lg:inline-flex items-center gap-1 px-2 py-0.5 text-[10px] font-mono bg-[#141414] border border-white/15 text-[#E5FE00] rounded-none shrink-0">
+                          <span className="hidden lg:inline-flex items-center gap-1 px-2 py-0.5 text-[10px] font-mono bg-[#141414] border border-white/15 text-zinc-400 rounded-none shrink-0">
                             <Smartphone className="w-3 h-3" />
                             <span>
                               {sec.screenshots.length}{" "}
@@ -555,7 +701,7 @@ export function DocArticleClient({
                   /* Conceptual / Legal Article Fallback Outline Viewer */
                   <div className="w-full h-full flex flex-col justify-between p-5 bg-[#0A0A0A] border border-white/12 rounded-none">
                     <div>
-                      <div className="flex items-center gap-2 text-xs font-mono text-[#E5FE00] mb-2">
+                      <div className="flex items-center gap-2 text-xs font-mono text-zinc-400 mb-2">
                         <Layers className="w-4 h-4" />
                         <span>GUIDE SECTION OUTLINE</span>
                       </div>
@@ -631,44 +777,197 @@ export function DocArticleClient({
         </div>
       </div>
 
-      {/* Full-Resolution Lightbox Modal (Desktop Zoom) */}
-      {lightboxScreen && (
-        <div
-          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex items-center justify-center p-4"
-          onClick={() => setLightboxScreen(null)}
-        >
+      {/* Full-Resolution Lightbox Modal (Left-Rail Metadata + Full-Height Zoom Viewer) */}
+      {lightboxScreen && (() => {
+        const lightboxIdx = Math.max(
+          0,
+          article.screenshots.findIndex((s) => s.id === lightboxScreen.id)
+        );
+        const hasMultipleShots = article.screenshots.length > 1;
+        const navigateLightbox = (delta: number) => {
+          if (!hasMultipleShots) return;
+          const nextIdx =
+            (lightboxIdx + delta + article.screenshots.length) %
+            article.screenshots.length;
+          setLightboxScreen(article.screenshots[nextIdx]);
+        };
+
+        return (
           <div
-            className="max-w-4xl w-full max-h-[90vh] bg-[#141414] border border-white/20 p-4 flex flex-col rounded-none"
-            onClick={(e) => e.stopPropagation()}
+            className={`fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex items-center justify-center ${
+              lightboxFullscreen ? "p-0" : "p-3 sm:p-5"
+            }`}
+            onClick={() => setLightboxScreen(null)}
           >
-            <div className="flex items-center justify-between pb-3 mb-3 border-b border-white/15">
-              <div>
-                <span className="text-xs font-mono text-[#E5FE00] uppercase">
-                  {lightboxScreen.sectionTitle}
-                </span>
-                <h3 className="font-display font-bold text-sm text-white">
-                  {lightboxScreen.alt}
-                </h3>
+            <div
+              className={`w-full bg-[#111111] border border-white/20 border-t-2 border-t-[#E5FE00] flex flex-col md:flex-row rounded-none overflow-hidden ${
+                lightboxFullscreen
+                  ? "h-screen max-w-none"
+                  : "max-w-6xl h-[92vh]"
+              }`}
+              onClick={(e) => e.stopPropagation()}
+            >
+              {/* Left Metadata & Controls Rail */}
+              <div className="w-full md:w-72 shrink-0 bg-[#0D0D0D] border-b md:border-b-0 md:border-r border-white/15 p-4 flex flex-col justify-between gap-4">
+                <div className="space-y-4">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="px-2 py-1 bg-[#141414] border border-[#E5FE00]/60 text-[11px] font-mono font-bold text-[#E5FE00] rounded-none">
+                      {lightboxIdx + 1} / {article.screenshots.length}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => setLightboxScreen(null)}
+                      aria-label="Close screenshot viewer"
+                      className="p-1.5 text-zinc-400 hover:text-white border border-white/15 cursor-pointer rounded-none"
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  </div>
+
+                  <div>
+                    <h3 className="font-display font-bold text-sm text-white leading-snug">
+                      {lightboxScreen.alt}
+                    </h3>
+                    <p className="mt-1 text-[11px] font-mono text-zinc-400 uppercase tracking-wide">
+                      {lightboxScreen.sectionTitle}
+                    </p>
+                  </div>
+
+                  {/* Zoom Segmented Control: FIT | 100% | 150% */}
+                  <div className="space-y-1.5">
+                    <div className="font-mono text-[10px] font-bold uppercase tracking-wider text-zinc-500">
+                      ZOOM
+                    </div>
+                    <div
+                      role="group"
+                      aria-label="Zoom level"
+                      className="flex w-full border border-white/15 bg-[#0A0A0A] rounded-none"
+                    >
+                      {(
+                        [
+                          { value: "fit", label: "FIT" },
+                          { value: "100", label: "100%" },
+                          { value: "150", label: "150%" },
+                        ] as const
+                      ).map((opt) => {
+                        const active = lightboxZoom === opt.value;
+                        return (
+                          <button
+                            key={opt.value}
+                            type="button"
+                            onClick={() => setLightboxZoom(opt.value)}
+                            className={`flex-1 py-1.5 text-[11px] font-mono font-bold transition-colors cursor-pointer rounded-none ${
+                              active
+                                ? "bg-[#E5FE00]/10 text-[#E5FE00] border border-[#E5FE00] -m-px relative z-10"
+                                : "text-zinc-400 hover:text-white"
+                            }`}
+                          >
+                            {opt.label}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  {/* Fullscreen Toggle */}
+                  <button
+                    type="button"
+                    onClick={() => setLightboxFullscreen((prev) => !prev)}
+                    className={`w-full flex items-center justify-center gap-2 py-2 px-3 border text-[11px] font-mono font-bold uppercase tracking-wider transition-colors cursor-pointer rounded-none ${
+                      lightboxFullscreen
+                        ? "bg-[#E5FE00] text-black border-[#E5FE00]"
+                        : "bg-[#141414] text-zinc-200 border-white/20 hover:border-[#E5FE00] hover:text-[#E5FE00]"
+                    }`}
+                  >
+                    <Maximize2 className="w-3.5 h-3.5" />
+                    <span>
+                      {lightboxFullscreen ? "EXIT FULLSCREEN" : "FULLSCREEN"}
+                    </span>
+                  </button>
+                </div>
+
+                <div className="hidden md:block pt-3 border-t border-white/10 font-mono text-[10px] text-zinc-500">
+                  {hasMultipleShots
+                    ? "←/→ nav · Z zoom · F full · ESC close"
+                    : "Z zoom · F full · ESC close"}
+                </div>
               </div>
-              <button
-                type="button"
-                onClick={() => setLightboxScreen(null)}
-                className="p-1.5 text-zinc-400 hover:text-white border border-white/15 cursor-pointer rounded-none"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            </div>
-            <div className="flex-1 overflow-auto flex items-center justify-center bg-[#0A0A0A] p-2">
-              <img
-                src={resolveDocScreenshotUrl(lightboxScreen.src, locale)}
-                onError={handleScreenshotError}
-                alt={lightboxScreen.alt}
-                className="max-h-[75vh] w-auto object-contain"
-              />
+
+              {/* Right Full-Height Image Canvas */}
+              <div className="relative flex-1 min-h-0 bg-[#14171F]">
+                {hasMultipleShots && (
+                  <>
+                    <button
+                      type="button"
+                      aria-label="Previous screenshot"
+                      onClick={() => navigateLightbox(-1)}
+                      className="absolute left-3 top-1/2 -translate-y-1/2 z-10 bg-[#111116]/90 border border-white/20 text-white hover:border-[#E5FE00] hover:text-[#E5FE00] px-2 py-2.5 cursor-pointer rounded-none transition-colors"
+                    >
+                      <ChevronLeft className="w-5 h-5" />
+                    </button>
+                    <button
+                      type="button"
+                      aria-label="Next screenshot"
+                      onClick={() => navigateLightbox(1)}
+                      className="absolute right-3 top-1/2 -translate-y-1/2 z-10 bg-[#111116]/90 border border-white/20 text-white hover:border-[#E5FE00] hover:text-[#E5FE00] px-2 py-2.5 cursor-pointer rounded-none transition-colors"
+                    >
+                      <ChevronRight className="w-5 h-5" />
+                    </button>
+                  </>
+                )}
+
+                <div className="absolute inset-0 overflow-auto overscroll-contain">
+                  <div
+                    className={`flex min-w-full min-h-full px-14 py-3 box-border ${
+                      lightboxZoom === "fit"
+                        ? "w-full h-full"
+                        : "w-max h-auto"
+                    }`}
+                  >
+                    <img
+                      src={resolveDocScreenshotUrl(lightboxScreen.src, locale)}
+                      onLoad={(e) =>
+                        setLightboxNaturalWidth(
+                          e.currentTarget.naturalWidth || null
+                        )
+                      }
+                      onError={handleScreenshotError}
+                      onClick={() =>
+                        setLightboxZoom((z) => (z === "fit" ? "100" : "fit"))
+                      }
+                      title={
+                        lightboxZoom === "fit"
+                          ? "Click to zoom to 100% (Z)"
+                          : "Click to fit in viewport (Z)"
+                      }
+                      alt={lightboxScreen.alt}
+                      style={{
+                        margin: "auto",
+                        width:
+                          lightboxZoom === "fit"
+                            ? "auto"
+                            : lightboxZoom === "150" && lightboxNaturalWidth
+                              ? `${Math.round(lightboxNaturalWidth * 1.5)}px`
+                              : lightboxZoom === "150"
+                                ? "150%"
+                                : "auto",
+                        height: "auto",
+                        maxWidth: lightboxZoom === "fit" ? "100%" : "none",
+                        maxHeight: lightboxZoom === "fit" ? "100%" : "none",
+                      }}
+                      className={`object-contain border border-white/15 shadow-2xl rounded-none block shrink-0 ${
+                        lightboxZoom === "fit"
+                          ? "cursor-zoom-in"
+                          : "cursor-zoom-out"
+                      }`}
+                    />
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-      )}
+        );
+      })()}
 
       {/* Mobile Peek Drawer (<1024px) */}
       {mobilePeekScreen && (

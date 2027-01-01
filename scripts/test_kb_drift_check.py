@@ -338,6 +338,22 @@ class KbDriftCheckTests(unittest.TestCase):
             self.assertEqual(payload_impact["drift"]["status"], "DRIFT_DETECTED")
             self.assertEqual(payload_impact["drift"]["uncoveredTickets"], ["B2-995"])
 
+    def test_touring_playbooks_are_exempt_from_1_to_1_locale_parity(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            bandmath_root, docs_root, state_file = self._build_fixture(Path(td))
+            commit_files(
+                docs_root,
+                {
+                    "docs/Touring_Playbooks/01_sample.md": "# Sample Playbook\n",
+                    "i18n/fr/docusaurus-plugin-content-docs/current/Touring_Playbooks/06_modele.md": "# Modele FR\n",
+                },
+                "docs(playbooks): add locale-native Touring Playbooks",
+            )
+            parity = kb_drift_check.scan_locale_parity(docs_root, strict_all=False)
+            self.assertTrue(parity["primaryLocaleParityOk"])
+            self.assertEqual(parity["locales"]["fr"]["missing"], [])
+            self.assertEqual(parity["locales"]["fr"]["extra"], [])
+
 
 if __name__ == "__main__":
     unittest.main()

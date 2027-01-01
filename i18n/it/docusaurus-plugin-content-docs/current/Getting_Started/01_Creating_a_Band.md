@@ -40,7 +40,7 @@ Selezionando **`A Band`** puoi avviare un nuovo workspace band da zero oppure un
 ![Scelta percorso onboarding Band](./assets/onboarding-band-choice.png)
 
 :::tip Cambia workspace in qualsiasi momento (`Switch Workspace`)
-Ricopri più ruoli nella scena musicale locale — ad esempio suoni il basso in due band e organizzi serate nei club nel weekend? Apri il **Menu a scomparsa (`≡`)** in alto a destra e tocca **`Switch Workspace`** per passare senza interruzioni tra i tuoi profili **Artist**, **Promoter**, **Venue** e **Tour Manager** con un unico accesso. Consulta la [Guida rapida per Promoter, Venue e Tour Manager](./03_Venues_and_Tour_Managers.md) per i flussi dedicati alle organizzazioni esterne.
+Ricopri più ruoli nella scena musicale locale — ad esempio suoni il basso in due band e organizzi serate nei club nel weekend? Apri il **Menu a scomparsa (`≡`)** in alto a destra e tocca **`Switch Workspace`** per passare senza interruzioni tra i tuoi profili **Artist**, **Promoter**, **Venue** e **Tour Manager** con un unico accesso. Consulta la [Guida rapida per Promoter, Venue e Tour Manager](/it/docs/Getting_Started/Venues_and_Tour_Managers) per i flussi dedicati alle organizzazioni esterne.
 :::
 
 ## 3. Configurare il profilo della Band (Onboarding in 2 passaggi e Logo Band)
@@ -53,20 +53,20 @@ Inserisci il nome della band, il tuo nome visualizzato come membro, scegli la **
 ![Onboarding Band e caricamento logo](./assets/onboarding-new-band.png)
 
 ### Passaggio 2: Configurazione Roster e Statuto della Band
-Aggiungi subito i compagni di band come [Shadow Profile](../Team_Management/02_Shadow_Profiles.md) (ciascuno con un codice invito a 6 caratteri) e rivedi le regole dello [Statuto della Band](./00_The_Band_Charter.md) — inclusa la partecipazione o meno di specifici membri alla ripartizione del merch.
+Aggiungi subito i compagni di band come [Shadow Profile](/it/docs/Team_Management/Shadow_Profiles) (ciascuno con un codice invito a 6 caratteri) e rivedi le regole dello [Statuto della Band](/it/docs/Getting_Started/The_Band_Charter) — inclusa la partecipazione o meno di specifici membri alla ripartizione del merch.
 
 ![Configurazione Statuto della Band](./assets/band-charter-sheet.png)
 
 :::note La Valuta principale si blocca permanentemente dopo la prima attività (`BASE CURRENCY 🔒 LOCKED`)
-BandMath gestisce tutti i registri `1:1` in centesimi interi esatti nella **Valuta principale** scelta. Finché una nuova band è vuota puoi rivedere le impostazioni della valuta prima di iniziare, ma **una volta registrata qualsiasi transazione, ordine di merch o evento, la Valuta base si blocca permanentemente (`LOCKED`)** per proteggere la contabilità storica, la base costi dell'inventario e i pagamenti Stripe. Quando vai in tour all'estero, consulta **[Touring multivaluta](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
+BandMath gestisce tutti i registri `1:1` in centesimi interi esatti nella **Valuta principale** scelta. Finché una nuova band è vuota puoi rivedere le impostazioni della valuta prima di iniziare, ma **una volta registrata qualsiasi transazione, ordine di merch o evento, la Valuta base si blocca permanentemente (`LOCKED`)** per proteggere la contabilità storica, la base costi dell'inventario e i pagamenti Stripe. Quando vai in tour all'estero, consulta **[Touring multivaluta](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**.
 :::
 
 ## 4. I conti di sistema predefiniti
 
 Ogni nuovo workspace Band crea automaticamente tre conti di sistema integrati nel roster per alimentare la contabilità in partita doppia:
-1. **[Il Band Bank](../Team_Management/04_The_Band_Bank.md):** Rappresenta il denaro comune custodito nel conto corrente condiviso della band.
-2. **[La Cassa Contanti (`Cashbox`)](../Team_Management/05_The_Cash_Box.md):** Traccia le banconote fisiche presenti nella cassetta del merch o nella custodia dei conteggi serali prima che vengano depositate o riconciliate.
-3. **[La VAT Bank (`VAT RES.`)](../Team_Management/06_The_VAT_Bank.md):** Accantona automaticamente l'IVA o l'imposta sulle vendite riscossa dai fan, così non rischi mai di spendere per errore i soldi delle tasse.
+1. **[Il Band Bank](/it/docs/Ledger_and_Treasury/The_Band_Bank):** Rappresenta il denaro comune custodito nel conto corrente condiviso della band.
+2. **[La Cassa Contanti (`Cashbox`)](/it/docs/Ledger_and_Treasury/The_Cash_Box):** Traccia le banconote fisiche presenti nella cassetta del merch o nella custodia dei conteggi serali prima che vengano depositate o riconciliate.
+3. **[La VAT Bank (`VAT RES.`)](/it/docs/Ledger_and_Treasury/The_VAT_Bank):** Accantona automaticamente l'IVA o l'imposta sulle vendite riscossa dai fan, così non rischi mai di spendere per errore i soldi delle tasse.
 
 Questi conti di sistema non possono essere eliminati e sono esclusi automaticamente dalle ripartizioni delle spese tra i membri.
 
@@ -83,4 +83,4 @@ Per cambiare workspace attivo in qualsiasi momento:
 
 ## Prossimi passi
 
-Una volta creato il workspace della band, ti viene assegnato automaticamente il ruolo di **Admin**. Ora completa il roster [invitando i membri della tua band](./02_Inviting_the_Band.md).
+Una volta creato il workspace della band, ti viene assegnato automaticamente il ruolo di **Admin**. Ora completa il roster [invitando i membri della tua band](/it/docs/Getting_Started/Inviting_the_Band).

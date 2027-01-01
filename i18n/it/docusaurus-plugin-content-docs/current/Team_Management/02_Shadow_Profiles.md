@@ -17,4 +17,4 @@ Poiché il Profilo Ombra esiste nel registro della tua band, puoi iniziare subit
 
 ## Passare a un Profilo Attivo
 
-Se un membro con un Profilo Ombra decide che *vuole* scaricare l'app, può rivendicare facilmente il proprio profilo e accedere all'istante a tutti i suoi dati storici. Consulta [Rivendicare un profilo](./03_Claiming_a_Profile.md) per le istruzioni su come funziona questa procedura.
+Se un membro con un Profilo Ombra decide che *vuole* scaricare l'app, può rivendicare facilmente il proprio profilo e accedere all'istante a tutti i suoi dati storici. Consulta [Rivendicare un profilo](/it/docs/Team_Management/Claiming_a_Profile) per le istruzioni su come funziona questa procedura.

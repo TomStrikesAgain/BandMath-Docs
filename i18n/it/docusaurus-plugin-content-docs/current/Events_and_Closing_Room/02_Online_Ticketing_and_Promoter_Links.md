@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 sidebar_label: Biglietteria online e link promo
 ---
 # Biglietteria online, blocco alla prima vendita e link di attribuzione promoter
@@ -17,7 +17,7 @@ BandMath gestisce tutte queste situazioni in modo pulito grazie alla **rivendica
 Ogni evento con fasce di biglietti attraversa tre stati nella scheda **`TICKETS`**:
 
 ### Stato 1: Non rivendicata (configurazione gratuita)
-Qualsiasi workspace gratuito **Band**, **Promoter**, **Venue** o **Tour Manager** può creare un evento e impostare fasce di biglietti, prezzi, capienze e l'[aliquota fiscale dei biglietti dell'evento](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) prima che venga assegnato un merchant per la biglietteria. Finché la biglietteria online non è rivendicata, le vendite di biglietti in **Contanti (Cash)** all'ingresso restano attive qui sotto, mentre le prevendite online e i pagamenti con carta richiedono Stripe Connect.
+Qualsiasi workspace gratuito **Band**, **Promoter**, **Venue** o **Tour Manager** può creare un evento e impostare fasce di biglietti, prezzi, capienze e l'[aliquota fiscale dei biglietti dell'evento](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe) prima che venga assegnato un merchant per la biglietteria. Finché la biglietteria online non è rivendicata, le vendite di biglietti in **Contanti (Cash)** all'ingresso restano attive qui sotto, mentre le prevendite online e i pagamenti con carta richiedono Stripe Connect.
 
 ### Stato 2: Rivendicata e trasferibile (`0` biglietti venduti)
 Solo l'**Organizzatore dell'evento (Box Office)** con un abbonamento Merchant attivo e un account Stripe collegato — **Promoter**, **Venue**, **Tour Manager** o **Band** — può toccare **`CLAIM TICKETING`** mentre sono stati venduti **`0` biglietti**. Finché risultano zero biglietti venduti, la titolarità può comunque essere riassegnata (`SWITCH TO ME`).
@@ -46,6 +46,9 @@ Quando quattro band e un promoter condividono un cartellone, tutti vogliono nume
 3. Scegli il tuo **`ATTRIBUTION LINK TARGET`** (`My Link`, oppure genera un link per conto del **Promoter**, **Tour Manager** o **Locale** collegato).
 4. Tocca **`Copy Link`**, **`Share Black QR Code`** *(inchiostro scuro per poster chiari/luminosi)* oppure **`Share White QR Code`** *(inchiostro bianco con sfondo trasparente per flyer scuri)*!
 5. Ogni vendita completata tramite quel link accredita direttamente la parte corrispondente sotto **`WEB TICKET LINK ATTRIBUTION`** nella scheda **`TICKETS`**, senza bisogno di duplicare le fasce di biglietti. La pagina ospitata di checkout per i fan **`tix.itsbandmath.com`** mostra inoltre automaticamente il logo caricato dall'organizzatore nell'intestazione sopra il piè di pagina **`BandMath Ticketing`**.
+6. Questi conteggi delle vendite per link alimentano anche i preset **`100% Own Links`** e **`Pro-Rata by Sales`** dentro **`DEAL SHEET` → `TICKET SPLIT`** in **[Closing Room e chiusura conti](/it/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)**.
+
+![Scheda Ticket Split](./assets/ticket-split-sheet.png)
 
 ---
 

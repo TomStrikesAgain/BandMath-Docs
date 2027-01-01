@@ -40,7 +40,7 @@ Sélectionner **`A Band`** vous permet soit de démarrer un nouvel espace groupe
 ![Choix d'Onboarding Groupe](./assets/onboarding-band-choice.png)
 
 :::tip Changez d'Espace de Travail à Tout Moment (`Switch Workspace`)
-Vous portez plusieurs casquettes sur votre scène locale — par exemple bassiste dans deux groupes tout en programmant des soirées le week-end ? Ouvrez le **Menu Latéral (`≡`)** en haut à droite et appuyez sur **`Switch Workspace`** pour basculer librement entre vos profils **`Artist`**, **`Promoter`**, **`Venue`** et **`Tour Manager`** sous un seul identifiant. Consultez le [Guide Rapide : Promoteurs, Salles & Tour Managers](./03_Venues_and_Tour_Managers.md) pour les workflows d'organisation externe.
+Vous portez plusieurs casquettes sur votre scène locale — par exemple bassiste dans deux groupes tout en programmant des soirées le week-end ? Ouvrez le **Menu Latéral (`≡`)** en haut à droite et appuyez sur **`Switch Workspace`** pour basculer librement entre vos profils **`Artist`**, **`Promoter`**, **`Venue`** et **`Tour Manager`** sous un seul identifiant. Consultez le [Guide Rapide : Promoteurs, Salles & Tour Managers](/fr/docs/Getting_Started/Venues_and_Tour_Managers) pour les workflows d'organisation externe.
 :::
 
 ## 3. Configurer le Profil de votre Groupe (Onboarding en 2 Étapes & Logo du Groupe)
@@ -53,20 +53,20 @@ Saisissez le nom de votre groupe, votre nom d'affichage en tant que membre, choi
 ![Configuration du Groupe & Logo](./assets/onboarding-new-band.png)
 
 ### Étape 2 : Effectif & Charte du Groupe
-Ajoutez immédiatement vos coéquipiers en tant que [Profils non inscrits (`Shadow Profiles`)](../Team_Management/02_Shadow_Profiles.md) (chacun avec un code d'invitation à 6 caractères) et passez en revue les règles de votre [Charte du Groupe (`Band Charter`)](./00_The_Band_Charter.md) — notamment pour définir quels membres participent aux recettes du merch.
+Ajoutez immédiatement vos coéquipiers en tant que [Profils non inscrits (`Shadow Profiles`)](/fr/docs/Team_Management/Shadow_Profiles) (chacun avec un code d'invitation à 6 caractères) et passez en revue les règles de votre [Charte du Groupe (`Band Charter`)](/fr/docs/Getting_Started/The_Band_Charter) — notamment pour définir quels membres participent aux recettes du merch.
 
 ![Charte du Groupe (Band Charter)](./assets/band-charter-sheet.png)
 
 :::note La Devise de Base est Verrouillée Définitivement après Activité (`BASE CURRENCY 🔒 LOCKED`)
-BandMath gère tous les grands livres en `1:1` en centimes entiers exacts dans la **Devise de Base** choisie. Si un groupe nouvellement créé et vide permet encore de vérifier le réglage de devise avant de commencer, **dès qu'une transaction, commande merch ou événement est enregistré, votre Devise de Base se verrouille définitivement (`LOCKED`)** afin de préserver l'historique comptable, le coût unitaire du stock et les virements Stripe. Pour les tournées à l'étranger, consultez **[Tournées Multi-Devises](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
+BandMath gère tous les grands livres en `1:1` en centimes entiers exacts dans la **Devise de Base** choisie. Si un groupe nouvellement créé et vide permet encore de vérifier le réglage de devise avant de commencer, **dès qu'une transaction, commande merch ou événement est enregistré, votre Devise de Base se verrouille définitivement (`LOCKED`)** afin de préserver l'historique comptable, le coût unitaire du stock et les virements Stripe. Pour les tournées à l'étranger, consultez **[Tournées Multi-Devises](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**.
 :::
 
 ## 4. Les Comptes Système par Défaut
 
 Chaque nouvel espace **Band** crée automatiquement trois comptes système intégrés dans votre équipe pour assurer la comptabilité en partie double :
-1. **[La Banque du Groupe (`Band Bank`)](../Team_Management/04_The_Band_Bank.md) :** Représente l'argent commun détenu sur le compte bancaire partagé du groupe.
-2. **[La Caisse (`Cashbox`)](../Team_Management/05_The_Cash_Box.md) :** Suit les billets physiques présents dans votre caisse merch ou pochette de règlement avant leur dépôt ou rapprochement.
-3. **[La Réserve TVA (`VAT Bank` / `VAT RES.`)](../Team_Management/06_The_VAT_Bank.md) :** Met automatiquement de côté la TVA ou taxe sur les ventes collectée auprès des fans afin de ne jamais dépenser l'argent dû à l'État.
+1. **[La Banque du Groupe (`Band Bank`)](/fr/docs/Ledger_and_Treasury/The_Band_Bank) :** Représente l'argent commun détenu sur le compte bancaire partagé du groupe.
+2. **[La Caisse (`Cashbox`)](/fr/docs/Ledger_and_Treasury/The_Cash_Box) :** Suit les billets physiques présents dans votre caisse merch ou pochette de règlement avant leur dépôt ou rapprochement.
+3. **[La Réserve TVA (`VAT Bank` / `VAT RES.`)](/fr/docs/Ledger_and_Treasury/The_VAT_Bank) :** Met automatiquement de côté la TVA ou taxe sur les ventes collectée auprès des fans afin de ne jamais dépenser l'argent dû à l'État.
 
 Ces comptes système ne peuvent pas être supprimés et sont automatiquement exclus des répartitions de dépenses entre membres.
 
@@ -83,4 +83,4 @@ Pour changer d'espace actif à tout moment :
 
 ## Prochaines Étapes
 
-Une fois votre espace groupe créé, vous êtes automatiquement désigné comme **Admin**. L'étape suivante consiste à constituer votre équipe en [invitant les membres de votre groupe](./02_Inviting_the_Band.md).
+Une fois votre espace groupe créé, vous êtes automatiquement désigné comme **Admin**. L'étape suivante consiste à constituer votre équipe en [invitant les membres de votre groupe](/fr/docs/Getting_Started/Inviting_the_Band).

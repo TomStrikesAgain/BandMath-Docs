@@ -9,7 +9,7 @@ sidebar_label: FAQ
 <summary>Jak mogę podnieść plan subskrypcji?</summary>
 
 
-Wszystkimi subskrypcjami zarządzasz bezpiecznie przez nasz portal webowy. Aby zmienić plan na wyższy, zaloguj się na [account.itsbandmath.com](https://account.itsbandmath.com) danymi Admina (lub kontem Promoter / Venue / Tour Manager) i wybierz plan dopasowany do Twoich potrzeb. Więcej szczegółów znajdziesz w [Zmianie planu na wyższy lub niższy](./Billing_and_Account/01_Upgrading_and_Downgrading.md).
+Wszystkimi subskrypcjami zarządzasz bezpiecznie przez nasz portal webowy. Aby zmienić plan na wyższy, zaloguj się na [account.itsbandmath.com](https://account.itsbandmath.com) danymi Admina (lub kontem Promoter / Venue / Tour Manager) i wybierz plan dopasowany do Twoich potrzeb. Więcej szczegółów znajdziesz w [Zmianie planu na wyższy lub niższy](/pl/docs/Account_and_Settings/Upgrading_and_Downgrading).
 
 </details>
 
@@ -25,7 +25,7 @@ Tak! Możesz należeć do nielimitowanej liczby zespołów (pełniąc rolę Admi
 <summary>Czy BandMath obsługuje wiele walut podczas tras zagranicznych?</summary>
 
 
-Tak! Nigdy nie twórz drugiej przestrzeni zespołu na trasę zagraniczną — Twoja **Waluta domowa (Home Currency)** blokuje się po pierwszym zapisie w księdze (`BASE CURRENCY 🔒 LOCKED`). Przy zagranicznych płatnościach kartą używaj **`Pay by QR Code`** ([Kody QR Stripe](./Accept_Payments/02_Stripe_QR_Codes.md)), aby Stripe automatycznie przewalutował płatność na konto bankowe w Twojej walucie domowej. W przypadku obcej gotówki zbieraj banknoty do **`Cashbox`** i rozliczaj różnice jednym stuknięciem przez **`RECONCILE`** ([Trasy wielowalutowe](./Advanced_Workflows/02_Multi_Currency_Touring.md)).
+Tak! Nigdy nie twórz drugiej przestrzeni zespołu na trasę zagraniczną — Twoja **Waluta domowa (Home Currency)** blokuje się po pierwszym zapisie w księdze (`BASE CURRENCY 🔒 LOCKED`). Przy zagranicznych płatnościach kartą używaj **`Pay by QR Code`** ([Kody QR Stripe](/pl/docs/Merch_and_Payments/Stripe_QR_Codes)), aby Stripe automatycznie przewalutował płatność na konto bankowe w Twojej walucie domowej. W przypadku obcej gotówki zbieraj banknoty do **`Cashbox`** i rozliczaj różnice jednym stuknięciem przez **`RECONCILE`** ([Trasy wielowalutowe](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)).
 
 </details>
 
@@ -33,7 +33,7 @@ Tak! Nigdy nie twórz drugiej przestrzeni zespołu na trasę zagraniczną — Tw
 <summary>Czym jest „Band Bank”?</summary>
 
 
-**Band Bank** to stałe konto systemowe reprezentujące wspólne firmowe konto bankowe Waszego zespołu. W przeciwieństwie do arkuszy kalkulacyjnych, które tylko szacują ogólne udziały, BandMath śledzi dokładny udział każdego członka w środkach Band Bank na poziomie każdej pojedynczej transakcji w ramach [Band Bank](./Team_Management/04_The_Band_Bank.md).
+**Band Bank** to stałe konto systemowe reprezentujące wspólne firmowe konto bankowe Waszego zespołu. W przeciwieństwie do arkuszy kalkulacyjnych, które tylko szacują ogólne udziały, BandMath śledzi dokładny udział każdego członka w środkach Band Bank na poziomie każdej pojedynczej transakcji w ramach [Band Bank](/pl/docs/Ledger_and_Treasury/The_Band_Bank).
 
 </details>
 
@@ -41,7 +41,7 @@ Tak! Nigdy nie twórz drugiej przestrzeni zespołu na trasę zagraniczną — Tw
 <summary>Czy mogę korzystać z BandMath, jeśli część członków zespołu nie chce pobierać aplikacji?</summary>
 
 
-Tak! Każdy członek dodany w **Settings → `BAND SETTINGS` → `Current Roster`** zaczyna jako **Shadow Profile (Profil cienia)**, dzięki czemu od razu możecie dzielić paliwo, hotele, merch i wypłaty — a później wystarczy stuknąć i przytrzymać jego imię, aby skopiować 6-znakowy kod dołączenia. Zobacz [Shadow Profiles](./Team_Management/02_Shadow_Profiles.md).
+Tak! Każdy członek dodany w **Settings → `BAND SETTINGS` → `Current Roster`** zaczyna jako **Shadow Profile (Profil cienia)**, dzięki czemu od razu możecie dzielić paliwo, hotele, merch i wypłaty — a później wystarczy stuknąć i przytrzymać jego imię, aby skopiować 6-znakowy kod dołączenia. Zobacz [Shadow Profiles](/pl/docs/Team_Management/Shadow_Profiles).
 
 </details>
 
@@ -49,7 +49,7 @@ Tak! Każdy członek dodany w **Settings → `BAND SETTINGS` → `Current Roster
 <summary>Jak działa automatyczne rozliczanie długów (Automated Debt Settlement)?</summary>
 
 
-Zamiast pilnować splątanej sieci „kto komu ile wisi” na kartkach, BandMath wylicza salda netto każdego członka na ekranie **Standings**. Stuknij dowolny wiersz, aby otworzyć **`Settle Up`** i zobaczyć pojedynczą zoptymalizowaną wypłatę **`SETTLEMENT PAYOUT`**, a następnie stuknij **`RECORD PAYMENT`** (`Make a payment`), aby rozliczyć się gotówką (`Cash`), kartą (`Card`) lub przelewem (`Bank Transfer`). Zobacz [The Ledger](./Features/01_The_Ledger.md).
+Zamiast pilnować splątanej sieci „kto komu ile wisi” na kartkach, BandMath wylicza salda netto każdego członka na ekranie **Standings**. Stuknij dowolny wiersz, aby otworzyć **`Settle Up`** i zobaczyć pojedynczą zoptymalizowaną wypłatę **`SETTLEMENT PAYOUT`**, a następnie stuknij **`RECORD PAYMENT`** (`Make a payment`), aby rozliczyć się gotówką (`Cash`), kartą (`Card`) lub przelewem (`Bank Transfer`). Zobacz [The Ledger](/pl/docs/Ledger_and_Treasury/The_Ledger).
 
 </details>
 
@@ -57,7 +57,7 @@ Zamiast pilnować splątanej sieci „kto komu ile wisi” na kartkach, BandMath
 <summary>Jak obsługujemy podatki od sprzedaży merchu i biletów?</summary>
 
 
-Ustaw domyślną stawkę podatku **Default Tax Rate (`%`)** w **`Band Settings` → `Financial Settings`** (dostępne zarówno w planie **Free**, jak i na płatnych kontach Merchant Account), a BandMath automatycznie przeniesie część podatkową każdej sprzedaży na konto **`VAT RES.` (VAT Bank)** w **Standings**, abyście nigdy nie wydali pieniędzy należnych fiskusowi. Podatek od biletów konfiguruje się per wydarzenie i jest on odliczany przed podziałem wpływów między zespoły. Zobacz [VAT Bank](./Team_Management/06_The_VAT_Bank.md) oraz [Podatki w trasie i nocne rozliczenia](./Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md).
+Ustaw domyślną stawkę podatku **Default Tax Rate (`%`)** w **`Band Settings` → `Financial Settings`** (dostępne zarówno w planie **Free**, jak i na płatnych kontach Merchant Account), a BandMath automatycznie przeniesie część podatkową każdej sprzedaży na konto **`VAT RES.` (VAT Bank)** w **Standings**, abyście nigdy nie wydali pieniędzy należnych fiskusowi. Podatek od biletów konfiguruje się per wydarzenie i jest on odliczany przed podziałem wpływów między zespoły. Zobacz [VAT Bank](/pl/docs/Ledger_and_Treasury/The_VAT_Bank) oraz [Podatki w trasie i nocne rozliczenia](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe).
 
 </details>
 
@@ -73,7 +73,7 @@ Groovy Avatar! To muzyczne, stylizowane postacie pojawiające się jako zabawne 
 <summary>Czy możemy wyeksportować dane księgowe i listę mailingową fanów?</summary>
 
 
-Tak! Otwórz **`Menu (≡)` → `Settings`** (`BAND SETTINGS`), przewiń do **`Data Export`** i stuknij **`Ledger CSV`**, aby pobrać pełny eksport księgi gotowy dla księgowości, albo **`Fan Emails`**, aby pobrać kontakty fanów z wyraźną zgodą mailingową (`Join Mailing List`). Zobacz [Eksport danych](./Features/07_Data_Exports.md).
+Tak! Otwórz **`Menu (≡)` → `Settings`** (`BAND SETTINGS`), przewiń do **`Data Export`** i stuknij **`Ledger CSV`**, aby pobrać pełny eksport księgi gotowy dla księgowości, albo **`Fan Emails`**, aby pobrać kontakty fanów z wyraźną zgodą mailingową (`Join Mailing List`). Zobacz [Eksport danych](/pl/docs/Ledger_and_Treasury/Data_Exports).
 
 </details>
 
@@ -81,7 +81,7 @@ Tak! Otwórz **`Menu (≡)` → `Settings`** (`BAND SETTINGS`), przewiń do **`D
 <summary>Jak edytować lub zwrócić transakcję merchową?</summary>
 
 
-Otwórz zakładkę **Transaction Feed**, stuknij transakcję, aby wejść w **Transaction Detail**, i wybierz **`Modify / Delete`**. Przy zwykłych wydatkach i przychodach możesz edytować pola lub stuknąć **`DELETE`**; przy zamówieniach merchowych użyj **`Modify Merch Transaction`**, aby zmienić opiekuna lub podział (`SAVE CHANGES`), albo stuknij **`PROCESS REFUND`**, aby zwrócić środki przez Stripe i automatycznie przywrócić towar na magazyn. Zobacz [Wystawianie zwrotu](./Troubleshooting/04_Issuing_a_Refund.md).
+Otwórz zakładkę **Transaction Feed**, stuknij transakcję, aby wejść w **Transaction Detail**, i wybierz **`Modify / Delete`**. Przy zwykłych wydatkach i przychodach możesz edytować pola lub stuknąć **`DELETE`**; przy zamówieniach merchowych użyj **`Modify Merch Transaction`**, aby zmienić opiekuna lub podział (`SAVE CHANGES`), albo stuknij **`PROCESS REFUND`**, aby zwrócić środki przez Stripe i automatycznie przywrócić towar na magazyn. Zobacz [Wystawianie zwrotu](/pl/docs/Troubleshooting/Issuing_a_Refund).
 
 </details>
 
@@ -89,7 +89,7 @@ Otwórz zakładkę **Transaction Feed**, stuknij transakcję, aby wejść w **Tr
 <summary>Czy możemy sprzedawać produkty członkom zespołu po kosztach zakupu?</summary>
 
 
-Tak! Włącz przełącznik **At Cost** w koszyku POS przy zakupach członków zespołu, aby magazyn zdjął sztuki po cenie kosztu hurtowego bez zawyżania zysku detalicznego i statystyk ROI w Analizatorze. Przeczytaj [Zakupy członków po kosztach](./Advanced_Workflows/01_At_Cost_Member_Purchase.md).
+Tak! Włącz przełącznik **At Cost** w koszyku POS przy zakupach członków zespołu, aby magazyn zdjął sztuki po cenie kosztu hurtowego bez zawyżania zysku detalicznego i statystyk ROI w Analizatorze. Przeczytaj [Zakupy członków po kosztach](/pl/docs/Merch_and_Payments/At_Cost_Member_Purchase).
 
 </details>
 
@@ -97,7 +97,7 @@ Tak! Włącz przełącznik **At Cost** w koszyku POS przy zakupach członków ze
 <summary>Jak BandMath radzi sobie z ułamkami centa lub grosza?</summary>
 
 
-Nasz **Algorytm Penny Catcher** przechwytuje niepodzielne reszty (np. `€10.00` podzielone na 3 osoby) i sprawiedliwie rotuje dodatkowy cent pomiędzy transakcjami, dzięki czemu księga zawsze zgadza się co do grosza. Zobacz [Algorytm Penny Catcher](./Features/06_The_Penny_Catcher.md).
+Nasz **Algorytm Penny Catcher** przechwytuje niepodzielne reszty (np. `€10.00` podzielone na 3 osoby) i sprawiedliwie rotuje dodatkowy cent pomiędzy transakcjami, dzięki czemu księga zawsze zgadza się co do grosza. Zobacz [Algorytm Penny Catcher](/pl/docs/Ledger_and_Treasury/The_Penny_Catcher).
 
 </details>
 
@@ -113,7 +113,7 @@ Otwórz **Menu Drawer (`≡`)** w prawym górnym rogu i stuknij **Support**, aby
 <summary>Jakie są prowizje za płatności kartą?</summary>
 
 
-BandMath pobiera **0% prowizji platformy**. Stacjonarne płatności Tap to Pay przez Stripe Terminal podlegają standardowej stawce Stripe **1.4% + €0.10** oraz dziennej zbiorczej opłacie **€0.10** za Tap on Mobile (a także `€0.05` za weryfikację antyfraudową Radar przy płatnościach QR/online). Zobacz [Prowizje Tap to Pay](./Accept_Payments/01_Tap_to_Pay.md#prowizje-za-przetwarzanie).
+BandMath pobiera **0% prowizji platformy**. Stacjonarne płatności Tap to Pay przez Stripe Terminal podlegają standardowej stawce Stripe **1.4% + €0.10** oraz dziennej zbiorczej opłacie **€0.10** za Tap on Mobile (a także `€0.05` za weryfikację antyfraudową Radar przy płatnościach QR/online). Zobacz [Prowizje Tap to Pay](/pl/docs/Merch_and_Payments/Tap_to_Pay#prowizje-za-przetwarzanie).
 
 </details>
 
@@ -129,7 +129,7 @@ Zaraz po sfinalizowaniu zamówienia w **Merch Store** lub **Door Ticket POS** wp
 <summary>Czym jest kasa gotówkowa (`Cashbox`) i jak działa `RECONCILE`?</summary>
 
 
-Wbudowany **Cash Box (`Cashbox`)** śledzi fizyczną gotówkę leżącą w kasetce przy stoisku z merchem lub w saszetce koncertowej. Pod koniec koncertu lub trasy stuknij **`RECONCILE`** bezpośrednio na karcie **Cashbox** w **Standings** (`COUNT & RECONCILE PHYSICAL TILL`), aby potwierdzić przeliczoną gotówkę, stuknąć **`DEPOSIT ALL`**, przekazać środki do `Band Bank` lub członka zespołu i automatycznie zaksięgować ewentualną różnicę kasową/walutową. Zobacz [Kasa gotówkowa](./Team_Management/05_The_Cash_Box.md).
+Wbudowany **Cash Box (`Cashbox`)** śledzi fizyczną gotówkę leżącą w kasetce przy stoisku z merchem lub w saszetce koncertowej. Pod koniec koncertu lub trasy stuknij **`RECONCILE`** bezpośrednio na karcie **Cashbox** w **Standings** (`COUNT & RECONCILE PHYSICAL TILL`), aby potwierdzić przeliczoną gotówkę, stuknąć **`DEPOSIT ALL`**, przekazać środki do `Band Bank` lub członka zespołu i automatycznie zaksięgować ewentualną różnicę kasową/walutową. Zobacz [Kasa gotówkowa](/pl/docs/Ledger_and_Treasury/The_Cash_Box).
 
 </details>
 
@@ -137,7 +137,7 @@ Wbudowany **Cash Box (`Cashbox`)** śledzi fizyczną gotówkę leżącą w kaset
 <summary>Co dzieje się z księgą, gdy członek zespołu usunie swoje konto?</summary>
 
 
-Jeśli użytkownik jest jedynym Adminem aktywnego zespołu, BandMath wyświetla najpierw **`RESOLVE BAND OWNERSHIP`**. Po rozwiązaniu tej kwestii usunięcie konta trwale wymaże dane osobowe (PII) i zamieni jego historyczną nazwę w księdze na `"Deleted User"`, dzięki czemu rachunkowość zespołu nigdy się nie posypie. Zobacz [Usunięci użytkownicy](./Team_Management/07_Deleted_Users.md).
+Jeśli użytkownik jest jedynym Adminem aktywnego zespołu, BandMath wyświetla najpierw **`RESOLVE BAND OWNERSHIP`**. Po rozwiązaniu tej kwestii usunięcie konta trwale wymaże dane osobowe (PII) i zamieni jego historyczną nazwę w księdze na `"Deleted User"`, dzięki czemu rachunkowość zespołu nigdy się nie posypie. Zobacz [Usunięci użytkownicy](/pl/docs/Team_Management/Deleted_Users).
 
 </details>
 
@@ -154,7 +154,7 @@ Otwórz **Menu Drawer (`≡`) → `Merch Warehouse`** w prawym górnym rogu, gdz
 
 
 * **Band (`Artist`):** Pełna 5-zakładkowa przestrzeń koncertowa (**Standings**, **Transaction Feed**, **Add Transaction**, **Merch Store**, **Events**) oraz **Menu Drawer (`≡`)** z **Merch Warehouse**, **Setlist Organizer**, **Settings** i **Switch Workspace**.
-* **Promoter, Venue i Tour Manager:** Skoncentrowane 3-zakładkowe centrum kasy biletowej i rozliczeń (**Ledger** [`OPEN | SETTLED | ALL`], **Shows Calendar** [`LIVE SHOW | HOLD / PRIVATE EVENT | OFF DAY`] i **Staff & Box Office Tills** [`+ ADD TILL` / `HARDWARE TERMINAL`]). Przeczytaj [Szybki start dla Promoterów, Klubów i Tour Managerów](./Getting_Started/03_Venues_and_Tour_Managers.md).
+* **Promoter, Venue i Tour Manager:** Skoncentrowane 3-zakładkowe centrum kasy biletowej i rozliczeń (**Ledger** [`OPEN | SETTLED | ALL`], **Shows Calendar** [`LIVE SHOW | HOLD / PRIVATE EVENT | OFF DAY`] i **Staff & Box Office Tills** [`+ ADD TILL` / `HARDWARE TERMINAL`]). Przeczytaj [Szybki start dla Promoterów, Klubów i Tour Managerów](/pl/docs/Getting_Started/Venues_and_Tour_Managers).
 
 </details>
 
@@ -162,7 +162,7 @@ Otwórz **Menu Drawer (`≡`) → `Merch Warehouse`** w prawym górnym rogu, gdz
 <summary>Jak wiele zespołów, promoterów i klubów łączy się z tym samym koncertem?</summary>
 
 
-Każde wydarzenie generuje unikalny **Show Access Code** (`BILL & INFO`). Dowolny darmowy Zespół, Promoter, Klub lub Tour Manager może utworzyć wydarzenie i udostępnić kod, aby wszyscy połączyli się w jednym **Show Call Sheet** oraz nocnym rozliczeniu **Closing Room** — można dołączyć nawet w trakcie koncertu! Zobacz [Tworzenie i dołączanie do wielozespołowych koncertów](./Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).
+Każde wydarzenie generuje unikalny **Show Access Code** (`BILL & INFO`). Dowolny darmowy Zespół, Promoter, Klub lub Tour Manager może utworzyć wydarzenie i udostępnić kod, aby wszyscy połączyli się w jednym **Show Call Sheet** oraz nocnym rozliczeniu **Closing Room** — można dołączyć nawet w trakcie koncertu! Zobacz [Tworzenie i dołączanie do wielozespołowych koncertów](/pl/docs/Events_and_Closing_Room/Creating_and_Joining_Shows).
 
 </details>
 
@@ -170,7 +170,7 @@ Każde wydarzenie generuje unikalny **Show Access Code** (`BILL & INFO`). Dowoln
 <summary>Kto przejmuje sprzedaż biletów online przy wielozespołowym składzie i kiedy to się blokuje?</summary>
 
 
-Każdy podpięty uczestnik z aktywną subskrypcją Pro i połączonym kontem Stripe może przejąć obsługę biletów online, dopóki sprzedano `0` biletów. W chwili sprzedaży Biletu #1 BandMath blokuje sprzedaż online (`ONLINE TICKETING LOCKED`), aby wypłaty, prowizje Stripe i VAT pozostały czysto w jednym podmiocie rozliczeniowym (Merchant of Record). Zobacz [Bilety online i linki promocyjne](./Events_and_Closing_Room/02_Online_Ticketing_and_Promoter_Links.md).
+Każdy podpięty uczestnik z aktywną subskrypcją Pro i połączonym kontem Stripe może przejąć obsługę biletów online, dopóki sprzedano `0` biletów. W chwili sprzedaży Biletu #1 BandMath blokuje sprzedaż online (`ONLINE TICKETING LOCKED`), aby wypłaty, prowizje Stripe i VAT pozostały czysto w jednym podmiocie rozliczeniowym (Merchant of Record). Zobacz [Bilety online i linki promocyjne](/pl/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links).
 
 </details>
 
@@ -186,7 +186,7 @@ Stuknij **`Share`** na koncercie, aby otworzyć **`Share Ticket Link`**, wybierz
 <summary>Czy mogę przekazać telefon obsłudze bramki bez ujawniania naszych finansów?</summary>
 
 
-Tak — włącz **Bouncer Safety Lock** (blokada wyjścia biometrią/kodem + opcjonalne systemowe przypinanie aplikacji App Pinning / Guided Access), zaproś obsługę bramki za pomocą **`6-character Till Code`** (`JOIN ORGANIZATION WITH TILL CODE`) albo zeskanuj kod QR parowania przez **`PAIR AS DOOR / BOUNCER TERMINAL`** na urządzeniu w kasie biletowej. Zobacz [POS biletów bramkowych, terminale i Tryb Bramkarza](./Events_and_Closing_Room/03_Door_Tickets_and_Bouncer_Mode.md).
+Tak — włącz **Bouncer Safety Lock** (blokada wyjścia biometrią/kodem + opcjonalne systemowe przypinanie aplikacji App Pinning / Guided Access), zaproś obsługę bramki za pomocą **`6-character Till Code`** (`JOIN ORGANIZATION WITH TILL CODE`) albo zeskanuj kod QR parowania przez **`PAIR AS DOOR / BOUNCER TERMINAL`** na urządzeniu w kasie biletowej. Zobacz [POS biletów bramkowych, terminale i Tryb Bramkarza](/pl/docs/Events_and_Closing_Room/Door_Tickets_and_Bouncer_Mode).
 
 </details>
 
@@ -194,7 +194,7 @@ Tak — włącz **Bouncer Safety Lock** (blokada wyjścia biometrią/kodem + opc
 <summary>Czy BandMath może zautomatyzować cykliczne wydatki zespołu, takie jak czynsz za salę prób czy leasing busa?</summary>
 
 
-Tak! Dodając **`EXPENSE`**, **`INCOME`** lub **`TRANSFER`** w **Add Transaction**, przełącz **`Repeat Transaction`** i wybierz **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`** lub **`Yearly`** (z opcjonalną datą zakończenia End Date oraz inteligentnym dopasowaniem końców miesiąca). Zarządzaj harmonogramami i używaj **`PAUSE`** / **`RESUME`**, **`EDIT`** lub **`DELETE`** w dowolnym momencie z poziomu **`RECURRING SCHEDULES`** w nagłówku **Transaction Feed**. Zobacz [The Ledger](./Features/01_The_Ledger.md#transakcje-cykliczne-i-menedżer-recurring-schedules).
+Tak! Dodając **`EXPENSE`**, **`INCOME`** lub **`TRANSFER`** w **Add Transaction**, przełącz **`Repeat Transaction`** i wybierz **`Daily`**, **`Weekly`**, **`Every 2 Weeks`**, **`Monthly`**, **`Quarterly`** lub **`Yearly`** (z opcjonalną datą zakończenia End Date oraz inteligentnym dopasowaniem końców miesiąca). Zarządzaj harmonogramami i używaj **`PAUSE`** / **`RESUME`**, **`EDIT`** lub **`DELETE`** w dowolnym momencie z poziomu **`RECURRING SCHEDULES`** w nagłówku **Transaction Feed**. Zobacz [The Ledger](/pl/docs/Ledger_and_Treasury/The_Ledger#transakcje-cykliczne-i-menedżer-recurring-schedules).
 
 </details>
 
@@ -202,6 +202,6 @@ Tak! Dodając **`EXPENSE`**, **`INCOME`** lub **`TRANSFER`** w **Add Transaction
 <summary>Czy mogę wyeksportować lub wydrukować PDF z dzisiejszą setlistą i logo naszego zespołu?</summary>
 
 
-Tak! Wgraj opcjonalne **Band Logo** podczas onboardingu zespołu lub w dowolnej chwili w **`Band Settings` → `Band Details`**, a następnie otwórz zakładkę **`BILL & INFO`** swojego koncertu i wybierz setlistę w sekcji **`TONIGHT'S SETLIST`**. Stuknij **`Download Setlist`**, aby pobrać wyraźny 1-stronicowy PDF do druku, **`Copy Setlist Link`** w przeglądarce lub **`Send Setlist`** na iOS/Androidzie. Zobacz [Setlist Organizer](./Features/05_Setlist_Organizer.md#4-tonights-setlist-i-eksport-1-stronicowego-pdf-a-do-druku).
+Tak! Wgraj opcjonalne **Band Logo** podczas onboardingu zespołu lub w dowolnej chwili w **`Band Settings` → `Band Details`**, a następnie otwórz zakładkę **`BILL & INFO`** swojego koncertu i wybierz setlistę w sekcji **`TONIGHT'S SETLIST`**. Stuknij **`Download Setlist`**, aby pobrać wyraźny 1-stronicowy PDF do druku, **`Copy Setlist Link`** w przeglądarce lub **`Send Setlist`** na iOS/Androidzie. Zobacz [Setlist Organizer](/pl/docs/Events_and_Closing_Room/Setlist_Organizer#4-tonights-setlist-i-eksport-1-stronicowego-pdf-a-do-druku).
 
 </details>

@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 sidebar_label: Venta Online y Enlaces de Promoción
 ---
 # Venta Online, Bloqueo en Primera Venta y Enlaces de Atribución
@@ -17,7 +17,7 @@ BandMath resuelve todos los casos con claridad mediante nuestra **Reclamación d
 Cada evento con tarifas de entrada pasa por tres estados en la pestaña **`TICKETS`**:
 
 ### Estado 1: Sin Reclamar (Configuración Gratuita)
-Cualquier espacio gratuito de **Band**, **Promoter**, **Venue** o **Tour Manager** puede crear un evento y definir tipos de entrada, precios, aforos y el [Tipo Impositivo de Entradas del Evento (Event Ticket Tax Rate)](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) antes de asignar un comercio vendedor.
+Cualquier espacio gratuito de **Band**, **Promoter**, **Venue** o **Tour Manager** puede crear un evento y definir tipos de entrada, precios, aforos y el [Tipo Impositivo de Entradas del Evento (Event Ticket Tax Rate)](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe) antes de asignar un comercio vendedor.
 
 ### Estado 2: Reclamada y Cambiable (`0` Entradas Vendidas)
 Cualquier participante conectado con suscripción Merchant activa y cuenta Stripe vinculada—**Promoter**, **Venue**, **Tour Manager** o **Band**—puede reclamar la venta online mientras haya **`0` entradas vendidas**. Mientras no se haya vendido ninguna entrada, la titularidad puede reasignarse.
@@ -45,6 +45,9 @@ Cuando cuatro bandas y un promotor comparten cartel, todos quieren cifras claras
 2. Elige tu **`ATTRIBUTION LINK TARGET`** (`My Link`, o genera un enlace en nombre del **Promoter**, **Tour Manager** o **Venue** conectado).
 3. Pulsa **`Copy Link`**, **`Share Black QR Code`** *(tinta oscura para carteles claros)* o **`Share White QR Code`** *(tinta blanca sobre fondo transparente para flyers oscuros)*.
 4. Cada venta completada a través de ese enlace acredita directamente a la parte correspondiente en **`WEB TICKET LINK ATTRIBUTION`** dentro de la pestaña **`TICKETS`**—sin necesidad de duplicar tipos de entrada.
+5. Estas ventas por enlace alimentan directamente los preajustes **`100% Own Links`** y **`Pro-Rata by Sales`** dentro de **`DEAL SHEET` → `TICKET SPLIT`** en **[The Closing Room y Liquidación](/es/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)**.
+
+![Hoja Ticket Split](./assets/ticket-split-sheet.png)
 
 ---
 

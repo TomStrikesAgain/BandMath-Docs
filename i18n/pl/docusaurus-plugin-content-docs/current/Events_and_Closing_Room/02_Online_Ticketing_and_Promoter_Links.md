@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 sidebar_label: Bilety online i linki promocyjne
 ---
 # Bilety online, blokada po 1. sprzedaży i linki atrybucyjne
@@ -17,7 +17,7 @@ BandMath obsługuje każdy z tych scenariuszy czysto i bez tarcia dzięki **3-st
 Każde wydarzenie z pulami biletowymi przechodzi w zakładce **`TICKETS`** przez trzy stany:
 
 ### Stan 1: Nieprzejęte (darmowa konfiguracja)
-Dowolna darmowa przestrzeń **Band**, **Promoter**, **Venue** lub **Tour Manager** może utworzyć wydarzenie oraz ustawić pule biletów, ceny, limity pojemności i [Stawkę podatku od biletów koncertowych](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) zanim zostanie przypisany sprzedawca biletów.
+Dowolna darmowa przestrzeń **Band**, **Promoter**, **Venue** lub **Tour Manager** może utworzyć wydarzenie oraz ustawić pule biletów, ceny, limity pojemności i [Stawkę podatku od biletów koncertowych](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe) zanim zostanie przypisany sprzedawca biletów.
 
 ### Stan 2: Przejęte i zmienne (`0` sprzedanych biletów)
 Każdy podpięty uczestnik posiadający aktywną subskrypcję Merchant i połączone konto Stripe — **Promoter**, **Venue**, **Tour Manager** lub **Band** — może przejąć sprzedaż biletów online, dopóki sprzedano **`0` biletów**. Dopóki nie sprzedano ani jednego biletu, własność sprzedaży nadal można przekazać innemu uczestnikowi.
@@ -45,6 +45,9 @@ Gdy na jednym koncercie grają cztery zespoły z promoterem, wszyscy chcą przej
 2. Wybierz **`ATTRIBUTION LINK TARGET`** (`My Link`, albo wygeneruj link w imieniu podpiętego **Promotera**, **Tour Managera** lub **Klubu (Venue)**).
 3. Stuknij **`Copy Link`**, **`Share Black QR Code`** *(ciemny kod na jasne plakaty)* lub **`Share White QR Code`** *(biały kod z przezroczystym tłem na ciemne grafiki koncertowe)*!
 4. Każda sprzedaż zrealizowana przez ten link zalicza się bezpośrednio na konto właściwej strony w sekcji **`WEB TICKET LINK ATTRIBUTION`** w zakładce **`TICKETS`** — bez potrzeby dublowania pul biletowych.
+5. Te liczby sprzedaży z linków zasilają bezpośrednio presety **`100% Own Links`** i **`Pro-Rata by Sales`** w **`DEAL SHEET` → `TICKET SPLIT`** w **[Closing Room i rozliczenie](/pl/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)**.
+
+![Arkusz Ticket Split](./assets/ticket-split-sheet.png)
 
 ---
 

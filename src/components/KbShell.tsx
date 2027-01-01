@@ -4,7 +4,6 @@ import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
-  Sparkles,
   ExternalLink,
   Globe,
   Menu,
@@ -18,6 +17,8 @@ import {
   SupportedLocale,
   UI_STRINGS,
 } from "@/lib/kb";
+import { getSmartAppLaunchUrl, WEB_APP_URL } from "@/lib/smartAppLaunch";
+import { trackDocsCtaClick } from "@/lib/docsTelemetry";
 import { AskBandMathModal } from "./AskBandMathModal";
 
 interface KbShellProps {
@@ -39,7 +40,13 @@ export function KbShell({
   const [askModalOpen, setAskModalOpen] = useState(false);
   const [initialModalQuery, setInitialModalQuery] = useState("");
   const [localeMenuOpen, setLocaleMenuOpen] = useState(false);
+  const [smartAppLaunchUrl, setSmartAppLaunchUrl] = useState<string>(WEB_APP_URL);
   const localeMenuRef = useRef<HTMLDivElement>(null);
+
+  // Resolve device-aware launch URL on the client after hydration
+  useEffect(() => {
+    setSmartAppLaunchUrl(getSmartAppLaunchUrl());
+  }, []);
 
   // Sync <html lang> with active route locale
   useEffect(() => {
@@ -158,33 +165,20 @@ export function KbShell({
             </Link>
 
             <nav className="hidden md:flex items-center gap-1 ml-4 pl-4 border-l border-white/15 text-xs font-medium">
-              <Link
-                href={homeHref}
-                className="px-3 py-1.5 text-zinc-300 hover:text-[#E5FE00] transition-colors"
-              >
-                AI Hub
-              </Link>
-              <Link
-                href={firstGuideHref}
-                className="px-3 py-1.5 text-zinc-300 hover:text-[#E5FE00] transition-colors"
-              >
-                Guides
-              </Link>
+              {!showMobileSidebarTrigger && (
+                <Link
+                  href={firstGuideHref}
+                  className="px-3 py-1.5 text-zinc-300 hover:text-[#E5FE00] transition-colors"
+                >
+                  Guides
+                </Link>
+              )}
               <Link
                 href={faqHref}
                 className="px-3 py-1.5 text-zinc-300 hover:text-[#E5FE00] transition-colors"
               >
                 FAQ
               </Link>
-              <a
-                href="https://itsbandmath.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-3 py-1.5 text-zinc-300 hover:text-[#E5FE00] inline-flex items-center gap-1 transition-colors"
-              >
-                <span>{ui.MarketingSiteLink}</span>
-                <ExternalLink className="w-3 h-3 opacity-70" />
-              </a>
             </nav>
           </div>
 
@@ -252,59 +246,38 @@ export function KbShell({
       {/* Main Content */}
       <main className="flex-1">{children}</main>
 
-      {/* Brutalist-Glass Footer with Bidirectional SEO Links */}
-      <footer className="bg-[#0A0A0A] border-t border-white/15 py-10 px-4 sm:px-6">
-        <div className="max-w-[1600px] mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-          <div>
-            <div className="flex items-center gap-2">
-              <img
-                src="/img/logo.png"
-                alt="BandMath"
-                className="w-6 h-6 object-contain"
-              />
-              <span className="font-display font-bold text-sm text-white">
-                BANDMATH KNOWLEDGE BASE
-              </span>
-            </div>
-            <p className="text-xs text-zinc-400 mt-1.5 max-w-md">
-              Built for working musicians, independent venues, and tour managers. Zero spreadsheet chaos—100% mathematical precision.
-            </p>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-zinc-300">
+      {/* Brutalist-Glass Footer with Consolidated Links */}
+      <footer className="bg-[#0A0A0A] border-t border-white/15 py-6 px-4 sm:px-6">
+        <div className="max-w-[1600px] mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-zinc-400">
             <a
               href="https://itsbandmath.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[#E5FE00] transition-colors"
+              className="hover:text-white transition-colors"
             >
-              Official Site (itsbandmath.com)
+              itsbandmath.com
             </a>
             <a
               href="https://blog.itsbandmath.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[#E5FE00] transition-colors"
+              className="hover:text-white transition-colors"
             >
-              Founder&apos;s Blog & Chronicle (blog.itsbandmath.com)
+              Blog
             </a>
-            <a
-              href="https://account.itsbandmath.com/joinbootstrappers"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#E5FE00] font-medium hover:underline"
-            >
-              Join Bootstrapper&apos;s Club (€100 Lifetime)
-            </a>
+            <span aria-hidden="true" className="hidden sm:inline text-white/15">
+              |
+            </span>
             <Link
               href={
                 locale === "en"
                   ? "/docs/Terms_of_Service"
                   : `/${locale}/docs/Terms_of_Service`
               }
-              className="hover:text-[#E5FE00] transition-colors"
+              className="hover:text-white transition-colors"
             >
-              Terms of Service
+              Terms
             </Link>
             <Link
               href={
@@ -312,19 +285,36 @@ export function KbShell({
                   ? "/docs/Privacy_Policy"
                   : `/${locale}/docs/Privacy_Policy`
               }
-              className="hover:text-[#E5FE00] transition-colors"
+              className="hover:text-white transition-colors"
             >
-              Privacy Policy
+              Privacy
             </Link>
             <Link
               href={
                 locale === "en" ? "/docs/Support" : `/${locale}/docs/Support`
               }
-              className="hover:text-[#E5FE00] transition-colors"
+              className="hover:text-white transition-colors"
             >
-              Contact Support
+              Support
             </Link>
           </div>
+
+          <a
+            href={smartAppLaunchUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() =>
+              trackDocsCtaClick({
+                ctaTarget: smartAppLaunchUrl,
+                ctaId: "kb_footer_get_app",
+                locale,
+              })
+            }
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#E5FE00] hover:bg-[#d4eb00] text-black font-mono font-bold text-xs tracking-wide transition-colors rounded-none shrink-0"
+          >
+            <span>{ui.getAppFreeCta}</span>
+            <ExternalLink className="w-3 h-3" />
+          </a>
         </div>
       </footer>
 

@@ -24,5 +24,5 @@ Once band ownership is resolved and you confirm deletion, BandMath wipes all Per
 Because past ledger rows keep the anonymized placeholder reference, every historical gas receipt, show settlement, and settlement payout from previous tours remains 100% balanced for your remaining bandmates.
 
 :::note Leaving One Band vs. Deleting Your Entire Account
-If you are simply stepping away from one band (or wrapping up a tour as a hired session player) and want to keep your BandMath login and other bands intact, tap **`Leave This Band`** at the bottom of `BAND SETTINGS` instead of deleting your account. See [Admins vs. Members](./01_Admins_vs_Members.md).
+If you are simply stepping away from one band (or wrapping up a tour as a hired session player) and want to keep your BandMath login and other bands intact, tap **`Leave This Band`** at the bottom of `BAND SETTINGS` instead of deleting your account. See [Admins vs. Members](/docs/Team_Management/Admins_vs_Members).
 :::

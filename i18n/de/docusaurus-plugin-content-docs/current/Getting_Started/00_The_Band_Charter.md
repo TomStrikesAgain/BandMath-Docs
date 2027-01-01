@@ -60,8 +60,8 @@ Eine häufige Frage neuer Bands lautet: *„Sollten wir nicht einfach alle zuers
 In der Praxis erzeugt ein vorab gesammelter Cash-Topf mehr Reibung, als er löst. **Zu warten, bis ihr wirklich etwas braucht—und eine Person zahlen und buchen zu lassen—spart einen kompletten Widerstandsschritt:**
 
 1. **Null verfrühte Reibung:** Bei einem Gemeinschaftstopf müssen alle zustimmen, Geld abzugeben, *bevor* sie überhaupt wissen, wofür es ausgegeben wird. Wenn Bandmitglieder durch ihre Nebenjobs Woche für Woche unterschiedlichen Cashflow haben, erzeugen erzwungene Monatseinzahlungen Zögern und stillen Stress.
-2. **Natürlicher Ausgleich über die Zeit:** In BandMath wartet ihr, bis die Band wirklich den Van mieten oder Shirts drucken muss. Eine Person legt vor, fotografiert den Beleg in **[The Ledger](../Features/01_The_Ledger.md)**, und die Anteile aller aktualisieren sich automatisch. Nächste Woche übernimmt jemand anderes Sprit und Hotelanzahlungen—so gleichen sich Stände oft organisch aus, ohne dass ständig Bargeld wandert.
-3. **Seltener abrechnen:** Da BandMath jeden einzelnen Cent exakt nachverfolgt (über **[The Penny Catcher Algorithm](../Features/06_The_Penny_Catcher.md)**), müsst ihr nicht nach jeder einzelnen Probe abrechnen. Eure Band-Charta kann festlegen, dass **[Standings](../Features/01_The_Ledger.md#automated-debt-settlement)** einmal im Monat, am Ende jeder Tour oder ab einem vereinbarten Saldo (etwa `±€150`) ausgeglichen werden.
+2. **Natürlicher Ausgleich über die Zeit:** In BandMath wartet ihr, bis die Band wirklich den Van mieten oder Shirts drucken muss. Eine Person legt vor, fotografiert den Beleg in **[The Ledger](/de/docs/Ledger_and_Treasury/The_Ledger)**, und die Anteile aller aktualisieren sich automatisch. Nächste Woche übernimmt jemand anderes Sprit und Hotelanzahlungen—so gleichen sich Stände oft organisch aus, ohne dass ständig Bargeld wandert.
+3. **Seltener abrechnen:** Da BandMath jeden einzelnen Cent exakt nachverfolgt (über **[The Penny Catcher Algorithm](/de/docs/Ledger_and_Treasury/The_Penny_Catcher)**), müsst ihr nicht nach jeder einzelnen Probe abrechnen. Eure Band-Charta kann festlegen, dass **[Standings](/de/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** einmal im Monat, am Ende jeder Tour oder ab einem vereinbarten Saldo (etwa `±€150`) ausgeglichen werden.
 
 :::tip Geplante Ergänzung: Kopierbare Band-Charta-Vorlage
 Du willst einen Startpunkt, den ihr in 60 Sekunden duplizieren könnt? Wir bereiten eine kostenlose, kopierbare **Band-Charta-Vorlage** vor (mit Ausgabenregeln, Autonomie-Limits, Merch-Opt-outs und Abrechnungsintervallen), die eure Band vor der Tour einfach anpassen kann.
@@ -74,13 +74,13 @@ Du willst einen Startpunkt, den ihr in 60 Sekunden duplizieren könnt? Wir berei
 Niemand braucht „noch eine App“, nur um eine weitere App auf dem Handy zu haben. Wenn sich eine Tabelle bereits gut anfühlt, warum umsteigen?
 
 1. **Es entlastet eure Gruppendynamik:** Tabellen scheitern auf Tour. Belege zerknüllen in Hosentaschen, Formeln brechen um 2 Uhr morgens, eine Person bleibt als unbezahlter Band-Buchhalter hängen und kleine Rechenfehler führen zu unangenehmen Gesprächen. BandMath automatisiert eure interne Buchhaltung—Belege, Merch-Bestands-COGS, Steuerrücklagen und schuldenminimierte Ausgleichszahlungen—damit Geld langweilig bleibt und Freundschaften halten.
-2. **Dasselbe Prinzip skaliert auf Venues, Promoter & Tour Manager:** BandMath endet nicht bei eurer internen Bandkasse. Wenn ihr nach dem Gig Backstage abrechnet, wendet **[The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)** exakt dieselbe transparente Logik auf *externe* Organisationen an—sodass Venue, Promoter, Tour Manager und jede Band im Line-up Ticketpools, Abendkasse und Showkosten sauber ohne Tabellen teilen.
+2. **Dasselbe Prinzip skaliert auf Venues, Promoter & Tour Manager:** BandMath endet nicht bei eurer internen Bandkasse. Wenn ihr nach dem Gig Backstage abrechnet, wendet **[The Closing Room](/de/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)** exakt dieselbe transparente Logik auf *externe* Organisationen an—sodass Venue, Promoter, Tour Manager und jede Band im Line-up Ticketpools, Abendkasse und Showkosten sauber ohne Tabellen teilen.
 
 ---
 
 ## Bereit für euren Workspace?
 
 Sobald eure Band ihre Charta vereinbart hat, seid ihr in fünf Minuten startklar:
-1. **[Erstellt euren Band-Workspace](./01_Creating_a_Band.md)** und legt eure Basiswährung (*Home Currency*) fest.
-2. **[Ladet eure Bandmitglieder ein](./02_Inviting_the_Band.md)** (oder legt Schattenprofile für Mitglieder an, die die App noch nicht installiert haben).
-3. Geht **[Die erste Tour: Schnelleinstieg](./00_The_First_Tour.md)** durch, um eure erste Ausgabe zu erfassen, das Merch Warehouse zu befüllen und eine Show abzurechnen.
+1. **[Erstellt euren Band-Workspace](/de/docs/Getting_Started/Creating_a_Band)** und legt eure Basiswährung (*Home Currency*) fest.
+2. **[Ladet eure Bandmitglieder ein](/de/docs/Getting_Started/Inviting_the_Band)** (oder legt Schattenprofile für Mitglieder an, die die App noch nicht installiert haben).
+3. Geht **[Die erste Tour: Schnelleinstieg](/de/docs/Getting_Started/The_First_Tour)** durch, um eure erste Ausgabe zu erfassen, das Merch Warehouse zu befüllen und eine Show abzurechnen.

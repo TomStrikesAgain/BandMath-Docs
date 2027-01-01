@@ -1,4 +1,8 @@
 {
-  "label": "Events & The Closing Room",
-  "position": 2.2
+  "label": "Shows & The Closing Room",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Shows & The Closing Room"
+  }
 }

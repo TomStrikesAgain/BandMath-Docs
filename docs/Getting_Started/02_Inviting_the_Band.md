@@ -6,7 +6,7 @@ sidebar_position: 3
 BandMath is built for collaboration. Invite your bandmates so everyone can view live balances, snap receipts on tour, and verify payouts—or create **Shadow Profiles** for members who prefer not to download the app.
 
 :::tip Working with Hourly or Temporary Merch Sellers?
-If you hire local hourly workers at the merch table, avoid cluttering your main band splits by setting up dedicated Merch Station accounts. See [Working with Hired Merch Sellers](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
+If you hire local hourly workers at the merch table, avoid cluttering your main band splits by setting up dedicated Merch Station accounts. See [Working with Hired Merch Sellers](/docs/Touring_Playbooks/merch-refunds-restock-and-bandmate-cuts).
 :::
 
 ## How to Invite Members
@@ -32,6 +32,6 @@ When your bandmate installs BandMath and creates their personal account with the
 
 Not everyone in the band wants another app on their phone—and BandMath never slows you down when someone doesn't install it.
 
-Every newly added roster member starts as a **[Shadow Profile](../Team_Management/02_Shadow_Profiles.md)**. They behave identically in **The Ledger** so you can track their fuel payments, hotel splits, merch cuts, and show payouts from day one. If they ever decide to download the app later and enter their 6-character join code, their account claims that historical Shadow Profile seamlessly with zero lost transactions.
+Every newly added roster member starts as a **[Shadow Profile](/docs/Team_Management/Shadow_Profiles)**. They behave identically in **The Ledger** so you can track their fuel payments, hotel splits, merch cuts, and show payouts from day one. If they ever decide to download the app later and enter their 6-character join code, their account claims that historical Shadow Profile seamlessly with zero lost transactions.
 
-For permissions and removing or leaving members, see [Admins vs. Members](../Team_Management/01_Admins_vs_Members.md).
+For permissions and removing or leaving members, see [Admins vs. Members](/docs/Team_Management/Admins_vs_Members).

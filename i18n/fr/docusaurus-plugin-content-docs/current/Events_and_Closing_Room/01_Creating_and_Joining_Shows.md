@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 3
 sidebar_label: Créer & Rejoindre des Concerts
 ---
 # Créer & Rejoindre des Concerts Multi-Groupes
@@ -40,7 +40,7 @@ Vous avez oublié de saisir votre code d'invitation groupe avant l'ouverture des
 Le **`Promoter`**, la **`Venue`** ou le **`Tour Manager`** qui crée l'événement le gère directement depuis son espace de travail. Lorsqu'aucun espace Salle (`Venue`) n'est encore connecté, appuyez sur la ligne **`VENUE`** dans **`BILL & INFO` → `SHOW CALL SHEET`** pour révéler le **`VENUE INVITE CODE`** de l'événement afin que la salle puisse relier directement son espace BandMath `Venue` à l'affiche, gérer les caisses au guichet, suivre l'attribution et clôturer le concert.
 
 :::note Concerts Internationaux & Règle de Liaison en Devise Identique
-Pour que le grand livre de chaque participant reste fiable à 100 %, **tous les espaces reliés via un Show Code doivent partager la même Devise de Base** (par exemple tous en `€ EUR` ou tous en `£ GBP`). Si votre groupe tourne à l'étranger et joue dans une salle dont la Closing Room fonctionne dans une autre devise (par exemple un groupe en `€ EUR` jouant dans une salle en `PLN` à Varsovie), **ne reliez pas votre espace via le Show Code** — demandez plutôt à l'organisateur de garder votre groupe comme un **créneau hors-ligne / non lié** avec votre adresse e-mail afin de recevoir quand même le **Relevé de Clôture Officiel (`Event Closing Statement`)** détaillé par e-mail ! Consultez **[Tournées Multi-Devises](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
+Pour que le grand livre de chaque participant reste fiable à 100 %, **tous les espaces reliés via un Show Code doivent partager la même Devise de Base** (par exemple tous en `€ EUR` ou tous en `£ GBP`). Si votre groupe tourne à l'étranger et joue dans une salle dont la Closing Room fonctionne dans une autre devise (par exemple un groupe en `€ EUR` jouant dans une salle en `PLN` à Varsovie), **ne reliez pas votre espace via le Show Code** — demandez plutôt à l'organisateur de garder votre groupe comme un **créneau hors-ligne / non lié** avec votre adresse e-mail afin de recevoir quand même le **Relevé de Clôture Officiel (`Event Closing Statement`)** détaillé par e-mail ! Consultez **[Tournées Multi-Devises](/docs/Touring_Playbooks/cross-border-touring-one-home-currency#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
 :::
 
 ---
@@ -51,7 +51,7 @@ BandMath dissocie **l'heure à laquelle un groupe joue sur scène** de **la plag
 
 | Fenêtre Horaire | Fonctionnement |
 | :--- | :--- |
-| **Créneau Scène (`Run-of-Show Stage Slot`)** (`8:15 PM · 45 min`) | Horaire de passage facultatif affiché sur la **`Show Call Sheet` (`BILL & INFO`)** et couplé proprement avec votre [`Setlist Organizer`](../Features/05_Setlist_Organizer.md) et la carte **`TONIGHT'S SETLIST`** (où les groupes peuvent choisir la setlist du soir et appuyer sur **`Download Setlist`**, **`Copy Setlist Link`** sur le Web ou **`Send Setlist`** sur mobile pour obtenir un PDF imprimable en 1 page). |
+| **Créneau Scène (`Run-of-Show Stage Slot`)** (`8:15 PM · 45 min`) | Horaire de passage facultatif affiché sur la **`Show Call Sheet` (`BILL & INFO`)** et couplé proprement avec votre [`Setlist Organizer`](/fr/docs/Events_and_Closing_Room/Setlist_Organizer) et la carte **`TONIGHT'S SETLIST`** (où les groupes peuvent choisir la setlist du soir et appuyer sur **`Download Setlist`**, **`Copy Setlist Link`** sur le Web ou **`Send Setlist`** sur mobile pour obtenir un PDF imprimable en 1 page). |
 | **Fenêtre de Vente Merch (`MERCH WINDOW`)** | Détermine quelles ventes **`Merch Store`** & Tap to Pay sont attribuées automatiquement à ce concert dans **`DEAL SHEET`**. Choisissez les préréglages rapides (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`** ou **`Weekend Festival (48h)`**) ou définissez n'importe quelle date et heure de début/fin personnalisée. |
 
 ![Merch Sales Time Window Sheet](./assets/event-merch-window.png)
@@ -73,5 +73,5 @@ Juste sous la **`Show Call Sheet`** dans **`Event Details` → `BILL & INFO`**, 
 * Inclut le titre du concert, la date, les horaires d'ouverture des portes / début de concert, l'affiche éventuelle et chaque créneau de passage (rôle, nom et logo/monogramme du groupe, horaire et durée, ou `TBD` si non fixé).
 
 :::tip Étape Suivante : Réclamer la Billetterie en Ligne
-Une fois votre événement créé, lisez [Billetterie en Ligne, Verrouillage 1er Billet & Liens Promo](./02_Online_Ticketing_and_Promoter_Links.md) pour découvrir comment n'importe quel marchand connecté à l'affiche peut lancer les préventes et partager des flyers QR suivis par attribution.
+Une fois votre événement créé, lisez [Billetterie en Ligne, Verrouillage 1er Billet & Liens Promo](/fr/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) pour découvrir comment n'importe quel marchand connecté à l'affiche peut lancer les préventes et partager des flyers QR suivis par attribution.
 :::

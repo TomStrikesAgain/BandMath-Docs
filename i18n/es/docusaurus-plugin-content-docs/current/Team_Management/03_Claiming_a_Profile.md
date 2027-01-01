@@ -1,6 +1,6 @@
 # Reclamar un Perfil (`Claiming a Profile`)
 
-Los miembros pueden reclamar un [Perfil Sombra (`Shadow Profile`)](./02_Shadow_Profiles.md) con un **Código de Invitación de 6 caracteres** para ver saldos en directo, registrar gastos y vender merch, tanto si eres nuevo en BandMath como si ya participas en otras bandas.
+Los miembros pueden reclamar un [Perfil Sombra (`Shadow Profile`)](/es/docs/Team_Management/Shadow_Profiles) con un **Código de Invitación de 6 caracteres** para ver saldos en directo, registrar gastos y vender merch, tanto si eres nuevo en BandMath como si ya participas en otras bandas.
 
 ## Obtener el Código de Invitación de 6 caracteres
 

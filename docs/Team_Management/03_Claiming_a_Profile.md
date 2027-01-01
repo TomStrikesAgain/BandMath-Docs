@@ -1,6 +1,6 @@
 # Claiming a Profile
 
-Users can claim a [Shadow Profile](./02_Shadow_Profiles.md) using a 6-character **Invite Code** to view live balances, log expenses, and sell merch—whether you are brand new to BandMath or already active in other bands.
+Users can claim a [Shadow Profile](/docs/Team_Management/Shadow_Profiles) using a 6-character **Invite Code** to view live balances, log expenses, and sell merch—whether you are brand new to BandMath or already active in other bands.
 
 ## Getting the 6-Character Invite Code
 

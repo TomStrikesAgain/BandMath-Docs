@@ -60,8 +60,8 @@ A common question from new bands is: *"Shouldn't we just have everyone pitch `�
 In practice, pooling cash upfront creates more friction than it solves. **Waiting to buy until you need something—and letting one person pay and log it—removes an entire step of resistance:**
 
 1. **Zero Premature Friction:** With a pooled band fund, everyone has to agree to hand over cash *before* they even know what it's being spent on. When bandmates have different day-job cash flow from week to week, forced monthly buy-ins breed hesitation and quiet stress.
-2. **Natural Balancing Over Time:** In BandMath, you wait until the band actually needs to rent the van or print the shirts. One person covers it, snaps the receipt into **[The Ledger](../Features/01_The_Ledger.md)**, and everyone's share updates automatically. Next week, another bandmate covers fuel and hotel deposits—so balances often even out organically without cash constantly changing hands.
-3. **Settle Up Less Often:** Because BandMath tracks every cent down to the last penny (via **[The Penny Catcher Algorithm](../Features/06_The_Penny_Catcher.md)**), you don't have to settle up after every single rehearsal. Your Band Charter can state that the band settles **[Standings](../Features/01_The_Ledger.md#automated-debt-settlement)** once a month, at the end of each tour, or whenever any single member's balance crosses an agreed threshold (say `±€150`).
+2. **Natural Balancing Over Time:** In BandMath, you wait until the band actually needs to rent the van or print the shirts. One person covers it, snaps the receipt into **[The Ledger](/docs/Ledger_and_Treasury/The_Ledger)**, and everyone's share updates automatically. Next week, another bandmate covers fuel and hotel deposits—so balances often even out organically without cash constantly changing hands.
+3. **Settle Up Less Often:** Because BandMath tracks every cent down to the last penny (via **[The Penny Catcher Algorithm](/docs/Ledger_and_Treasury/The_Penny_Catcher)**), you don't have to settle up after every single rehearsal. Your Band Charter can state that the band settles **[Standings](/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement)** once a month, at the end of each tour, or whenever any single member's balance crosses an agreed threshold (say `±€150`).
 
 :::tip Planned Companion Resource: Copyable Band Charter Template
 Want a starting point you can duplicate in 60 seconds? We are preparing a free, copyable **Band Charter Template** (covering expense rules, autonomy limits, merch split opt-outs, and settlement schedules) that your band can copy and customize before hitting the road.
@@ -74,13 +74,13 @@ Want a starting point you can duplicate in 60 seconds? We are preparing a free, 
 Nobody wants "one more app" just for the sake of having another app on their phone. If a spreadsheet already feels good enough, why switch?
 
 1. **It Takes the Pressure Off Your Group Dynamic:** Spreadsheets fail on tour. Receipts get crumpled in pockets, formulas break at 2 AM, one person gets stuck acting as the unpaid band accountant, and small mistakes turn into awkward conversations. BandMath automates your internal accounting—receipts, merch inventory COGS, tax set-asides, and minimum-transfer debt settlement—so money stays boring and friendships stay intact.
-2. **The Same Pattern Scales to Venues, Promoters & Tour Managers:** BandMath doesn't stop at your band's internal van fund. When you walk into a club at the end of the night, **[The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md)** applies the exact same transparent philosophy across *external* organizations—letting the Venue, Promoter, Tour Manager, and every Band on the bill split shared ticket pools, door cash, and show expenses cleanly with zero spreadsheets.
+2. **The Same Pattern Scales to Venues, Promoters & Tour Managers:** BandMath doesn't stop at your band's internal van fund. When you walk into a club at the end of the night, **[The Closing Room](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)** applies the exact same transparent philosophy across *external* organizations—letting the Venue, Promoter, Tour Manager, and every Band on the bill split shared ticket pools, door cash, and show expenses cleanly with zero spreadsheets.
 
 ---
 
 ## Ready to Set Up Your Workspace?
 
 Once your band has agreed on your charter, you are ready to put it into practice in five minutes:
-1. **[Create Your Band Workspace](./01_Creating_a_Band.md)** and lock in your Home Currency.
-2. **[Invite Your Bandmates](./02_Inviting_the_Band.md)** (or set up Shadow Profiles for members who haven't downloaded the app yet).
-3. Run through **[The First Tour: A Quick Walkthrough](./00_The_First_Tour.md)** to log your first expense, stock your Merch Warehouse, and settle a show.
+1. **[Create Your Band Workspace](/docs/Getting_Started/Creating_a_Band)** and lock in your Home Currency.
+2. **[Invite Your Bandmates](/docs/Getting_Started/Inviting_the_Band)** (or set up Shadow Profiles for members who haven't downloaded the app yet).
+3. Run through **[The First Tour: A Quick Walkthrough](/docs/Getting_Started/The_First_Tour)** to log your first expense, stock your Merch Warehouse, and settle a show.

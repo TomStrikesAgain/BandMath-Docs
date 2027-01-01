@@ -7,36 +7,32 @@
     "message": "Premiers Pas",
     "description": "The label for category 'Getting Started' in sidebar 'tutorialSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Features": {
-    "message": "Fonctionnalités",
-    "description": "The label for category 'Features' in sidebar 'tutorialSidebar'"
+  "sidebar.tutorialSidebar.category.Ledger & Treasury": {
+    "message": "Grand Livre & Trésorerie",
+    "description": "The label for category 'Ledger & Treasury' in sidebar 'tutorialSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Events & The Closing Room": {
-    "message": "Événements & Clôture",
-    "description": "The label for category 'Events & The Closing Room' in sidebar 'tutorialSidebar'"
+  "sidebar.tutorialSidebar.category.Merch & Payments": {
+    "message": "Merch & Paiements",
+    "description": "The label for category 'Merch & Payments' in sidebar 'tutorialSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Accept Payments": {
-    "message": "Accepter des Paiements",
-    "description": "The label for category 'Accept Payments' in sidebar 'tutorialSidebar'"
+  "sidebar.tutorialSidebar.category.Shows & The Closing Room": {
+    "message": "Concerts & Salle de Clôture",
+    "description": "The label for category 'Shows & The Closing Room' in sidebar 'tutorialSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Team Management": {
-    "message": "Gestion d'Équipe",
-    "description": "The label for category 'Team Management' in sidebar 'tutorialSidebar'"
+  "sidebar.tutorialSidebar.category.Troubleshooting & Refunds": {
+    "message": "Dépannage & Remboursements",
+    "description": "The label for category 'Troubleshooting & Refunds' in sidebar 'tutorialSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Billing & Account": {
-    "message": "Facturation & Compte",
-    "description": "The label for category 'Billing & Account' in sidebar 'tutorialSidebar'"
+  "sidebar.tutorialSidebar.category.Touring Playbooks": {
+    "message": "Guides de Tournée",
+    "description": "The label for category 'Touring Playbooks' in sidebar 'tutorialSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Settings & Preferences": {
-    "message": "Paramètres & Préférences",
-    "description": "The label for category 'Settings & Preferences' in sidebar 'tutorialSidebar'"
+  "sidebar.tutorialSidebar.category.Team & Roles": {
+    "message": "Équipe & Rôles",
+    "description": "The label for category 'Team & Roles' in sidebar 'tutorialSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Advanced Workflows": {
-    "message": "Flux Avancés",
-    "description": "The label for category 'Advanced Workflows' in sidebar 'tutorialSidebar'"
-  },
-  "sidebar.tutorialSidebar.category.Troubleshooting": {
-    "message": "Dépannage",
-    "description": "The label for category 'Troubleshooting' in sidebar 'tutorialSidebar'"
+  "sidebar.tutorialSidebar.category.Account, Billing & Settings": {
+    "message": "Compte, Facturation & Paramètres",
+    "description": "The label for category 'Account, Billing & Settings' in sidebar 'tutorialSidebar'"
   }
 }

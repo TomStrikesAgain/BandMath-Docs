@@ -1,6 +1,6 @@
 # Rivendicare un profilo
 
-Gli utenti possono rivendicare un [Profilo Ombra](./02_Shadow_Profiles.md) usando un **Codice Invito** a 6 caratteri per visualizzare i saldi in tempo reale, registrare spese e vendere merch — che tu sia nuovo su BandMath o già attivo in altre band.
+Gli utenti possono rivendicare un [Profilo Ombra](/it/docs/Team_Management/Shadow_Profiles) usando un **Codice Invito** a 6 caratteri per visualizzare i saldi in tempo reale, registrare spese e vendere merch — che tu sia nuovo su BandMath o già attivo in altre band.
 
 ## Ottenere il Codice Invito a 6 caratteri
 

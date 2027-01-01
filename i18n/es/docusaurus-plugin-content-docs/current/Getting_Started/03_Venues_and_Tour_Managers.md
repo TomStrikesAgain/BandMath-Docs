@@ -69,4 +69,4 @@ Dentro de la pestaña **`DEAL SHEET`** de **Event Details**:
 * Añade garantías **`$ FLAT FEE`** o **Comisiones de Merch de la Sala (`Hall Fees`)** por categoría de merch *(la hoja `MERCH CUTS` se desbloquea automáticamente en los Deal Sheets de `Promoter`, `Venue` y `Tour Manager` en cuanto al menos una banda con categorías de merch se une al cartel)*, personaliza la ventana de merch (**Merch Window**: `Evening 3 PM – 4 AM`, `Weekend Festival 48h`, etc.) y registra pagos mediante **Band Bank** o **Cashbox (la caja física de esta noche)**.
 * Pulsa **`Email Final Closing Receipts`** para enviar liquidaciones desglosadas con privacidad por rol a la Sala, Tour Manager, Promotor y cada banda del cartel.
 
-Para conocer toda la mecánica multibanda, continúa en [Crear y Unirse a Conciertos Multibanda](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).
+Para conocer toda la mecánica multibanda, continúa en [Crear y Unirse a Conciertos Multibanda](/es/docs/Events_and_Closing_Room/Creating_and_Joining_Shows).

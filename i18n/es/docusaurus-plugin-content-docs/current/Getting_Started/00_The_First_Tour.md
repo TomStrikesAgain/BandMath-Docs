@@ -6,11 +6,11 @@ sidebar_position: 1
 ¿Listos para salir a la carretera? Aquí tienes un recorrido rápido de 5 minutos por el flujo principal de BandMath para empezar en tu primera gira.
 
 :::note ¿Acabáis de Formar la Banda? Empezad con una Carta de Banda (`Band Charter`)
-Antes de registrar vuestro primer gasto, dedica 20 minutos a acordar qué cuenta como gasto compartido, los límites de autonomía de gasto y cuándo liquidar cuentas: **[Antes de Salir de Gira: La Carta de la Banda](./00_The_Band_Charter.md)**.
+Antes de registrar vuestro primer gasto, dedica 20 minutos a acordar qué cuenta como gasto compartido, los límites de autonomía de gasto y cuándo liquidar cuentas: **[Antes de Salir de Gira: La Carta de la Banda](/es/docs/Getting_Started/The_Band_Charter)**.
 :::
 
 :::tip ¿Trabajas como Promotor, Sala o Tour Manager?
-Si promocionas conciertos, gestionas una sala o diriges giras para varios artistas, BandMath cuenta con un espacio de trabajo específico de 3 pestañas pensado para tu calendario, contabilidad multi-concierto, cajas de taquilla para el personal, terminales QR de puerta y liquidaciones nocturnas multibanda. Ve directo a la [Guía Rápida para Promotores, Salas y Tour Managers](./03_Venues_and_Tour_Managers.md).
+Si promocionas conciertos, gestionas una sala o diriges giras para varios artistas, BandMath cuenta con un espacio de trabajo específico de 3 pestañas pensado para tu calendario, contabilidad multi-concierto, cajas de taquilla para el personal, terminales QR de puerta y liquidaciones nocturnas multibanda. Ve directo a la [Guía Rápida para Promotores, Salas y Tour Managers](/es/docs/Getting_Started/Venues_and_Tour_Managers).
 :::
 
 ## 1. Recorre el Espacio de Trabajo de 5 Pestañas y el Menú Lateral
@@ -38,7 +38,7 @@ Abre en cualquier momento el **Menú Lateral (`≡` / Menu Drawer)** en la esqui
 2. Quédate en la pestaña **`EXPENSE`** (o cambia a **`INCOME`** / **`TRANSFER`**).
 3. Define la fecha (**Date**), elige quién pagó (**Paid by**: un miembro de la banda, **Band Bank** o **Cashbox**), escribe un título (**Title**, p. ej. `Gas`) y el importe (**Amount**), y marca qué miembros deben dividir el gasto en **`WHO OWES?`**.
 4. Pulsa **`+ Add Receipt (optional)`** → **`ATTACH`** para guardar una foto del recibo en papel.
-5. Pulsa **`SAVE EXPENSE`**. BandMath divide automáticamente el gasto (gestionando los céntimos impares mediante [El Atrapa-Céntimos / The Penny Catcher](../Features/06_The_Penny_Catcher.md)) y actualiza los balances de todos en `Standings`.
+5. Pulsa **`SAVE EXPENSE`**. BandMath divide automáticamente el gasto (gestionando los céntimos impares mediante [El Atrapa-Céntimos / The Penny Catcher](/es/docs/Ledger_and_Treasury/The_Penny_Catcher)) y actualiza los balances de todos en `Standings`.
 6. Comprueba el registro en la pestaña **Transaction Feed** y en **Standings**.
 
 ![Registrar Gasto](./assets/log-expense.png)
@@ -78,7 +78,7 @@ BandMath descuenta automáticamente los artículos del inventario de forma atóm
 ## 5. Liquida el Concierto y Revisa Standings
 
 Al terminar la noche:
-* Ve a la pestaña **Events** y abre tu concierto para liquidar entradas en puerta, gastos compartidos del show y porcentajes de merch de la sala en [The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md).
-* Abre la pestaña **Standings** para cuadrar el efectivo físico (**`RECONCILE`** en la tarjeta de `Cashbox`) o pulsa cualquier fila de miembro/banco para usar **`Settle Up`** y **`Make a payment`**—impulsado por la [Liquidación Automatizada de Deudas (Automated Debt Settlement)](../Features/01_The_Ledger.md#automated-debt-settlement) para que todos queden en paz con el menor número posible de transferencias.
+* Ve a la pestaña **Events** y abre tu concierto para liquidar entradas en puerta, gastos compartidos del show y porcentajes de merch de la sala en [The Closing Room](/es/docs/Events_and_Closing_Room/Multi_Band_Closing_Room).
+* Abre la pestaña **Standings** para cuadrar el efectivo físico (**`RECONCILE`** en la tarjeta de `Cashbox`) o pulsa cualquier fila de miembro/banco para usar **`Settle Up`** y **`Make a payment`**—impulsado por la [Liquidación Automatizada de Deudas (Automated Debt Settlement)](/es/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement) para que todos queden en paz con el menor número posible de transferencias.
 
 ![Resumen de Standings](./assets/standings-summary.png)

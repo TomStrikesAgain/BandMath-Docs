@@ -6,7 +6,7 @@ sidebar_position: 3
 BandMath está pensado para colaborar. Invita a tus compañeros de banda para que todos puedan consultar balances en vivo, subir fotos de recibos en ruta y verificar pagos—o crea **Perfiles Sombra (Shadow Profiles)** para quienes prefieran no descargarse la aplicación.
 
 :::tip ¿Trabajas con Vendedores de Merch por Horas o Temporales?
-Si contratas personal local por horas en el puesto de merch, evita ensuciar los repartos principales de tu banda configurando cuentas dedicadas de Estación de Merch. Consulta [Trabajar con Vendedores de Merch Contratados](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
+Si contratas personal local por horas en el puesto de merch, evita ensuciar los repartos principales de tu banda configurando cuentas dedicadas de Estación de Merch. Consulta [Trabajar con Vendedores de Merch Contratados](/docs/Touring_Playbooks/merch-refunds-restock-and-bandmate-cuts).
 :::
 
 ## Cómo Invitar Miembros
@@ -32,6 +32,6 @@ Cuando tu compañero instala BandMath y crea su cuenta personal con su correo o 
 
 No todo el mundo en una banda quiere tener otra aplicación en el teléfono, y BandMath nunca te frena cuando alguien no la instala.
 
-Cada miembro recién añadido a la plantilla empieza como un **[Perfil Sombra (Shadow Profile)](../Team_Management/02_Shadow_Profiles.md)**. Funcionan exactamente igual en **El Libro Mayor (The Ledger)** para que puedas registrar sus pagos de gasolina, divisiones de hotel, porcentajes de merch y pagos de conciertos desde el primer día. Si más adelante deciden descargar la app e introducir su código de 6 caracteres, su cuenta reclama ese `Shadow Profile` histórico sin perder ni una sola transacción.
+Cada miembro recién añadido a la plantilla empieza como un **[Perfil Sombra (Shadow Profile)](/es/docs/Team_Management/Shadow_Profiles)**. Funcionan exactamente igual en **El Libro Mayor (The Ledger)** para que puedas registrar sus pagos de gasolina, divisiones de hotel, porcentajes de merch y pagos de conciertos desde el primer día. Si más adelante deciden descargar la app e introducir su código de 6 caracteres, su cuenta reclama ese `Shadow Profile` histórico sin perder ni una sola transacción.
 
-Para detalles sobre permisos, expulsar miembros o abandonar una banda, consulta [Administradores vs. Miembros](../Team_Management/01_Admins_vs_Members.md).
+Para detalles sobre permisos, expulsar miembros o abandonar una banda, consulta [Administradores vs. Miembros](/es/docs/Team_Management/Admins_vs_Members).

@@ -1,6 +1,6 @@
 # Ein Profil übernehmen (`Claiming a Profile`)
 
-Mitglieder können ein [Shadow Profile](./02_Shadow_Profiles.md) über einen **6-stelligen Invite Code** übernehmen, um Live-Salden einzusehen, Ausgaben zu buchen und Merch zu verkaufen – egal ob du neu bei BandMath bist oder bereits in anderen Bands spielst.
+Mitglieder können ein [Shadow Profile](/de/docs/Team_Management/Shadow_Profiles) über einen **6-stelligen Invite Code** übernehmen, um Live-Salden einzusehen, Ausgaben zu buchen und Merch zu verkaufen – egal ob du neu bei BandMath bist oder bereits in anderen Bands spielst.
 
 ## Den 6-stelligen Invite Code erhalten
 

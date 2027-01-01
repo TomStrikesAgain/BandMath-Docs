@@ -6,7 +6,7 @@ sidebar_position: 3
 BandMath powstał z myślą o współpracy. Zaproś kolegów i koleżanki z zespołu, aby każdy widział bieżące salda, wrzucał zdjęcia paragonów w trasie i weryfikował wypłaty — albo utwórz **Shadow Profiles (Profile cienia)** dla osób, które wolą nie instalować aplikacji.
 
 :::tip Pracujesz z tymczasowymi lub godzinowymi sprzedawcami merchu?
-Jeśli zatrudniasz lokalnych sprzedawców na godziny przy stoisku z merchem, nie zaśmiecaj głównych podziałów zespołu — skonfiguruj dla nich dedykowane konta Merch Station. Zobacz [Współpraca z najemnymi sprzedawcami merchu](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
+Jeśli zatrudniasz lokalnych sprzedawców na godziny przy stoisku z merchem, nie zaśmiecaj głównych podziałów zespołu — skonfiguruj dla nich dedykowane konta Merch Station. Zobacz [Współpraca z najemnymi sprzedawcami merchu](/docs/Touring_Playbooks/merch-refunds-restock-and-bandmate-cuts).
 :::
 
 ## Jak zaprosić członków zespołu
@@ -32,6 +32,6 @@ Gdy członek zespołu zainstaluje BandMath i utworzy swoje konto za pomocą adre
 
 Nie każdy w zespole chce mieć kolejną aplikację na telefonie — a BandMath nigdy nie blokuje pracy, gdy ktoś jej nie zainstaluje.
 
-Każdy nowo dodany członek składu zaczyna jako **[Shadow Profile](../Team_Management/02_Shadow_Profiles.md)**. W **The Ledger** zachowuje się dokładnie tak samo jak zwykły użytkownik, więc od pierwszego dnia możesz rozliczać jego wydatki na paliwo, podziały za hotele, udziały z merchu i wypłaty za koncerty. Jeśli kiedyś zdecyduje się pobrać aplikację i wpisze swój 6-znakowy kod dołączenia, jego konto płynnie przejmie historyczny Shadow Profile bez utraty ani jednej transakcji.
+Każdy nowo dodany członek składu zaczyna jako **[Shadow Profile](/pl/docs/Team_Management/Shadow_Profiles)**. W **The Ledger** zachowuje się dokładnie tak samo jak zwykły użytkownik, więc od pierwszego dnia możesz rozliczać jego wydatki na paliwo, podziały za hotele, udziały z merchu i wypłaty za koncerty. Jeśli kiedyś zdecyduje się pobrać aplikację i wpisze swój 6-znakowy kod dołączenia, jego konto płynnie przejmie historyczny Shadow Profile bez utraty ani jednej transakcji.
 
-Więcej o uprawnieniach, usuwaniu członków oraz opuszczaniu zespołu znajdziesz w artykule [Admini a członkowie zespołu](../Team_Management/01_Admins_vs_Members.md).
+Więcej o uprawnieniach, usuwaniu członków oraz opuszczaniu zespołu znajdziesz w artykule [Admini a członkowie zespołu](/pl/docs/Team_Management/Admins_vs_Members).

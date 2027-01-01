@@ -40,7 +40,7 @@ Selecting **`A Band`** lets you either start a fresh band workspace or join an e
 ![Band Onboarding Branch](./assets/onboarding-band-choice.png)
 
 :::tip Switch Workspaces Anytime (`Switch Workspace`)
-Wear multiple hats in your local music scene—like playing bass in two bands while promoting club nights on weekends? Open the top-right **Menu Drawer (`≡`)** and tap **`Switch Workspace`** to flip seamlessly between your **Artist**, **Promoter**, **Venue**, and **Tour Manager** profiles under a single login. See [Promoters, Venues & Tour Managers Quickstart](./03_Venues_and_Tour_Managers.md) for external organization workflows.
+Wear multiple hats in your local music scene—like playing bass in two bands while promoting club nights on weekends? Open the top-right **Menu Drawer (`≡`)** and tap **`Switch Workspace`** to flip seamlessly between your **Artist**, **Promoter**, **Venue**, and **Tour Manager** profiles under a single login. See [Promoters, Venues & Tour Managers Quickstart](/docs/Getting_Started/Venues_and_Tour_Managers) for external organization workflows.
 :::
 
 ## 3. Setting Up Your Band Profile (2-Beat Onboarding & Band Logo)
@@ -53,20 +53,20 @@ Enter your band name, your member display name, choose your **Base Currency** (`
 ![Band Onboarding & Logo Upload](./assets/onboarding-new-band.png)
 
 ### Beat 2: Roster & Band Charter Setup
-Add bandmates right away as [Shadow Profiles](../Team_Management/02_Shadow_Profiles.md) (each with a 6-character invite code) and review your [Band Charter](./00_The_Band_Charter.md) rules—including whether specific members participate in merch cuts.
+Add bandmates right away as [Shadow Profiles](/docs/Team_Management/Shadow_Profiles) (each with a 6-character invite code) and review your [Band Charter](/docs/Getting_Started/The_Band_Charter) rules—including whether specific members participate in merch cuts.
 
 ![Band Charter Setup](./assets/band-charter-sheet.png)
 
 :::note Home Currency Permanently Locks After Activity (`BASE CURRENCY 🔒 LOCKED`)
-BandMath operates all ledgers `1:1` in exact integer cents in your chosen **Home Currency**. While an empty new band lets you review currency settings before starting, **once any transaction, merch order, or event is recorded, your Base Currency permanently locks (`LOCKED`)** to preserve historical accounting, inventory cost basis, and Stripe settlements. When touring abroad, see **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
+BandMath operates all ledgers `1:1` in exact integer cents in your chosen **Home Currency**. While an empty new band lets you review currency settings before starting, **once any transaction, merch order, or event is recorded, your Base Currency permanently locks (`LOCKED`)** to preserve historical accounting, inventory cost basis, and Stripe settlements. When touring abroad, see **[Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**.
 :::
 
 ## 4. The Default System Accounts
 
 Every new Band workspace automatically provisions three built-in system accounts in your roster to power double-entry accounting:
-1. **[The Band Bank](../Team_Management/04_The_Band_Bank.md):** Represents the communal money held in your band's shared business checking account.
-2. **[The Cash Box (`Cashbox`)](../Team_Management/05_The_Cash_Box.md):** Tracks physical paper bills sitting in your merch till or show settlement pouch before being deposited or reconciled.
-3. **[The VAT Bank (`VAT RES.`)](../Team_Management/06_The_VAT_Bank.md):** Automatically sets aside VAT or sales tax collected from fans so you never accidentally spend government tax money.
+1. **[The Band Bank](/docs/Ledger_and_Treasury/The_Band_Bank):** Represents the communal money held in your band's shared business checking account.
+2. **[The Cash Box (`Cashbox`)](/docs/Ledger_and_Treasury/The_Cash_Box):** Tracks physical paper bills sitting in your merch till or show settlement pouch before being deposited or reconciled.
+3. **[The VAT Bank (`VAT RES.`)](/docs/Ledger_and_Treasury/The_VAT_Bank):** Automatically sets aside VAT or sales tax collected from fans so you never accidentally spend government tax money.
 
 These system accounts cannot be deleted and are automatically excluded from member expense splits.
 
@@ -83,4 +83,4 @@ To switch active workspaces at any time:
 
 ## Next Steps
 
-Once your band workspace is created, you are automatically assigned as the **Admin**. Next, build out your roster by [inviting your band members](./02_Inviting_the_Band.md).
+Once your band workspace is created, you are automatically assigned as the **Admin**. Next, build out your roster by [inviting your band members](/docs/Getting_Started/Inviting_the_Band).

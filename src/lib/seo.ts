@@ -42,7 +42,9 @@ export function buildDocArticleMetadata(
   for (const loc of availableLocales) {
     languages[loc] = `${DOCS_BASE_URL}${buildLocalizedPath(loc, article.url)}`;
   }
-  languages["x-default"] = `${DOCS_BASE_URL}${buildLocalizedPath("en", article.url)}`;
+  languages["x-default"] = availableLocales.includes("en")
+    ? `${DOCS_BASE_URL}${buildLocalizedPath("en", article.url)}`
+    : canonicalUrl;
 
   return {
     title,

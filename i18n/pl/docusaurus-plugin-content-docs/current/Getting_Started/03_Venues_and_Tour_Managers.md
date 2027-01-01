@@ -69,4 +69,4 @@ W zakładce **`DEAL SHEET`** w **Event Details**:
 * Dodaj gwarancje **`$ FLAT FEE`** lub **prowizje klubu od merchu (Venue Merch Cuts / Hall Fees)** dla wybranych kategorii merchu *(arkusz `MERCH CUTS` odblokowuje się automatycznie na arkuszach Deal Sheet dla Promotera, Klubu i Tour Managera, gdy tylko do składu dołączy co najmniej jeden zespół z kategoriami merchu)*, dostosuj okno sprzedaży merchu (**Merch Window**: `Evening 3 PM – 4 AM`, `Weekend Festival 48h` itd.) i zapisz wypłaty przez **Band Bank** lub **Cashbox (dzisiejsza fizyczna kasa)**.
 * Stuknij **`Email Final Closing Receipts`**, aby rozesłać szczegółowe zestawienia końcowe z zachowaniem prywatności do Klubu (`Venue`), `Tour Manager`, `Promoter` oraz każdego zespołu ze składu.
 
-Pełny opis mechaniki wielozespołowej znajdziesz w artykule [Tworzenie i dołączanie do wielozespołowych koncertów](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).
+Pełny opis mechaniki wielozespołowej znajdziesz w artykule [Tworzenie i dołączanie do wielozespołowych koncertów](/pl/docs/Events_and_Closing_Room/Creating_and_Joining_Shows).

@@ -1,5 +1,5 @@
 ---
-sidebar_position: 4
+sidebar_position: 6
 sidebar_label: Closing Room i rozliczenie
 ---
 # Wielozespołowy Closing Room i rozliczenie koncertu
@@ -30,8 +30,15 @@ W zakładce **`DEAL SHEET`** organizatorzy czysto łączą podziały z biletów,
 
 * **Wspólne koszty produkcji (proces w 2 krokach):**
   1. Otwórz **`BILL & INFO`** → stuknij **`+ ADD`** → **`Sound / Crew`**, aby dodać realizatora dźwięku, ochronę lub członka ekipy produkcyjnej do koncertu.
-  2. Otwórz **`DEAL SHEET`** → stuknij **`SWITCH`**, aby przełączyć się na arkusz tego realizatora/ekipy → stuknij **`FLAT PAY`** → wybierz **`Shared Across Bands`**, aby równo podzielić koszt produkcji pomiędzy zespoły ze składu (z automatycznym zaokrąglaniem co do centa przez **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** oraz przeliczaniem na żywo, jeśli któryś zespół dołączy w trakcie wieczoru).
-* **Wspólna pula koncertu, `TICKET SPLIT`, `EXTRA PAY` i `Donations` (`1/N`, `%`, Fixed):** Podziel wspólne koszty produkcji lub wspólne przychody — w tym **`Donations`** (gotówkowe/kartowe datki i zbiórki „co łaska” rejestrowane przez **`+ INCOME`**) — pomiędzy zespoły ze składu z automatycznym zaokrąglaniem co do centa przez **[Penny Catcher](../Features/06_The_Penny_Catcher.md)** oraz przeliczaniem na żywo, jeśli któryś zespół dołączy w trakcie wieczoru. W **`DEAL SHEET`** chipy **`TICKET SPLIT`** (zawsze widoczny po **`MERCH CUTS`**) oraz **`EXTRA PAY`** (plus skrót bonusu barowego na karcie artysty) otwierają **`ADD SHOW POT INCOME`** z kalkulatorem procentowym, suwakiem i auto-bilansowaniem.
+  2. Otwórz **`DEAL SHEET`** → stuknij **`SWITCH`**, aby przełączyć się na arkusz tego realizatora/ekipy → stuknij **`FLAT PAY`** → wybierz **`Shared Across Bands`**, aby równo podzielić koszt produkcji pomiędzy zespoły ze składu (z automatycznym zaokrąglaniem co do centa przez **[Penny Catcher](/pl/docs/Ledger_and_Treasury/The_Penny_Catcher)** oraz przeliczaniem na żywo, jeśli któryś zespół dołączy w trakcie wieczoru).
+* **Wspólna pula koncertu, `EXTRA PAY` i `Donations` (`1/N`, `%`, Fixed):** Podziel wspólne koszty produkcji lub wspólne przychody — w tym **`Donations`** (gotówkowe/kartowe datki i zbiórki „co łaska” rejestrowane przez **`+ INCOME`**) — pomiędzy zespoły ze składu z automatycznym zaokrąglaniem co do centa przez **[Penny Catcher](/pl/docs/Ledger_and_Treasury/The_Penny_Catcher)** oraz przeliczaniem na żywo, jeśli któryś zespół dołączy w trakcie wieczoru. W **`DEAL SHEET`** chip **`EXTRA PAY`** (plus skrót bonusu barowego na karcie artysty) otwiera **`ADD SHOW POT INCOME`** z kalkulatorem procentowym, suwakiem i auto-bilansowaniem.
+* **Arkusz podziału biletów (`TICKET SPLIT` — `WEB SALES` i `DOOR SALES`):** Widoczny zawsze w **`DEAL SHEET`** tuż po **`MERCH CUTS`**, pozwala jednym ruchem podzielić pulę biletów online i z bramki:
+  * **Zakładki `WEB SALES` i `DOOR SALES`:** Przełączaj się między przedsprzedażą online a sprzedażą na bramce z podglądem liczby biletów i sum Net/Gross.
+  * **Podstawa puli (`Net of VAT` / `Gross` + `Deduct Stripe`):** Wybierz, czy podział liczy się przed czy po podatku od biletów oraz czy najpierw odliczyć prowizje Stripe.
+  * **`SHOW FORMULA PRESETS`:** **`100% Own Links`** *(Web Sales: każdy zatrzymuje 100% sprzedaży ze swojego **[linku atrybucyjnego](/pl/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links)**)*, **`Split Evenly`** *(równy podział)*, **`Pro-Rata by Sales`** *(proporcjonalnie do sprzedaży z linków, lub równo przy 0 sprzedaży z linków)* oraz **`Custom`** *(własne procenty; powyżej 100% przycisk zmienia się w **`BALANCE`**)*.
+  * **`House Remainder` i `✓ APPLY DEALS`:** Włączaj/wyłączaj uczestników, sprawdzaj **`Assigned`** vs. **`House Remainder`** i stuknij **`✓ APPLY DEALS`**, aby zapisać warunki na wszystkich arkuszach.
+
+![Arkusz Ticket Split](./assets/ticket-split-sheet.png)
 * **Prowizje klubu od merchu (Hall Fees) i zestawienia (`MERCH CUTS`):** **Promoterzy**, **Kluby (Venues)** i **Tour Managerowie** mają pełną konfigurację **`MERCH CUTS`** bezpośrednio w **`DEAL SHEET`** *(uwaga: sekcja `MERCH CUTS` odblokowuje się automatycznie po dołączeniu do składu co najmniej jednego zespołu posiadającego kategorie merchu)*. Ustawiaj gotowe lub własne stawki procentowe klubu (**`10%`**, **`15%`**, **`20%`**, **`25%`**, **`Custom`**), przełączaj opcje **`Net of Tax`** oraz **`Less Stripe`** i wybieraj dokładnie, które kategorie merchu podlegają prowizji dla danego zespołu w **`VENUE MERCH CUTS (HALL FEES)`**. BandMath zbiera zamówienia POS z merchu ze skonfigurowanego okna **Merch Window** i weryfikuje dokładne sumy sztuk, kosztów zakupu (COGS) oraz zysku w **`MERCH BREAKDOWN`**.
 
 ![Venue Merch Cuts Sheet](./assets/venue-merch-cuts-sheet.png)
@@ -57,5 +64,5 @@ Gdy **`Settlement Checklist`** jest gotowa, osoba zamykająca noc stuknie **`Ema
 * Jeśli po wysłaniu podsumowań zmienią się warunki rozliczenia, pozycje puli lub statusy wypłat, BandMath wyświetla **znacznik nieaktualnego potwierdzenia**, przypominając o ponownej wysyłce.
 
 :::tip Zespoły koncertujące za granicą (inna waluta domowa)
-Ponieważ wielozespołowy Closing Room działa w jednej wspólnej walucie, zagraniczne zespoły korzystające z innej waluty domowej pozostają na arkuszu Organizatora jako **sloty offline / niepodpięte (offline/unlinked slots)** z własnym adresem e-mail. Mimo to otrzymują pełny, szczegółowy raport **Event Closing Statement** w lokalnej walucie koncertu i zapisują przeliczoną wypłatę w swojej księdze w walucie domowej! Zobacz **[Trasy wielowalutowe](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
+Ponieważ wielozespołowy Closing Room działa w jednej wspólnej walucie, zagraniczne zespoły korzystające z innej waluty domowej pozostają na arkuszu Organizatora jako **sloty offline / niepodpięte (offline/unlinked slots)** z własnym adresem e-mail. Mimo to otrzymują pełny, szczegółowy raport **Event Closing Statement** w lokalnej walucie koncertu i zapisują przeliczoną wypłatę w swojej księdze w walucie domowej! Zobacz **[Trasy wielowalutowe](/docs/Touring_Playbooks/cross-border-touring-one-home-currency#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
 :::

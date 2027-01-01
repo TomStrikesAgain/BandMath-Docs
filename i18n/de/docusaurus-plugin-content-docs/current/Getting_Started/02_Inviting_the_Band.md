@@ -6,7 +6,7 @@ sidebar_position: 3
 BandMath ist für echte Zusammenarbeit gebaut. Lade deine Bandkollegen ein, damit alle Live-Kontostände sehen, unterwegs Belege fotografieren und Auszahlungen prüfen können – oder erstelle **Shadow Profiles** (Schattenprofile) für Mitglieder, die die App lieber nicht herunterladen möchten.
 
 :::tip Arbeitest du mit stundenweise bezahlten oder temporären Merch-Helfern?
-Wenn du vor Ort Aushilfen für den Merch-Stand engagierst, vermeide Durcheinander bei euren regulären Band-Splits, indem du eigene Merch-Station-Konten einrichtest. Siehe [Working with Hired Merch Sellers](../Advanced_Workflows/03_Hired_Merch_Sellers.md).
+Wenn du vor Ort Aushilfen für den Merch-Stand engagierst, vermeide Durcheinander bei euren regulären Band-Splits, indem du eigene Merch-Station-Konten einrichtest. Siehe [Working with Hired Merch Sellers](/docs/Touring_Playbooks/merch-refunds-restock-and-bandmate-cuts).
 :::
 
 ## So lädst du Mitglieder ein
@@ -32,6 +32,6 @@ Wenn dein Bandmitglied BandMath installiert und ein eigenes Konto per E-Mail ode
 
 Nicht jeder in der Band möchte eine weitere App auf dem Handy haben – und BandMath bremst euch nicht aus, wenn jemand sie nicht installiert.
 
-Jedes neu hinzugefügte Roster-Mitglied startet als **[Shadow Profile](../Team_Management/02_Shadow_Profiles.md)**. Es verhält sich in **The Ledger** exakt gleich, sodass du Tankquittungen, Hotelaufteilungen, Merch-Beteiligungen und Show-Auszahlungen vom ersten Tag an erfassen kannst. Falls sich das Mitglied später doch entscheidet, die App herunterzuladen und seinen 6-stelligen Join-Code einzugeben, übernimmt sein Konto das historische Shadow Profile nahtlos ohne Datenverlust.
+Jedes neu hinzugefügte Roster-Mitglied startet als **[Shadow Profile](/de/docs/Team_Management/Shadow_Profiles)**. Es verhält sich in **The Ledger** exakt gleich, sodass du Tankquittungen, Hotelaufteilungen, Merch-Beteiligungen und Show-Auszahlungen vom ersten Tag an erfassen kannst. Falls sich das Mitglied später doch entscheidet, die App herunterzuladen und seinen 6-stelligen Join-Code einzugeben, übernimmt sein Konto das historische Shadow Profile nahtlos ohne Datenverlust.
 
-Informationen zu Berechtigungen sowie zum Entfernen oder Austreten von Mitgliedern findest du unter [Admins vs. Mitglieder](../Team_Management/01_Admins_vs_Members.md).
+Informationen zu Berechtigungen sowie zum Entfernen oder Austreten von Mitgliedern findest du unter [Admins vs. Mitglieder](/de/docs/Team_Management/Admins_vs_Members).

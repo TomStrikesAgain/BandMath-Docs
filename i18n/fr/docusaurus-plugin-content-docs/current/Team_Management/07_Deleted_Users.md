@@ -24,5 +24,5 @@ Une fois la propriété des groupes résolue et la suppression confirmée, BandM
 Parce que les écritures passées conservent la référence anonymisée, chaque plein d'essence historique, règlement de concert et virement des tournées précédentes reste équilibré à 100 % pour le reste du groupe.
 
 :::note Quitter un Seul Groupe vs. Supprimer Tout votre Compte
-Si vous quittez simplement un groupe (ou terminez une tournée en tant que musicien remplaçant) et souhaitez conserver votre identifiant BandMath et vos autres groupes intacts, appuyez sur **`Leave This Band`** tout en bas de `BAND SETTINGS` au lieu de supprimer votre compte. Consultez [Admins vs. Membres](./01_Admins_vs_Members.md).
+Si vous quittez simplement un groupe (ou terminez une tournée en tant que musicien remplaçant) et souhaitez conserver votre identifiant BandMath et vos autres groupes intacts, appuyez sur **`Leave This Band`** tout en bas de `BAND SETTINGS` au lieu de supprimer votre compte. Consultez [Admins vs. Membres](/fr/docs/Team_Management/Admins_vs_Members).
 :::

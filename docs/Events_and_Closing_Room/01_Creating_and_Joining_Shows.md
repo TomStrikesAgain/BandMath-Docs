@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 3
 sidebar_label: Creating & Joining Shows
 ---
 # Creating & Joining Multi-Band Shows
@@ -40,7 +40,7 @@ Forgot to join your slot before doors opened? **No problem.** A band can enter i
 The **Promoter**, **Venue**, or **Tour Manager** who creates the event manages it directly from their workspace. When no Venue workspace is connected yet, tap the **`VENUE`** row on **`BILL & INFO` → `SHOW CALL SHEET`** to reveal the event's **`VENUE INVITE CODE`** so the club can link its BandMath Venue workspace directly to the bill, manage box office tills, track attribution, and settle the show.
 
 :::note International Shows & Same-Currency Linking Rule
-To keep every party's ledger 100% accurate, **all workspaces linked via a Show Code must share the same Home Currency** (e.g., all `€ EUR` or all `£ GBP`). If your band is touring abroad and playing a venue whose Closing Room runs in a different currency (for example, a `€ EUR` band playing a `PLN` venue in Warsaw), **do not link via the Show Code**—instead, have the Organizer keep your band as an **offline/unlinked slot** with your email address so you still receive the official itemized **Event Closing Statement** by email! See **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
+To keep every party's ledger 100% accurate, **all workspaces linked via a Show Code must share the same Home Currency** (e.g., all `€ EUR` or all `£ GBP`). If your band is touring abroad and playing a venue whose Closing Room runs in a different currency (for example, a `€ EUR` band playing a `PLN` venue in Warsaw), **do not link via the Show Code**—instead, have the Organizer keep your band as an **offline/unlinked slot** with your email address so you still receive the official itemized **Event Closing Statement** by email! See **[Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
 :::
 
 ---
@@ -51,7 +51,7 @@ BandMath keeps **when a band plays on stage** separate from **when merch sales a
 
 | Schedule Window | How It Works |
 | :--- | :--- |
-| **Run-of-Show Stage Slot** (`8:15 PM · 45 min`) | Optional stage time displayed on the **`BILL & INFO` Show Call Sheet** and paired cleanly with your [Setlist Organizer](../Features/05_Setlist_Organizer.md) and the **`TONIGHT'S SETLIST`** card (where bands can pick tonight's setlist and tap **`Download Setlist`**, **`Copy Setlist Link`** on Web, or **`Send Setlist`** on mobile for a 1-page printable PDF). |
+| **Run-of-Show Stage Slot** (`8:15 PM · 45 min`) | Optional stage time displayed on the **`BILL & INFO` Show Call Sheet** and paired cleanly with your [Setlist Organizer](/docs/Events_and_Closing_Room/Setlist_Organizer) and the **`TONIGHT'S SETLIST`** card (where bands can pick tonight's setlist and tap **`Download Setlist`**, **`Copy Setlist Link`** on Web, or **`Send Setlist`** on mobile for a 1-page printable PDF). |
 | **Merch Sales Time Window** (`MERCH WINDOW`) | Controls which **Merch Store** & Tap to Pay sales attribute automatically to this show in **`DEAL SHEET`**. Pick Quick Presets (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`**, or **`Weekend Festival (48h)`**) or set any custom start/end date and time. |
 
 ![Merch Sales Time Window Sheet](./assets/event-merch-window.png)
@@ -73,5 +73,5 @@ Directly below **`SHOW CALL SHEET`** on **`Event Details` → `BILL & INFO`**, t
 * Includes the event title, date, Doors/Show times, optional show flyer, and every lineup slot with role badge, band name, band logo/monogram, set time, and duration (`TBD` if unscheduled).
 
 :::tip Next Step: Claiming Online Ticketing
-Once your event is created, read [Online Ticketing, First-Sale Lock & Promo Links](./02_Online_Ticketing_and_Promoter_Links.md) to see how any connected merchant on the bill can run pre-sales and share tracked attribution QR flyers.
+Once your event is created, read [Online Ticketing, First-Sale Lock & Promo Links](/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links) to see how any connected merchant on the bill can run pre-sales and share tracked attribution QR flyers.
 :::

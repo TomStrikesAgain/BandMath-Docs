@@ -17,4 +17,4 @@ Comme le Profil Fantôme existe dans le grand livre de votre groupe, vous pouvez
 
 ## Passer à un Profil Actif
 
-Si un membre disposant d'un Profil Fantôme décide finalement de télécharger l'application, il peut facilement réclamer son profil et accéder instantanément à tout son historique. Consultez [Réclamer un Profil](./03_Claiming_a_Profile.md) pour découvrir comment fonctionne cette procédure.
+Si un membre disposant d'un Profil Fantôme décide finalement de télécharger l'application, il peut facilement réclamer son profil et accéder instantanément à tout son historique. Consultez [Réclamer un Profil](/fr/docs/Team_Management/Claiming_a_Profile) pour découvrir comment fonctionne cette procédure.

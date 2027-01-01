@@ -6,11 +6,11 @@ sidebar_position: 1
 Prêt à prendre la route ? Voici un parcours rapide en 5 minutes de la boucle principale de BandMath pour bien démarrer votre première tournée.
 
 :::note Vous venez de former votre groupe ? Commencez par une Charte de Groupe
-Avant d'enregistrer votre première dépense, prenez 20 minutes pour vous mettre d'accord sur ce qui compte comme dépense partagée, les plafonds d'autonomie de dépense et le moment de régler les comptes : **[Avant de Prendre la Route : La Charte du Groupe](./00_The_Band_Charter.md)**.
+Avant d'enregistrer votre première dépense, prenez 20 minutes pour vous mettre d'accord sur ce qui compte comme dépense partagée, les plafonds d'autonomie de dépense et le moment de régler les comptes : **[Avant de Prendre la Route : La Charte du Groupe](/fr/docs/Getting_Started/The_Band_Charter)**.
 :::
 
 :::tip Vous opérez en tant que Promoteur (`Promoter`), Salle (`Venue`) ou `Tour Manager` ?
-Si vous organisez des concerts, gérez une salle ou encadrez plusieurs artistes en tournée, BandMath dispose d'un espace dédié à 3 onglets pour la billetterie et le règlement, conçu spécialement pour votre calendrier, votre grand livre multi-concerts, vos caisses guichet (`Staff & Box Office Tills`), vos terminaux QR à la porte et vos clôtures multi-groupes. Consultez directement le [Guide Rapide : Promoteurs, Salles & Tour Managers](./03_Venues_and_Tour_Managers.md).
+Si vous organisez des concerts, gérez une salle ou encadrez plusieurs artistes en tournée, BandMath dispose d'un espace dédié à 3 onglets pour la billetterie et le règlement, conçu spécialement pour votre calendrier, votre grand livre multi-concerts, vos caisses guichet (`Staff & Box Office Tills`), vos terminaux QR à la porte et vos clôtures multi-groupes. Consultez directement le [Guide Rapide : Promoteurs, Salles & Tour Managers](/fr/docs/Getting_Started/Venues_and_Tour_Managers).
 :::
 
 ## 1. Naviguer dans l'Espace Groupe à 5 Onglets & le Menu Latéral
@@ -42,7 +42,7 @@ Quelqu'un a payé le plein d'essence du van ?
 2. Restez sur l'onglet **`EXPENSE`** (ou passez sur **`INCOME`** / **`TRANSFER`**).
 3. Définissez la **Date**, choisissez **`Paid by`** (un membre du groupe, **`Band Bank`** ou **`Cashbox`**), saisissez un titre (**Title**, ex. `Essence`) et le montant (**Amount**), puis sélectionnez les membres concernés sous **`WHO OWES?`**.
 4. Appuyez sur **`+ Add Receipt (optional)`** → **`ATTACH`** pour enregistrer une photo du ticket papier.
-5. Appuyez sur **`SAVE EXPENSE`**. BandMath répartit automatiquement la dépense (en ajustant les centimes impairs via [The Penny Catcher](../Features/06_The_Penny_Catcher.md)) et met à jour les soldes de chacun.
+5. Appuyez sur **`SAVE EXPENSE`**. BandMath répartit automatiquement la dépense (en ajustant les centimes impairs via [The Penny Catcher](/fr/docs/Ledger_and_Treasury/The_Penny_Catcher)) et met à jour les soldes de chacun.
 6. Vérifiez l'écriture dans l'onglet **`Transaction Feed`** et sur **`Standings`**.
 
 ![Log Expense](./assets/log-expense.png)
@@ -82,7 +82,7 @@ BandMath déduit automatiquement les articles de votre inventaire, met de côté
 ## 5. Clôturer le Concert & Vérifier les Soldes (`Standings`)
 
 En fin de soirée :
-* Ouvrez l'onglet **`Events`** et sélectionnez votre concert pour régler les billets à la porte, les frais partagés et les pourcentages de salle dans [The Closing Room](../Events_and_Closing_Room/04_Multi_Band_Closing_Room.md).
-* Ouvrez l'onglet **`Standings`** pour rapprocher les espèces physiques (**`RECONCILE`** sur la carte `Cashbox`) ou appuyez sur n'importe quel membre ou compte pour accéder à **`Settle Up`** et **`Make a payment`** — propulsés par le [Règlement Automatisé des Dettes](../Features/01_The_Ledger.md#automated-debt-settlement) afin que tout le monde soit à jour en un minimum de virements.
+* Ouvrez l'onglet **`Events`** et sélectionnez votre concert pour régler les billets à la porte, les frais partagés et les pourcentages de salle dans [The Closing Room](/fr/docs/Events_and_Closing_Room/Multi_Band_Closing_Room).
+* Ouvrez l'onglet **`Standings`** pour rapprocher les espèces physiques (**`RECONCILE`** sur la carte `Cashbox`) ou appuyez sur n'importe quel membre ou compte pour accéder à **`Settle Up`** et **`Make a payment`** — propulsés par le [Règlement Automatisé des Dettes](/fr/docs/Ledger_and_Treasury/The_Ledger#automated-debt-settlement) afin que tout le monde soit à jour en un minimum de virements.
 
 ![Standings Summary](./assets/standings-summary.png)

@@ -69,4 +69,4 @@ Im Tab **`DEAL SHEET`** der **Event Details**:
 * Ergänze **`$ FLAT FEE`**-Garantien oder **Venue Merch Cuts (Hall Fees)** pro Merch-Kategorie *(das `MERCH CUTS`-Sheet schaltet sich auf Promoter-, Venue- und Tour-Manager-Deal-Sheets automatisch frei, sobald mindestens eine Band mit Merch-Kategorien dem Billing beitritt)*, passe das **Merch Window** an (`Evening 3 PM – 4 AM`, `Weekend Festival 48h` usw.) und buche Auszahlungen über **Band Bank** oder **Cashbox (Tonight's Physical Till)**.
 * Tippe auf **`Email Final Closing Receipts`**, um datenschutzkonforme, aufgeschlüsselte Abschlussabrechnungen an Venue, Tour Manager, Promoter und jede Band auf dem Billing zu versenden.
 
-Alle Details zum Multi-Band-Ablauf findest du unter [Shows erstellen & beitreten](../Events_and_Closing_Room/01_Creating_and_Joining_Shows.md).
+Alle Details zum Multi-Band-Ablauf findest du unter [Shows erstellen & beitreten](/de/docs/Events_and_Closing_Room/Creating_and_Joining_Shows).

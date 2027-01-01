@@ -3,365 +3,513 @@
   "description": "Canonical mapping from BandMathApp mobile design-audit shots (390x844 @2x) hosted on the single Supabase Cloud CDN (events/screenshots/audit/<shotId>.png). All 5 locales (en, de, es, fr, pl) rewrite mapped ./assets/* refs at index build time to https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit/<shotId>.png with zero local BandMathApp PNG copies.",
   "cdnBase": "https://gktdqqfghkmdsgtyzfmt.supabase.co/storage/v1/object/public/events/screenshots/audit",
   "docsRoot": "/Users/tomhome/Development/BandMath/BandMath-Docs",
-  "syncLocales": ["en"],
+  "syncLocales": [
+    "en"
+  ],
   "desktopUsage": "none (Sticky Phone Viewer renders portrait 9:19.2 mobile mockups; 390x844 @2x fits natively without letterboxing)",
   "mappings": [
     {
       "shotId": "shared_login",
-      "targets": ["Getting_Started/assets/login-screen.png"]
+      "targets": [
+        "Getting_Started/assets/login-screen.png"
+      ]
     },
     {
       "shotId": "shared_menu_drawer",
-      "targets": ["Getting_Started/assets/menu-drawer.png"]
+      "targets": [
+        "Getting_Started/assets/menu-drawer.png"
+      ]
     },
     {
       "shotId": "shared_switch_workspace",
-      "targets": ["Getting_Started/assets/band-dropdown.png"]
+      "targets": [
+        "Getting_Started/assets/band-dropdown.png"
+      ]
     },
     {
       "shotId": "band_standings",
-      "targets": ["Getting_Started/assets/standings-summary.png"]
+      "targets": [
+        "Getting_Started/assets/standings-summary.png",
+        "Touring_Playbooks/assets/vat-standings-reserve.png",
+        "Touring_Playbooks/assets/expenses-standings.png",
+        "Touring_Playbooks/assets/fr-standings-caisse.png",
+        "Touring_Playbooks/assets/diy-tour-standings.png",
+        "Touring_Playbooks/assets/cross-border-cashbox-standings.png"
+      ]
     },
     {
       "shotId": "band_transactions",
-      "targets": ["Features/assets/transaction-feed.png"]
+      "targets": [
+        "Ledger_and_Treasury/assets/transaction-feed.png"
+      ]
     },
     {
       "shotId": "band_add_transaction",
       "targets": [
-        "Features/assets/add-modify-and-delete-transactions_01.png",
-        "Getting_Started/assets/log-expense.png"
+        "Ledger_and_Treasury/assets/add-modify-and-delete-transactions_01.png",
+        "Getting_Started/assets/log-expense.png",
+        "Touring_Playbooks/assets/expenses-add-receipt.png",
+        "Touring_Playbooks/assets/fr-add-expense.png"
       ]
     },
     {
       "shotId": "band_add_transaction_income",
-      "targets": ["Features/assets/add-modify-and-delete-transactions_02.png"]
+      "targets": [
+        "Ledger_and_Treasury/assets/add-modify-and-delete-transactions_02.png"
+      ]
     },
     {
       "shotId": "band_add_transaction_transfer",
-      "targets": ["Features/assets/add-modify-and-delete-transactions_03.png"]
+      "targets": [
+        "Ledger_and_Treasury/assets/add-modify-and-delete-transactions_03.png"
+      ]
     },
     {
       "shotId": "band_merch_dashboard",
       "targets": [
         "Getting_Started/assets/pos-add-to-cart.png",
-        "Features/assets/merch-stand-dashboard.png"
+        "Merch_and_Payments/assets/merch-stand-dashboard.png",
+        "Touring_Playbooks/assets/ttp-merch-pos-grid.png",
+        "Touring_Playbooks/assets/fr-merch-pos.png"
       ]
     },
     {
       "shotId": "band_merch_warehouse_stock",
-      "targets": ["Features/assets/merch-warehouse-stock.png"]
+      "targets": [
+        "Merch_and_Payments/assets/merch-warehouse-stock.png",
+        "Touring_Playbooks/assets/ttp-warehouse-stock.png"
+      ]
     },
     {
       "shotId": "band_merch_warehouse_add_stock",
       "targets": [
         "Getting_Started/assets/add-inventory-flow.png",
-        "Settings_and_Preferences/assets/currency-formatting.png",
-        "Features/assets/merch-warehouse-add-stock.png"
+        "Account_and_Settings/assets/currency-formatting.png",
+        "Merch_and_Payments/assets/merch-warehouse-add-stock.png"
       ]
     },
     {
       "shotId": "band_merch_warehouse_catalog",
       "targets": [
         "Getting_Started/assets/add-designs.png",
-        "Features/assets/merch-warehouse-catalog.png"
+        "Merch_and_Payments/assets/merch-warehouse-catalog.png"
       ]
     },
     {
       "shotId": "band_events_calendar",
-      "targets": ["Features/assets/events-calendar.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/events-calendar.png",
+        "Touring_Playbooks/assets/diy-events-calendar.png"
+      ]
     },
     {
       "shotId": "band_event_details_bill",
       "targets": [
         "Events_and_Closing_Room/assets/event-call-sheet.png",
-        "Features/assets/event-setlist-card.png"
+        "Events_and_Closing_Room/assets/event-setlist-card.png",
+        "Touring_Playbooks/assets/diy-event-call-sheet.png"
       ]
     },
     {
       "shotId": "band_event_details_tickets",
       "targets": [
         "Events_and_Closing_Room/assets/event-tickets-tab.png",
-        "Advanced_Workflows/assets/event-tickets-tab.png"
+        "Touring_Playbooks/assets/event-tickets-tab.png",
+        "Touring_Playbooks/assets/fr-event-tickets.png",
+        "Touring_Playbooks/assets/fan-event-tickets.png"
       ]
     },
     {
       "shotId": "band_event_details_deal",
       "targets": [
         "Events_and_Closing_Room/assets/band-deal-sheet.png",
-        "Features/assets/shared-expenses-credits_03.png",
-        "Advanced_Workflows/assets/band-deal-sheet.png"
+        "Touring_Playbooks/assets/band-deal-sheet.png",
+        "Ledger_and_Treasury/assets/shared-expenses-credits_03.png",
+        "Touring_Playbooks/assets/cross-border-closing-statement.png"
       ]
     },
     {
       "shotId": "band_setlist_organizer",
-      "targets": ["Features/assets/setlist-organizer.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/setlist-organizer.png",
+        "Touring_Playbooks/assets/diy-setlist-organizer.png"
+      ]
     },
     {
       "shotId": "band_user_settings",
-      "targets": ["Getting_Started/assets/door-staff-settings.png"]
+      "targets": [
+        "Getting_Started/assets/door-staff-settings.png"
+      ]
     },
     {
       "shotId": "band_settings",
       "targets": [
         "Getting_Started/assets/team-roster-invite.png",
         "Team_Management/assets/admin-member-roles.png",
-        "Billing_and_Account/assets/data-exports-screen.png",
-        "Features/assets/data-exports-screen.png"
+        "Account_and_Settings/assets/data-exports-screen.png",
+        "Ledger_and_Treasury/assets/data-exports-screen.png",
+        "Touring_Playbooks/assets/vat-band-settings-rate.png",
+        "Touring_Playbooks/assets/merch-roster-cut-settings.png"
       ]
     },
     {
       "shotId": "band_standings_history",
-      "targets": ["Features/assets/automated-debt-settlement_01.png"]
+      "targets": [
+        "Ledger_and_Treasury/assets/automated-debt-settlement_01.png"
+      ]
     },
     {
       "shotId": "band_settle_up",
-      "targets": ["Features/assets/make-payment.png"]
+      "targets": [
+        "Ledger_and_Treasury/assets/make-payment.png",
+        "Touring_Playbooks/assets/expenses-settle-up.png",
+        "Touring_Playbooks/assets/fr-settle-up.png"
+      ]
     },
     {
       "shotId": "band_transaction_detail_standard",
-      "targets": ["Features/assets/shared-expenses-credits_02.png"]
+      "targets": [
+        "Ledger_and_Treasury/assets/shared-expenses-credits_02.png"
+      ]
     },
     {
       "shotId": "band_transaction_detail_merch",
-      "targets": ["Getting_Started/assets/pos-log-sale.png"]
+      "targets": [
+        "Getting_Started/assets/pos-log-sale.png"
+      ]
     },
     {
       "shotId": "band_transaction_modify",
-      "targets": ["Features/assets/shared-expenses-credits_01.png"]
+      "targets": [
+        "Ledger_and_Treasury/assets/shared-expenses-credits_01.png"
+      ]
     },
     {
       "shotId": "band_merch_transaction_modify",
-      "targets": ["Troubleshooting/assets/modify-merch-transaction.png"]
+      "targets": [
+        "Troubleshooting/assets/modify-merch-transaction.png",
+        "Touring_Playbooks/assets/merch-modify-refund.png"
+      ]
     },
     {
       "shotId": "promoter_shows_calendar",
-      "targets": ["Getting_Started/assets/promoter-shows-calendar.png"]
+      "targets": [
+        "Getting_Started/assets/promoter-shows-calendar.png"
+      ]
     },
     {
       "shotId": "promoter_ledger_hub",
       "targets": [
         "Getting_Started/assets/promoter-ledger-hub.png",
-        "Advanced_Workflows/assets/promoter-ledger-hub.png"
+        "Touring_Playbooks/assets/promoter-ledger-hub.png",
+        "Touring_Playbooks/assets/tills-external-settlement-hub.png"
       ]
     },
     {
       "shotId": "promoter_staff_tills",
       "targets": [
         "Events_and_Closing_Room/assets/promoter-staff-tills.png",
-        "Getting_Started/assets/promoter-staff-tills.png"
+        "Getting_Started/assets/promoter-staff-tills.png",
+        "Touring_Playbooks/assets/bouncer-staff-tills.png"
       ]
     },
     {
       "shotId": "promoter_event_details_deal",
       "targets": [
         "Events_and_Closing_Room/assets/closing-room-deal-sheet.png",
-        "Advanced_Workflows/assets/closing-room-deal-sheet.png"
+        "Touring_Playbooks/assets/closing-room-deal-sheet.png",
+        "Touring_Playbooks/assets/vat-closing-room-deal.png",
+        "Touring_Playbooks/assets/fr-closing-room-deal.png",
+        "Touring_Playbooks/assets/tills-closing-room-lock.png"
       ]
     },
     {
       "shotId": "venue_shows_calendar",
-      "targets": ["Events_and_Closing_Room/assets/venue-settlement-hub.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/venue-settlement-hub.png"
+      ]
     },
     {
       "shotId": "venue_ledger_hub",
-      "targets": ["Getting_Started/assets/venue-ledger-hub.png"]
+      "targets": [
+        "Getting_Started/assets/venue-ledger-hub.png"
+      ]
     },
     {
       "shotId": "tm_shows_calendar",
-      "targets": ["Getting_Started/assets/tm-shows-calendar.png"]
+      "targets": [
+        "Getting_Started/assets/tm-shows-calendar.png"
+      ]
     },
     {
       "shotId": "terminal_shows_pos",
       "targets": [
         "Events_and_Closing_Room/assets/terminal-shift-checkout.png",
-        "Advanced_Workflows/assets/terminal-shift-checkout.png"
+        "Touring_Playbooks/assets/terminal-shift-checkout.png"
       ]
     },
     {
       "shotId": "terminal_user_settings",
-      "targets": ["Getting_Started/assets/external-user-settings.png"]
+      "targets": [
+        "Getting_Started/assets/external-user-settings.png"
+      ]
     },
     {
       "shotId": "terminal_bouncer_scanner",
       "targets": [
         "Events_and_Closing_Room/assets/bouncer-scanner-live.png",
-        "Advanced_Workflows/assets/bouncer-scanner-live.png"
+        "Touring_Playbooks/assets/bouncer-scanner-live.png",
+        "Touring_Playbooks/assets/fr-bouncer-scanner.png"
       ]
     },
     {
       "shotId": "terminal_bouncer_wrong_date",
-      "targets": ["Events_and_Closing_Room/assets/bouncer-wrong-show-date.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/bouncer-wrong-show-date.png"
+      ]
     },
     {
       "shotId": "sheet_add_ticket_to_cart",
-      "targets": ["Events_and_Closing_Room/assets/door-add-ticket.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/door-add-ticket.png"
+      ]
     },
     {
       "shotId": "sheet_cart_review",
       "targets": [
-        "Accept_Payments/assets/pos-checkout-cart.png",
+        "Merch_and_Payments/assets/pos-checkout-cart.png",
         "Events_and_Closing_Room/assets/door-pos-cart.png"
       ]
     },
     {
       "shotId": "sheet_cart_review_merch",
       "targets": [
-        "Advanced_Workflows/assets/pos-at-cost-toggle.png",
-        "Features/assets/pos-checkout-cart.png",
-        "Getting_Started/assets/pos-checkout.png"
+        "Merch_and_Payments/assets/pos-checkout-cart.png",
+        "Getting_Started/assets/pos-checkout.png",
+        "Merch_and_Payments/assets/pos-at-cost-toggle.png",
+        "Touring_Playbooks/assets/ttp-merch-cart-checkout.png",
+        "Touring_Playbooks/assets/cross-border-qr-checkout.png"
       ]
     },
     {
       "shotId": "sheet_collect_email_required",
-      "targets": ["Events_and_Closing_Room/assets/email-qr-tickets.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/email-qr-tickets.png",
+        "Touring_Playbooks/assets/fan-email-qr-tickets.png"
+      ]
     },
     {
       "shotId": "sheet_collect_email_skip",
-      "targets": ["Events_and_Closing_Room/assets/email-receipt-skip.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/email-receipt-skip.png"
+      ]
     },
     {
       "shotId": "sheet_terminal_qr_pair",
-      "targets": ["Events_and_Closing_Room/assets/terminal-qr-pairing-sheet.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/terminal-qr-pairing-sheet.png",
+        "Touring_Playbooks/assets/bouncer-qr-pair.png"
+      ]
     },
     {
       "shotId": "sheet_terminal_shift_reports",
-      "targets": ["Events_and_Closing_Room/assets/end-shift-cash-drop-modal.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/end-shift-cash-drop-modal.png",
+        "Touring_Playbooks/assets/bouncer-shift-cash-drop.png"
+      ]
     },
     {
       "shotId": "sheet_calendar_event_edit",
-      "targets": ["Features/assets/calendar-event-sheet.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/calendar-event-sheet.png"
+      ]
     },
     {
       "shotId": "sheet_share_link",
       "targets": [
         "Events_and_Closing_Room/assets/share-ticket-link.png",
-        "Advanced_Workflows/assets/share-ticket-link.png"
+        "Touring_Playbooks/assets/share-ticket-link.png",
+        "Touring_Playbooks/assets/fr-share-ticket-link.png"
       ]
     },
     {
       "shotId": "sheet_member_selector",
-      "targets": ["Accept_Payments/assets/cash-custody-selector.png"]
+      "targets": [
+        "Merch_and_Payments/assets/cash-custody-selector.png"
+      ]
     },
     {
       "shotId": "sheet_reconcile_cashbox",
-      "targets": ["Team_Management/assets/reconcile-cashbox.png"]
+      "targets": [
+        "Ledger_and_Treasury/assets/reconcile-cashbox.png",
+        "Touring_Playbooks/assets/tills-reconcile-cashbox.png",
+        "Touring_Playbooks/assets/cross-border-reconcile-till.png"
+      ]
     },
     {
       "shotId": "sheet_process_refund",
-      "targets": ["Troubleshooting/assets/process-refund-sheet.png"]
+      "targets": [
+        "Troubleshooting/assets/process-refund-sheet.png",
+        "Touring_Playbooks/assets/merch-process-refund.png"
+      ]
     },
     {
       "shotId": "sheet_create_new_band",
-      "targets": ["Getting_Started/assets/band-creation-dashboard.png"]
+      "targets": [
+        "Getting_Started/assets/band-creation-dashboard.png"
+      ]
     },
     {
       "shotId": "sheet_leave_band",
-      "targets": ["Team_Management/assets/leave-band-sheet.png"]
+      "targets": [
+        "Team_Management/assets/leave-band-sheet.png"
+      ]
     },
     {
       "shotId": "sheet_delete_account",
-      "targets": ["Team_Management/assets/delete-account-guard.png"]
+      "targets": [
+        "Team_Management/assets/delete-account-guard.png"
+      ]
     },
     {
       "shotId": "sheet_ttp_merchant_education",
-      "targets": ["Accept_Payments/assets/ttp-merchant-education.png"]
+      "targets": [
+        "Merch_and_Payments/assets/ttp-merchant-education.png"
+      ]
     },
     {
       "shotId": "sheet_ttp_welcome",
-      "targets": ["Accept_Payments/assets/ttp-welcome.png"]
+      "targets": [
+        "Merch_and_Payments/assets/ttp-welcome.png"
+      ]
     },
     {
       "shotId": "sheet_add_category",
-      "targets": ["Getting_Started/assets/create-items-1.png"]
+      "targets": [
+        "Getting_Started/assets/create-items-1.png"
+      ]
     },
     {
       "shotId": "sheet_update_qty",
-      "targets": ["Features/assets/merch-update-qty.png"]
+      "targets": [
+        "Merch_and_Payments/assets/merch-update-qty.png"
+      ]
     },
     {
       "shotId": "sheet_enable_ttp",
-      "targets": ["Accept_Payments/assets/enable-ttp-sheet.png"]
+      "targets": [
+        "Merch_and_Payments/assets/enable-ttp-sheet.png",
+        "Touring_Playbooks/assets/ttp-enable-sheet.png"
+      ]
     },
     {
       "shotId": "sheet_guest_list",
-      "targets": ["Events_and_Closing_Room/assets/guest-list-sheet.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/guest-list-sheet.png",
+        "Touring_Playbooks/assets/fan-guest-list-broadcast.png"
+      ]
     },
     {
       "shotId": "sheet_event_merch_window",
-      "targets": ["Events_and_Closing_Room/assets/event-merch-window.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/event-merch-window.png"
+      ]
     },
     {
       "shotId": "sheet_event_merch_breakdown",
       "targets": [
         "Events_and_Closing_Room/assets/event-merch-breakdown.png",
-        "Features/assets/event-merch-breakdown.png",
-        "Advanced_Workflows/assets/event-merch-breakdown.png"
+        "Merch_and_Payments/assets/event-merch-breakdown.png",
+        "Touring_Playbooks/assets/event-merch-breakdown.png"
       ]
     },
     {
       "shotId": "sheet_event_ticket_breakdown",
       "targets": [
         "Events_and_Closing_Room/assets/event-ticket-breakdown.png",
-        "Advanced_Workflows/assets/event-ticket-breakdown.png"
+        "Touring_Playbooks/assets/event-ticket-breakdown.png"
       ]
     },
     {
       "shotId": "sheet_flat_deal_term",
       "targets": [
         "Events_and_Closing_Room/assets/flat-deal-term.png",
-        "Advanced_Workflows/assets/flat-deal-term.png"
+        "Touring_Playbooks/assets/flat-deal-term.png"
       ]
     },
     {
       "shotId": "sheet_merch_cut_term",
       "targets": [
         "Events_and_Closing_Room/assets/venue-merch-cuts-sheet.png",
-        "Advanced_Workflows/assets/venue-merch-cuts-sheet.png"
+        "Touring_Playbooks/assets/venue-merch-cuts-sheet.png"
       ]
     },
     {
       "shotId": "sheet_recurring_transactions",
-      "targets": ["Features/assets/recurring-schedules-sheet.png"]
+      "targets": [
+        "Ledger_and_Treasury/assets/recurring-schedules-sheet.png"
+      ]
     },
     {
       "shotId": "sheet_band_charter",
-      "targets": ["Getting_Started/assets/band-charter-sheet.png"]
+      "targets": [
+        "Getting_Started/assets/band-charter-sheet.png"
+      ]
     },
     {
       "shotId": "onboarding_new_band",
-      "targets": ["Getting_Started/assets/onboarding-new-band.png"]
+      "targets": [
+        "Getting_Started/assets/onboarding-new-band.png"
+      ]
     },
     {
       "shotId": "terminal_event_tickets",
       "targets": [
         "Events_and_Closing_Room/assets/terminal-event-tickets.png",
-        "Advanced_Workflows/assets/terminal-event-tickets.png"
+        "Touring_Playbooks/assets/terminal-event-tickets.png"
       ]
     },
     {
       "shotId": "onboarding_which_are_you",
-      "targets": ["Getting_Started/assets/onboarding-which-are-you.png"]
+      "targets": [
+        "Getting_Started/assets/onboarding-which-are-you.png"
+      ]
     },
     {
       "shotId": "onboarding_venue_setup",
-      "targets": ["Getting_Started/assets/onboarding-venue-setup.png"]
+      "targets": [
+        "Getting_Started/assets/onboarding-venue-setup.png"
+      ]
     },
     {
       "shotId": "onboarding_band_choice",
-      "targets": ["Getting_Started/assets/onboarding-band-choice.png"]
+      "targets": [
+        "Getting_Started/assets/onboarding-band-choice.png"
+      ]
     },
     {
       "shotId": "sheet_tonights_setlist_picker",
-      "targets": ["Features/assets/tonights-setlist-picker.png"]
+      "targets": [
+        "Events_and_Closing_Room/assets/tonights-setlist-picker.png"
+      ]
     },
     {
       "shotId": "band_add_transaction_recurring",
-      "targets": ["Features/assets/add-transaction-recurring.png"]
+      "targets": [
+        "Ledger_and_Treasury/assets/add-transaction-recurring.png"
+      ]
     },
     {
       "shotId": "sheet_stop_repeating_transaction",
-      "targets": ["Features/assets/stop-repeating-transaction.png"]
+      "targets": [
+        "Ledger_and_Treasury/assets/stop-repeating-transaction.png"
+      ]
+    },
+    {
+      "shotId": "sheet_ticket_split",
+      "targets": [
+        "Events_and_Closing_Room/assets/ticket-split-sheet.png"
+      ]
     }
   ],
   "externalManualAssets": [

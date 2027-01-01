@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 5
 sidebar_label: Terminale bramkowe, kasy i Tryb Bramkarza
 ---
 # POS biletów bramkowych, kasy biletowe i Tryb Bramkarza
@@ -23,7 +23,7 @@ Na koncercie organizator, który prowadził przedsprzedaż online, nie zawsze je
 
 ![Sold! Email Receipt with Skip Option](./assets/email-receipt-skip.png)
 
-4. **Automatyczna kompensacja na stole rozliczeniowym:** W [Closing Room](./04_Multi_Band_Closing_Room.md) BandMath rozdziela `Web Sales Net` od `Door Sales Net` według opiekunów i automatycznie potrąca zebraną gotówkę z końcowych wypłat.
+4. **Automatyczna kompensacja na stole rozliczeniowym:** W [Closing Room](/pl/docs/Events_and_Closing_Room/Multi_Band_Closing_Room) BandMath rozdziela `Web Sales Net` od `Door Sales Net` według opiekunów i automatycznie potrąca zebraną gotówkę z końcowych wypłat.
 
 ---
 

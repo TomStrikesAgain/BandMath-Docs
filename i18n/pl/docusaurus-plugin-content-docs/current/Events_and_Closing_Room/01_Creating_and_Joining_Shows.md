@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 3
 sidebar_label: Tworzenie i dołączanie do koncertów
 ---
 # Tworzenie i dołączanie do wielozespołowych koncertów
@@ -40,7 +40,7 @@ Zapomnieliście wpisać kodu przed otwarciem drzwi? **Żaden problem.** Zespół
 **Promoter**, **Venue** lub **Tour Manager**, który zakłada wydarzenie, zarządza nim bezpośrednio ze swojej przestrzeni roboczej. Gdy żadna przestrzeń Klubu (`Venue`) nie jest jeszcze podpięta, stuknij wiersz **`VENUE`** na **`BILL & INFO` → `SHOW CALL SHEET`**, aby wyświetlić **`VENUE INVITE CODE`** wydarzenia — dzięki temu klub może bezpośrednio podpiąć swoją przestrzeń Venue w BandMath do składu, zarządzać kasami bramkowymi, śledzić atrybucję i rozliczyć koncert.
 
 :::note Koncerty międzynarodowe i zasada wspólnej waluty przy łączeniu
-Aby księga każdego uczestnika pozostała w 100% dokładna, **wszystkie przestrzenie robocze połączone jednym Show Code muszą mieć tę samą walutę domową (Home Currency)** (np. wszystkie w `€ EUR` lub wszystkie w `£ GBP`). Jeśli Twój zespół koncertuje za granicą i gra w klubie, którego Closing Room działa w innej walucie (na przykład zespół z `€ EUR` grający w warszawskim klubie rozliczającym się w `PLN`), **nie łączcie się przez Show Code** — zamiast tego poproś Organizatora o pozostawienie Waszego zespołu jako **slot offline / niepodpięty (offline/unlinked slot)** z Waszym adresem e-mail, dzięki czemu i tak otrzymacie oficjalne, szczegółowe **Event Closing Statement** na skrzynkę! Zobacz **[Trasy wielowalutowe](../Advanced_Workflows/02_Multi_Currency_Touring.md#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
+Aby księga każdego uczestnika pozostała w 100% dokładna, **wszystkie przestrzenie robocze połączone jednym Show Code muszą mieć tę samą walutę domową (Home Currency)** (np. wszystkie w `€ EUR` lub wszystkie w `£ GBP`). Jeśli Twój zespół koncertuje za granicą i gra w klubie, którego Closing Room działa w innej walucie (na przykład zespół z `€ EUR` grający w warszawskim klubie rozliczającym się w `PLN`), **nie łączcie się przez Show Code** — zamiast tego poproś Organizatora o pozostawienie Waszego zespołu jako **slot offline / niepodpięty (offline/unlinked slot)** z Waszym adresem e-mail, dzięki czemu i tak otrzymacie oficjalne, szczegółowe **Event Closing Statement** na skrzynkę! Zobacz **[Trasy wielowalutowe](/docs/Touring_Playbooks/cross-border-touring-one-home-currency#b-foreign-venue-closing-rooms-vs-diy-headline-shows-abroad)**.
 :::
 
 ---
@@ -51,11 +51,11 @@ BandMath oddziela **czas występu zespołu na scenie** od **okna czasowego, w kt
 
 | Okno harmonogramu | Jak działa |
 | :--- | :--- |
-| **Slot sceniczny Run-of-Show** (`8:15 PM · 45 min`) | Opcjonalna godzina występu wyświetlana na karcie **`BILL & INFO` Show Call Sheet**, spójna z Twoim [Setlist Organizer](../Features/05_Setlist_Organizer.md) oraz kartą **`TONIGHT'S SETLIST`** (gdzie zespoły mogą wybrać dzisiejszą setlistę i stuknąć **`Download Setlist`**, **`Copy Setlist Link`** w przeglądarce lub **`Send Setlist`** na telefonie, aby uzyskać 1-stronicowy PDF do druku). |
+| **Slot sceniczny Run-of-Show** (`8:15 PM · 45 min`) | Opcjonalna godzina występu wyświetlana na karcie **`BILL & INFO` Show Call Sheet**, spójna z Twoim [Setlist Organizer](/pl/docs/Events_and_Closing_Room/Setlist_Organizer) oraz kartą **`TONIGHT'S SETLIST`** (gdzie zespoły mogą wybrać dzisiejszą setlistę i stuknąć **`Download Setlist`**, **`Copy Setlist Link`** w przeglądarce lub **`Send Setlist`** na telefonie, aby uzyskać 1-stronicowy PDF do druku). |
 | **Okno sprzedaży merchu (`MERCH WINDOW`)** | Określa, które transakcje **Merch Store** i Tap to Pay przypisują się automatycznie do tego koncertu w **`DEAL SHEET`**. Wybierz szybkie presety (**`Show Day (12 AM – 4 AM)`**, **`Evening (3 PM – 4 AM)`**, **`Full Day (24h)`** lub **`Weekend Festival (48h)`**) albo ustaw dowolną własną datę i godzinę startu oraz końca. |
 
 ![Merch Sales Time Window Sheet](./assets/event-merch-window.png)
 
 :::tip Kolejny krok: przejęcie biletów online
-Gdy wydarzenie jest gotowe, przeczytaj [Bilety online, blokada po pierwszej sprzedaży i linki promocyjne](./02_Online_Ticketing_and_Promoter_Links.md), aby zobaczyć, jak dowolny podpięty sprzedawca ze składu może prowadzić przedsprzedaż i udostępniać ulotki QR ze śledzeniem źródeł.
+Gdy wydarzenie jest gotowe, przeczytaj [Bilety online, blokada po pierwszej sprzedaży i linki promocyjne](/pl/docs/Events_and_Closing_Room/Online_Ticketing_and_Promoter_Links), aby zobaczyć, jak dowolny podpięty sprzedawca ze składu może prowadzić przedsprzedaż i udostępniać ulotki QR ze śledzeniem źródeł.
 :::

@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 sidebar_label: Online Ticketing & Promo Links
 ---
 # Online Ticketing, First-Sale Lock & Promoter Attribution Links
@@ -17,7 +17,7 @@ BandMath handles all of them cleanly with our **3-State Online Ticketing Claim**
 Every event with ticket tiers moves through three states on the **`TICKETS`** tab:
 
 ### State 1: Unclaimed (Free Setup)
-Any free **Band**, **Promoter**, **Venue**, or **Tour Manager** workspace can create an event and set ticket tiers, pricing, capacities, and the [Event Ticket Tax Rate](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) before a ticketing merchant is assigned. While online ticketing is unclaimed, **Cash** door ticket sales remain active below, while online pre-sales and card payments require Stripe Connect.
+Any free **Band**, **Promoter**, **Venue**, or **Tour Manager** workspace can create an event and set ticket tiers, pricing, capacities, and the [Event Ticket Tax Rate](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe) before a ticketing merchant is assigned. While online ticketing is unclaimed, **Cash** door ticket sales remain active below, while online pre-sales and card payments require Stripe Connect.
 
 ### State 2: Claimed & Switchable (`0` Tickets Sold)
 Only the **Event Organizer (Box Office)** with an active Merchant subscription and linked Stripe account—**Promoter**, **Venue**, **Tour Manager**, or **Band**—can tap **`CLAIM TICKETING`** while **`0` tickets have been sold**. As long as zero tickets have sold, ownership can still be reassigned (`SWITCH TO ME`).
@@ -46,6 +46,9 @@ When four bands and a promoter share a bill, everyone wants transparent pre-sale
 3. Pick your **`ATTRIBUTION LINK TARGET`** (`My Link`, or generate a link on behalf of the connected **Promoter**, **Tour Manager**, or **Venue**).
 4. Tap **`Copy Link`**, **`Share Black QR Code`** *(dark ink for bright/light posters)*, or **`Share White QR Code`** *(white ink with transparent background for dark gig flyers)*!
 5. Every sale completed through that link credits the matching party directly under **`WEB TICKET LINK ATTRIBUTION`** on the **`TICKETS`** tab—no duplicate ticket tiers needed. The hosted **`tix.itsbandmath.com`** fan checkout page also automatically displays the organizer's uploaded logo in the checkout header above the **`BandMath Ticketing`** footer.
+6. Those per-link sales counts also power the **`100% Own Links`** and **`Pro-Rata by Sales`** presets inside **`DEAL SHEET` → `TICKET SPLIT`** in **[The Closing Room & Settlement](/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)**, so organizers can apportion Web and Door ticket pots cleanly at closeout.
+
+![Ticket Split Sheet](./assets/ticket-split-sheet.png)
 
 ---
 

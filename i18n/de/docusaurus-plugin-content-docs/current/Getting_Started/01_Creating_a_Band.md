@@ -25,29 +25,29 @@ BandMath unterstützt vier organisatorische Workspace-Rollen – plus eingeschr�
 * **Tour Manager:** Schaltet den 3-Tab-Arbeitsbereich für Abrechnung und Advancing frei – ausgelegt für Show-Advancing, die Verwaltung des Shared Show Pot bei Multi-Band-Abenden und die Prüfung von Auszahlungen.
 
 :::tip Jederzeit Arbeitsbereich wechseln (`Switch Workspace`)
-Du übernimmst mehrere Rollen in deiner Musikszene – zum Beispiel Bassist in zwei Bands und am Wochenende Club-Promoter? Öffne oben rechts das **Menu Drawer (`≡`)** und tippe auf **`Switch Workspace`**, um unter einem einzigen Login nahtlos zwischen deinen **Artist**-, **Promoter**-, **Venue**- und **Tour Manager**-Profilen zu wechseln. Weitere Workflows für externe Organisationen findest du im [Schnellstart für Promoter, Venues & Tour Manager](./03_Venues_and_Tour_Managers.md).
+Du übernimmst mehrere Rollen in deiner Musikszene – zum Beispiel Bassist in zwei Bands und am Wochenende Club-Promoter? Öffne oben rechts das **Menu Drawer (`≡`)** und tippe auf **`Switch Workspace`**, um unter einem einzigen Login nahtlos zwischen deinen **Artist**-, **Promoter**-, **Venue**- und **Tour Manager**-Profilen zu wechseln. Weitere Workflows für externe Organisationen findest du im [Schnellstart für Promoter, Venues & Tour Manager](/de/docs/Getting_Started/Venues_and_Tour_Managers).
 :::
 
 ## 3. Dein Band-Profil einrichten (2-Schritte-Onboarding & Band-Logo)
 
 Wenn du einen neuen **Band**-Arbeitsbereich erstellst (bei der Registrierung oder über **Create new band**), führt dich BandMath durch einen schnellen **2-Schritte-Onboarding-Assistenten**:
 1. **Band-Details & optionales Band-Logo:** Gib deinen Bandnamen sowie deinen Anzeigenamen als Mitglied ein, wähle deine **Base Currency** (`EUR €`, `USD $`, `GBP £` usw.) und lade optional ein **Band-Logo** (`PNG`, `JPG` oder `WebP`) hoch. Dein Logo erscheint automatisch oben auf den einseitigen druckfertigen **Setlist-PDFs** deiner Band – und du kannst es jederzeit später unter **`Menu (≡)` → `Settings` → `BAND SETTINGS` → `Band Details`** hochladen, ersetzen oder entfernen.
-2. **Roster & Band-Charta:** Füge Bandmitglieder direkt als [Shadow Profiles](../Team_Management/02_Shadow_Profiles.md) (jeweils mit einem 6-stelligen Einladungscode) hinzu und prüfe die Regeln eurer [Band-Charta](./00_The_Band_Charter.md) – einschließlich der Frage, ob bestimmte Mitglieder an Merch-Abzügen beteiligt sind.
+2. **Roster & Band-Charta:** Füge Bandmitglieder direkt als [Shadow Profiles](/de/docs/Team_Management/Shadow_Profiles) (jeweils mit einem 6-stelligen Einladungscode) hinzu und prüfe die Regeln eurer [Band-Charta](/de/docs/Getting_Started/The_Band_Charter) – einschließlich der Frage, ob bestimmte Mitglieder an Merch-Abzügen beteiligt sind.
 
 ![Band-Onboarding & Logo-Upload](./assets/onboarding-new-band.png)
 
 ![Band-Charta einrichten](./assets/band-charter-sheet.png)
 
 :::note Basiswährung sperrt sich dauerhaft nach erster Aktivität (`BASE CURRENCY 🔒 LOCKED`)
-BandMath führt alle Konten im Verhältnis `1:1` exakt in ganzzahligen Cents in deiner gewählten **Home Currency**. Solange ein neuer Arbeitsbereich leer ist, kannst du die Währung noch prüfen; **sobald jedoch eine Transaktion, eine Merch-Bestellung oder ein Event erfasst wurde, wird deine Base Currency dauerhaft gesperrt (`LOCKED`)**, um historische Buchhaltung, Lager-Einstandskosten und Stripe-Auszahlungen konsistent zu halten. Tipps für Auslandstourneen findest du unter **[Multi-Currency Touring](../Advanced_Workflows/02_Multi_Currency_Touring.md)**.
+BandMath führt alle Konten im Verhältnis `1:1` exakt in ganzzahligen Cents in deiner gewählten **Home Currency**. Solange ein neuer Arbeitsbereich leer ist, kannst du die Währung noch prüfen; **sobald jedoch eine Transaktion, eine Merch-Bestellung oder ein Event erfasst wurde, wird deine Base Currency dauerhaft gesperrt (`LOCKED`)**, um historische Buchhaltung, Lager-Einstandskosten und Stripe-Auszahlungen konsistent zu halten. Tipps für Auslandstourneen findest du unter **[Multi-Currency Touring](/docs/Touring_Playbooks/cross-border-touring-one-home-currency)**.
 :::
 
 ## 4. Die standardmäßigen Systemkonten
 
 Jeder neue Band-Arbeitsbereich legt automatisch drei integrierte Systemkonten in deinem Roster an, um eine saubere doppelte Buchführung zu ermöglichen:
-1. **[The Band Bank](../Team_Management/04_The_Band_Bank.md):** Repräsentiert das Gemeinschaftsguthaben auf dem gemeinsamen Geschäftskonto eurer Band.
-2. **[The Cash Box (`Cashbox`)](../Team_Management/05_The_Cash_Box.md):** Verfolgt physische Geldscheine und Münzen in eurer Merch-Kasse oder Abrechnungstasche, bevor sie eingezahlt oder abgestimmt werden.
-3. **[The VAT Bank (`VAT RES.`)](../Team_Management/06_The_VAT_Bank.md):** Legt automatisch die von Fans eingesammelte Umsatz-/Mehrwertsteuer zurück, damit du niemals versehentlich Steuergeld ausgibst.
+1. **[The Band Bank](/de/docs/Ledger_and_Treasury/The_Band_Bank):** Repräsentiert das Gemeinschaftsguthaben auf dem gemeinsamen Geschäftskonto eurer Band.
+2. **[The Cash Box (`Cashbox`)](/de/docs/Ledger_and_Treasury/The_Cash_Box):** Verfolgt physische Geldscheine und Münzen in eurer Merch-Kasse oder Abrechnungstasche, bevor sie eingezahlt oder abgestimmt werden.
+3. **[The VAT Bank (`VAT RES.`)](/de/docs/Ledger_and_Treasury/The_VAT_Bank):** Legt automatisch die von Fans eingesammelte Umsatz-/Mehrwertsteuer zurück, damit du niemals versehentlich Steuergeld ausgibst.
 
 Diese Systemkonten können nicht gelöscht werden und sind automatisch von Ausgabenaufteilungen zwischen Mitgliedern ausgeschlossen.
 
@@ -64,4 +64,4 @@ So wechselst du jederzeit den aktiven Arbeitsbereich:
 
 ## Nächste Schritte
 
-Sobald dein Band-Arbeitsbereich erstellt ist, bist du automatisch **Admin**. Baue als Nächstes dein Team auf, indem du [deine Bandmitglieder einlädst](./02_Inviting_the_Band.md).
+Sobald dein Band-Arbeitsbereich erstellt ist, bist du automatisch **Admin**. Baue als Nächstes dein Team auf, indem du [deine Bandmitglieder einlädst](/de/docs/Getting_Started/Inviting_the_Band).

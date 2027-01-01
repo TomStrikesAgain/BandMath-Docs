@@ -17,4 +17,4 @@ Because the Shadow Profile exists in your band's ledger, you can immediately sta
 
 ## Transitioning to an Active Profile
 
-If a member with a Shadow Profile decides they *do* want to download the app, they can easily claim their profile and instantly access all their historical data. See [Claiming a Profile](./03_Claiming_a_Profile.md) for instructions on how this process works.
+If a member with a Shadow Profile decides they *do* want to download the app, they can easily claim their profile and instantly access all their historical data. See [Claiming a Profile](/docs/Team_Management/Claiming_a_Profile) for instructions on how this process works.

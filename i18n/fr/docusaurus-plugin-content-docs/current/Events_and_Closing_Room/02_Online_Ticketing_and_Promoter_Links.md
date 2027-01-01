@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 sidebar_label: Billetterie en Ligne & Liens Promo
 ---
 # Billetterie en Ligne, Verrouillage au 1er Billet & Liens d'Attribution Promoteur
@@ -17,7 +17,7 @@ BandMath gère chacun de ces cas proprement grâce à la **Réclamation Billette
 Chaque événement doté de tarifs de billets passe par trois états dans l'onglet **`TICKETS`** :
 
 ### État 1 : Non Réclamée (Configuration Gratuite)
-Tout espace gratuit **Band**, **Promoter**, **Venue** ou **Tour Manager** peut créer un événement et configurer les tarifs de billets, prix, jauges et le [Taux de Taxe Billetterie de l'Événement](../Advanced_Workflows/04_Touring_Tax_and_Nightly_Settlements.md#tier-1-standardized-event-ticket-tax-rate) avant qu'un marchand billetterie ne soit désigné. Tant que la billetterie en ligne n'est pas réclamée, **la vente en espèces sur place reste active ci-dessous**, tandis que la prévente en ligne et les paiements par carte nécessitent Stripe Connect.
+Tout espace gratuit **Band**, **Promoter**, **Venue** ou **Tour Manager** peut créer un événement et configurer les tarifs de billets, prix, jauges et le [Taux de Taxe Billetterie de l'Événement](/docs/Touring_Playbooks/vat-on-concert-tickets-and-merch-europe) avant qu'un marchand billetterie ne soit désigné. Tant que la billetterie en ligne n'est pas réclamée, **la vente en espèces sur place reste active ci-dessous**, tandis que la prévente en ligne et les paiements par carte nécessitent Stripe Connect.
 
 ### État 2 : Réclamée & Modifiable (`0` Billet Vendu)
 Seul l'**organisateur du concert (Guichet)** disposant d'un abonnement Marchand actif et d'un compte Stripe relié — **`Promoter`**, **`Venue`**, **`Tour Manager`** ou **`Band`** — peut appuyer sur **`ACTIVER LA BILLETTERIE`** tant que **`0` billet a été vendu**. Tant qu'aucun billet n'a été vendu, le titulaire peut encore être réaffecté (`PASSER SUR MON COMPTE`).
@@ -46,6 +46,9 @@ Lorsque quatre groupes et un promoteur partagent une affiche, tout le monde veut
 3. Choisissez votre **`ATTRIBUTION LINK TARGET`** (`My Link`, ou générez un lien au nom du **`Promoter`**, **`Tour Manager`** ou de la **`Venue`** connectés).
 4. Appuyez sur **`Copy Link`**, **`Share Black QR Code`** *(encre foncée pour affiches claires)* ou **`Share White QR Code`** *(encre blanche sur fond transparent pour flyers sombres)* !
 5. Chaque vente finalisée via ce lien crédite directement le participant correspondant sous **`WEB TICKET LINK ATTRIBUTION`** dans l'onglet **`TICKETS`** — sans avoir besoin de créer des tarifs en double. La page de billetterie fan **`tix.itsbandmath.com`** affiche également automatiquement le logo de l'organisateur dans l'en-tête au-dessus du pied de page **`BandMath Ticketing`**.
+6. Ces ventes par lien alimentent également les préréglages **`100% Own Links`** et **`Pro-Rata by Sales`** dans **`DEAL SHEET` → `TICKET SPLIT`** au sein de **[La Closing Room & Règlements](/fr/docs/Events_and_Closing_Room/Multi_Band_Closing_Room)**.
+
+![Feuille Ticket Split](./assets/ticket-split-sheet.png)
 
 ---
 
